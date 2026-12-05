@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Thoughts</title>
+<style>
+body { max-width: 34em; margin: 2em auto; padding: 0 1em; background: #fff; color: #000; }
+.box { border: 1px solid #767676; padding: 0.5em; }
+.post { margin: 0 0 1em; }
+.time { color: #767676; font-size: 0.8em; }
+.text { white-space: pre-wrap; overflow-wrap: anywhere; outline: none; }
+textarea { display: block; width: 100%; box-sizing: border-box; font: inherit; border: 0; padding: 0; outline: none; resize: none; overflow: hidden; min-height: 3em; }
+.box:focus-within { border-color: #000; }
+</style>
+</head>
+<body>
+
+<p><a href="./">Brian Denz</a></p>
+
+<h1>Thoughts</h1>
+
+<form id="form">
+<div class="box">
+<div id="posts">Loading…</div>
+<textarea id="text" rows="2" maxlength="2000" placeholder="Write here." aria-label="Your text"></textarea>
+</div>
+<p><button type="submit">Post</button> <span id="note"></span></p>
+</form>
+
+<script>
+const API = new URLSearchParams(location.search).get("api") || "https://thoughts.thoughts-worker.workers.dev";
+const postsEl = document.getElementById("posts");
+const note = document.getElementById("note");
+const textEl = document.getElementById("text");
+
+// The owner opens the page once as thoughts.html#key=SECRET. The key stays in this browser.
+const m = location.hash.match(/^#key=(.+)$/);
+if (m) { localStorage.setItem("ownerKey", decodeURIComponent(m[1])); history.replaceState(null, "", location.pathname + location.search); }
+const key = localStorage.getItem("ownerKey");
+let owner = false;
+
+// Each visitor keeps one hue. hsl(h 75% 38%) is never black.
+let hue = Number(localStorage.getItem("hue"));
+if (!localStorage.getItem("hue")) { hue = Math.floor(Math.random() * 360); localStorage.setItem("hue", hue); }
+const color = h => h === null ? "#000" : `hsl(${h} 75% 38%)`;
+
+function call(path, opts = {}) {
+  const headers = { "Content-Type": "application/json" };
+  if (key) headers.Authorization = "Bearer " + key;
+  return fetch(API + path, { ...opts, headers }).then(async r => {
+    const data = await r.json().catch(() => ({}));
+    if (!r.ok) throw new Error(data.error || "Error " + r.status);
+    return data;
+  });
+}
+
+function render(posts) {
+  postsEl.textContent = "";
+  for (const p of posts) {
+    const wrap = document.createElement("div");
+    wrap.className = "post";
+    const time = document.createElement("div");
+    time.className = "time";
+    time.textContent = stamp(p.at) + (p.edited ? " (edited " + stamp(p.edited) + ")" : "");
+    const el = document.createElement("div");
+    el.className = "text";
+    el.style.color = color(p.hue);
+    el.textContent = p.text;
+    wrap.append(time, el);
+    if (owner) {
+      el.contentEditable = "plaintext-only";
+      el.onblur = async () => {
+        const text = el.innerText.replace(/\n+$/, "");
+        if (text === p.text) return;
+        try {
+          if (!text.trim()) {
+            if (confirm("Delete this post?")) await call("/posts/" + p.id, { method: "DELETE" });
+          } else {
+            await call("/posts/" + p.id, { method: "PUT", body: JSON.stringify({ text }) });
+          }
+        } catch (e) { alert(e.message); }
+        load();
+      };
+    }
+    postsEl.appendChild(wrap);
+  }
+}
+
+function stamp(iso) {
+  const d = new Date(iso);
+  return d.toLocaleDateString(undefined, { year: "numeric", month: "short", day: "numeric" }) + ", " +
+         d.toLocaleTimeString(undefined, { hour: "numeric", minute: "2-digit" });
+}
+
+// The text area grows with its text, so the box reads as one page.
+function grow() { textEl.style.height = "auto"; textEl.style.height = textEl.scrollHeight + "px"; }
+textEl.addEventListener("input", grow);
+// Cmd+Enter or Ctrl+Enter posts.
+textEl.addEventListener("keydown", e => { if (e.key === "Enter" && (e.metaKey || e.ctrlKey)) document.getElementById("form").requestSubmit(); });
+
+function load() {
+  return call("/posts").then(render).catch(e => { postsEl.innerHTML = ""; postsEl.textContent = "Could not load: " + e.message; });
+}
+
+document.getElementById("form").onsubmit = async e => {
+  e.preventDefault();
+  const text = textEl.value;
+  if (!text.trim()) return;
+  try {
+    await call("/posts", { method: "POST", body: JSON.stringify({ text, hue }) });
+    textEl.value = "";
+    grow();
+    note.textContent = "";
+    await load();
+  } catch (err) { note.textContent = err.message; }
+};
+
+(async () => {
+  if (key) owner = (await call("/me").catch(() => ({}))).owner === true;
+  textEl.style.color = owner ? "#000" : color(hue);
+  note.textContent = owner ? "You post in black. Click any post to edit it; empty it to delete it." : "";
+  load();
+})();
+</script>
+
+</body>
+</html>
