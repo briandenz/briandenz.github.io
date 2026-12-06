@@ -5,31 +5,32 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Thoughts</title>
 <style>
-body { max-width: 34em; margin: 2em auto 0; padding: 0 1em; background: #fff; color: #000; }
-.box { border: 1px solid #767676; padding: 0.6em 0.7em; }
+body { max-width: 34em; margin: 2em auto; padding: 0 1em; background: #fff; color: #000; }
+.box { border: 1px solid #767676; padding: 0 0.7em 0.6em; }
 .box:focus-within { border-color: #000; }
+/* One group for each day. Its date stays at the top until the next day pushes it away. */
+.day { position: sticky; top: 0; background: #fff; text-align: center; color: #aaa; font-size: 0.7em; padding: 0.8em 0 0.6em; letter-spacing: 0.03em; }
 .post { margin: 0 0 1.1em; }
-.time { float: right; margin-left: 1em; color: #aaa; font-size: 0.7em; line-height: 2.1; letter-spacing: 0.03em; }
+.time { float: right; margin-left: 1em; color: #aaa; font-size: 0.7em; line-height: 2.1; }
 .text { white-space: pre-wrap; overflow-wrap: anywhere; }
 .del { color: #aaa; text-decoration: none; margin-left: 0.4em; }
-textarea { display: block; width: 100%; box-sizing: border-box; font: inherit; border: 0; padding: 0; outline: none; resize: none; overflow: hidden; min-height: 3em; background: none; }
-/* The Post button stays on screen while the text is longer than the screen. */
-.bar { position: sticky; bottom: 0; background: #fff; padding: 0.6em 0 1em; margin: 0; }
-.bar span, .bar a { color: #767676; font-size: 0.85em; }
+textarea { display: block; width: 100%; box-sizing: border-box; font: inherit; border: 0; padding: 0; margin-top: 0.6em; outline: none; resize: none; overflow: hidden; min-height: 3em; background: none; }
+#note, #font { color: #aaa; font-size: 0.7em; }
 </style>
 </head>
 <body>
 
-<form id="form">
 <div class="box">
-<div id="posts">…</div>
-<textarea id="text" rows="2" maxlength="2000" aria-label="Your text" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" data-gramm="false" data-gramm_editor="false" data-enable-grammarly="false"></textarea>
+<div id="posts"></div>
+<textarea id="text" rows="2" enterkeyhint="send" aria-label="Your text" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" data-gramm="false" data-gramm_editor="false" data-enable-grammarly="false"></textarea>
 </div>
-<p class="bar"><button type="submit">Post</button> <span id="note"></span></p>
-</form>
+<p><span id="note"></span></p>
 
 <script>
-const API = new URLSearchParams(location.search).get("api") || "https://thoughts.thoughts-worker.workers.dev";
+const params = new URLSearchParams(location.search);
+const DEMO = params.has("demo");   // ?demo shows made-up posts and sends nothing to the server.
+const API = params.get("api") || "https://thoughts.thoughts-worker.workers.dev";
+const MAX_WORDS = 400;
 const postsEl = document.getElementById("posts");
 const note = document.getElementById("note");
 const textEl = document.getElementById("text");
@@ -37,7 +38,7 @@ const textEl = document.getElementById("text");
 // The owner opens the page once as thoughts.html#key=SECRET. The key stays in this browser.
 const m = location.hash.match(/^#key=(.+)$/);
 if (m) { localStorage.setItem("ownerKey", decodeURIComponent(m[1])); history.replaceState(null, "", location.pathname + location.search); }
-const key = localStorage.getItem("ownerKey");
+const key = DEMO ? null : localStorage.getItem("ownerKey");
 let owner = false;
 
 // Each visitor keeps one hue. hsl(h 75% 38%) is never black.
@@ -71,7 +72,7 @@ function setFont(i) {
   localStorage.setItem("font", fontIndex);
   document.body.style.fontFamily = FONTS[fontIndex][1];
   const f = document.getElementById("font");
-  if (f) f.textContent = "font: " + FONTS[fontIndex][0] + " (" + (fontIndex + 1) + "/" + FONTS.length + ")";
+  if (f) f.textContent = "font: " + FONTS[fontIndex][0];
 }
 
 function call(path, opts = {}) {
@@ -84,24 +85,57 @@ function call(path, opts = {}) {
   });
 }
 
-// "dec 5", "dec 5, 2025" in another year, and the time: "6:47p".
-function stamp(iso) {
-  const d = new Date(iso), now = new Date();
-  const mon = d.toLocaleString("en-US", { month: "short" }).toLowerCase();
-  const year = d.getFullYear() === now.getFullYear() ? "" : " " + d.getFullYear();
-  const h = d.getHours(), min = String(d.getMinutes()).padStart(2, "0");
-  return `${mon} ${d.getDate()}${year} · ${h % 12 || 12}:${min}${h < 12 ? "a" : "p"}`;
+// Made-up posts for ?demo, from 9 days ago to now.
+function demoPosts() {
+  const words = ["first light on the water", "coffee, then nothing for an hour", "hello from a visitor", "the fan hums in b flat",
+    "i like this page", "small apps are kind", "rain again", "what are you building?", "a long walk fixes most things",
+    "the cat sat on the keyboard: jjjjjjj", "write less, mean more", "good night"];
+  const out = [], now = Date.now();
+  let id = 1;
+  for (const daysAgo of [400, 9, 8, 5, 2, 1, 0]) {
+    for (let i = 0; i < 4; i++) {
+      const at = new Date(now - daysAgo * 864e5);
+      at.setHours(8 + i * 3, (id * 7) % 60);
+      if (at > now) continue;
+      out.push({ id, text: words[id % words.length], hue: id % 3 ? null : (id * 47) % 360, at: at.toISOString() });
+      id++;
+    }
+  }
+  return out;
 }
+let demo = DEMO ? demoPosts() : null;
+
+const sameDay = (a, b) => a.toDateString() === b.toDateString();
+// "today", "yesterday", "dec 5", or "dec 5, 2025" in another year.
+function dayLabel(d) {
+  const now = new Date(), y = new Date(now - 864e5);
+  if (sameDay(d, now)) return "today";
+  if (sameDay(d, y)) return "yesterday";
+  const mon = d.toLocaleString("en-US", { month: "short" }).toLowerCase();
+  return `${mon} ${d.getDate()}` + (d.getFullYear() === now.getFullYear() ? "" : ", " + d.getFullYear());
+}
+const clock = d => `${d.getHours() % 12 || 12}:${String(d.getMinutes()).padStart(2, "0")}${d.getHours() < 12 ? "a" : "p"}`;
 
 function render(posts) {
   postsEl.textContent = "";
+  let group = null, last = null;
   for (const p of posts) {
+    const d = new Date(p.at);
+    if (!last || !sameDay(d, last)) {
+      group = document.createElement("section");
+      const h = document.createElement("div");
+      h.className = "day";
+      h.textContent = dayLabel(d);
+      group.append(h);
+      postsEl.append(group);
+    }
+    last = d;
     const wrap = document.createElement("div");
     wrap.className = "post";
     const time = document.createElement("span");
     time.className = "time";
-    time.textContent = stamp(p.at);
-    time.title = new Date(p.at).toLocaleString();
+    time.textContent = clock(d);
+    time.title = d.toLocaleString();
     if (owner) {
       const del = document.createElement("a");
       del.href = "#";
@@ -121,32 +155,46 @@ function render(posts) {
     el.style.color = color(p.hue);
     el.textContent = p.text;
     wrap.append(time, el);
-    postsEl.appendChild(wrap);
+    group.append(wrap);
   }
 }
 
-// The text area grows with its text, so the box reads as one page.
-function grow() { textEl.style.height = "auto"; textEl.style.height = textEl.scrollHeight + "px"; }
-textEl.addEventListener("input", grow);
-// Cmd+Enter or Ctrl+Enter posts.
-textEl.addEventListener("keydown", e => { if (e.key === "Enter" && (e.metaKey || e.ctrlKey)) document.getElementById("form").requestSubmit(); });
-
 function load() {
+  if (demo) { render(demo); return Promise.resolve(); }
   return call("/posts").then(render).catch(e => { postsEl.textContent = "Could not load: " + e.message; });
 }
 
-document.getElementById("form").onsubmit = async e => {
+const countWords = s => (s.trim().match(/\S+/g) || []).length;
+
+// The text area grows with its text, so the box reads as one page.
+function grow() { textEl.style.height = "auto"; textEl.style.height = textEl.scrollHeight + "px"; }
+textEl.addEventListener("input", () => {
+  grow();
+  const n = countWords(textEl.value);
+  note.textContent = n > MAX_WORDS - 50 ? n + " / " + MAX_WORDS + " words" : "";
+});
+
+// Enter posts. Shift+Enter starts a new line.
+textEl.addEventListener("keydown", e => {
+  if (e.key !== "Enter" || e.shiftKey || e.isComposing) return;
   e.preventDefault();
+  send();
+});
+
+async function send() {
   const text = textEl.value;
   if (!text.trim()) return;
+  if (countWords(text) > MAX_WORDS) { note.textContent = "Write " + MAX_WORDS + " words or fewer."; return; }
   try {
-    await call("/posts", { method: "POST", body: JSON.stringify({ text, hue }) });
+    if (demo) demo.push({ id: demo.length + 1, text, hue: owner ? null : hue, at: new Date().toISOString() });
+    else await call("/posts", { method: "POST", body: JSON.stringify({ text, hue }) });
     textEl.value = "";
     grow();
     note.textContent = "";
     await load();
+    window.scrollTo(0, document.body.scrollHeight);
   } catch (err) { note.textContent = err.message; }
-};
+}
 
 (async () => {
   if (key) owner = (await call("/me").catch(() => ({}))).owner === true;
