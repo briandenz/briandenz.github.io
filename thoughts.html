@@ -5,27 +5,27 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Thoughts</title>
 <style>
-body { max-width: 34em; margin: 2em auto; padding: 0 1em; background: #fff; color: #000; }
-.box { border: 1px solid #767676; padding: 0.5em; }
-.post { margin: 0 0 1em; }
-.time { color: #767676; font-size: 0.8em; }
-.text { white-space: pre-wrap; overflow-wrap: anywhere; outline: none; }
-textarea { display: block; width: 100%; box-sizing: border-box; font: inherit; border: 0; padding: 0; outline: none; resize: none; overflow: hidden; min-height: 3em; }
+body { max-width: 34em; margin: 2em auto 0; padding: 0 1em; background: #fff; color: #000; }
+.box { border: 1px solid #767676; padding: 0.6em 0.7em; }
 .box:focus-within { border-color: #000; }
+.post { margin: 0 0 1.1em; }
+.time { float: right; margin-left: 1em; color: #aaa; font-size: 0.7em; line-height: 2.1; letter-spacing: 0.03em; }
+.text { white-space: pre-wrap; overflow-wrap: anywhere; }
+.del { color: #aaa; text-decoration: none; margin-left: 0.4em; }
+textarea { display: block; width: 100%; box-sizing: border-box; font: inherit; border: 0; padding: 0; outline: none; resize: none; overflow: hidden; min-height: 3em; background: none; }
+/* The Post button stays on screen while the text is longer than the screen. */
+.bar { position: sticky; bottom: 0; background: #fff; padding: 0.6em 0 1em; margin: 0; }
+.bar span, .bar a { color: #767676; font-size: 0.85em; }
 </style>
 </head>
 <body>
 
-<p><a href="./">Brian Denz</a></p>
-
-<h1>Thoughts</h1>
-
 <form id="form">
 <div class="box">
-<div id="posts">Loading…</div>
+<div id="posts">…</div>
 <textarea id="text" rows="2" maxlength="2000" placeholder="Write here." aria-label="Your text"></textarea>
 </div>
-<p><button type="submit">Post</button> <span id="note"></span></p>
+<p class="bar"><button type="submit">Post</button> <span id="note"></span></p>
 </form>
 
 <script>
@@ -45,6 +45,35 @@ let hue = Number(localStorage.getItem("hue"));
 if (!localStorage.getItem("hue")) { hue = Math.floor(Math.random() * 360); localStorage.setItem("hue", hue); }
 const color = h => h === null ? "#000" : `hsl(${h} 75% 38%)`;
 
+// Fonts to try. Only the owner sees the switch; the choice is kept in this browser only.
+const FONTS = [
+  ["Times", "Times, 'Times New Roman', serif"],
+  ["Georgia", "Georgia, serif"],
+  ["Palatino", "Palatino, 'Palatino Linotype', serif"],
+  ["Baskerville", "Baskerville, 'Baskerville Old Face', serif"],
+  ["Hoefler Text", "'Hoefler Text', Garamond, serif"],
+  ["Iowan Old Style", "'Iowan Old Style', serif"],
+  ["Charter", "Charter, 'Bitstream Charter', serif"],
+  ["New York", "ui-serif, serif"],
+  ["Optima", "Optima, Candara, sans-serif"],
+  ["Gill Sans", "'Gill Sans', 'Gill Sans MT', sans-serif"],
+  ["Avenir", "'Avenir Next', Avenir, sans-serif"],
+  ["Futura", "Futura, 'Century Gothic', sans-serif"],
+  ["Helvetica", "'Helvetica Neue', Helvetica, Arial, sans-serif"],
+  ["San Francisco", "system-ui, sans-serif"],
+  ["American Typewriter", "'American Typewriter', serif"],
+  ["Courier", "'Courier New', Courier, monospace"],
+  ["Menlo", "Menlo, ui-monospace, monospace"],
+];
+let fontIndex = Number(localStorage.getItem("font") || 0) % FONTS.length;
+function setFont(i) {
+  fontIndex = i % FONTS.length;
+  localStorage.setItem("font", fontIndex);
+  document.body.style.fontFamily = FONTS[fontIndex][1];
+  const f = document.getElementById("font");
+  if (f) f.textContent = "font: " + FONTS[fontIndex][0] + " (" + (fontIndex + 1) + "/" + FONTS.length + ")";
+}
+
 function call(path, opts = {}) {
   const headers = { "Content-Type": "application/json" };
   if (key) headers.Authorization = "Bearer " + key;
@@ -55,42 +84,45 @@ function call(path, opts = {}) {
   });
 }
 
+// "dec 5", "dec 5, 2025" in another year, and the time: "6:47p".
+function stamp(iso) {
+  const d = new Date(iso), now = new Date();
+  const mon = d.toLocaleString("en-US", { month: "short" }).toLowerCase();
+  const year = d.getFullYear() === now.getFullYear() ? "" : " " + d.getFullYear();
+  const h = d.getHours(), min = String(d.getMinutes()).padStart(2, "0");
+  return `${mon} ${d.getDate()}${year} · ${h % 12 || 12}:${min}${h < 12 ? "a" : "p"}`;
+}
+
 function render(posts) {
   postsEl.textContent = "";
   for (const p of posts) {
     const wrap = document.createElement("div");
     wrap.className = "post";
-    const time = document.createElement("div");
+    const time = document.createElement("span");
     time.className = "time";
-    time.textContent = stamp(p.at) + (p.edited ? " (edited " + stamp(p.edited) + ")" : "");
+    time.textContent = stamp(p.at);
+    time.title = new Date(p.at).toLocaleString();
+    if (owner) {
+      const del = document.createElement("a");
+      del.href = "#";
+      del.className = "del";
+      del.textContent = "×";
+      del.title = "Delete";
+      del.onclick = async e => {
+        e.preventDefault();
+        if (!confirm("Delete this post?")) return;
+        try { await call("/posts/" + p.id, { method: "DELETE" }); } catch (err) { alert(err.message); }
+        load();
+      };
+      time.append(del);
+    }
     const el = document.createElement("div");
     el.className = "text";
     el.style.color = color(p.hue);
     el.textContent = p.text;
     wrap.append(time, el);
-    if (owner) {
-      el.contentEditable = "plaintext-only";
-      el.onblur = async () => {
-        const text = el.innerText.replace(/\n+$/, "");
-        if (text === p.text) return;
-        try {
-          if (!text.trim()) {
-            if (confirm("Delete this post?")) await call("/posts/" + p.id, { method: "DELETE" });
-          } else {
-            await call("/posts/" + p.id, { method: "PUT", body: JSON.stringify({ text }) });
-          }
-        } catch (e) { alert(e.message); }
-        load();
-      };
-    }
     postsEl.appendChild(wrap);
   }
-}
-
-function stamp(iso) {
-  const d = new Date(iso);
-  return d.toLocaleDateString(undefined, { year: "numeric", month: "short", day: "numeric" }) + ", " +
-         d.toLocaleTimeString(undefined, { hour: "numeric", minute: "2-digit" });
 }
 
 // The text area grows with its text, so the box reads as one page.
@@ -100,7 +132,7 @@ textEl.addEventListener("input", grow);
 textEl.addEventListener("keydown", e => { if (e.key === "Enter" && (e.metaKey || e.ctrlKey)) document.getElementById("form").requestSubmit(); });
 
 function load() {
-  return call("/posts").then(render).catch(e => { postsEl.innerHTML = ""; postsEl.textContent = "Could not load: " + e.message; });
+  return call("/posts").then(render).catch(e => { postsEl.textContent = "Could not load: " + e.message; });
 }
 
 document.getElementById("form").onsubmit = async e => {
@@ -119,8 +151,17 @@ document.getElementById("form").onsubmit = async e => {
 (async () => {
   if (key) owner = (await call("/me").catch(() => ({}))).owner === true;
   textEl.style.color = owner ? "#000" : color(hue);
-  note.textContent = owner ? "You post in black. Click any post to edit it; empty it to delete it." : "";
-  load();
+  if (owner) {
+    const f = document.createElement("a");
+    f.id = "font";
+    f.href = "#";
+    f.onclick = e => { e.preventDefault(); setFont(fontIndex + 1); };
+    note.before(f, " ");
+  }
+  setFont(fontIndex);
+  // Open at the end, where the newest post and the text area are.
+  await load();
+  window.scrollTo(0, document.body.scrollHeight);
 })();
 </script>
 
