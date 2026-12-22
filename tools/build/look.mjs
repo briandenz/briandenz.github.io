@@ -1,0 +1,17 @@
+// Pictures of models, to look at. node look.mjs out.png id [id ...]
+// node look.mjs --grid out.png id [id ...]   many small ones: each at rest and nearly at the end, with its name
+// Each model gets a row: at rest, from another side, half way, at the end. Needs Playwright with Chromium.
+import http from 'node:http'; import fs from 'node:fs'; import path from 'node:path'; import { fileURLToPath } from 'node:url'; import { createRequire } from 'node:module';
+const { chromium } = createRequire(import.meta.url)('playwright');
+const root = path.join(path.dirname(fileURLToPath(import.meta.url)), '../..'), grid = process.argv.includes('--grid'), [out, ...want] = process.argv.slice(2).filter(a => a !== '--grid'), ids = want.filter(i => fs.existsSync(path.join(root, 'tools/models', i + '.json')) || console.log('no model yet:', i)), W = grid ? 195 : 400, H = grid ? 165 : 360, COL = grid ? 8 : 4, POSES = grid ? '[[0, 0, 0], [.85, 0, 0]]' : '[[0, 0, 0], [0, 2.4, .15], [.5, 0, 0], [1, 0, 0]]';
+const viewer = '/joinery/viewer.js';
+const page = `<!doctype html><style>body{margin:0;background:#fff}#s{display:grid;grid-template-columns:repeat(${COL},${W}px)}#s img{width:${W}px;height:${H}px}#v{width:${W}px;height:${H}px;position:fixed;left:0;top:0;opacity:0}</style><canvas id=v></canvas><input id=r type=range max=1000 hidden><div id=s></div><script>Object.defineProperty(window, 'innerWidth', { value: 600 });</script><script type=module>
+import { makeView } from '${viewer}'; const v = makeView(document.querySelector('#v'), document.querySelector('#r'), { used() {}, fail() {} }, 'tools/models/'), c = document.querySelector('#v'), wait = () => new Promise(r => requestAnimationFrame(() => requestAnimationFrame(r)));
+window.shoot = async id => { const m = await (await fetch('tools/models/' + id + '.json')).json(), [a, e] = m.view; await v.show(id, id);
+  for (const [o, da, de] of ${POSES}) { v.debug.set(o, a + da, Math.min(1.3, e + de), .74); await wait(); await wait(); const i = new Image(); v.debug.set(o, a + da, Math.min(1.3, e + de), .74); await new Promise(r => requestAnimationFrame(() => { i.src = c.toDataURL(); r(); })); await i.decode(); const d = document.createElement('div'); d.style.cssText = 'position:relative;font:11px sans-serif'; d.append(i); if (${grid} && !o) { const t = document.createElement('span'); t.textContent = id; t.style.cssText = 'position:absolute;left:3px;top:0'; d.append(t); } document.querySelector('#s').append(d); } };
+window.ready = true;</script>`;
+const type = { js: 'text/javascript', json: 'application/json' };
+const srv = http.createServer((q, r) => { const u = q.url.split('?')[0]; if (u === '/') { r.writeHead(200, { 'content-type': 'text/html' }); return r.end(page); } const f = path.join(root, u); if (!fs.existsSync(f)) { r.writeHead(404); return r.end(); } r.writeHead(200, { 'content-type': type[f.split('.').pop()] || 'text/plain' }); r.end(fs.readFileSync(f)); }).listen(0);
+const b = await chromium.launch(), p = await b.newPage({ viewport: { width: W * COL, height: H * Math.max(1, Math.ceil(ids.length * (grid ? 2 : 4) / COL)) } }); p.on('pageerror', e => console.log('ERR', e.message)); p.on('console', m => m.type() === 'error' && console.log('ERR', m.text()));
+await p.goto(`http://localhost:${srv.address().port}/`); await p.waitForFunction('window.ready'); for (const id of ids) await p.evaluate(id => shoot(id), id);
+await p.screenshot({ path: out }); await b.close(); srv.close();

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en" data-base="tools" data-start="jack-plane" data-all="all tools">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tools</title>
+<meta name="description" content="Woodworking hand tools and machines. Turn them, take them apart, see how they move.">
+<link rel="stylesheet" href="joinery/style.css">
+<link rel="preload" href="tools/data.json" as="fetch" crossorigin>
+</head>
+<body>
+
+<canvas id="view" tabindex="0" role="application"></canvas>
+
+<header>
+<a href="./" aria-label="Back to the home page">←</a>
+<button id="list" type="button" aria-expanded="false" aria-controls="tree">all tools</button>
+</header>
+
+<nav id="tree" aria-label="Tools">
+<h1>Tools</h1>
+<input id="find" type="search" placeholder="search" aria-label="Search by name, use or part" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false">
+<p id="none" role="status"></p>
+<div id="branches"></div>
+</nav>
+
+<main>
+<div id="space"></div>
+<div id="pull">
+<input id="open" type="range" min="0" max="1000" value="0" aria-label="Move the tool">
+<p id="hint" aria-hidden="true"></p>
+</div>
+<p id="nomodel"></p>
+<article id="text" aria-live="polite"></article>
+</main>
+
+<noscript><p style="position:relative;max-width:34em;margin:6em auto;padding:0 1em">This page needs JavaScript. The whole list, with its sources, can be read in <a href="tools/data.json">data.json</a>.</p></noscript>
+<script type="module" src="joinery/app.js"></script>
+</body>
+</html>

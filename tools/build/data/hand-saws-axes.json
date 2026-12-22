@@ -1,0 +1,2838 @@
+[
+ {
+  "id": "rip-saw",
+  "name": "rip saw",
+  "also": [
+   "ripsaw"
+  ],
+  "gloss": "saws along the grain",
+  "group": "handsaws",
+  "use": "It cuts boards to width, along the grain.",
+  "parts": [
+   "blade",
+   "rip teeth",
+   "handle",
+   "saw nuts"
+  ],
+  "how": "Each tooth is filed like a small chisel and pares off the fibres in front of it. Set the board low on trestles and push the saw at a steep angle to the wood. If you use it across the grain, it tears the fibres.",
+  "size": "Blade usually 660 mm (26 in), with about 4 to 7 points per inch.",
+  "sources": [
+   {
+    "title": "Handwork in Wood, William Noyes (1910)",
+    "url": "https://www.gutenberg.org/files/20846/20846-h/20846-h.htm"
+   },
+   {
+    "title": "Frequently Asked Questions, Disstonian Institute",
+    "url": "https://www.disstonianinstitute.com/faq.html"
+   },
+   {
+    "title": "Handsaws, Fine Homebuilding (1984)",
+    "url": "https://www.finehomebuilding.com/1984/05/01/handsaws"
+   }
+  ]
+ },
+ {
+  "id": "crosscut-handsaw",
+  "name": "crosscut handsaw",
+  "also": [
+   "hand saw",
+   "crosscut saw"
+  ],
+  "gloss": "saws across the grain",
+  "group": "handsaws",
+  "use": "It cuts boards to length, across the grain.",
+  "parts": [
+   "blade",
+   "crosscut teeth",
+   "handle",
+   "saw nuts"
+  ],
+  "how": "The teeth are filed to points like small knives. They score the fibres on both sides of the cut, and the wood between breaks away as sawdust. It can also saw along the grain, but slowly.",
+  "variants": "More points per inch give a smoother and slower cut. Few points suit wet or rough wood.",
+  "size": "Blade 510 to 660 mm (20 to 26 in), with about 6 to 12 points per inch.",
+  "sources": [
+   {
+    "title": "Handwork in Wood, William Noyes (1910)",
+    "url": "https://www.gutenberg.org/files/20846/20846-h/20846-h.htm"
+   },
+   {
+    "title": "Frequently Asked Questions, Disstonian Institute",
+    "url": "https://www.disstonianinstitute.com/faq.html"
+   },
+   {
+    "title": "Handsaws, Fine Homebuilding (1984)",
+    "url": "https://www.finehomebuilding.com/1984/05/01/handsaws"
+   }
+  ]
+ },
+ {
+  "id": "panel-saw",
+  "name": "panel saw",
+  "gloss": "short handsaw with fine teeth",
+  "group": "handsaws",
+  "use": "It cuts thinner boards and panels where a full-size handsaw is too long or too coarse.",
+  "parts": [
+   "blade",
+   "fine teeth",
+   "handle",
+   "saw nuts"
+  ],
+  "how": "It is used like a full-size handsaw. The short, light blade is easier to use at the bench, and the finer teeth leave a cleaner edge.",
+  "variants": "It is filed either for ripping or for crosscutting.",
+  "size": "Blade usually less than 610 mm (24 in).",
+  "sources": [
+   {
+    "title": "Saw, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Saw"
+   },
+   {
+    "title": "Frequently Asked Questions, Disstonian Institute",
+    "url": "https://www.disstonianinstitute.com/faq.html"
+   }
+  ]
+ },
+ {
+  "id": "half-back-saw",
+  "name": "half-back saw",
+  "gloss": "handsaw with a short back",
+  "group": "handsaws",
+  "use": "It crosscuts like a panel saw but is stiffer, so it can also do finer cuts.",
+  "parts": [
+   "blade",
+   "short brass or steel back",
+   "handle"
+  ],
+  "how": "A metal back covers only part of the top edge of the blade. It stiffens the saw, but the blade can still pass right through a wide board.",
+  "uncertain": "Only one source was found that describes how it works.",
+  "sources": [
+   {
+    "title": "Wenzloff and Sons Half Back Saw, WorthPoint",
+    "url": "https://www.worthpoint.com/worthopedia/wenzloff-sons-half-saw-1926149199"
+   }
+  ]
+ },
+ {
+  "id": "tenon-saw",
+  "name": "tenon saw",
+  "also": [
+   "backsaw",
+   "back saw"
+  ],
+  "gloss": "medium saw with a stiff back",
+  "group": "backsaws",
+  "use": "It cuts tenons and other joints at the bench.",
+  "parts": [
+   "blade",
+   "brass or steel back",
+   "teeth",
+   "closed handle"
+  ],
+  "how": "A metal rib folded over the top edge keeps the thin blade straight. The rib also limits how deep the saw can cut. Start with light strokes on the line, then saw level down to the shoulder.",
+  "variants": "In Britain the name is often used for any backsaw. Rip teeth suit the cheeks of a tenon, and crosscut teeth suit the shoulders.",
+  "size": "Blade about 250 to 400 mm (10 to 16 in). The sources give different limits.",
+  "joint": "mortise and tenon",
+  "sources": [
+   {
+    "title": "Backsaw, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Backsaw"
+   },
+   {
+    "title": "Handwork in Wood, William Noyes (1910)",
+    "url": "https://www.gutenberg.org/files/20846/20846-h/20846-h.htm"
+   },
+   {
+    "title": "Understanding Western Backsaws, Popular Woodworking",
+    "url": "https://www.popularwoodworking.com/article/understanding_western_backsaws/"
+   }
+  ]
+ },
+ {
+  "id": "sash-saw",
+  "name": "sash saw",
+  "gloss": "backsaw for window parts",
+  "group": "backsaws",
+  "use": "It cuts the joints of window sashes and other fairly small tenons.",
+  "parts": [
+   "blade",
+   "brass or steel back",
+   "teeth",
+   "closed handle"
+  ],
+  "how": "It works like a tenon saw. The stiff back keeps the thin blade straight while you cut to a marked line.",
+  "size": "One source gives a blade of 360 to 400 mm (14 to 16 in).",
+  "origin": "The name was in use in the 18th and 19th centuries.",
+  "uncertain": "Sources disagree on its size compared with a tenon saw.",
+  "sources": [
+   {
+    "title": "Backsaw, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Backsaw"
+   },
+   {
+    "title": "Understanding Western Backsaws, Popular Woodworking",
+    "url": "https://www.popularwoodworking.com/article/understanding_western_backsaws/"
+   }
+  ]
+ },
+ {
+  "id": "carcass-saw",
+  "name": "carcass saw",
+  "also": [
+   "carcase saw"
+  ],
+  "gloss": "backsaw for shoulders and crosscuts",
+  "group": "backsaws",
+  "use": "It makes clean cuts across the grain in furniture parts, such as tenon shoulders.",
+  "parts": [
+   "blade",
+   "brass or steel back",
+   "crosscut teeth",
+   "handle"
+  ],
+  "how": "Hold the work against a bench hook and saw across the line with light, level strokes. The stiff back keeps the cut straight.",
+  "variants": "It stands between the tenon saw and the dovetail saw in size.",
+  "size": "Blade 250 to 360 mm (10 to 14 in), with about 12 to 14 teeth per inch.",
+  "sources": [
+   {
+    "title": "Backsaw, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Backsaw"
+   },
+   {
+    "title": "Understanding Western Backsaws, Popular Woodworking",
+    "url": "https://www.popularwoodworking.com/article/understanding_western_backsaws/"
+   }
+  ]
+ },
+ {
+  "id": "dovetail-saw",
+  "name": "dovetail saw",
+  "gloss": "small backsaw for dovetails",
+  "group": "backsaws",
+  "use": "It cuts dovetails and other small, exact joints.",
+  "parts": [
+   "blade",
+   "brass or steel back",
+   "fine teeth",
+   "handle"
+  ],
+  "how": "The thin blade and small teeth leave a narrow cut. Most dovetail cuts run along the grain, so follow the marked slope down to the baseline and stop.",
+  "size": "Blade 150 to 250 mm (6 to 10 in), with about 14 to 20 teeth per inch.",
+  "joint": "dovetail",
+  "sources": [
+   {
+    "title": "Backsaw, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Backsaw"
+   },
+   {
+    "title": "Understanding Western Backsaws, Popular Woodworking",
+    "url": "https://www.popularwoodworking.com/article/understanding_western_backsaws/"
+   }
+  ]
+ },
+ {
+  "id": "gents-saw",
+  "name": "gent's saw",
+  "also": [
+   "gentleman's saw",
+   "bead saw",
+   "jeweller's saw"
+  ],
+  "gloss": "small backsaw with a straight handle",
+  "group": "backsaws",
+  "use": "It cuts joints in very small work.",
+  "parts": [
+   "blade",
+   "brass back",
+   "very fine teeth",
+   "turned handle"
+  ],
+  "how": "The round handle is in line with the back of the saw. Hold it with a finger along the back and take short, light strokes.",
+  "variants": "The name jeweller's saw is also used for a different tool, the piercing saw with a metal frame.",
+  "sources": [
+   {
+    "title": "Backsaw, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Backsaw"
+   },
+   {
+    "title": "Backsaw, DT Online",
+    "url": "https://wiki.dtonline.org/index.php/Backsaw"
+   }
+  ]
+ },
+ {
+  "id": "offset-backsaw",
+  "name": "offset backsaw",
+  "also": [
+   "reversible offset saw",
+   "gekröpfte Feinsäge"
+  ],
+  "gloss": "fine saw with a cranked handle",
+  "group": "backsaws",
+  "use": "It trims pegs and edges level with a surface, where a normal handle would be in the way.",
+  "parts": [
+   "blade",
+   "steel back",
+   "cranked handle",
+   "pivot or catch"
+  ],
+  "how": "The handle is bent to one side, so the blade can lie flat on the surface. On many models the handle flips over, so you can saw from the left or the right.",
+  "size": "Blade usually 250 mm (10 in).",
+  "sources": [
+   {
+    "title": "BAHCO Feinsäge gekröpft mit umlegbarem Griff, SFS",
+    "url": "https://www.sfs.ch/de/Schleif--und-Trenntechnik/S%C3%A4gen/Hands%C3%A4gen/Feins%C3%A4gen/Feins%C3%A4ge-gekr%C3%B6pft-mit-umlegbarem-Griff/p/192202"
+   },
+   {
+    "title": "Feinsäge, gekröpft, umlegbar, Haberkorn",
+    "url": "https://www.haberkorn.com/at/de/werkzeuge-maschinen/schleifen-trennen-saegen/handsaegen/stichsaegen-feinsaegen-japansaegen/1430087-feinsaege-gekroepft"
+   }
+  ]
+ },
+ {
+  "id": "mitre-box-saw",
+  "name": "mitre box saw",
+  "also": [
+   "miter box saw",
+   "mitre saw",
+   "miter saw"
+  ],
+  "gloss": "long backsaw for a mitre box",
+  "group": "backsaws",
+  "use": "It cuts mouldings and frame parts to exact angles in a mitre box.",
+  "parts": [
+   "long blade",
+   "steel back",
+   "crosscut teeth",
+   "handle"
+  ],
+  "how": "The mitre box holds the wood and guides the saw at a set angle. The long blade stays in both guides during the whole stroke.",
+  "variants": "A simple wooden box has cut slots at 45 and 90 degrees. A metal box has guides that turn and lock at different angles. The blade must have the right depth for the box.",
+  "size": "Blade 460 to 860 mm (18 to 34 in).",
+  "joint": "mitre",
+  "sources": [
+   {
+    "title": "Backsaw, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Backsaw"
+   },
+   {
+    "title": "Millers Falls Langdon No. 74 Mitre Box, Jim Bode Tools",
+    "url": "https://www.jimbodetools.com/products/millers-falls-langdon-no-74-mitre-box-100-complete-with-28x5-inch-atkins-saw-with-guard-70909"
+   }
+  ]
+ },
+ {
+  "id": "stair-saw",
+  "name": "stair saw",
+  "also": [
+   "staircase saw",
+   "stairbuilder's saw"
+  ],
+  "gloss": "saws grooves to a set depth",
+  "group": "special-saws",
+  "use": "It saws the sides of the grooves in a stair string that hold the treads and risers. It also cuts other housings.",
+  "parts": [
+   "wooden body with handle",
+   "blade",
+   "slots and bolts"
+  ],
+  "how": "The blade sits in the edge of a wooden body and sticks out by a set amount. The body stops the cut at that depth. Saw both sides of the groove, then chisel out the waste.",
+  "size": "Blade often about 160 to 380 mm (6 to 15 in).",
+  "joint": "housing joint",
+  "sources": [
+   {
+    "title": "Staircase saw, Old Tool Collector",
+    "url": "https://oldtoolcollector.co.uk/2025/09/08/staircase-saw/"
+   },
+   {
+    "title": "Stair saws, UKworkshop",
+    "url": "https://www.ukworkshop.co.uk/threads/stair-saws.8152/"
+   }
+  ]
+ },
+ {
+  "id": "sliding-dovetail-saw",
+  "name": "sliding dovetail saw",
+  "also": [
+   "Gratsäge"
+  ],
+  "gloss": "saws the sides of dovetail grooves",
+  "group": "special-saws",
+  "use": "It saws the sloping sides of a dovetail groove across a board.",
+  "parts": [
+   "wooden body with handle",
+   "blade",
+   "fence or guide block"
+  ],
+  "how": "Clamp a guide with a sloping edge along the line. Hold the blade against the guide and saw down to the depth mark. Then clear the waste with a chisel or a router plane.",
+  "variants": "The German Gratsäge usually cuts on the pull stroke. Many British stair saws, its nearest relative, cut on the push stroke.",
+  "joint": "sliding dovetail",
+  "sources": [
+   {
+    "title": "How to use and make a sliding dovetail saw, Fine Woodworking",
+    "url": "https://www.finewoodworking.com/2023/06/22/how-to-use-and-make-a-sliding-dovetail-saw"
+   },
+   {
+    "title": "Going off of Pedders post, WoodNet Forums",
+    "url": "https://forums.woodnet.net/showthread.php?tid=7368589&pid=8075076"
+   },
+   {
+    "title": "Säge, Wikipedia (German)",
+    "url": "https://de.wikipedia.org/wiki/Hands%C3%A4ge"
+   }
+  ]
+ },
+ {
+  "id": "compass-saw",
+  "name": "compass saw",
+  "gloss": "narrow saw for curves",
+  "group": "special-saws",
+  "use": "It saws curves and holes in boards that a frame saw cannot reach.",
+  "parts": [
+   "tapered blade",
+   "coarse teeth",
+   "open handle"
+  ],
+  "how": "The narrow blade ends in a point, and its wide-set teeth leave room for it to turn. For a cut inside a board, bore a hole first and start the saw there. Use the wide part of the blade on straight lines and the tip on tight curves.",
+  "variants": "A larger saw of this kind was once called a table saw, long before the machine had that name.",
+  "sources": [
+   {
+    "title": "Handwork in Wood, William Noyes (1910)",
+    "url": "https://www.gutenberg.org/files/20846/20846-h/20846-h.htm"
+   },
+   {
+    "title": "Early Small Woodworking Saws, CRAFTS of New Jersey",
+    "url": "https://craftsofnj.org/tool-shed?view=article&id=67%3Aearly-small-woodworking-saws&catid=9%3Atool-shed"
+   },
+   {
+    "title": "Keyhole saw, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Keyhole_saw"
+   }
+  ]
+ },
+ {
+  "id": "keyhole-saw",
+  "name": "keyhole saw",
+  "also": [
+   "pad saw",
+   "padsaw",
+   "jab saw"
+  ],
+  "gloss": "very narrow saw for small openings",
+  "group": "special-saws",
+  "use": "It cuts small openings, such as keyholes, and tight curves.",
+  "parts": [
+   "narrow pointed blade",
+   "handle",
+   "clamping screws"
+  ],
+  "how": "Bore a hole, put in the tip and saw along the line. The blade is thin and bends easily, so use short strokes. On a pad saw, the blade slides through the handle, and you let out only as much as you need.",
+  "variants": "It is smaller than a compass saw and has finer teeth. A pad saw has a blade that slides into the handle.",
+  "sources": [
+   {
+    "title": "Keyhole saw, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Keyhole_saw"
+   },
+   {
+    "title": "So What Exactly is a Padsaw?, 30 Minute Woodshop",
+    "url": "https://30minutewoodshop.com/so-what-exactly-is-a-padsaw-every-woodworker-should-know/"
+   },
+   {
+    "title": "Different types of DIY timber cutting handsaws, diydata",
+    "url": "https://www.diydata.com/tool/handsaw/handsaw.php"
+   }
+  ]
+ },
+ {
+  "id": "flooring-saw",
+  "name": "flooring saw",
+  "also": [
+   "floorboard saw",
+   "floor saw"
+  ],
+  "gloss": "starts a cut in a laid floor",
+  "group": "special-saws",
+  "use": "It cuts floorboards that are already nailed down, so that they can be lifted.",
+  "parts": [
+   "blade with curved toothed edge",
+   "handle"
+  ],
+  "how": "The front of the toothed edge is curved. Rock it on the board over the middle of a joist to start the cut. When it is through the surface, saw on with the straight part.",
+  "sources": [
+   {
+    "title": "Different types of DIY timber cutting handsaws, diydata",
+    "url": "https://www.diydata.com/tool/handsaw/handsaw.php"
+   },
+   {
+    "title": "20 Hand Saw Types and Their Uses, FinePowerTools",
+    "url": "https://www.finepowertools.com/hand-tools/hand-saw-types/"
+   }
+  ]
+ },
+ {
+  "id": "flush-cut-saw",
+  "name": "flush-cut saw",
+  "also": [
+   "flush saw"
+  ],
+  "gloss": "trims pegs without marking the surface",
+  "group": "special-saws",
+  "use": "It cuts dowels, pegs and tenon ends level with the surface around them.",
+  "parts": [
+   "thin flexible blade",
+   "teeth without set on one side",
+   "handle"
+  ],
+  "how": "The teeth do not stick out on the side that touches the work, so they do not scratch it. Bend the blade a little, press it flat on the surface and saw through the peg. The saw binds easily, so use it only for small cuts.",
+  "variants": "The Japanese kugihiki is a pull saw for the same job.",
+  "sources": [
+   {
+    "title": "20 Hand Saw Types and Their Uses, FinePowerTools",
+    "url": "https://www.finepowertools.com/hand-tools/hand-saw-types/"
+   },
+   {
+    "title": "Flush Cut Saw, Niwaki",
+    "url": "https://www.niwaki.com/flush-cutting-saw/"
+   },
+   {
+    "title": "Japanese Single and Double-Edge Flush-Cut Saws, Lee Valley",
+    "url": "https://www.leevalley.com/en-us/shop/tools/hand-tools/saws/japanese/69373-japanese-single-and-double-edge-flush-cut-saws"
+   }
+  ]
+ },
+ {
+  "id": "bow-saw",
+  "name": "bow saw",
+  "also": [
+   "turning saw",
+   "frame turning saw"
+  ],
+  "gloss": "light wooden frame saw for curves",
+  "group": "frame-saws",
+  "use": "It saws curved shapes in boards and thick parts, such as chair legs and rails.",
+  "parts": [
+   "narrow blade",
+   "two cheeks",
+   "stretcher",
+   "cord",
+   "toggle",
+   "two handles"
+  ],
+  "how": "Turning the toggle twists the cord. This pulls the tops of the cheeks together and stretches the blade. Turn both handles together to set the blade at an angle to the frame, then steer it round the curve with long strokes.",
+  "variants": "It is sold by blade length. Smaller saws turn in tighter curves.",
+  "sources": [
+   {
+    "title": "Handwork in Wood, William Noyes (1910)",
+    "url": "https://www.gutenberg.org/files/20846/20846-h/20846-h.htm"
+   },
+   {
+    "title": "Understand and Use a Bowsaw, Popular Woodworking",
+    "url": "https://www.popularwoodworking.com/tools/understand-use-a-bowsaw/"
+   },
+   {
+    "title": "Bow saw instructions, Tools for Working Wood",
+    "url": "https://toolsforworkingwood.com/GT-BOWSAWINST.pdf"
+   }
+  ]
+ },
+ {
+  "id": "german-frame-saw",
+  "name": "German frame saw",
+  "native": {
+   "text": "Gestellsäge",
+   "lang": "de"
+  },
+  "also": [
+   "Spannsäge"
+  ],
+  "gloss": "large wooden bench saw",
+  "group": "frame-saws",
+  "use": "It is the traditional general saw of German joiners, for ripping, joints and curves.",
+  "parts": [
+   "blade",
+   "two arms",
+   "stretcher",
+   "cord with toggle or wire with wing nut",
+   "two handles"
+  ],
+  "how": "The stretcher holds the arms apart in the middle. The cord or wire pulls the arms together at the top, and this stretches the blade at the bottom. Turn the blade a little out of line with the frame, so that the frame stays clear of the board.",
+  "variants": "The Faustsäge is the largest and rips boards. The Schlitzsäge cuts tenons and slots. The Absetzsäge has fine teeth for shoulders, dovetails and mitres. The Schweifsäge has a narrow blade for curves.",
+  "size": "The Faustsäge has a blade of about 850 to 1000 mm.",
+  "sources": [
+   {
+    "title": "Gestellsäge, Wikipedia (German)",
+    "url": "https://de.wikipedia.org/wiki/Gestells%C3%A4ge"
+   },
+   {
+    "title": "Holzbearbeitung mit Handwerkzeugen: Sägentypen, holzwerken.de",
+    "url": "https://www.holzwerken.de/werkzeug/saegentypen.phtml"
+   }
+  ]
+ },
+ {
+  "id": "buck-saw",
+  "name": "buck saw",
+  "also": [
+   "bucksaw"
+  ],
+  "gloss": "wooden frame saw for firewood",
+  "group": "frame-saws",
+  "use": "It cuts firewood and small logs to length.",
+  "parts": [
+   "coarse blade",
+   "two uprights",
+   "crossbar",
+   "cord with toggle or rod with turnbuckle"
+  ],
+  "how": "The cord or turnbuckle pulls the tops of the uprights together and stretches the blade. Saw with long strokes.",
+  "variants": "A cord is simple and light. A turnbuckle can be set more exactly. There were also versions for two people. In North America the name is now also used for saws with a metal frame.",
+  "origin": "Patents for buck saws show the turnbuckle from 1869.",
+  "sources": [
+   {
+    "title": "Bucksaw, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Bucksaw"
+   },
+   {
+    "title": "Bucksaw, Amberg Historical Museum",
+    "url": "https://www.amberghistory.org/virtual_exhibit/vex2/3F68B38C-D2E9-40D6-97BF-609655535116.htm"
+   },
+   {
+    "title": "Two-man buck saw, National Museum of African American History and Culture",
+    "url": "https://nmaahc.si.edu/object/nmaahc_2017.108.23.11"
+   }
+  ]
+ },
+ {
+  "id": "roubo-frame-saw",
+  "name": "Roubo frame saw",
+  "also": [
+   "resaw frame saw",
+   "veneer frame saw"
+  ],
+  "gloss": "large frame saw for thin boards",
+  "group": "frame-saws",
+  "use": "It saws thick boards into thinner boards or into veneer.",
+  "parts": [
+   "wide blade",
+   "rectangular wooden frame",
+   "iron brackets",
+   "tension screw"
+  ],
+  "how": "The blade stands in the middle of the frame, at right angles to it. Fix the wood upright. One or two people push and pull the saw level and follow the marked lines on both edges. The wide blade helps to keep the cut straight.",
+  "variants": "Longer and wider blades are steadier in wide boards.",
+  "size": "Blades sold today are 810 to 1220 mm (32 to 48 in) long and 50 to 100 mm (2 to 4 in) wide.",
+  "origin": "Roubo described and drew it in 18th-century France.",
+  "sources": [
+   {
+    "title": "Roubo on How to Saw Veneer, Lost Art Press",
+    "url": "https://blog.lostartpress.com/2024/04/30/roubo-on-how-to-saw-veneer/"
+   },
+   {
+    "title": "Roubo frame saw blades, Blackburn Tools",
+    "url": "http://www.blackburntools.com/new-tools/new-saws-and-related/roubo-frame-saw-blade/"
+   },
+   {
+    "title": "Why You Need a Resaw Frame Saw, The Renaissance Woodworker",
+    "url": "https://www.renaissancewoodworker.com/why-you-need-a-resaw-frame-saw/"
+   }
+  ]
+ },
+ {
+  "id": "felloe-saw",
+  "name": "felloe saw",
+  "also": [
+   "chairmaker's saw"
+  ],
+  "gloss": "frame saw for heavy curves",
+  "group": "frame-saws",
+  "use": "Wheelwrights sawed the curved parts of a wheel rim, the felloes, with it. Chairmakers sawed curved arms and legs with it.",
+  "parts": [
+   "narrow blade",
+   "rectangular wooden frame",
+   "handles"
+  ],
+  "how": "The narrow blade is stretched in the middle of a wooden frame, with a frame side on each side of it. This makes it stiff enough for thick planks but still able to follow a curve.",
+  "variants": "There was also a long felloe saw for two people, which is a narrow pit saw.",
+  "uncertain": "Old sources also use the name Betty saw, but it is not clear if this is the same tool.",
+  "sources": [
+   {
+    "title": "Frame Felloe Saw, eHive museum collections",
+    "url": "https://ehive.com/collections/4388/objects/210907/frame-felloe-saw"
+   },
+   {
+    "title": "Hand Saws: Exploring Antique Craftsmanship and History, Journal of Antiques",
+    "url": "https://journalofantiques.com/digital-publications/joac-magazine/features/hand-saws-primitive-tool-cutting-edge/"
+   },
+   {
+    "title": "Saw, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Saw"
+   }
+  ]
+ },
+ {
+  "id": "coping-saw",
+  "name": "coping saw",
+  "gloss": "small metal frame saw for curves",
+  "group": "frame-saws",
+  "use": "It cuts curves and openings in thin wood, and it shapes the end of one moulding to fit against another.",
+  "parts": [
+   "thin blade with pins",
+   "steel bow",
+   "two swivel pins",
+   "handle"
+  ],
+  "how": "Turn the handle to tighten the blade. Turn the two pins together to point the blade in another direction. For an inside cut, bore a hole, pass the blade through it and hook it to the frame again.",
+  "variants": "The blade can be fitted to cut on the push stroke or on the pull stroke.",
+  "joint": "coped joint",
+  "sources": [
+   {
+    "title": "Coping saw, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Coping_saw"
+   },
+   {
+    "title": "Coping Saw vs. Fret Saw, Woodsmith",
+    "url": "https://www.woodsmith.com/article/perfect-cuts-with-coping-fret-saws-coping-saw/"
+   }
+  ]
+ },
+ {
+  "id": "fret-saw",
+  "name": "fret saw",
+  "also": [
+   "fretsaw"
+  ],
+  "gloss": "deep frame with a very fine blade",
+  "group": "frame-saws",
+  "use": "It cuts fine patterns and tight curves in thin wood and veneer.",
+  "parts": [
+   "very thin blade",
+   "deep metal frame",
+   "two clamps",
+   "handle"
+  ],
+  "how": "Clamps hold the plain ends of the blade, and the springy frame keeps it tight. Lay the work on a board with a V-shaped notch and saw up and down in the notch. The blade does not turn in the frame, so turn the work.",
+  "variants": "It turns more tightly than a coping saw, but it is slower and its blades break easily. A piercing saw, or jeweller's saw, is a similar small saw for sheet metal with a frame that adjusts to the blade length.",
+  "size": "Blades have up to about 32 teeth per inch.",
+  "sources": [
+   {
+    "title": "Fretsaw, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Fretsaw"
+   },
+   {
+    "title": "Coping Saw vs. Fret Saw, Woodsmith",
+    "url": "https://www.woodsmith.com/article/perfect-cuts-with-coping-fret-saws-coping-saw/"
+   },
+   {
+    "title": "Piercing saw, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Piercing_saw"
+   }
+  ]
+ },
+ {
+  "id": "marquetry-chevalet",
+  "name": "chevalet de marqueterie",
+  "native": {
+   "text": "chevalet de marqueterie",
+   "lang": "fr"
+  },
+  "also": [
+   "marquetry donkey",
+   "marqueter's horse"
+  ],
+  "gloss": "seat, clamp and guided saw",
+  "group": "frame-saws",
+  "use": "It cuts marquetry shapes out of a packet of several veneers at once.",
+  "parts": [
+   "seat",
+   "foot-operated clamp",
+   "upright jaws",
+   "saw frame",
+   "sliding arm",
+   "adjustable supports"
+  ],
+  "how": "You sit on the bench, and a pedal closes the jaws on the upright packet. One hand moves the saw on its sliding arm, which keeps the blade square to the packet. Ease the pedal to turn the packet with the other hand.",
+  "uncertain": "Sources give different dates. One says 1780, and others suggest it is older.",
+  "sources": [
+   {
+    "title": "The History of the Chevalet de Marqueterie, W. Patrick Edwards",
+    "url": "https://wpatrickedwards.blogspot.com/2013/02/the-history-of-chevalet-de-marqueterie.html"
+   },
+   {
+    "title": "Building a Chevy!, Heritage School of Woodworking",
+    "url": "https://woodworking.sustainlife.org/building-a-chevy/"
+   },
+   {
+    "title": "Horses, Mules and Donkeys, Piranha Tools",
+    "url": "https://piranhatools.co.nz/blogs/woodworking/horses-mules-and-donkeys"
+   }
+  ]
+ },
+ {
+  "id": "chinese-frame-saw",
+  "name": "Chinese frame saw",
+  "native": {
+   "text": "框锯",
+   "lang": "zh",
+   "say": "kuàngjù"
+  },
+  "gloss": "general saw of Chinese carpenters",
+  "group": "frame-saws",
+  "use": "It does nearly all sawing in traditional Chinese woodwork: ripping, crosscutting, joints and curves.",
+  "parts": [
+   "blade",
+   "two side arms",
+   "beam",
+   "twisted cord",
+   "winding stick",
+   "turning pegs"
+  ],
+  "how": "Set the angle of the blade with the pegs. Then twist the cord with the stick until the blade is tight. Start with a few light strokes on the ink line, then saw at normal speed.",
+  "variants": "A large saw with coarse teeth is for ripping and thick boards. A fine saw is for tenons and shoulders. A saw with a narrow blade is for curves.",
+  "size": "A ripping blade is about 650 to 750 mm long.",
+  "sources": [
+   {
+    "title": "木工框锯构造分类及使用方法详细知识, Sohu",
+    "url": "https://www.sohu.com/a/407651138_655328"
+   },
+   {
+    "title": "框锯, 木工学习网",
+    "url": "https://www.nihaowood.com/chineseframesaw.html"
+   }
+  ]
+ },
+ {
+  "id": "korean-frame-saw",
+  "name": "Korean frame saw",
+  "native": {
+   "text": "탕개톱",
+   "lang": "ko",
+   "say": "tanggae-top"
+  },
+  "also": [
+   "틀톱"
+  ],
+  "gloss": "frame saw tightened with a cord",
+  "group": "frame-saws",
+  "use": "It rips or crosscuts wood, depending on the blade in the frame.",
+  "parts": [
+   "blade",
+   "two handles",
+   "middle bar",
+   "cord",
+   "toggle"
+  ],
+  "how": "Turn the toggle in the cord to tighten the blade. One person can push the saw, or two people can pull it from both ends.",
+  "uncertain": "The sources are a wiki and a blog, not a museum or a book.",
+  "sources": [
+   {
+    "title": "톱, 나무위키",
+    "url": "https://namu.wiki/w/%ED%86%B1"
+   },
+   {
+    "title": "톱 이야기: 톱의 종류, 이화곡주의 공부방",
+    "url": "https://blog.daum.net/djeking/10166879"
+   }
+  ]
+ },
+ {
+  "id": "ryoba",
+  "name": "ryoba nokogiri",
+  "native": {
+   "text": "両刃鋸",
+   "lang": "ja",
+   "say": "ryōba nokogiri"
+  },
+  "also": [
+   "double-edged Japanese saw"
+  ],
+  "gloss": "rip teeth and crosscut teeth",
+  "group": "japanese-saws",
+  "use": "It does general sawing, both along and across the grain, with one tool.",
+  "parts": [
+   "blade",
+   "rip teeth",
+   "crosscut teeth",
+   "long straight handle"
+  ],
+  "how": "One edge has coarse teeth for ripping, and the other has fine teeth for crosscutting. The saw cuts on the pull stroke. In a deep cut the upper teeth can mark the sides of the wood.",
+  "sources": [
+   {
+    "title": "Japanese saw, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Japanese_saw"
+   },
+   {
+    "title": "日本の鋸, Wikipedia (Japanese)",
+    "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E3%81%AE%E9%8B%B8"
+   },
+   {
+    "title": "Japanese hand saws, Canadian Woodworking",
+    "url": "https://canadianwoodworking.com/tools/japanese-hand-saws-2/"
+   }
+  ]
+ },
+ {
+  "id": "dozuki",
+  "name": "dozuki nokogiri",
+  "native": {
+   "text": "胴付鋸",
+   "lang": "ja",
+   "say": "dōzuki nokogiri"
+  },
+  "also": [
+   "導突鋸",
+   "Japanese backsaw"
+  ],
+  "gloss": "thin pull saw with a back",
+  "group": "japanese-saws",
+  "use": "It cuts fine joints, such as tenon shoulders and dovetails.",
+  "parts": [
+   "very thin blade",
+   "metal back",
+   "fine teeth",
+   "straight handle"
+  ],
+  "how": "A metal back keeps the thin blade straight and limits the depth of the cut. Pull the saw with light strokes. The cut is narrow and very smooth.",
+  "variants": "Most have crosscut teeth.",
+  "joint": "dovetail",
+  "sources": [
+   {
+    "title": "胴付鋸, Wikipedia (Japanese)",
+    "url": "https://ja.wikipedia.org/wiki/%E8%83%B4%E4%BB%98%E9%8B%B8"
+   },
+   {
+    "title": "Japanese saw, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Japanese_saw"
+   },
+   {
+    "title": "Japanese hand saws, Canadian Woodworking",
+    "url": "https://canadianwoodworking.com/tools/japanese-hand-saws-2/"
+   }
+  ]
+ },
+ {
+  "id": "kataba",
+  "name": "kataba nokogiri",
+  "native": {
+   "text": "片刃鋸",
+   "lang": "ja",
+   "say": "kataba nokogiri"
+  },
+  "also": [
+   "single-edged Japanese saw"
+  ],
+  "gloss": "pull saw with one toothed edge",
+  "group": "japanese-saws",
+  "use": "It cuts larger work and deep cuts, because it has no back or second row of teeth in the way.",
+  "parts": [
+   "blade",
+   "teeth on one edge",
+   "straight handle"
+  ],
+  "how": "It cuts on the pull stroke, like other Japanese saws. The blade can go right through the wood. Some people also bend it to trim a peg level with the surface.",
+  "variants": "It has either rip teeth or crosscut teeth.",
+  "sources": [
+   {
+    "title": "Japanese saw, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Japanese_saw"
+   },
+   {
+    "title": "Japanese hand saws, Canadian Woodworking",
+    "url": "https://canadianwoodworking.com/tools/japanese-hand-saws-2/"
+   },
+   {
+    "title": "Exploring Japanese saws (iii), Working by Hand",
+    "url": "https://workingbyhand.wordpress.com/2024/02/23/exploring-japanese-saws-iii-saw-types/"
+   }
+  ]
+ },
+ {
+  "id": "azebiki",
+  "name": "azebiki nokogiri",
+  "native": {
+   "text": "畔挽鋸",
+   "lang": "ja",
+   "say": "azebiki nokogiri"
+  },
+  "also": [
+   "畦挽鋸"
+  ],
+  "gloss": "starts cuts inside a board",
+  "group": "japanese-saws",
+  "use": "It saws grooves, such as the tracks of sliding doors, and starts cuts in the middle of a board.",
+  "parts": [
+   "short curved blade",
+   "teeth on one or two edges",
+   "long thin neck",
+   "handle"
+  ],
+  "how": "The row of teeth is curved, so it can enter the wood away from an edge. Guide it along a straight strip of wood and hold it almost level. Saw both sides of the groove to the right depth, then chisel out the waste.",
+  "variants": "Most have rip teeth on one edge and crosscut teeth on the other.",
+  "size": "The toothed edge is usually 60 to 105 mm long.",
+  "joint": "sliding dovetail",
+  "sources": [
+   {
+    "title": "鋸, Takenaka Carpentry Tools Museum",
+    "url": "https://www.dougukan.jp/tools/15"
+   },
+   {
+    "title": "畔挽鋸, Kotobank",
+    "url": "https://kotobank.jp/word/%E7%95%94%E6%8C%BD%E9%8B%B8-2002154"
+   },
+   {
+    "title": "畔挽き鋸の使い方, Kakuri Sangyo",
+    "url": "https://www.kakuri.co.jp/2016/11/14/%E7%B4%B0%E3%81%84%E6%BA%9D%E3%82%92%E4%BD%9C%E3%82%8A%E3%81%9F%E3%81%84%E3%80%81%E6%9D%BF%E3%82%92%E7%AA%93%E6%9E%A0%E3%81%AE%E6%A7%98%E3%81%AB%E5%88%87%E3%82%8A%E6%8A%9C%E3%81%8D%E3%81%9F%E3%81%84/"
+   },
+   {
+    "title": "Japanese saw, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Japanese_saw"
+   }
+  ]
+ },
+ {
+  "id": "mawashibiki",
+  "name": "mawashibiki nokogiri",
+  "native": {
+   "text": "廻し挽き鋸",
+   "lang": "ja",
+   "say": "mawashibiki nokogiri"
+  },
+  "also": [
+   "挽廻し鋸",
+   "Japanese keyhole saw"
+  ],
+  "gloss": "Japanese saw for curves",
+  "group": "japanese-saws",
+  "use": "It cuts curves and openings, like a keyhole saw.",
+  "parts": [
+   "narrow tapered blade",
+   "thick back edge",
+   "handle"
+  ],
+  "how": "Bore a hole, put in the point and pull the saw round the line. The narrow blade can turn in the cut.",
+  "variants": "The hikimawashi cuts on the pull stroke. The tsukimawashi is pushed, with a blade of about 180 to 240 mm. Coopers have a small saw of this kind to cut out the bottoms of tubs.",
+  "sources": [
+   {
+    "title": "Japanese saw, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Japanese_saw"
+   },
+   {
+    "title": "日本の鋸, Wikipedia (Japanese)",
+    "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E3%81%AE%E9%8B%B8"
+   },
+   {
+    "title": "鋸, Takenaka Carpentry Tools Museum",
+    "url": "https://www.dougukan.jp/tools/15"
+   }
+  ]
+ },
+ {
+  "id": "kugihiki",
+  "name": "kugihiki nokogiri",
+  "native": {
+   "text": "釘挽鋸",
+   "lang": "ja",
+   "say": "kugihiki nokogiri"
+  },
+  "gloss": "pull saw for trimming pegs",
+  "group": "japanese-saws",
+  "use": "It cuts wooden pegs and dowels level with the surface.",
+  "parts": [
+   "thin flexible blade",
+   "fine teeth without set",
+   "handle"
+  ],
+  "how": "Lay the blade flat on the surface and bend it with your fingers. Pull gently through the peg. The teeth have no set, so they do not scratch the wood around it.",
+  "variants": "Some have finer teeth on a second edge, for hard or small pegs.",
+  "sources": [
+   {
+    "title": "Japanese saw, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Japanese_saw"
+   },
+   {
+    "title": "Japanese Single and Double-Edge Flush-Cut Saws, Lee Valley",
+    "url": "https://www.leevalley.com/en-us/shop/tools/hand-tools/saws/japanese/69373-japanese-single-and-double-edge-flush-cut-saws"
+   },
+   {
+    "title": "Exploring Japanese saws (iii), Working by Hand",
+    "url": "https://workingbyhand.wordpress.com/2024/02/23/exploring-japanese-saws-iii-saw-types/"
+   }
+  ]
+ },
+ {
+  "id": "anahiki",
+  "name": "anahiki nokogiri",
+  "native": {
+   "text": "穴挽鋸",
+   "lang": "ja",
+   "say": "anahiki nokogiri"
+  },
+  "also": [
+   "鼻丸鋸"
+  ],
+  "gloss": "rough saw for logs and beams",
+  "group": "japanese-saws",
+  "use": "It cuts logs and thick timbers to length.",
+  "parts": [
+   "thick wide blade",
+   "curved row of coarse teeth",
+   "handle"
+  ],
+  "how": "The row of teeth curves outward, which makes the saw cut faster in thick wood. The teeth can also cut at a slant to the grain.",
+  "size": "A common blade is 360 to 390 mm long.",
+  "uncertain": "Shops outside Japan often mix up this name with kataba.",
+  "sources": [
+   {
+    "title": "穴挽鋸, Iwakura City cultural property database",
+    "url": "https://www.city.iwakura.aichi.jp/bunkazai_db/0000000916.html"
+   },
+   {
+    "title": "360MM 穴挽鋸, MonotaRO",
+    "url": "https://www.monotaro.com/g/02920158/"
+   },
+   {
+    "title": "Exploring Japanese saws (iii), Working by Hand",
+    "url": "https://workingbyhand.wordpress.com/2024/02/23/exploring-japanese-saws-iii-saw-types/"
+   }
+  ]
+ },
+ {
+  "id": "maebiki-oga",
+  "name": "maebiki oga",
+  "native": {
+   "text": "前挽大鋸",
+   "lang": "ja",
+   "say": "maebiki oga"
+  },
+  "also": [
+   "前挽鋸"
+  ],
+  "gloss": "very wide one-person rip saw",
+  "group": "japanese-saws",
+  "use": "One sawyer used it to rip logs into beams and boards.",
+  "parts": [
+   "very wide blade",
+   "large rip teeth",
+   "handle"
+  ],
+  "how": "The sawyer works alone and follows an ink line along the log. He moves his whole upper body back and forth and does not pull with the arms alone.",
+  "origin": "It developed from the two-person oga around the end of the 16th century. Machine sawmills replaced it in the 20th century.",
+  "sources": [
+   {
+    "title": "大鋸と前挽大鋸, Takenaka Carpentry Tools Museum",
+    "url": "https://www.dougukan.jp/tools/12"
+   },
+   {
+    "title": "甲賀の前挽鋸, Koka City",
+    "url": "https://www.city.koka.lg.jp/4606.htm"
+   },
+   {
+    "title": "甲賀の前挽鋸製造および流通に関する資料群, Japanese Forest Society",
+    "url": "https://www.forestry.jp/forestryheritage/2020-3279/"
+   },
+   {
+    "title": "木挽き, Kinomemocho",
+    "url": "https://kinomemocho.com/hamono_hayashi_kobiki.html"
+   }
+  ]
+ },
+ {
+  "id": "oga",
+  "name": "oga",
+  "native": {
+   "text": "大鋸",
+   "lang": "ja",
+   "say": "oga"
+  },
+  "gloss": "two-person frame saw for boards",
+  "group": "japanese-saws",
+  "use": "Two people used it to rip logs into boards.",
+  "parts": [
+   "long narrow blade",
+   "wooden H-shaped frame",
+   "twisted cord"
+  ],
+  "how": "The blade is fixed to one side of an H-shaped frame. A twisted cord on the other side stretches it. The two sawyers pull in turn from both sides of the log.",
+  "origin": "It came to Japan from the Asian mainland in the Middle Ages. Before that, boards were split with wedges and chisels. A text of 1494 shows two men at work with it.",
+  "uncertain": "The same characters can also be read daigiri. That is a different saw, a large crosscut saw.",
+  "sources": [
+   {
+    "title": "大鋸, Kotobank",
+    "url": "https://kotobank.jp/word/%E5%A4%A7%E9%8B%B8-39689"
+   },
+   {
+    "title": "大鋸と前挽大鋸, Takenaka Carpentry Tools Museum",
+    "url": "https://www.dougukan.jp/tools/12"
+   },
+   {
+    "title": "甲賀の前挽鋸, Koka City",
+    "url": "https://www.city.koka.lg.jp/4606.htm"
+   }
+  ]
+ },
+ {
+  "id": "pit-saw",
+  "name": "pit saw",
+  "also": [
+   "whipsaw",
+   "whip saw"
+  ],
+  "gloss": "two people rip a log upright",
+  "group": "log-saws",
+  "use": "It saws logs into beams and planks along the grain.",
+  "parts": [
+   "long tapered blade",
+   "rip teeth",
+   "tiller (upper handle)",
+   "box (lower handle)"
+  ],
+  "how": "The log lies over a pit or on high trestles. One sawyer stands on top and guides the saw along the line, and the other stands below. The teeth cut on the downstroke. The lower handle comes off, so the saw can be pulled out of the cut.",
+  "variants": "Moxon describes the pit saw and the whipsaw as two saws. A frame version holds a thin blade tight in a wooden frame.",
+  "uncertain": "Most sources say it cuts only on the downstroke, but one user says that some cut both ways.",
+  "sources": [
+   {
+    "title": "Whipsaw, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Whipsaw"
+   },
+   {
+    "title": "Saw pit, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Saw_pit"
+   },
+   {
+    "title": "Mechanick Exercises, Joseph Moxon",
+    "url": "https://quod.lib.umich.edu/e/eebo/A51548.0001.001/1:18?rgn=div1%3Bview%3Dfulltext"
+   }
+  ]
+ },
+ {
+  "id": "two-man-crosscut-saw",
+  "name": "two-man crosscut saw",
+  "also": [
+   "two-person crosscut saw",
+   "crosscut log saw"
+  ],
+  "gloss": "long log saw with two handles",
+  "group": "log-saws",
+  "use": "Two people fell trees and cut logs to length with it.",
+  "parts": [
+   "long blade",
+   "cutter teeth",
+   "raker teeth",
+   "two upright handles"
+  ],
+  "how": "The cutter teeth score the fibres on both sides of the cut. The raker teeth then lift out the wood between them as long shavings. Each person pulls in turn and does not push hard.",
+  "variants": "A felling saw has a hollow back and is narrow and light, so it is easy to hold level. A bucking saw has a straight back and is heavier and stiffer, for logs on the ground.",
+  "size": "About 1.2 to 3.7 m (4 to 12 ft).",
+  "origin": "Early saws had plain teeth only. Rakers came much later.",
+  "sources": [
+   {
+    "title": "Crosscut Saw Manual, USDA Forest Service",
+    "url": "https://www.fs.usda.gov/t-d/pubs/pdfpubs/pdf77712508/pdf77712508dpi300.pdf"
+   },
+   {
+    "title": "Saws That Sing, USDA Forest Service",
+    "url": "https://www.fs.usda.gov/t-d/pubs/htmlpubs/htm04232822/page02.htm"
+   },
+   {
+    "title": "Crosscut saw, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Crosscut_saw"
+   }
+  ]
+ },
+ {
+  "id": "one-man-crosscut-saw",
+  "name": "one-man crosscut saw",
+  "also": [
+   "one-person crosscut saw"
+  ],
+  "gloss": "log saw for one person",
+  "group": "log-saws",
+  "use": "One person cuts logs and beams to length with it.",
+  "parts": [
+   "stiff blade",
+   "cutter and raker teeth",
+   "D-shaped handle",
+   "extra upright handle"
+  ],
+  "how": "Hold the main handle with one hand and the extra handle with the other. The stiff blade can be pushed as well as pulled. Move the extra handle to the tip when a second person helps.",
+  "size": "About 0.9 to 1.4 m (3 to 4 1/2 ft).",
+  "sources": [
+   {
+    "title": "Chain Saw and Crosscut Saw Training Course, USDA Forest Service",
+    "url": "https://www.fs.usda.gov/t-d/pubs/htmlpubs/htm06672804/page05.htm"
+   },
+   {
+    "title": "Crosscut Saw Manual, USDA Forest Service",
+    "url": "https://www.fs.usda.gov/t-d/pubs/pdfpubs/pdf77712508/pdf77712508dpi300.pdf"
+   }
+  ]
+ },
+ {
+  "id": "green-wood-bow-saw",
+  "name": "Swede saw",
+  "also": [
+   "bow saw",
+   "Swedish saw"
+  ],
+  "gloss": "steel bow saw for green wood",
+  "group": "log-saws",
+  "use": "It cuts branches, poles and small logs of green wood.",
+  "parts": [
+   "steel tube bow",
+   "thin replaceable blade"
+  ],
+  "how": "The bent steel tube stretches the thin blade. Saw with long strokes, and take care that the bow does not hit a thick log.",
+  "variants": "A blade with raker teeth is better for green wood. A blade with plain peg teeth is better for dry wood.",
+  "sources": [
+   {
+    "title": "Swede saw, Dictionary of Canadianisms on Historical Principles",
+    "url": "https://dchp.arts.ubc.ca/entries/Swede-saw"
+   },
+   {
+    "title": "Handtools for Trail Work: sawing tools, USDA Forest Service",
+    "url": "https://www.fs.usda.gov/t-d/pubs/htmlpubs/htm05232810/page04.htm"
+   },
+   {
+    "title": "Bucksaw, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Bucksaw"
+   }
+  ]
+ },
+ {
+  "id": "felling-axe",
+  "name": "felling axe",
+  "also": [
+   "felling ax"
+  ],
+  "gloss": "cuts down trees",
+  "group": "axes-felling",
+  "use": "It fells trees, cuts off branches and cuts logs across the grain.",
+  "parts": [
+   "head",
+   "bit",
+   "poll",
+   "eye",
+   "long curved handle"
+  ],
+  "how": "The thin, sharp bit cuts deep across the fibres. Swing it with both hands, first at a downward slant and then level, so that a chip falls out of the notch.",
+  "variants": "The head has one bit and a poll, or two bits. The double-bit axe has its own entry.",
+  "size": "Handle about 710 to 910 mm (28 to 36 in).",
+  "sources": [
+   {
+    "title": "Axe, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Axe"
+   },
+   {
+    "title": "Handwork in Wood, William Noyes (1910)",
+    "url": "https://www.gutenberg.org/files/20846/20846-h/20846-h.htm"
+   },
+   {
+    "title": "Woodworking axes, Handyman tips",
+    "url": "https://handymantips.org/woodworking-axes/"
+   }
+  ]
+ },
+ {
+  "id": "double-bit-axe",
+  "name": "double-bit axe",
+  "also": [
+   "two-bitted axe",
+   "double-bitted axe"
+  ],
+  "gloss": "felling axe with two edges",
+  "group": "axes-felling",
+  "use": "It fells trees and trims off branches.",
+  "parts": [
+   "head with two bits",
+   "eye",
+   "straight handle"
+  ],
+  "how": "One bit is ground thin for felling. The other is often ground blunter for knots, branches and work near the ground. The handle is straight, so you can turn the axe round and use either edge.",
+  "origin": "It was common in North American logging.",
+  "sources": [
+   {
+    "title": "Axe, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Axe"
+   },
+   {
+    "title": "Handwork in Wood, William Noyes (1910)",
+    "url": "https://www.gutenberg.org/files/20846/20846-h/20846-h.htm"
+   },
+   {
+    "title": "Woodworking axes, Handyman tips",
+    "url": "https://handymantips.org/woodworking-axes/"
+   }
+  ]
+ },
+ {
+  "id": "broad-axe",
+  "name": "broad axe",
+  "also": [
+   "broadaxe",
+   "hewing axe",
+   "side axe"
+  ],
+  "gloss": "hews logs flat",
+  "group": "axes-felling",
+  "use": "It squares round logs into beams.",
+  "parts": [
+   "wide head",
+   "flat face",
+   "one bevel",
+   "eye",
+   "short bent handle"
+  ],
+  "how": "First cut notches down to a chalk line with a felling axe and knock out the wood between them. Then slice down to the line with the flat face of the broad axe against the log. The handle bends away from the flat face to keep your knuckles clear.",
+  "variants": "Heads are made for the left or the right side. Some broad axes have a bevel on both faces and a straight handle.",
+  "size": "One guide gives a handle about 600 mm (2 ft) long.",
+  "sources": [
+   {
+    "title": "Broadaxe, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Broadaxe"
+   },
+   {
+    "title": "Hewing, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Hewing"
+   },
+   {
+    "title": "How to Hew a Beam in 10 Steps, Fine Woodworking",
+    "url": "https://www.finewoodworking.com/2024/01/25/throwback-how-to-hew-a-beam-in-10-steps"
+   }
+  ]
+ },
+ {
+  "id": "goosewing-axe",
+  "name": "goosewing axe",
+  "gloss": "broad axe with a wing-shaped blade",
+  "group": "axes-felling",
+  "use": "It hews logs into beams, like other broad axes.",
+  "parts": [
+   "long curved blade",
+   "one bevel",
+   "socket turned away from the blade",
+   "short handle"
+  ],
+  "how": "The long blade slices the surface flat after the log has been notched. The socket points away from the face, so your hands stay clear of the log.",
+  "origin": "German settlers brought it to Pennsylvania.",
+  "sources": [
+   {
+    "title": "The Tool Shed no. 170, CRAFTS of New Jersey (2012)",
+    "url": "https://www.craftsofnj.org/images/sitemedia/toolshed/Tool%20Shed%20No170-201212.pdf"
+   },
+   {
+    "title": "Encyclopedia of Axes, Axe and Tool",
+    "url": "https://axeandtool.com/types-of-axe/"
+   }
+  ]
+ },
+ {
+  "id": "side-hatchet",
+  "name": "side hatchet",
+  "also": [
+   "broad hatchet",
+   "hewing hatchet",
+   "joiner's hatchet"
+  ],
+  "gloss": "small one-handed hewing axe",
+  "group": "axes-felling",
+  "use": "It trims boards, wedges and chair parts to a line before planing.",
+  "parts": [
+   "head",
+   "flat face",
+   "one bevel",
+   "poll",
+   "short handle"
+  ],
+  "how": "Stand the wood on a block. Cut a few notches down to the line, then chop straight down with the flat face against the wood. The single bevel pushes the chips off to one side and leaves a flat face.",
+  "variants": "It is made for the left or the right hand. On many of them you can turn the head round on the handle.",
+  "origin": "Moxon described a joiner's hatchet with a bevel on one side in the 17th century.",
+  "sources": [
+   {
+    "title": "A Joiner's Toolbox: The Axes of Evil?, School of the Renaissance Artisan",
+    "url": "http://renaissanceartisan.blogspot.com/2014/01/a-joiners-toolbox-axes-of-evil.html"
+   },
+   {
+    "title": "Broad Axes, WoodCentral",
+    "url": "https://www.woodcentral.com/articles/articles_627.php"
+   },
+   {
+    "title": "Mechanick Exercises, Joseph Moxon",
+    "url": "https://quod.lib.umich.edu/e/eebo/A51548.0001.001/1:18?rgn=div1%3Bview%3Dfulltext"
+   }
+  ]
+ },
+ {
+  "id": "carving-axe",
+  "name": "carving axe",
+  "also": [
+   "sloyd axe"
+  ],
+  "gloss": "roughs out spoons and bowls",
+  "group": "axes-felling",
+  "use": "It shapes green wood roughly for spoons, bowls and figures before the knife.",
+  "parts": [
+   "head",
+   "curved edge",
+   "beard",
+   "short shaped handle"
+  ],
+  "how": "Hold the wood on a chopping block and cut downward with short strokes. Hold the handle close to the head for fine cuts.",
+  "variants": "An edge with a bevel on both sides suits either hand. One flat side is easier to control on straight cuts. A light axe tires your arm less.",
+  "size": "Head often about 450 to 800 g (1 to 1 3/4 lb).",
+  "sources": [
+   {
+    "title": "Carving Axe Primer, Lost Art Press",
+    "url": "https://blog.lostartpress.com/2023/06/27/carving-axe-primer/"
+   },
+   {
+    "title": "Council Tools Camp Carver, Sylva Spoon",
+    "url": "https://www.sylvaspoon.com/blog/2018/12/1/council-tools-camp-carver"
+   }
+  ]
+ },
+ {
+  "id": "carpenters-axe",
+  "name": "carpenter's axe",
+  "also": [
+   "carpenter's hatchet"
+  ],
+  "gloss": "straight-edged axe for joinery",
+  "group": "axes-felling",
+  "use": "It cuts and trims timber and joints in dry wood.",
+  "parts": [
+   "head",
+   "straight edge",
+   "beard with finger notch",
+   "flat poll",
+   "straight handle"
+  ],
+  "how": "Put your hand in the notch right behind the edge for careful cuts. Hold the end of the handle for heavier cuts. The flat poll can be used as a hammer.",
+  "size": "One model has a head of about 700 g (1 1/2 lb) and a handle of 460 mm (18 in).",
+  "sources": [
+   {
+    "title": "Carpenter's axe, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Carpenter%27s_axe"
+   },
+   {
+    "title": "Gransfors Bruk Carpenter's Axe, Highland Woodworking",
+    "url": "https://www.highlandwoodworking.com/products/gransforsbrukscarpentersaxe"
+   }
+  ]
+ },
+ {
+  "id": "bundaxt",
+  "name": "Bundaxt",
+  "native": {
+   "text": "Bundaxt",
+   "lang": "de"
+  },
+  "also": [
+   "Bandhacke",
+   "Zimmeraxt",
+   "Bandaxt"
+  ],
+  "gloss": "German axe for beam joints",
+  "group": "axes-felling",
+  "use": "German carpenters chop out and clean mortises and other beam joints with it.",
+  "parts": [
+   "long narrow head",
+   "slightly curved edge",
+   "long handle"
+  ],
+  "how": "The blade is long and narrow, so it fits into a mortise. Swing it to loosen the waste, then clean the sides.",
+  "size": "About 800 mm long and 1.4 kg with the handle.",
+  "joint": "mortise and tenon",
+  "sources": [
+   {
+    "title": "Bandhacke, Wikipedia (German)",
+    "url": "https://de.wikipedia.org/wiki/Zimmeraxt"
+   },
+   {
+    "title": "Fachbegriffe des Zimmererhandwerks, Wikipedia (German)",
+    "url": "https://de.wikipedia.org/wiki/Fachbegriffe_der_Zimmerei"
+   }
+  ]
+ },
+ {
+  "id": "shingling-hatchet",
+  "name": "shingling hatchet",
+  "also": [
+   "roofing hatchet"
+  ],
+  "gloss": "trims and nails shingles",
+  "group": "axes-felling",
+  "use": "Roofers trim wooden shingles and drive the nails with it.",
+  "parts": [
+   "blade",
+   "hammer head",
+   "nail notch",
+   "handle"
+  ],
+  "how": "Trim the shingle with the blade, then turn the tool round and drive the nail with the hammer head. Some have a notch in the blade to pull nails.",
+  "variants": "A half hatchet is flared only on the lower side. A claw hatchet has a claw to pull nails.",
+  "uncertain": "Makers and collectors use the names of these hatchets in different ways.",
+  "sources": [
+   {
+    "title": "Hatchet, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Hatchet"
+   },
+   {
+    "title": "Hatchet Nomenclature, BladeForums",
+    "url": "https://www.bladeforums.com/threads/hatchet-nomenclature.827685/"
+   },
+   {
+    "title": "Hatchet, Amberg Historical Museum",
+    "url": "http://amberghistory.org/virtual_exhibit/vex5/B597B38F-3861-4032-A5C7-147777394409.htm"
+   }
+  ]
+ },
+ {
+  "id": "lathing-hatchet",
+  "name": "lathing hatchet",
+  "also": [
+   "lath hatchet"
+  ],
+  "gloss": "nails laths close to a ceiling",
+  "group": "axes-felling",
+  "use": "It cuts and nails the thin wooden strips, or laths, that carry plaster.",
+  "parts": [
+   "blade with flat top",
+   "rough hammer head",
+   "nail notch",
+   "handle"
+  ],
+  "how": "The top of the blade is flat, so you can drive nails close to a ceiling or in a corner. Cut the lath with the blade.",
+  "uncertain": "Collectors do not agree on whether the nail notch belongs to this hatchet.",
+  "sources": [
+   {
+    "title": "Hatchet Nomenclature, BladeForums",
+    "url": "https://www.bladeforums.com/threads/hatchet-nomenclature.827685/"
+   },
+   {
+    "title": "Hatchet, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Hatchet"
+   }
+  ]
+ },
+ {
+  "id": "bearded-axe",
+  "name": "bearded axe",
+  "gloss": "edge hangs below the head",
+  "group": "axes-felling",
+  "use": "It trims and shapes wood where the hand must be close to the edge.",
+  "parts": [
+   "head",
+   "long edge",
+   "beard",
+   "handle"
+  ],
+  "how": "The lower part of the blade hangs down below the eye. This gives a long edge with little weight. It also leaves a space for your hand right behind the edge, for exact cuts.",
+  "variants": "The beard is a feature found on many axes, such as carving axes and carpenter's axes.",
+  "sources": [
+   {
+    "title": "Encyclopedia of Axes, Axe and Tool",
+    "url": "https://axeandtool.com/types-of-axe/"
+   },
+   {
+    "title": "Carving Axe Primer, Lost Art Press",
+    "url": "https://blog.lostartpress.com/2023/06/27/carving-axe-primer/"
+   }
+  ]
+ },
+ {
+  "id": "coopers-axe",
+  "name": "cooper's axe",
+  "also": [
+   "cooper's side axe",
+   "doloire"
+  ],
+  "gloss": "shapes barrel staves",
+  "group": "axes-felling",
+  "use": "Coopers chop barrel staves to their rough shape with it.",
+  "parts": [
+   "wide thin blade",
+   "one bevel",
+   "long socket",
+   "short offset handle"
+  ],
+  "how": "The cooper holds the stave upright on a block with one hand and chops down its edge with the other. The handle points away from the flat face, so the knuckles do not hit the wood.",
+  "sources": [
+   {
+    "title": "Cooper's Side Axe, National Museum of American History",
+    "url": "https://americanhistory.si.edu/collections/object/nmah_654216"
+   },
+   {
+    "title": "The Coopers' Axe, Axe and Tool museum",
+    "url": "https://museum.axeandtool.com/types-of-axe/coopers-axe/"
+   },
+   {
+    "title": "Doloire, TERMIUM Plus",
+    "url": "https://www.btb.termiumplus.gc.ca/tpv2alpha/alpha-eng.html?lang=eng&i=&index=alt&srchtxt=DOLOIRE"
+   }
+  ]
+ },
+ {
+  "id": "mortising-axe",
+  "name": "mortising axe",
+  "also": [
+   "mortise axe",
+   "post axe"
+  ],
+  "gloss": "chops slots in posts",
+  "group": "axes-felling",
+  "use": "It chops rough mortises, such as the slots in fence posts for the rails.",
+  "parts": [
+   "long narrow blade",
+   "poll or second blade",
+   "eye",
+   "handle"
+  ],
+  "how": "First bore a row of holes along the slot. Then chop out the wood between the holes with the narrow blade.",
+  "uncertain": "Forum writers disagree on whether it was used for mortises in heavy house timbers.",
+  "joint": "mortise and tenon",
+  "sources": [
+   {
+    "title": "Hurdles: On Building Split-Rail Fences, Mother Earth News",
+    "url": "https://www.motherearthnews.com/diy/split-rail-fences-portable-fences-zmaz83mjzraw/"
+   },
+   {
+    "title": "The mortising axe or post axe, BladeForums",
+    "url": "https://www.bladeforums.com/threads/the-mortising-axe-or-post-axe.1792194/"
+   },
+   {
+    "title": "18th c. American axe, BladeForums",
+    "url": "https://www.bladeforums.com/threads/r-d-18th-c-american-axe.1657540/page-12"
+   },
+   {
+    "title": "Joinery with an axe, Timber Framers Guild forums",
+    "url": "http://forums.tfguild.net/ubbthreads.php?ubb=showflat&Number=21489&page=5"
+   }
+  ]
+ },
+ {
+  "id": "twybil",
+  "name": "twybil",
+  "also": [
+   "twivel",
+   "twybill"
+  ],
+  "gloss": "two blades for mortises",
+  "group": "axes-felling",
+  "use": "It cuts mortises in timber frames, gates and hurdles.",
+  "parts": [
+   "axe-like blade",
+   "narrow prying blade",
+   "socket",
+   "short handle"
+  ],
+  "how": "Bore a hole at each end of the mortise. Slice along both sides with one blade, then lever out the waste with the other. It is not swung like an axe, because that can damage it.",
+  "origin": "The name means two blades.",
+  "joint": "mortise and tenon",
+  "sources": [
+   {
+    "title": "Twybil, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Twybil"
+   },
+   {
+    "title": "Twybil, Hewn",
+    "url": "https://hewn.build/tools/twybil"
+   },
+   {
+    "title": "Twybil, Brook Rural Museum",
+    "url": "https://brookruralmuseum-catalogue.org.uk/catalogue_item/twybil"
+   }
+  ]
+ },
+ {
+  "id": "bisaigue",
+  "name": "bisaiguë",
+  "native": {
+   "text": "bisaiguë",
+   "lang": "fr"
+  },
+  "also": [
+   "besaiguë"
+  ],
+  "gloss": "long French two-ended chisel",
+  "group": "axes-felling",
+  "use": "French carpenters cut and clean tenons and mortises in large timbers with it, and they smooth hewn wood.",
+  "parts": [
+   "flat iron bar",
+   "chisel end",
+   "narrow mortise end",
+   "socket in the middle"
+  ],
+  "how": "Hold it with both hands and rest the upper part against your shoulder. The weight of the tool gives the force, so you do not strike it. The wide end pares flat faces, and the narrow end cleans the ends of a mortise.",
+  "size": "About 1.0 to 1.3 m long. The socket is 150 to 200 mm.",
+  "joint": "mortise and tenon",
+  "sources": [
+   {
+    "title": "Les outils du charpentier : la bisaiguë, BnF Passerelles",
+    "url": "https://passerelles.essentiels.bnf.fr/fr/article/ace0131f-01e1-4d34-9d8f-705a42b2f0ae-outils-charpentier-bisaigue"
+   },
+   {
+    "title": "Bisaigüe, La Forge Rayonnante",
+    "url": "https://laforgerayonnante.fr/bisaigue"
+   },
+   {
+    "title": "Bisaiguë, Histoires d'outils artisanaux",
+    "url": "https://histoiresdoutilsartisanaux.fr/outil.php?outil=Bisaigue"
+   },
+   {
+    "title": "Besaiguë, Musée de Bretagne",
+    "url": "https://www.collections.musee-bretagne.fr/ark:/83011/FLMjo205720"
+   },
+   {
+    "title": "Bisaiguë de charpentier, Emile Peyron",
+    "url": "https://www.emilepeyron.com/outils-charpente/20-bisaigue-charpentier"
+   }
+  ]
+ },
+ {
+  "id": "stossaxt",
+  "name": "Stoßaxt",
+  "native": {
+   "text": "Stoßaxt",
+   "lang": "de"
+  },
+  "also": [
+   "Stichaxt"
+  ],
+  "gloss": "German push axe for joints",
+  "group": "axes-felling",
+  "use": "German carpenters clean up mortises and tenons with it and cut marks in the beams.",
+  "parts": [
+   "long chisel-like blade",
+   "straight edge",
+   "short handle across the blade"
+  ],
+  "how": "It is a cross between a chisel and an axe. The short handle sits across the blade. Push the blade along the wood to pare it. Do not swing it.",
+  "joint": "mortise and tenon",
+  "sources": [
+   {
+    "title": "Stoßaxt, Wikipedia (German)",
+    "url": "https://de.wikipedia.org/wiki/Sto%C3%9Faxt"
+   },
+   {
+    "title": "Stichaxt, Stoßaxt, Müller Hammerwerk",
+    "url": "https://mueller-hammerwerk.at/shop/zimmermannswerkzeug/stichaxt-stossaxt-2/"
+   },
+   {
+    "title": "Fachbegriffe des Zimmererhandwerks, Wikipedia (German)",
+    "url": "https://de.wikipedia.org/wiki/Fachbegriffe_der_Zimmerei"
+   }
+  ]
+ },
+ {
+  "id": "masakari",
+  "name": "masakari",
+  "native": {
+   "text": "鉞",
+   "lang": "ja",
+   "say": "masakari"
+  },
+  "also": [
+   "hatsuri ono"
+  ],
+  "gloss": "Japanese hewing axe",
+  "group": "axes-felling",
+  "use": "It hews the sides of logs flat to make square timbers.",
+  "parts": [
+   "wide blade with a narrow neck",
+   "eye",
+   "long handle"
+  ],
+  "how": "Mark ink lines on the log and stand on top of it. Swing the heavy axe down past your feet like a pendulum, so that it slices the side of the log. The blade must never touch the top of the log, where your feet are.",
+  "uncertain": "Some dictionaries say that a masakari is a large axe for felling trees.",
+  "sources": [
+   {
+    "title": "斧と鉞, Takenaka Carpentry Tools Museum",
+    "url": "https://www.dougukan.jp/tools/42"
+   },
+   {
+    "title": "Hatsurou-kai, Big Sand Woodworking",
+    "url": "https://www.bigsandwoodworking.com/hatsurou-kai/"
+   },
+   {
+    "title": "斧, Wikipedia (Japanese)",
+    "url": "https://ja.wikipedia.org/wiki/%E6%96%A7"
+   }
+  ]
+ },
+ {
+  "id": "ono",
+  "name": "ono",
+  "native": {
+   "text": "斧",
+   "lang": "ja",
+   "say": "ono"
+  },
+  "also": [
+   "yoki"
+  ],
+  "gloss": "Japanese axe for felling and splitting",
+  "group": "axes-felling",
+  "use": "It fells trees, cuts logs or splits them, depending on its shape.",
+  "parts": [
+   "narrow long head",
+   "eye",
+   "straight handle"
+  ],
+  "how": "A cutting axe has a thin edge and cuts across the grain. A splitting axe has a thick, wedge-shaped edge and splits along the grain.",
+  "variants": "The kiri-ono is for cutting, and the wari-ono is for splitting. A small splitting axe with a short handle is a kowari-ono. The shape of the eye differs by region, for example in Kishū, Shinshū and Tosa.",
+  "sources": [
+   {
+    "title": "斧と鉞, Takenaka Carpentry Tools Museum",
+    "url": "https://www.dougukan.jp/tools/42"
+   },
+   {
+    "title": "斧, Wikipedia (Japanese)",
+    "url": "https://ja.wikipedia.org/wiki/%E6%96%A7"
+   }
+  ]
+ },
+ {
+  "id": "carpenters-adze",
+  "name": "carpenter's adze",
+  "also": [
+   "foot adze",
+   "house carpenter's adze"
+  ],
+  "gloss": "long-handled adze for beams and floors",
+  "group": "adzes",
+  "use": "It smooths hewn beams and levels floors and planks.",
+  "parts": [
+   "head",
+   "wide flat blade",
+   "poll",
+   "tapered eye",
+   "long curved handle"
+  ],
+  "how": "The edge lies across the handle, like a hoe. Stand over the wood and swing the adze toward you between or below your feet, and take thin chips. Rest your arm against your thigh to control the depth. The head slides off the handle for sharpening.",
+  "variants": "A railroad adze has a longer blade, so the handle breaks less often when railway sleepers are trimmed.",
+  "size": "Edge 100 to 180 mm (4 to 7 in) wide. Head 1.4 to 2.3 kg (3 to 5 lb). Handle about 860 to 910 mm (34 to 36 in).",
+  "sources": [
+   {
+    "title": "Adze, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Adze"
+   },
+   {
+    "title": "Carpenter Adze, Warwood Tool",
+    "url": "https://warwoodtool.com/products/carpenter-adze"
+   },
+   {
+    "title": "Handtools for Trail Work: hewing tools, USDA Forest Service",
+    "url": "https://www.fs.usda.gov/t-d/pubs/htmlpubs/htm05232810/page11.htm"
+   },
+   {
+    "title": "The Adze, from Chairmaker's Notebook, Lost Art Press",
+    "url": "https://blog.lostartpress.com/2023/02/28/the-adze-from-chairmakers-notebook/"
+   }
+  ]
+ },
+ {
+  "id": "shipwrights-adze",
+  "name": "shipwright's adze",
+  "also": [
+   "ship carpenter's adze",
+   "peg-poll adze"
+  ],
+  "gloss": "trims ship timbers",
+  "group": "adzes",
+  "use": "It shapes ship timbers and trims planks and decks level.",
+  "parts": [
+   "long blade",
+   "spike-like poll",
+   "eye",
+   "long handle"
+  ],
+  "how": "Swing it toward you like a carpenter's adze. If a nail is in the way, drive it below the surface with the narrow poll, so that it does not chip the edge.",
+  "variants": "A lipped adze has edges that turn up at both sides. It is good for cuts across the grain, because it tears the wood less. A plain blade is for flat surfaces.",
+  "uncertain": "Sources disagree on what the poll was for and on who used the lipped form.",
+  "sources": [
+   {
+    "title": "Shipwright's Peg-Poll Adze, Chatham Historic Dockyard Trust",
+    "url": "https://collection.thedockyard.co.uk/objects/10499/shipwrights-peg-poll-adze"
+   },
+   {
+    "title": "Shipwright's Adze, eHive museum collections",
+    "url": "https://ehive.com/collections/4388/objects/136246/shipwrights-adze"
+   },
+   {
+    "title": "Adze, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Adze"
+   }
+  ]
+ },
+ {
+  "id": "lipped-adze",
+  "name": "lipped adze",
+  "gloss": "adze with turned-up sides",
+  "group": "adzes",
+  "use": "It cuts notches and trims across the grain.",
+  "parts": [
+   "blade with turned-up sides",
+   "poll",
+   "eye",
+   "long handle"
+  ],
+  "how": "The raised sides cut the fibres at the edges of the chip, so the wood tears less. A flat blade can dig in across the grain.",
+  "variants": "It is often a shipwright's tool.",
+  "sources": [
+   {
+    "title": "Adze, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Adze"
+   },
+   {
+    "title": "Adzed and confused, WoodenBoat Forum",
+    "url": "https://forum.woodenboat.com/forum/tools-materials-techniques-products/9022019-adzed-and-confused/page4"
+   }
+  ]
+ },
+ {
+  "id": "bowl-adze",
+  "name": "bowl adze",
+  "also": [
+   "hollowing adze"
+  ],
+  "gloss": "small curved adze for bowls",
+  "group": "adzes",
+  "use": "It hollows out bowls and similar small work, mostly in green wood.",
+  "parts": [
+   "curved blade",
+   "poll",
+   "eye",
+   "short handle"
+  ],
+  "how": "Fix the wood low and firmly. Hold the short handle near its end and swing the head in small strokes close to your body. Cut a hollow in the middle and make it wider and deeper.",
+  "variants": "A blade with a tighter curve removes wood faster. A flatter curve leaves a smoother surface.",
+  "sources": [
+   {
+    "title": "Hollowing out the bowl with an adze, Fine Woodworking",
+    "url": "https://www.finewoodworking.com/2017/11/16/ep-6-hollowing-bowl-adze"
+   },
+   {
+    "title": "One bowl adze, Woodworking Talk",
+    "url": "https://www.woodworkingtalk.com/threads/one-bowl-adze.115434/"
+   },
+   {
+    "title": "Bowl Carving at North Bay Forge",
+    "url": "https://northbayforge.com/bowlcarving.htm"
+   }
+  ]
+ },
+ {
+  "id": "gutter-adze",
+  "name": "gutter adze",
+  "also": [
+   "gouge adze"
+  ],
+  "gloss": "gouge-shaped adze for troughs",
+  "group": "adzes",
+  "use": "It hollows out long channels, such as wooden gutters, and also canoes and bowls.",
+  "parts": [
+   "U-shaped blade",
+   "poll",
+   "eye",
+   "handle"
+  ],
+  "how": "The edge is shaped like a gouge. It cuts a rounded channel along or across the grain without catching at the corners.",
+  "variants": "It is made with a long handle for two hands or with a short handle for one hand.",
+  "sources": [
+   {
+    "title": "Adze, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Adze"
+   },
+   {
+    "title": "The Kestrel Adze, Kestrel Tool",
+    "url": "https://www.kestreltool.com/adzes"
+   },
+   {
+    "title": "One bowl adze, Woodworking Talk",
+    "url": "https://www.woodworkingtalk.com/threads/one-bowl-adze.115434/"
+   }
+  ]
+ },
+ {
+  "id": "coopers-adze",
+  "name": "cooper's adze",
+  "gloss": "short adze for barrel ends",
+  "group": "adzes",
+  "use": "Coopers cut the sloping rim at the ends of a cask with it and drive the hoops.",
+  "parts": [
+   "strongly curved blade",
+   "hammer poll",
+   "eye",
+   "very short handle"
+  ],
+  "how": "The cooper works round the end of the cask and cuts a slope on the ends of the staves. The blunt end of the head drives the hoops down over the staves.",
+  "variants": "One kind is mainly for trimming the ends, and another, the trussing adze, is mainly for driving hoops.",
+  "sources": [
+   {
+    "title": "Cooper's adze, University of Reading",
+    "url": "http://www.reading.ac.uk/Adlib/Details/collect/2859"
+   },
+   {
+    "title": "The Cooper, Mother Bedford",
+    "url": "https://www.motherbedford.com/Cooper.htm"
+   },
+   {
+    "title": "Cooperage: Gizmos and Gadgets, Wine History Project",
+    "url": "https://winehistoryproject.org/cooperage-gizmos-and-gadgets-needed-to-create-the-perfect-barrel/"
+   }
+  ]
+ },
+ {
+  "id": "stirrup-adze",
+  "name": "stirrup adze",
+  "also": [
+   "strap adze",
+   "slot adze",
+   "Connecticut hand adze"
+  ],
+  "gloss": "blade held by an iron loop",
+  "group": "adzes",
+  "use": "It is a small hand adze for shaping and trimming.",
+  "parts": [
+   "flat blade",
+   "iron stirrup",
+   "wedge",
+   "bent wooden handle"
+  ],
+  "how": "An iron loop goes round the blade and the foot of the handle, and a wedge makes it tight. Knock out the wedge to take off the blade for sharpening.",
+  "origin": "The idea of a blade strapped to a handle is very old. Egyptian tomb paintings show it.",
+  "sources": [
+   {
+    "title": "Stirrup Adze, eHive museum collections",
+    "url": "https://ehive.com/collections/4388/objects/136112/stirrup-adze-also-referred-to-as-a-connecticut-hand-adze"
+   },
+   {
+    "title": "The Tool Shed no. 138, CRAFTS of New Jersey (2005)",
+    "url": "https://craftsofnj.org/images/sitemedia/toolshed/Tool%20Shed%20No138-200509.pdf"
+   },
+   {
+    "title": "Stirrup Adze Re-Handle, Papaw's Wrench",
+    "url": "https://papawswrench.com/vboard/index.php?topic=11001.0"
+   }
+  ]
+ },
+ {
+  "id": "elbow-adze",
+  "name": "elbow adze",
+  "gloss": "Northwest Coast hand adze",
+  "group": "adzes",
+  "use": "Carvers on the Northwest Coast of North America shape canoes, house posts, totem poles and bowls with it.",
+  "parts": [
+   "blade",
+   "bent wooden handle",
+   "cord lashing"
+  ],
+  "how": "The handle is cut from a branch with a natural bend. The blade is tied to the short arm. Swing it with one hand in short, even strokes.",
+  "variants": "A flat blade smooths surfaces, and a gouge-shaped blade hollows. Old blades were made of ground hard stone.",
+  "sources": [
+   {
+    "title": "Carving tools and technologies of Coast Salish art, Burke Museum",
+    "url": "https://www.burkemuseum.org/collections-and-research/heritage/artscultures/coast-salish-art/carving-tools-technologies"
+   },
+   {
+    "title": "How to Make a Handle for Your Elbow Adze, A Riving Home",
+    "url": "https://arivinghome.wordpress.com/2015/10/28/how-to-make-a-handle-for-your-elbow-adze/"
+   },
+   {
+    "title": "Adze, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Adze"
+   }
+  ]
+ },
+ {
+  "id": "d-adze",
+  "name": "D-adze",
+  "also": [
+   "D-handle adze"
+  ],
+  "gloss": "adze with a closed handle",
+  "group": "adzes",
+  "use": "Carvers on the Northwest Coast smooth surfaces with it and leave a pattern of small cuts.",
+  "parts": [
+   "blade",
+   "D-shaped handle",
+   "cord lashing or bolts"
+  ],
+  "how": "The hand goes through the D-shaped handle, right behind the blade. This handle gives no leverage, so the adze is best for light, careful cuts.",
+  "variants": "Small, light ones are for figure carving.",
+  "sources": [
+   {
+    "title": "Carving tools and technologies of Coast Salish art, Burke Museum",
+    "url": "https://www.burkemuseum.org/collections-and-research/heritage/artscultures/coast-salish-art/carving-tools-technologies"
+   },
+   {
+    "title": "Totem Pole Lesson Guide, Juneau-Douglas City Museum",
+    "url": "https://juneau.org/wp-content/uploads/2025/01/Totem-Pole-Lesson-Guide.pdf"
+   }
+  ]
+ },
+ {
+  "id": "toki",
+  "name": "toki",
+  "native": {
+   "text": "toki",
+   "lang": "mi"
+  },
+  "gloss": "Māori stone adze",
+  "group": "adzes",
+  "use": "Māori carvers and canoe builders cut and shape wood with it.",
+  "parts": [
+   "stone blade",
+   "L-shaped wooden handle",
+   "fibre lashing"
+  ],
+  "how": "The ground stone blade is tied to the foot of an L-shaped handle made from a natural crook. It is swung so that the blade meets the wood almost level.",
+  "variants": "A toki poutangata is a ceremonial adze with a greenstone blade. It is a sign of rank.",
+  "sources": [
+   {
+    "title": "Wairau Bar, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Wairau_Bar"
+   },
+   {
+    "title": "Toki pounamu (nephrite adze blade), Te Papa",
+    "url": "https://collections.tepapa.govt.nz/object/57717"
+   },
+   {
+    "title": "Toki poutangata (ceremonial adze), Te Papa",
+    "url": "https://collections.tepapa.govt.nz/object/197196"
+   }
+  ]
+ },
+ {
+  "id": "chona",
+  "name": "chōna",
+  "native": {
+   "text": "釿",
+   "lang": "ja",
+   "say": "chōna"
+  },
+  "also": [
+   "手斧",
+   "chouna",
+   "chōnna"
+  ],
+  "gloss": "Japanese adze with a bent handle",
+  "group": "adzes",
+  "use": "It smooths timbers that were hewn with an axe. Today it is mostly used to leave a decorative pattern of cuts.",
+  "parts": [
+   "blade",
+   "socket",
+   "bent wooden handle"
+  ],
+  "how": "Stand over the timber and swing the adze toward you, so that the edge slides along the surface and lifts a thin chip. Move back a little after each stroke.",
+  "variants": "The pattern it leaves is called naguri.",
+  "sources": [
+   {
+    "title": "手斧, Kotobank",
+    "url": "https://kotobank.jp/word/%E6%89%8B%E6%96%A7-98121"
+   },
+   {
+    "title": "Japanese Carpentry Tools, Japan House Los Angeles",
+    "url": "https://www.japanhousela.com/exhibitions/masters-carpentry-melding-forest-skill-spirit-woodworking-daiku-takenaka-dougukan/tools/"
+   },
+   {
+    "title": "釿とは？用途・種類, Act Kougu",
+    "url": "https://act-kougu.com/column/adze/"
+   },
+   {
+    "title": "Naguri: Japanese Adze Finish, Yoshino Wisdom",
+    "url": "https://www.yoshinowisdom.com/naguri-japanese-adze-finish/"
+   }
+  ]
+ },
+ {
+  "id": "ben-adze",
+  "name": "ben",
+  "native": {
+   "text": "锛",
+   "lang": "zh",
+   "say": "bēn"
+  },
+  "also": [
+   "锛子"
+  ],
+  "gloss": "Chinese adze",
+  "group": "adzes",
+  "use": "Chinese carpenters remove bark and roughly flatten timbers, such as roof beams, with it.",
+  "parts": [
+   "wooden head",
+   "iron blade",
+   "long handle"
+  ],
+  "how": "Stand with the wood between your legs, hold the handle with both hands and chop toward yourself. Start at the thin end of the timber. A saying is that an axe takes a hundred days to learn, and this adze takes a thousand.",
+  "uncertain": "Sources disagree on its shape. Some describe a head with a second, axe-like edge.",
+  "sources": [
+   {
+    "title": "锛, Baidu Baike",
+    "url": "https://baike.baidu.com/item/%E9%94%9B/4885941"
+   },
+   {
+    "title": "百日斧，千日锛, Sohu",
+    "url": "https://www.sohu.com/a/250835389_655940"
+   },
+   {
+    "title": "传统的木工工具介绍, Sohu",
+    "url": "https://www.sohu.com/a/321490688_655328"
+   }
+  ]
+ },
+ {
+  "id": "froe",
+  "name": "froe",
+  "also": [
+   "frow"
+  ],
+  "gloss": "splits thin boards along the grain",
+  "group": "splitting",
+  "use": "It splits shingles, laths, staves and chair parts from short pieces of straight-grained wood.",
+  "parts": [
+   "long blade",
+   "blunt edge",
+   "back",
+   "eye",
+   "upright handle"
+  ],
+  "how": "Set the edge on the end of the wood and strike the back of the blade with a club. When the split starts, pull the handle to lever it open and move the blade down. If the split runs to one side, bend the thicker side to bring it back.",
+  "variants": "Most blades are straight. Curved blades also exist, and some may be coopers' tools.",
+  "size": "One maker sells a blade 300 mm (12 in) long with a handle of 445 mm (17 1/2 in).",
+  "sources": [
+   {
+    "title": "Woodworking Tools 1600-1900, Peter C. Welsh",
+    "url": "https://www.gutenberg.org/files/27238/27238-h/27238-h.htm"
+   },
+   {
+    "title": "Froes by Hank Allen, CRAFTS of New Jersey",
+    "url": "https://craftsofnj.org/froes-by-hank-allen"
+   },
+   {
+    "title": "Shingle and Riving Froe, Lee Valley",
+    "url": "https://www.leevalley.com/en-us/shop/tools/hand-tools/log-building-tools/67231-shingle-and-riving-froe"
+   },
+   {
+    "title": "Langsner 12 inch Froe, Lie-Nielsen Toolworks",
+    "url": "https://www.lie-nielsen.com/products/lie-nielsen-froes-langsner-froe-"
+   }
+  ]
+ },
+ {
+  "id": "froe-club",
+  "name": "froe club",
+  "also": [
+   "froe mallet",
+   "froe maul"
+  ],
+  "gloss": "wooden club to strike a froe",
+  "group": "splitting",
+  "use": "It drives a froe into the wood.",
+  "parts": [
+   "heavy head",
+   "thinner handle"
+  ],
+  "how": "Strike the back of the froe with the club. Keep striking the part of the blade that sticks out as the split moves down.",
+  "sources": [
+   {
+    "title": "Woodworking Tools 1600-1900, Peter C. Welsh",
+    "url": "https://www.gutenberg.org/files/27238/27238-h/27238-h.htm"
+   },
+   {
+    "title": "Some birds, some woodworking, Peter Follansbee",
+    "url": "https://pfollansbee.wordpress.com/2009/12/28/some-birds-some-woodworking/"
+   }
+  ]
+ },
+ {
+  "id": "splitting-brake",
+  "name": "splitting brake",
+  "also": [
+   "riving brake",
+   "froe brake"
+  ],
+  "gloss": "holds the wood while you split",
+  "group": "splitting",
+  "use": "It holds a piece of green wood firmly while you lever it apart with a froe.",
+  "parts": [
+   "two rails or forked trunk",
+   "crossed posts or tripod"
+  ],
+  "how": "Push the wood between the two rails, so that one rail presses down and the other presses up. Then lever with the froe. You can bend the thicker side against the rail to steer the split.",
+  "variants": "The simplest one is a forked tree trunk on crossed poles. A tripod with two rails can take wood of different sizes.",
+  "sources": [
+   {
+    "title": "Give Me a Brake (How to Make a Riving Brake), Popular Woodworking",
+    "url": "https://www.popularwoodworking.com/article/give-brake-make-riving-brake/"
+   },
+   {
+    "title": "Riving brakes, boxes etc, Peter Follansbee",
+    "url": "https://pfollansbee.wordpress.com/2012/08/01/riving-brakes-boxes-etc/"
+   }
+  ]
+ },
+ {
+  "id": "splitting-maul",
+  "name": "splitting maul",
+  "also": [
+   "block buster",
+   "block splitter"
+  ],
+  "gloss": "heavy axe for splitting logs",
+  "group": "splitting",
+  "use": "It splits short logs along the grain, mostly for firewood.",
+  "parts": [
+   "heavy wedge-shaped head",
+   "flat hammer face",
+   "eye",
+   "long handle"
+  ],
+  "how": "Stand the log on a block and let the heavy head fall on the end grain. The thick wedge pushes the wood apart. The flat back can drive a splitting wedge.",
+  "variants": "A splitting axe is lighter, with a wedge-shaped head, and is for smaller wood.",
+  "sources": [
+   {
+    "title": "Splitting maul, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Splitting_maul"
+   },
+   {
+    "title": "Cleaving axe, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Cleaving_axe"
+   }
+  ]
+ },
+ {
+  "id": "splitting-wedge",
+  "name": "splitting wedge",
+  "also": [
+   "iron wedge",
+   "glut"
+  ],
+  "gloss": "opens a log along the grain",
+  "group": "splitting",
+  "use": "It splits logs too large for an axe or a froe.",
+  "parts": [
+   "thin end",
+   "body",
+   "struck end"
+  ],
+  "how": "Drive a steel wedge into the end of the log until a crack opens. Set more wedges along the crack and drive them in turn, until the log falls apart. Then split the halves into quarters in the same way.",
+  "variants": "Steel wedges start the split. Large wooden wedges, called gluts, are thicker and open it wide.",
+  "size": "Gluts are about 100 to 150 mm (4 to 6 in) thick and 300 mm (12 in) or more long.",
+  "sources": [
+   {
+    "title": "Handwork in Wood, William Noyes (1910)",
+    "url": "https://www.gutenberg.org/files/20846/20846-h/20846-h.htm"
+   },
+   {
+    "title": "8 Steps To Split A Log For Amazing Lumber, Wood and Shop",
+    "url": "https://woodandshop.com/how-to-split-a-log-for-amazing-lumber/"
+   },
+   {
+    "title": "How to make a glut, LumberJocks",
+    "url": "https://www.lumberjocks.com/threads/how-to-make-a-glut.340673/?post_id=2288757&nested_view=1#post-2288757"
+   }
+  ]
+ },
+ {
+  "id": "beetle",
+  "name": "beetle",
+  "also": [
+   "commander",
+   "persuader",
+   "wooden maul"
+  ],
+  "gloss": "large wooden mallet for wedges",
+  "group": "splitting",
+  "use": "It drives splitting wedges and pegs, and it knocks timber frame joints together.",
+  "parts": [
+   "large wooden head",
+   "long handle"
+  ],
+  "how": "Swing it with both hands. The wooden head does not spread the top of an iron wedge as a steel hammer does.",
+  "sources": [
+   {
+    "title": "Splitting maul, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Splitting_maul"
+   },
+   {
+    "title": "Handwork in Wood, William Noyes (1910)",
+    "url": "https://www.gutenberg.org/files/20846/20846-h/20846-h.htm"
+   },
+   {
+    "title": "Mallet, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Mallet"
+   },
+   {
+    "title": "The Persuader, aka: Beetle, Mallet, Hammer, New Energy Works",
+    "url": "https://newenergyworks.com/blog/the-persuader-aka-beedle-mallet-hammer"
+   }
+  ]
+ },
+ {
+  "id": "billhook",
+  "name": "billhook",
+  "gloss": "hooked blade for thin poles",
+  "group": "splitting",
+  "use": "It cuts, trims and splits thin poles, for example hazel rods for hurdles.",
+  "parts": [
+   "broad blade",
+   "hooked tip",
+   "short handle"
+  ],
+  "how": "To split a rod, start the blade in the thin end and rock it from side to side as you push it along. The blade is not ground very thin, so it does not stick in green wood.",
+  "variants": "Shapes differ from region to region. A hurdle maker may use one billhook for cutting, one with a curved edge for splitting and one with a straight edge for trimming.",
+  "origin": "Tools of this kind from Roman times look much the same.",
+  "sources": [
+   {
+    "title": "Billhook, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Billhook"
+   },
+   {
+    "title": "Learning to make a hurdle with hazel rods, Woodlands.co.uk",
+    "url": "https://www.woodlands.co.uk/blog/practical-guides/learning-to-make-a-hurdle-with-hazel-rods/"
+   },
+   {
+    "title": "Utilisation of Hazel Coppice, Forestry Commission Bulletin 27 (1956)",
+    "url": "https://cdn.forestresearch.gov.uk/1956/04/fcbu027.pdf"
+   }
+  ]
+ },
+ {
+  "id": "nata",
+  "name": "nata",
+  "native": {
+   "text": "鉈",
+   "lang": "ja",
+   "say": "nata"
+  },
+  "gloss": "Japanese heavy knife",
+  "group": "splitting",
+  "use": "It splits small wood and trims branches.",
+  "parts": [
+   "thick straight blade",
+   "square tip",
+   "short handle"
+  ],
+  "how": "Set the blade on the end of the wood and strike blade and wood together on a block. For branches, cut along the stem.",
+  "variants": "A blade with a bevel on both sides is for splitting. A blade with one bevel is for trimming branches and paring.",
+  "uncertain": "The sources are shops and hobby sites.",
+  "sources": [
+   {
+    "title": "鉈の選び方と使い方, Tsunagu DIY",
+    "url": "https://tsunagudiy-diy.vercel.app/posts/nata-tsukaikata-erabikata-edauchi"
+   },
+   {
+    "title": "鉈, Honmamon",
+    "url": "https://www.honmamon.jp/c/gr989/gr1053/gr1870"
+   }
+  ]
+ },
+ {
+  "id": "bark-spud",
+  "name": "bark spud",
+  "also": [
+   "peeling spud",
+   "debarking spud",
+   "peeling iron"
+  ],
+  "gloss": "peels bark from logs",
+  "group": "log-tools",
+  "use": "It removes the bark from green logs.",
+  "parts": [
+   "curved or dished blade",
+   "socket",
+   "handle"
+  ],
+  "how": "Push the blade away from you, between the bark and the wood. The edge is sharpened on the top side only, so it slides along the wood and does not dig in. Bark comes off most easily in spring and early summer.",
+  "variants": "Some blades cut only at the front. Dished blades are sharpened on three sides.",
+  "size": "Handles are about 0.3 to 1.2 m (1 to 4 ft) long.",
+  "sources": [
+   {
+    "title": "Bark spud, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Bark_spud"
+   },
+   {
+    "title": "Trail Tools: Bark Peeling Tools, American Trails",
+    "url": "https://www.americantrails.org/resources/trail-tools-bark-peeling-tools"
+   },
+   {
+    "title": "Log Building Tools: Debarking Spuds and Drawknives, Mother Earth News",
+    "url": "https://www.motherearthnews.com/sustainable-living/green-homes/log-building-tools-debarking-spuds-drawknives/"
+   }
+  ]
+ },
+ {
+  "id": "cant-hook",
+  "name": "cant hook",
+  "also": [
+   "cant dog"
+  ],
+  "gloss": "lever that rolls logs",
+  "group": "log-tools",
+  "use": "It rolls and turns logs and squared timbers.",
+  "parts": [
+   "long handle",
+   "swinging hook",
+   "blunt end with a toe"
+  ],
+  "how": "Put the hook over the log so that the toe and the hook grip it. Push or pull the handle to roll the log.",
+  "origin": "It was used mostly at sawmills, to turn squared logs called cants.",
+  "sources": [
+   {
+    "title": "Cant hook, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Cant_hook"
+   },
+   {
+    "title": "Cant Hook vs Peavey, LogRite",
+    "url": "https://logrite.com/cant-hook-vs-peavey"
+   },
+   {
+    "title": "Cant Hook vs Peavey, Woodchuck Tool",
+    "url": "https://woodchucktool.com/blogs/guides/cant-hook-vs-peavey"
+   }
+  ]
+ },
+ {
+  "id": "peavey",
+  "name": "peavey",
+  "gloss": "cant hook with a spike",
+  "group": "log-tools",
+  "use": "It rolls logs and also pushes or pries them loose.",
+  "parts": [
+   "long handle",
+   "swinging hook",
+   "steel spike at the end"
+  ],
+  "how": "It grips and rolls a log like a cant hook. The spike can also be driven into a log or between logs to pry them apart. Log drivers used it on rivers.",
+  "origin": "It is named after Joseph Peavey of Maine. The usual date is 1858.",
+  "sources": [
+   {
+    "title": "Cant Hook vs Peavey, LogRite",
+    "url": "https://logrite.com/cant-hook-vs-peavey"
+   },
+   {
+    "title": "Cant Hook vs Peavey, Woodchuck Tool",
+    "url": "https://woodchucktool.com/blogs/guides/cant-hook-vs-peavey"
+   },
+   {
+    "title": "Handwork in Wood, William Noyes (1910)",
+    "url": "https://www.gutenberg.org/files/20846/20846-h/20846-h.htm"
+   }
+  ]
+ },
+ {
+  "id": "timberjack",
+  "name": "timberjack",
+  "also": [
+   "log jack",
+   "timber jack"
+  ],
+  "gloss": "cant hook that lifts a log",
+  "group": "log-tools",
+  "use": "It lifts one end of a log off the ground, so that a saw does not get stuck or hit the soil.",
+  "parts": [
+   "long handle",
+   "swinging hook",
+   "foot or stand"
+  ],
+  "how": "Hook the log and pull the handle down to the ground. The log rolls up onto the foot and stays there while you saw it.",
+  "variants": "On many models you can take off the foot and use the tool as a cant hook.",
+  "size": "Models with a stand lift the log about 280 mm (11 in).",
+  "uncertain": "The sources are makers and users. Some users say the foot sinks into soft ground.",
+  "sources": [
+   {
+    "title": "Timberjack, Woodchuck Tools",
+    "url": "https://woodchucktool.com/dual/timberjack"
+   },
+   {
+    "title": "Cant hook as a log lifter/stand?, Hearth.com",
+    "url": "https://www.hearth.com/talk/threads/cant-hook-as-a-log-lifter-stand.92446/page-2"
+   }
+  ]
+ },
+ {
+  "id": "timber-dog",
+  "name": "timber dog",
+  "also": [
+   "log dog",
+   "hewing dog"
+  ],
+  "gloss": "iron staple that holds a log",
+  "group": "log-tools",
+  "use": "It keeps a log still while you hew it or saw it.",
+  "parts": [
+   "iron bar",
+   "two points"
+  ],
+  "how": "Drive one point into the log and the other into the support below it. The log cannot roll, and both hands are free for the axe.",
+  "variants": "Dogs were also used to hold a repaired joint in a timber frame.",
+  "sources": [
+   {
+    "title": "How to Hew a Beam in 10 Steps, Fine Woodworking",
+    "url": "https://www.finewoodworking.com/2024/01/25/throwback-how-to-hew-a-beam-in-10-steps"
+   },
+   {
+    "title": "Hewing, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Hewing"
+   },
+   {
+    "title": "Handtools for Trail Work: hewing tools, USDA Forest Service",
+    "url": "https://www.fs.usda.gov/t-d/pubs/htmlpubs/htm05232810/page11.htm"
+   },
+   {
+    "title": "Dog (engineering), Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Dog_(engineering)"
+   }
+  ]
+ },
+ {
+  "id": "log-tongs",
+  "name": "log tongs",
+  "also": [
+   "lifting tongs",
+   "skidding tongs"
+  ],
+  "gloss": "two claws that grip a log",
+  "group": "log-tools",
+  "use": "They lift, carry or drag logs.",
+  "parts": [
+   "two hooked arms",
+   "pivot",
+   "ring or handle"
+  ],
+  "how": "Open the claws over the log. When you pull the ring or handle, the arms close like scissors, and the points bite harder as the load grows.",
+  "variants": "Small tongs with a handle are for one hand. Large tongs with a ring are for dragging with a rope, an animal or a machine.",
+  "size": "Hand tongs open to about 210, 320 or 510 mm.",
+  "sources": [
+   {
+    "title": "Best Log Tongs, Thomas Acres",
+    "url": "https://thomasacres.com/best-log-tongs/"
+   },
+   {
+    "title": "6 Types of Log Lifting Tongs, DGCRANE",
+    "url": "https://www.dgcrane.com/log-lifting-tongs/"
+   }
+  ]
+ },
+ {
+  "id": "log-carrier",
+  "name": "log carrier",
+  "also": [
+   "timber carrier"
+  ],
+  "gloss": "two people carry a log",
+  "group": "log-tools",
+  "use": "Two people lift and carry a log or a beam with it.",
+  "parts": [
+   "long wooden bar",
+   "swivel",
+   "pair of hooked tongs"
+  ],
+  "how": "The tongs hang from the middle of the bar. Set them over the log, then one person lifts at each end of the bar. The swivel lets the log turn while you walk.",
+  "size": "Bar about 1.2 to 1.4 m (4 to 4 1/2 ft). It takes logs up to about 400 mm (16 in) thick.",
+  "sources": [
+   {
+    "title": "Two Man Log Carrier, LogRite",
+    "url": "https://logrite.com/Item/two-man-log-carrier"
+   },
+   {
+    "title": "Long Handle Timber Carrier, Timber Tuff Tools",
+    "url": "http://www.timbertufftools.com/product3-long-handle-timber-carrier.php"
+   }
+  ]
+ },
+ {
+  "id": "pickaroon",
+  "name": "pickaroon",
+  "also": [
+   "hookaroon",
+   "sappie",
+   "Sapine"
+  ],
+  "gloss": "spike on a handle to move logs",
+  "group": "log-tools",
+  "use": "It drags, turns and lifts small logs and firewood without bending down.",
+  "parts": [
+   "steel head with a point",
+   "eye",
+   "handle"
+  ],
+  "how": "Swing the point into the wood and pull.",
+  "variants": "On a hookaroon the point curves back toward the handle, so it holds better in a pull.",
+  "origin": "Wikipedia says that it comes from the Alps.",
+  "uncertain": "Makers use the two names in different ways.",
+  "sources": [
+   {
+    "title": "Pickaroon, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Pickaroon"
+   },
+   {
+    "title": "What Is a Pickaroon?, LogOX",
+    "url": "https://www.thelogox.com/blogs/news/what-is-a-pickaroon"
+   }
+  ]
+ },
+ {
+  "id": "timber-scribe",
+  "name": "timber scribe",
+  "also": [
+   "race knife",
+   "rase knife",
+   "raze knife"
+  ],
+  "gloss": "cuts marks in logs and timber",
+  "group": "log-tools",
+  "use": "It cuts letters, numbers and lines into logs, beams and barrels.",
+  "parts": [
+   "small hooked cutter",
+   "centre point",
+   "second cutter arm",
+   "handle"
+  ],
+  "how": "The cutter has a bent, U-shaped edge. Pull it toward you to cut a thin groove. To cut a circle, set the point in the wood and swing the second cutter round it.",
+  "variants": "A plain race knife has only the cutter and makes straight marks, such as Roman numerals. A timber scribe also has a point for curves.",
+  "origin": "The name timber scribe was in use by 1858.",
+  "sources": [
+   {
+    "title": "Small Objects with Big Stories, The Henry Ford",
+    "url": "https://www.thehenryford.org/collections/explore/articles/small-objects-with-big-stories"
+   },
+   {
+    "title": "List of timber framing tools, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/List_of_timber_framing_tools"
+   },
+   {
+    "title": "Timber scribe, Otter Messer",
+    "url": "https://www.otter-messer.de/en/Timber-scribe/110"
+   }
+  ]
+ },
+ {
+  "id": "log-scriber",
+  "name": "log scriber",
+  "also": [
+   "log scribe"
+  ],
+  "gloss": "copies the shape of a log",
+  "group": "log-tools",
+  "use": "It marks one log so that it will fit closely on the log below in a log house.",
+  "parts": [
+   "two arms",
+   "point",
+   "marking tip",
+   "handle",
+   "level on some models"
+  ],
+  "how": "Set the distance between the tips. One tip follows the lower log while the other draws the same line on the upper log. Keep the tool upright, then cut the upper log to the line.",
+  "variants": "Simple ones are a forged fork or a large compass. Others have a level with a bubble that keeps the two tips in line.",
+  "size": "One forged model is 210 mm long.",
+  "sources": [
+   {
+    "title": "Traditional Log Scribe, Gränsfors Bruk",
+    "url": "https://www.gransforsbruk.com/en/p/traditional-log-scribe"
+   },
+   {
+    "title": "Log Scribing, Cascade Handcrafted Log Homes",
+    "url": "https://www.cascadehandcrafted.com/timber-tuesday/the-art-of-hand-fitting-what-scribing-really-means/"
+   }
+  ]
+ }
+]

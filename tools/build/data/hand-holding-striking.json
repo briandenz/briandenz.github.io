@@ -1,0 +1,4113 @@
+[
+ {
+  "id": "claw-hammer",
+  "name": "claw hammer",
+  "gloss": "drives and pulls nails",
+  "group": "hammers",
+  "use": "For driving nails into wood and pulling them out again.",
+  "parts": [
+   "steel head",
+   "face",
+   "V-shaped claw",
+   "handle"
+  ],
+  "how": "The hard steel face drives the nail. The claw slides under the nail head, and the head of the hammer is rocked like a lever to draw the nail. A block of wood under the head gives more leverage and saves the surface.",
+  "sources": [
+   {
+    "title": "Claw hammer, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Claw_hammer"
+   },
+   {
+    "title": "Handwork in Wood, William Noyes (1910)",
+    "url": "https://www.gutenberg.org/files/20846/20846-h/20846-h.htm"
+   },
+   {
+    "title": "Framing hammer, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Framing_hammer"
+   }
+  ]
+ },
+ {
+  "id": "framing-hammer",
+  "name": "framing hammer",
+  "gloss": "heavy hammer for house frames",
+  "group": "hammers",
+  "use": "For driving large nails quickly into framing timber and concrete formwork.",
+  "parts": [
+   "heavy head",
+   "milled face",
+   "claw",
+   "long handle"
+  ],
+  "how": "It is a claw hammer with a heavier head and a longer handle, so each blow carries more force. The milled face has a pattern of small points that grips the nail head. The same pattern marks the wood, so the hammer is for rough work.",
+  "sources": [
+   {
+    "title": "Framing hammer, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Framing_hammer"
+   },
+   {
+    "title": "Hammer, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Hammer"
+   }
+  ]
+ },
+ {
+  "id": "warrington-hammer",
+  "name": "Warrington hammer",
+  "also": [
+   "cross-peen hammer",
+   "joiner's hammer",
+   "English pattern hammer"
+  ],
+  "gloss": "cross-peen hammer for small nails",
+  "group": "hammers",
+  "use": "For setting and driving small nails and pins in joinery and cabinet work.",
+  "parts": [
+   "head",
+   "round face",
+   "cross peen",
+   "handle"
+  ],
+  "how": "The peen is a thin wedge that lies across the line of the handle. It fits between the fingers to start a small nail. The hammer is then turned over and the round face drives the nail home.",
+  "sources": [
+   {
+    "title": "Warrington hammer, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Warrington_hammer"
+   },
+   {
+    "title": "Hammer, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Hammer"
+   }
+  ]
+ },
+ {
+  "id": "schreinerhammer",
+  "name": "Schreinerhammer",
+  "native": {
+   "text": "Schreinerhammer",
+   "lang": "de"
+  },
+  "also": [
+   "Tischlerhammer",
+   "German joiner's hammer",
+   "French joiner's hammer"
+  ],
+  "gloss": "square-faced Continental joiner's hammer",
+  "group": "hammers",
+  "use": "The usual hammer of German and French joiners, for nails and general bench work.",
+  "parts": [
+   "square head",
+   "face",
+   "flat peen",
+   "handle"
+  ],
+  "how": "The head is square in section with a flat face. The other end is a thin flat peen, slightly stepped back from the head, which starts a small nail held between the fingers. Then the face drives it.",
+  "variants": "The German form has a square face. The French form has a rectangular face and a shorter, wider peen. An English form has a round face.",
+  "uncertain": "German sources use the names Schreinerhammer, Tischlerhammer and Latthammer in different ways.",
+  "sources": [
+   {
+    "title": "Schreinerhammer, französische Form, KS Tools",
+    "url": "https://www.kstools.com/produkte/handwerkzeuge/hammer/schreinerhaemmer/schreinerhammer-franzoesische-form"
+   },
+   {
+    "title": "Schreinerhammer: Aufbau, Einsatzbereiche & Unterschiede",
+    "url": "https://www.heimwerkertricks.net/grundkurse/schreinerhammer/"
+   }
+  ]
+ },
+ {
+  "id": "tack-hammer",
+  "name": "tack hammer",
+  "also": [
+   "upholsterer's hammer",
+   "upholstery hammer"
+  ],
+  "gloss": "light hammer for upholstery tacks",
+  "group": "hammers",
+  "use": "For fixing cloth and leather to furniture frames with tacks or small nails.",
+  "parts": [
+   "long narrow head",
+   "magnetic split face",
+   "driving face",
+   "handle"
+  ],
+  "how": "One face is magnetic and often split, and it holds the tack by its head. A light tap sets the tack in the wood with one hand while the other hand stretches the cloth. The hammer is then turned and the larger face drives the tack.",
+  "variants": "Some have a claw for pulling tacks, or a nylon tip that does not mark decorative nails.",
+  "size": "One common model has a head 146 mm (5 3/4 in) long, an 8 mm magnetic face, a 13 mm driving face and a handle of about 245 mm.",
+  "sources": [
+   {
+    "title": "Upholstery hammer, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Upholstery_hammer"
+   },
+   {
+    "title": "C.S. Osborne magnetic tack hammer, Hardwick & Sons",
+    "url": "https://hardwickandsons.com/products/cs-osborne-magnetic-tack-hammer-no-222"
+   },
+   {
+    "title": "The Boy's Book of Trades and the Tools Used in Them",
+    "url": "https://www.gutenberg.org/files/69841/69841-h/69841-h.htm"
+   }
+  ]
+ },
+ {
+  "id": "genno",
+  "name": "gennō",
+  "native": {
+   "text": "玄能",
+   "lang": "ja",
+   "say": "gennō"
+  },
+  "also": [
+   "玄翁",
+   "genno"
+  ],
+  "gloss": "Japanese hammer with two faces",
+  "group": "hammers",
+  "use": "For striking chisels, driving nails and setting plane irons.",
+  "parts": [
+   "steel head",
+   "flat face",
+   "slightly domed face",
+   "wooden handle"
+  ],
+  "how": "One face is flat and does most of the striking. The other is slightly domed. The last blows on a nail are made with the domed face, so the edge of the head does not bruise the wood. The domed face is also used to beat down the fibres of a tenon before it goes into its mortise.",
+  "variants": "Weight is chosen for the job. Heads are sold from about 115 g to 750 g.",
+  "size": "Heads of 225 g to 375 g are often advised for general work. 375 g equals the old measure of 100 monme.",
+  "sources": [
+   {
+    "title": "Gennō, Takenaka Carpentry Tools Museum (in Japanese)",
+    "url": "https://www.dougukan.jp/tools/38"
+   },
+   {
+    "title": "大工道具の玄能, daiku-dougu.jp",
+    "url": "https://daiku-dougu.jp/daikudougu-gennnou.htm"
+   },
+   {
+    "title": "金槌、木槌の種類と特徴及び用途",
+    "url": "https://kagu-diy.com/diy/tool/tuti"
+   }
+  ]
+ },
+ {
+  "id": "kanazuchi",
+  "name": "kanazuchi",
+  "native": {
+   "text": "金槌",
+   "lang": "ja",
+   "say": "kanazuchi"
+  },
+  "also": [
+   "金鎚",
+   "kana-zuchi"
+  ],
+  "gloss": "Japanese hammer with one pointed end",
+  "group": "hammers",
+  "use": "For driving nails.",
+  "parts": [
+   "steel head",
+   "flat face",
+   "narrow or pointed end",
+   "wooden handle"
+  ],
+  "how": "One end of the head is a flat face for striking. The other end is drawn out narrow and is used to start small nails or to sink a nail head. It is held and swung like any light hammer.",
+  "variants": "The kata-guchi and saki-kiri heads are single-faced forms, used widely in western Japan.",
+  "uncertain": "Sources disagree. Some use kanazuchi for any metal hammer, others only for a head with one narrow end.",
+  "sources": [
+   {
+    "title": "大工道具 玄能・金鎚, DCM",
+    "url": "https://dcm-diyclub.com/diyer/article/21027"
+   },
+   {
+    "title": "玄翁って?ハンマー・金づちとの違い, Kawashimagumi",
+    "url": "https://www.kawashimagumi.co.jp/%E5%B7%A5%E4%BA%8B%E9%96%A2%E9%80%A3%E6%83%85%E5%A0%B1/2684/"
+   },
+   {
+    "title": "金槌、木槌の種類と特徴及び用途",
+    "url": "https://kagu-diy.com/diy/tool/tuti"
+   }
+  ]
+ },
+ {
+  "id": "plane-hammer",
+  "name": "plane-adjusting hammer",
+  "also": [
+   "plane hammer",
+   "plane-setting hammer"
+  ],
+  "gloss": "small hammer for setting plane irons",
+  "group": "hammers",
+  "use": "For setting the iron and wedge of a wooden plane.",
+  "parts": [
+   "small head",
+   "brass face",
+   "wooden or plastic face",
+   "handle"
+  ],
+  "how": "Light taps on the iron with the brass face make the cut deeper. Brass is softer than the steel of the iron and does not damage it. The wooden or plastic face taps the wedge and the plane body, because metal would dent them. The wedge is tapped again after each change to the iron.",
+  "size": "One maker gives a 16 mm (5/8 in) brass face and a 21 mm (13/16 in) plastic face.",
+  "sources": [
+   {
+    "title": "Wile plane hammer, Canadian Woodworking",
+    "url": "https://canadianwoodworking.com/tools/wile-plane-hammer/"
+   },
+   {
+    "title": "Adjusting Wooden-bodied Planes, Popular Woodworking",
+    "url": "https://www.popularwoodworking.com/tools/adjusting-wooden-bodied-planes/"
+   },
+   {
+    "title": "Plane-Setting Hammer, Fine Woodworking",
+    "url": "https://www.finewoodworking.com/2003/06/01/plane-setting-hammer-review"
+   }
+  ]
+ },
+ {
+  "id": "sledgehammer",
+  "name": "sledgehammer",
+  "also": [
+   "sledge"
+  ],
+  "gloss": "long heavy hammer for two hands",
+  "group": "hammers",
+  "use": "For heavy blows, such as driving steel wedges into logs or stakes into the ground.",
+  "parts": [
+   "large steel head",
+   "two flat faces",
+   "long handle"
+  ],
+  "how": "It is swung with both hands. The weight of the head does the work. In splitting logs it drives separate wedges, and several wedges can be used in one log.",
+  "sources": [
+   {
+    "title": "Sledgehammer, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Sledgehammer"
+   },
+   {
+    "title": "Splitting maul, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Splitting_maul"
+   }
+  ]
+ },
+ {
+  "id": "joiners-mallet",
+  "name": "joiner's mallet",
+  "also": [
+   "carpenter's mallet",
+   "bench mallet"
+  ],
+  "gloss": "wooden mallet with a square head",
+  "group": "mallets",
+  "use": "For striking chisels when chopping mortises, and for knocking joints together.",
+  "parts": [
+   "rectangular wooden head",
+   "angled faces",
+   "handle"
+  ],
+  "how": "The large flat faces are hard to miss with, and the wood does not split the chisel handle as steel does. The faces are cut at a slight angle so that they meet the chisel squarely at the end of the swing. The mallet must be held square to the work.",
+  "sources": [
+   {
+    "title": "Woodworking Mallets: Types, Weights & Uses, Infinity Tools",
+    "url": "https://www.infinitytools.com/blog/2016/05/09/choosing-the-proper-mallet"
+   },
+   {
+    "title": "Types of Woodworking Mallets, Woodsmith",
+    "url": "https://www.woodsmith.com/article/types-of-woodworking-mallets/"
+   },
+   {
+    "title": "Handwork in Wood, William Noyes (1910)",
+    "url": "https://www.gutenberg.org/files/20846/20846-h/20846-h.htm"
+   }
+  ]
+ },
+ {
+  "id": "carvers-mallet",
+  "name": "carver's mallet",
+  "gloss": "round mallet for carving tools",
+  "group": "mallets",
+  "use": "For driving carving gouges and chisels.",
+  "parts": [
+   "round head",
+   "turned handle"
+  ],
+  "how": "The head is round, so it strikes the same way from any side. The carver can look at the edge of the gouge and not at the mallet. Many light blows are used, and the tool is turned between them.",
+  "variants": "Beech is the usual European wood. Lignum vitae is heavier for its size. Brass heads are smaller again for the same weight.",
+  "size": "One teacher advises about 550 g (20 oz) for a beginner.",
+  "sources": [
+   {
+    "title": "Woodworking Mallets: Types, Weights & Uses, Infinity Tools",
+    "url": "https://www.infinitytools.com/blog/2016/05/09/choosing-the-proper-mallet"
+   },
+   {
+    "title": "Carving Mallet, DT Online",
+    "url": "https://wiki.dtonline.org/index.php/Carving_Mallet"
+   },
+   {
+    "title": "Tools for Chris Pye's Beginners Course",
+    "url": "https://www.woodcarvingworkshops.tv/a/js/third_party/moxiemanager/data/files/Tools%20and%20Wood%20for%20Beginners%20Course.pdf"
+   }
+  ]
+ },
+ {
+  "id": "dead-blow-mallet",
+  "name": "dead-blow mallet",
+  "also": [
+   "dead-blow hammer"
+  ],
+  "gloss": "mallet that does not bounce",
+  "group": "mallets",
+  "use": "For putting joints and furniture together and knocking them apart.",
+  "parts": [
+   "hollow head",
+   "loose shot or sand",
+   "soft faces",
+   "handle"
+  ],
+  "how": "The head is partly filled with shot or sand. The filling moves forward just after the blow lands and stops the rebound. The push lasts longer and has a lower peak than the blow of a solid head. It takes up too much energy to drive chisels well.",
+  "sources": [
+   {
+    "title": "Dead-blow hammer, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Dead-blow_hammer"
+   },
+   {
+    "title": "Woodworking Mallets: Types, Weights & Uses, Infinity Tools",
+    "url": "https://www.infinitytools.com/blog/2016/05/09/choosing-the-proper-mallet"
+   },
+   {
+    "title": "Types of Woodworking Mallets, Woodsmith",
+    "url": "https://www.woodsmith.com/article/types-of-woodworking-mallets/"
+   }
+  ]
+ },
+ {
+  "id": "kizuchi",
+  "name": "kizuchi",
+  "native": {
+   "text": "木槌",
+   "lang": "ja",
+   "say": "kizuchi"
+  },
+  "gloss": "Japanese wooden mallet",
+  "group": "mallets",
+  "use": "For striking wood without leaving marks, as when joints are put together.",
+  "parts": [
+   "wooden head",
+   "wooden handle"
+  ],
+  "how": "Both the head and the handle are wood. It is used in one hand where a steel hammer would dent the work.",
+  "size": "One source gives a head 50 to 80 mm across and a handle of 200 to 300 mm.",
+  "sources": [
+   {
+    "title": "金槌、木槌の種類と特徴及び用途",
+    "url": "https://kagu-diy.com/diy/tool/tuti"
+   },
+   {
+    "title": "玄翁って?ハンマー・金づちとの違い, Kawashimagumi",
+    "url": "https://www.kawashimagumi.co.jp/%E5%B7%A5%E4%BA%8B%E9%96%A2%E9%80%A3%E6%83%85%E5%A0%B1/2684/"
+   },
+   {
+    "title": "掛矢とは? Liftco",
+    "url": "https://liftco.co.jp/magazine/wooden-maul/"
+   }
+  ]
+ },
+ {
+  "id": "kakeya",
+  "name": "kakeya",
+  "native": {
+   "text": "掛矢",
+   "lang": "ja",
+   "say": "kakeya"
+  },
+  "gloss": "large Japanese mallet for house frames",
+  "group": "mallets",
+  "use": "For driving beams and tenons together when a timber house is raised, and for driving stakes.",
+  "parts": [
+   "large oak head",
+   "long handle"
+  ],
+  "how": "It is swung with both hands. The head is hard wood, often Japanese oak, and marks the timber less than steel. The size is what sets it apart from a kizuchi, which is used in one hand.",
+  "size": "Head about 130 to 150 mm across, handle about 900 mm, weight about 3 to 5 kg.",
+  "sources": [
+   {
+    "title": "掛矢とは, Weblio",
+    "url": "https://www.weblio.jp/content/%E6%8E%9B%E7%9F%A2"
+   },
+   {
+    "title": "大工の仕事 掛矢",
+    "url": "https://www.suga-ac.co.jp/one-day/category-123/entry-4993.html"
+   },
+   {
+    "title": "掛矢とは? Liftco",
+    "url": "https://liftco.co.jp/magazine/wooden-maul/"
+   }
+  ]
+ },
+ {
+  "id": "caulking-mallet",
+  "name": "caulking mallet",
+  "gloss": "slotted mallet for ship seams",
+  "group": "mallets",
+  "use": "For driving oakum or cotton into the seams between ship planks.",
+  "parts": [
+   "cylindrical hardwood head",
+   "iron bands",
+   "slots",
+   "handle"
+  ],
+  "how": "The mallet strikes a caulking iron, which packs the fibre into the seam. Iron bands at each end stop the long head from splitting. Slots are cut through the head.",
+  "size": "One guide names a 356 mm (14 in) head as the larger size, for oakum.",
+  "uncertain": "Sources give different reasons for the slots: less shock to the arm, or a clear ringing note.",
+  "sources": [
+   {
+    "title": "Tool, caulking mallet, Victorian Collections",
+    "url": "https://victoriancollections.net.au/items/4f72a48297f83e030860240c"
+   },
+   {
+    "title": "Whaling Artifact: Caulking Mallet",
+    "url": "http://www.girlonawhaleship.org/jernapp/artifact.do?shortName=caulking_mallet"
+   }
+  ]
+ },
+ {
+  "id": "nail-set",
+  "name": "nail set",
+  "also": [
+   "nail punch"
+  ],
+  "gloss": "sinks nail heads",
+  "group": "fixing",
+  "use": "For driving the head of a nail below the surface of the wood.",
+  "parts": [
+   "steel shank",
+   "knurled grip",
+   "cupped tip",
+   "struck end"
+  ],
+  "how": "The tip is placed on the nail head and the set is held in line with the nail. Hammer taps drive the head about 1.5 mm under the surface. The hollow tip helps it stay on the nail. The hole is then filled.",
+  "size": "The usual tips are 1/32, 2/32 and 3/32 in, about 0.8, 1.6 and 2.4 mm. The tip should be a little smaller than the nail head.",
+  "sources": [
+   {
+    "title": "Handwork in Wood, William Noyes (1910)",
+    "url": "https://www.gutenberg.org/files/20846/20846-h/20846-h.htm"
+   },
+   {
+    "title": "Nail Sets: Types, Features, and Size Guide, This Old House",
+    "url": "https://www.thisoldhouse.com/tools/21014854/the-humble-the-essential-the-nailset"
+   },
+   {
+    "title": "Nail Set, Toolstash",
+    "url": "https://toolstash.com/terms/nail-set"
+   }
+  ]
+ },
+ {
+  "id": "cabinet-screwdriver",
+  "name": "screwdriver",
+  "also": [
+   "turnscrew"
+  ],
+  "gloss": "turns slotted and other screws",
+  "group": "fixing",
+  "use": "For driving and removing wood screws.",
+  "parts": [
+   "blade",
+   "tip",
+   "ferrule or bolster",
+   "handle"
+  ],
+  "how": "The tip must fill the slot of the screw. A tip that is too small or too soft slips, bends or breaks. The hand pushes along the screw while it turns the handle.",
+  "variants": "The London pattern has a wide flat blade with a waist and a flat-sided handle, often beech, and suits large screws. The cabinet pattern has a slim round blade and an oval or octagonal handle, usually boxwood, and suits smaller screws.",
+  "sources": [
+   {
+    "title": "Points to Know About the Screwdriver, Lost Art Press",
+    "url": "https://blog.lostartpress.com/2024/04/23/points-to-know-about-the-screwdriver/"
+   },
+   {
+    "title": "Turnscrews, William Marples & Sons",
+    "url": "https://williammarplesandsons.com/turnscrews/"
+   },
+   {
+    "title": "Screwdriver, London pattern, Canterbury Museum",
+    "url": "https://collection.canterburymuseum.com/objects/111569/screwdriver-london-pattern"
+   },
+   {
+    "title": "Handwork in Wood, William Noyes (1910)",
+    "url": "https://www.gutenberg.org/files/20846/20846-h/20846-h.htm"
+   }
+  ]
+ },
+ {
+  "id": "spiral-ratchet-screwdriver",
+  "name": "spiral ratchet screwdriver",
+  "also": [
+   "Yankee screwdriver"
+  ],
+  "gloss": "push to turn screwdriver",
+  "group": "fixing",
+  "use": "For driving many screws quickly by pushing.",
+  "parts": [
+   "spiral shaft",
+   "ratchet with direction switch",
+   "chuck",
+   "handle with sliding sleeve"
+  ],
+  "how": "A push on the handle runs a nut down the spiral grooves, and this turns the bit. The ratchet lets the handle come back without turning the screw out. It can be set to drive, to remove, or to lock.",
+  "origin": "A spiral screwdriver was patented in the United States in 1868. North Brothers of Philadelphia sold the Yankee from the 1890s.",
+  "uncertain": "Sources give 1895 or 1899 for the first Yankee screwdriver.",
+  "sources": [
+   {
+    "title": "Yankee screwdriver, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Yankee_screwdriver"
+   },
+   {
+    "title": "Spiral Ratchet Screwdriver \"Yankee\", Busselton Historical Society",
+    "url": "https://collectionswa.net.au/items/d560e619-9109-45fe-8064-ab6f1cc5bd8b"
+   },
+   {
+    "title": "Antique and Vintage Screwdrivers, Collectors Weekly",
+    "url": "https://www.collectorsweekly.com/tools-and-hardware/screwdrivers"
+   }
+  ]
+ },
+ {
+  "id": "pincers",
+  "name": "pincers",
+  "also": [
+   "carpenter's pincers"
+  ],
+  "gloss": "grips and draws nails",
+  "group": "fixing",
+  "use": "For pulling nails that have been bent, broken or driven almost home.",
+  "parts": [
+   "two jaws",
+   "pivot",
+   "two handles"
+  ],
+  "how": "The wide curved jaws close on the nail right at the surface. The handles are then rocked to one side, and the round of the jaw rolls on the wood and draws the nail. Thin wood under the jaw protects the work.",
+  "sources": [
+   {
+    "title": "Pincers (tool), Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Pincers_(tool)"
+   },
+   {
+    "title": "Handwork in Wood, William Noyes (1910)",
+    "url": "https://www.gutenberg.org/files/20846/20846-h/20846-h.htm"
+   }
+  ]
+ },
+ {
+  "id": "pry-bar",
+  "name": "pry bar",
+  "also": [
+   "wrecking bar",
+   "crowbar",
+   "bāru (Japan)"
+  ],
+  "gloss": "steel bar for levering",
+  "group": "fixing",
+  "use": "For pulling nails and prising boards apart.",
+  "parts": [
+   "steel bar",
+   "flat wedge end",
+   "bent claw end"
+  ],
+  "how": "One end is a thin wedge that is driven between two boards. The other end is bent and has a V-shaped notch that takes a nail head. The bend is the pivot of the lever.",
+  "variants": "A flat bar is thin and light. A wrecking bar is heavier, for taking structures down. The Japanese kajiya has a nail notch at both ends.",
+  "size": "Wrecking bars are about 300 to 900 mm (12 to 36 in) long.",
+  "sources": [
+   {
+    "title": "Pry bars, wrecking bars, flat bars and nail pullers, Bayshore Safety",
+    "url": "https://www.bayshoresafety.com/guides/pry-bars-wrecking-bars-flat-bars-and-nail-pullers/"
+   },
+   {
+    "title": "Nail Pullers and Pry Bars, Western Building Center",
+    "url": "https://www.westernbuildingcenter.com/browse/tools/commodity-pullers-bars-nail-puller/"
+   },
+   {
+    "title": "バールの種類と選び方, DIY Factory",
+    "url": "https://www.diyfactory.jp/studiy/note/handtools022/"
+   }
+  ]
+ },
+ {
+  "id": "cats-paw",
+  "name": "cat's paw",
+  "gloss": "digs out buried nails",
+  "group": "fixing",
+  "use": "For pulling nails whose heads are flush with or below the surface.",
+  "parts": [
+   "short steel bar",
+   "curved claw",
+   "struck back"
+  ],
+  "how": "A hammer drives the small claw into the wood beside and under the nail head. The bar is then pulled back like a lever. It tears the wood round the nail, so it is mostly for rough work.",
+  "sources": [
+   {
+    "title": "Cat's paw (tool), Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Cat's_paw_(nail_puller)"
+   },
+   {
+    "title": "Pry bars, wrecking bars, flat bars and nail pullers, Bayshore Safety",
+    "url": "https://www.bayshoresafety.com/guides/pry-bars-wrecking-bars-flat-bars-and-nail-pullers/"
+   },
+   {
+    "title": "Nail Pullers and Pry Bars, Western Building Center",
+    "url": "https://www.westernbuildingcenter.com/browse/tools/commodity-pullers-bars-nail-puller/"
+   }
+  ]
+ },
+ {
+  "id": "brad-pusher",
+  "name": "brad pusher",
+  "also": [
+   "pin pusher",
+   "brad setter",
+   "push pin tool"
+  ],
+  "gloss": "pushes in small pins",
+  "group": "fixing",
+  "use": "For setting fine brads and pins in picture frames and small mouldings, where a hammer has no room.",
+  "parts": [
+   "handle",
+   "brass tube",
+   "magnetic spring-loaded ram"
+  ],
+  "how": "The pin goes head first into the tube and a magnet holds it. The tube is placed on the wood and the handle is pushed. The spring sleeve slides back and the ram presses the pin in without marking the work.",
+  "variants": "Another type squeezes like pliers: one jaw holds the brad and a padded jaw bears on the outside of the frame. It is not for hardwood.",
+  "sources": [
+   {
+    "title": "Crown 110XW Brad Pusher",
+    "url": "https://woodshopbits.com/products/rampin-brad-pusher/"
+   },
+   {
+    "title": "Crown Tools Brad Setter, Hartville Hardware",
+    "url": "https://hartvillehardware.com/products/crown-brad-setter"
+   },
+   {
+    "title": "Picture-Framing Brad Setter, Lee Valley Tools",
+    "url": "https://www.leevalley.com/en-us/shop/hardware/picture-hanging-and-framing/32117-picture-framing-brad-setter"
+   }
+  ]
+ },
+ {
+  "id": "drawbore-pin",
+  "name": "drawbore pin",
+  "also": [
+   "drawbore pins",
+   "draw-bore pin"
+  ],
+  "gloss": "tapered pin that pulls joints tight",
+  "group": "fixing",
+  "use": "For pulling a mortise and tenon together before the wooden peg is driven.",
+  "parts": [
+   "tapered steel pin",
+   "handle"
+  ],
+  "how": "The hole in the tenon is bored slightly nearer the shoulder than the hole in the cheeks. The steel pin is pushed through and its taper pulls the shoulder tight. It is used to test the fit, then taken out and the wooden peg driven in.",
+  "size": "One pin for 1/4 in pegs tapers from 8 mm (5/16 in) to a point.",
+  "joint": "drawbored mortise and tenon",
+  "sources": [
+   {
+    "title": "Drawboring Resurrected, Popular Woodworking",
+    "url": "https://www.popularwoodworking.com/techniques/drawboring-resurrected/"
+   },
+   {
+    "title": "About Drawboring, Lost Art Press",
+    "url": "https://blog.lostartpress.com/2021/10/05/about-drawboring/"
+   },
+   {
+    "title": "Drawbore Pin for 1/4\" pegs, Rubank",
+    "url": "https://rubank.se/en/drawboring-tools/532-stainless-steel-drawbore-pin-for-1-4-pegs-722356011003.html"
+   }
+  ]
+ },
+ {
+  "id": "cabinet-rasp",
+  "name": "cabinet rasp",
+  "gloss": "shapes curves in furniture parts",
+  "group": "rasps",
+  "use": "For shaping curved parts quickly before finer tools.",
+  "parts": [
+   "flat face",
+   "rounded face",
+   "single raised teeth",
+   "tang",
+   "handle"
+  ],
+  "how": "Each tooth is a separate point raised from the steel by a punch. The points cut small chips when the rasp is pushed. One side is flat and the other is round, for outside and inside curves. Scattered teeth cut more smoothly than teeth in rows.",
+  "variants": "Hand-stitched rasps have teeth raised one at a time and spaced at random. The patternmaker's rasp is machine cut with slightly uneven spacing. Its well-known numbers are 49, coarser, and 50, smoother.",
+  "size": "Nicholson no. 49 and no. 50 are 250 mm (10 in) long.",
+  "sources": [
+   {
+    "title": "Half-round cabinet rasps, Canadian Woodworking",
+    "url": "https://canadianwoodworking.com/tools/half-round-cabinet-rasps/"
+   },
+   {
+    "title": "On the History and Manufacture of Rasps, Tools for Working Wood",
+    "url": "https://toolsforworkingwood.com/store/more/AU-Hist.html"
+   },
+   {
+    "title": "Nicholson Patternmaker's Rasps, Highland Woodworking",
+    "url": "https://www.highlandwoodworking.com/nicholson49patternmakersrasp.aspx"
+   }
+  ]
+ },
+ {
+  "id": "wood-rasp",
+  "name": "wood rasp",
+  "gloss": "coarse rasp for rough shaping",
+  "group": "rasps",
+  "use": "For taking wood off fast where the surface does not matter yet.",
+  "parts": [
+   "flat or half-round body",
+   "coarse raised teeth",
+   "tang",
+   "handle"
+  ],
+  "how": "The large separate teeth tear the wood away as the rasp is pushed. It is easier to control than a drawknife. The rough surface is then cleaned with a file or scraper.",
+  "variants": "The Japanese oni-me yasuri has rows of raised triangular teeth on one face and a finer cut on the other.",
+  "sources": [
+   {
+    "title": "Rasp, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Rasp"
+   },
+   {
+    "title": "Handwork in Wood, William Noyes (1910)",
+    "url": "https://www.gutenberg.org/files/20846/20846-h/20846-h.htm"
+   },
+   {
+    "title": "金属やすりの種類と選び方, MonotaRO",
+    "url": "https://www.monotaro.com/note/productinfo/yasuri/"
+   },
+   {
+    "title": "木工用やすり: 鬼目・半丸・のこやすりの違い",
+    "url": "https://kougu-erabi.com/blog/woodworking-rasps-recommended/"
+   }
+  ]
+ },
+ {
+  "id": "riffler",
+  "name": "riffler",
+  "gloss": "small rasp with curved ends",
+  "group": "rasps",
+  "use": "For small hollows and details in carving that a straight file cannot reach.",
+  "parts": [
+   "two shaped working ends",
+   "plain middle grip"
+  ],
+  "how": "Each end is a small curved rasp or file, and the middle is the handle. The two ends usually have shapes or cuts that go together. Short strokes follow the shape of the hollow.",
+  "sources": [
+   {
+    "title": "Rasps, Files and Shaping Tools, The Woodworking Group",
+    "url": "https://www.thewoodworkinggroup.com/rasps-files-and-shaping-tools"
+   },
+   {
+    "title": "Narex Hand-Stitched Riffler Rasps, Infinity Tools",
+    "url": "https://infinitytools.com/products/narex-hand-stitched-riffler-rasp"
+   }
+  ]
+ },
+ {
+  "id": "surform",
+  "name": "Surform",
+  "gloss": "rasp with a holed blade",
+  "group": "rasps",
+  "use": "For quick shaping of wood, and also of plaster and plastics.",
+  "parts": [
+   "thin perforated steel blade",
+   "frame",
+   "handle"
+  ],
+  "how": "The blade is a thin sheet of steel with many small sharp-edged holes. Each hole cuts a shaving that passes up through the blade, so it does not clog. The blade cannot be sharpened and is replaced.",
+  "variants": "Frames are made like a plane, a file or a round rod. The Microplane rasp is a similar tool in thin stainless steel.",
+  "origin": "Stanley began to sell Surform tools in 1956.",
+  "sources": [
+   {
+    "title": "Surform, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Surform"
+   },
+   {
+    "title": "Surform flat replacement blade, Stanley",
+    "url": "https://www.stanleytools.com/product/21-293/10-surform-standard-cut-flat-replacement-blade"
+   },
+   {
+    "title": "Perforated Rasps & Surform Tools, Hardwick & Sons",
+    "url": "https://hardwickandsons.com/collections/perforated-rasps-surform-tools"
+   }
+  ]
+ },
+ {
+  "id": "saw-rasp",
+  "name": "saw rasp",
+  "also": [
+   "Shinto rasp",
+   "Shinto saw rasp",
+   "のこやすり"
+  ],
+  "gloss": "rasp made of saw blades",
+  "group": "rasps",
+  "use": "For removing wood quickly while leaving a fairly smooth surface.",
+  "parts": [
+   "riveted saw blades",
+   "coarse side",
+   "fine side",
+   "handle"
+  ],
+  "how": "Hard saw blades are bent and riveted together in a crossed pattern with open gaps between them. Many saw teeth cut at once and the dust falls through the gaps. It takes off wood fast.",
+  "size": "The common one has ten blades and is about 250 mm (10 in) long.",
+  "sources": [
+   {
+    "title": "Perforated Rasps & Surform Tools, Hardwick & Sons",
+    "url": "https://hardwickandsons.com/collections/perforated-rasps-surform-tools"
+   },
+   {
+    "title": "Anyone Use a Saw File?, SIGforum",
+    "url": "https://sigforum.com/eve/forums/a/tpc/f/320601935/m/9300021664?csra=Y&f=320601935&a=tpc&m=9300021664&s=674608412"
+   },
+   {
+    "title": "木工用やすり: 鬼目・半丸・のこやすりの違い",
+    "url": "https://kougu-erabi.com/blog/woodworking-rasps-recommended/"
+   }
+  ]
+ },
+ {
+  "id": "flat-file",
+  "name": "flat file",
+  "gloss": "smooths edges and flat work",
+  "group": "files-wood",
+  "use": "For smoothing wood after the rasp, and for scrapers and other steel tools.",
+  "parts": [
+   "flat blade",
+   "rows of cut teeth",
+   "tang",
+   "handle"
+  ],
+  "how": "The teeth are cut as long ridges across the steel. The file is pushed and lifted on the return. It takes less wood than a rasp and leaves a smoother face.",
+  "variants": "Cuts run from coarse to fine: bastard, second cut, smooth. A single-cut file has one set of ridges and a double-cut file has two that cross.",
+  "sources": [
+   {
+    "title": "File (tool), Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/File_(tool)"
+   },
+   {
+    "title": "Handwork in Wood, William Noyes (1910)",
+    "url": "https://www.gutenberg.org/files/20846/20846-h/20846-h.htm"
+   },
+   {
+    "title": "Rasp, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Rasp"
+   }
+  ]
+ },
+ {
+  "id": "half-round-file",
+  "name": "half-round file",
+  "gloss": "one flat and one curved face",
+  "group": "files-wood",
+  "use": "For smoothing curved edges and hollows, and flat work with the other side.",
+  "parts": [
+   "flat face",
+   "curved face",
+   "tang",
+   "handle"
+  ],
+  "how": "The curved face goes into concave shapes and the flat face is used on straight or convex ones. On a curve the file is pushed forward and along at the same time, so it does not leave flats.",
+  "sources": [
+   {
+    "title": "File (tool), Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/File_(tool)"
+   },
+   {
+    "title": "Handwork in Wood, William Noyes (1910)",
+    "url": "https://www.gutenberg.org/files/20846/20846-h/20846-h.htm"
+   }
+  ]
+ },
+ {
+  "id": "round-file",
+  "name": "round file",
+  "also": [
+   "rat-tail file"
+  ],
+  "gloss": "enlarges holes and small curves",
+  "group": "files-wood",
+  "use": "For enlarging round holes and smoothing small hollow curves.",
+  "parts": [
+   "round blade",
+   "tang",
+   "handle"
+  ],
+  "how": "The round blade goes through the hole and is pushed and turned. The tapered kind fits holes of many sizes. The parallel kind smooths the inside of holes and round grooves.",
+  "sources": [
+   {
+    "title": "File (tool), Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/File_(tool)"
+   },
+   {
+    "title": "Round file, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Round_file"
+   }
+  ]
+ },
+ {
+  "id": "planemakers-float",
+  "name": "planemaker's float",
+  "also": [
+   "float"
+  ],
+  "gloss": "single-cut file for plane bodies",
+  "group": "files-wood",
+  "use": "For flattening and smoothing the bed, throat and wedge slots of wooden planes.",
+  "parts": [
+   "tapered steel blade",
+   "parallel single teeth",
+   "handle"
+  ],
+  "how": "The teeth are like a row of small chisels straight across the blade. They shave the wood and leave a flat surface. Unlike a file or rasp, a float can be sharpened again many times.",
+  "variants": "The bed float flattens the bed and breast. The cheek float cleans the cheeks. The edge float looks like a small saw and cuts the slots for the wedge. Some cut on the push and some on the pull.",
+  "sources": [
+   {
+    "title": "Float (woodworking), Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Float_(woodworking)"
+   },
+   {
+    "title": "Floats, Lee Valley Tools",
+    "url": "https://www.leevalley.com/en-us/tools/files-and-rasps/floats"
+   },
+   {
+    "title": "What Planemaker Floats Do You Need, Caleb James",
+    "url": "http://kapeldesigns.blogspot.com/2014/01/what-planemaker-floats-do-you-need-for.html"
+   },
+   {
+    "title": "Smooth Operator, Popular Woodworking",
+    "url": "https://www.popularwoodworking.com/projects/smooth-operator/"
+   }
+  ]
+ },
+ {
+  "id": "roubo-bench",
+  "name": "French workbench",
+  "also": [
+   "Roubo bench"
+  ],
+  "gloss": "heavy bench with a thick top",
+  "group": "benches",
+  "use": "For planing, sawing, chopping and joinery, above all on large joiner's work.",
+  "parts": [
+   "thick slab top",
+   "four stout legs",
+   "low stretchers",
+   "planing stop",
+   "hook on front edge",
+   "leg vise"
+  ],
+  "how": "The thick top gives the weight that keeps the bench still. The legs are joined right through the top and stand flush with its front edge, so a board can be held against both. Boards are planed against the stop, and holdfasts go in holes in the top and legs.",
+  "size": "The top is about 125 to 150 mm (5 to 6 in) thick.",
+  "origin": "Drawn by André Jacob Roubo in his book on joinery, about 1770. The type is older than his book.",
+  "sources": [
+   {
+    "title": "Throwback: 18th-Century Workbench, Fine Woodworking",
+    "url": "https://www.finewoodworking.com/2024/10/03/throwback-18th-century-workbench"
+   },
+   {
+    "title": "French Oak Roubo Workbenches, Highland Woodworking",
+    "url": "https://www.highlandwoodworking.com/blasts2013/frenchoak.html"
+   },
+   {
+    "title": "18th-century workbench, Popular Woodworking (PDF)",
+    "url": "https://www.popularwoodworking.com/wp-content/uploads/2011/06/workbench.pdf"
+   }
+  ]
+ },
+ {
+  "id": "english-joiners-bench",
+  "name": "English joiner's bench",
+  "also": [
+   "Nicholson bench"
+  ],
+  "gloss": "light top with wide side boards",
+  "group": "benches",
+  "use": "For the same work as other benches, made from ordinary boards.",
+  "parts": [
+   "thin top",
+   "wide front apron",
+   "peg holes",
+   "inner ribs",
+   "legs",
+   "vise"
+  ],
+  "how": "The top is thin. A wide board on edge at the front, and ribs inside, make it stiff like a box. The front board has rows of holes. A peg in one of them holds up the end of a long board that is gripped in the vise.",
+  "origin": "Shown in Peter Nicholson's Mechanic's Companion of 1831.",
+  "sources": [
+   {
+    "title": "Workbench Tour No. 3: The English Joiner's Workbench, Lost Art Press",
+    "url": "https://blog.lostartpress.com/2020/04/09/workbench-tour-no-3-the-english-joiners-workbench/"
+   },
+   {
+    "title": "The English Workbench, Popular Woodworking",
+    "url": "https://www.popularwoodworking.com/editors-blog/the-english-workbench/"
+   },
+   {
+    "title": "Bench, The Kester House",
+    "url": "http://kesterhouse.com/etct/bench.html"
+   }
+  ]
+ },
+ {
+  "id": "hobelbank",
+  "name": "German cabinetmaker's bench",
+  "native": {
+   "text": "Hobelbank",
+   "lang": "de"
+  },
+  "also": [
+   "Scandinavian bench",
+   "continental bench"
+  ],
+  "gloss": "bench with two wooden vises",
+  "group": "benches",
+  "use": "For planing and joinery with the work held flat between two dogs.",
+  "parts": [
+   "beech top",
+   "row of dog holes",
+   "front vise",
+   "tail vise",
+   "tool tray",
+   "frame legs",
+   "sledge feet"
+  ],
+  "how": "The front vise is at the left and grips a board between wooden jaws. The tail vise is at the right end. One dog goes in the tail vise and one in the top, and turning the screw pinches the board flat between them. The tray at the back keeps tools off the work.",
+  "variants": "The older front vise is an arm fixed to the bench, with a screw through it. Today a parallel vise is usual.",
+  "size": "The top is often more than 50 mm (2 in) thick.",
+  "sources": [
+   {
+    "title": "Hobelbank: Typen, Zubehör, Holzwerken",
+    "url": "https://www.holzwerken.net/grundwissen-hobelbank/"
+   },
+   {
+    "title": "Hobelbank: Was, wieso, warum?, Kopp und Klüpfel",
+    "url": "https://koppundkluepfel.de/hobelbank/"
+   },
+   {
+    "title": "Hobelbank, Wikipedia (German) on Wikiwand",
+    "url": "https://www.wikiwand.com/de/articles/Hobelbank"
+   },
+   {
+    "title": "Hobelbank, Geigenbau Leonhardt",
+    "url": "https://violin-leonhardt.de/service/lexikon/hobelbank.html"
+   }
+  ]
+ },
+ {
+  "id": "roman-bench",
+  "name": "Roman workbench",
+  "also": [
+   "low bench",
+   "staked bench"
+  ],
+  "gloss": "low bench to sit on",
+  "group": "benches",
+  "use": "For planing, sawing and shaving, sitting or kneeling on the work.",
+  "parts": [
+   "thick plank top",
+   "splayed legs in round holes",
+   "planing stop",
+   "pegs"
+  ],
+  "how": "The bench is about knee high. The person sits on the board and so holds it down, or planes it against the stop at the end. Pegs in holes in the top hold work on edge. The legs spread outward and stand firm.",
+  "origin": "A Roman bench top was found at the Saalburg fort in Germany. Low benches stayed in use in country areas into the 19th century.",
+  "sources": [
+   {
+    "title": "The Roman Workbench, Fine Woodworking",
+    "url": "https://www.finewoodworking.com/2023/10/26/the-roman-workbench"
+   },
+   {
+    "title": "Roman Workbenches, Lost Art Press (PDF)",
+    "url": "https://blog.lostartpress.com/wp-content/uploads/2019/07/roman-workbenches-1.pdf"
+   },
+   {
+    "title": "Ingenious Mechanicks, Christopher Schwarz (excerpt)",
+    "url": "https://blog.lostartpress.com/wp-content/uploads/2024/12/Ingenious_Mechanicks_4.pdf"
+   }
+  ]
+ },
+ {
+  "id": "shaving-horse",
+  "name": "shaving horse",
+  "also": [
+   "shave horse",
+   "Schnitzbank",
+   "schnitzelbank"
+  ],
+  "gloss": "foot-clamped seat for drawknife work",
+  "group": "benches",
+  "use": "For holding wood while it is shaped with a drawknife or spokeshave.",
+  "parts": [
+   "bench seat",
+   "sloping work table",
+   "swinging arm with head",
+   "foot treadle",
+   "legs"
+  ],
+  "how": "The person sits astride the bench and pushes the treadle away with the feet. This swings the arm and its head clamps the wood on the sloping table. A hard pull on the drawknife is matched by a hard push of the feet. The grip opens when the feet relax, so the work is quickly turned.",
+  "variants": "The dumbhead has one central arm with a block at the top, open at both sides. The English bodger's horse has two side arms and a crossbar. The shaving mule mixes both.",
+  "origin": "The dumbhead is seen in pictures of the 15th and 16th centuries.",
+  "uncertain": "One source finds no evidence of the English type before the late 19th century.",
+  "sources": [
+   {
+    "title": "Shaving horse, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Shaving_horse"
+   },
+   {
+    "title": "The Shavehorse Project, Australian Wood Review",
+    "url": "https://www.woodreview.com.au/how-to/the-shavehorse-project-part-1"
+   },
+   {
+    "title": "Shaving Mules: A Comparative Study, Lost Art Press",
+    "url": "https://blog.lostartpress.com/2024/09/03/shaving-mules-now-a-comparative-study/"
+   }
+  ]
+ },
+ {
+  "id": "spoon-mule",
+  "name": "spoon mule",
+  "gloss": "foot vise for spoons",
+  "group": "benches",
+  "use": "For holding spoon blanks and other small shaped pieces for drawknife and spokeshave work.",
+  "parts": [
+   "seat",
+   "two upright jaws",
+   "foot pedals or lever",
+   "legs"
+  ],
+  "how": "The feet close a pair of jaws that grip the blank low down and from the sides. A shaving horse grips from above, so its head gets in the way on small curved work. Here the top stays clear.",
+  "uncertain": "The details of the foot linkage differ between makers.",
+  "sources": [
+   {
+    "title": "Expand Your Workholding with a Spoon Mule, Fine Woodworking",
+    "url": "https://www.finewoodworking.com/project-guides/shop-projects/expand-your-workholding-with-a-spoon-mule"
+   },
+   {
+    "title": "Horses, Mules and Donkeys, Piranha Tools",
+    "url": "https://piranhatools.co.nz/blogs/woodworking/horses-mules-and-donkeys"
+   }
+  ]
+ },
+ {
+  "id": "bowl-horse",
+  "name": "bowl horse",
+  "gloss": "shaving horse for bowls",
+  "group": "benches",
+  "use": "For shaping the outside of a carved bowl with a drawknife.",
+  "parts": [
+   "seat",
+   "long beam",
+   "end stops",
+   "swinging arm",
+   "treadle"
+  ],
+  "how": "The bowl is held end to end between a stop and an arm worked by the feet. This leaves the sides free for the drawknife. The feet hold it as on a shaving horse.",
+  "variants": "An ordinary English shaving horse can be changed for this work with a board and clamps.",
+  "origin": "Developed by the American bowl carver David Fisher.",
+  "sources": [
+   {
+    "title": "Catching up with the Bowl Horse, David Fisher",
+    "url": "https://davidffisher.com/2020/07/30/catching-up-with-the-bowl-horse/"
+   },
+   {
+    "title": "Modifying a shaving horse for carving bowls, Fine Woodworking",
+    "url": "https://www.finewoodworking.com/2018/03/12/modifying-shaving-horse-carving-bowls"
+   }
+  ]
+ },
+ {
+  "id": "atedai",
+  "name": "atedai",
+  "native": {
+   "text": "当て台",
+   "lang": "ja",
+   "say": "atedai"
+  },
+  "gloss": "Japanese floor planing board",
+  "group": "benches",
+  "use": "For planing and shooting boards while sitting on the floor.",
+  "parts": [
+   "thick flat board",
+   "one or two end stops",
+   "cross feet"
+  ],
+  "how": "The board lies on the floor with stops at one end, raised on feet. The work rests against the stops, and the Japanese plane is pulled toward the body. The body holds the board, so it does not need to be heavy. A gap between two stops lets the plane run through.",
+  "variants": "Some slope a little toward the stop. Thin stops suit fine cabinet work, and thicker stops suit hollowing.",
+  "sources": [
+   {
+    "title": "The Japanese Floor Workbench (Atedai), Dominic Campbell, part 1",
+    "url": "https://covingtonandsons.com/2020/07/04/the-japanese-floor-workbench-atedai-%E5%BD%93%E3%81%A6%E5%8F%B0-by-dominic-campbell-part-1/"
+   },
+   {
+    "title": "The Japanese Floor Workbench (Atedai), Dominic Campbell, part 2",
+    "url": "https://covingtonandsons.com/2020/08/19/the-japanese-floor-workbench-atedai-%E5%BD%93%E3%81%A6%E5%8F%B0-by-dominic-campbell-part-2/"
+   },
+   {
+    "title": "鉋を掛ける時の台「当て台」とは",
+    "url": "https://www.kiri-shimizu.com/tedougu/blog-58/"
+   }
+  ]
+ },
+ {
+  "id": "kezuridai",
+  "name": "kezuridai",
+  "native": {
+   "text": "削り台",
+   "lang": "ja",
+   "say": "kezuridai"
+  },
+  "gloss": "Japanese planing beam",
+  "group": "benches",
+  "use": "For planing beams and boards on a building site or in the workshop.",
+  "parts": [
+   "straight timber beam",
+   "stop",
+   "trestle or prop"
+  ],
+  "how": "A straight timber is set up on a slope, with a stop at the low end. The work lies on it against the stop, and the plane is pulled along. A steeper slope is used for rough planing of boards, and the beam is brought nearly level for the last cuts.",
+  "size": "A timber 120 mm square is mentioned. A slope of 5 in 10 is given for rough planing.",
+  "uncertain": "The slope and size come from one Japanese study. The name is also used for a shooting board.",
+  "sources": [
+   {
+    "title": "大工の工作技術に関する研究, J-STAGE (in Japanese)",
+    "url": "https://www.jstage.jst.go.jp/article/aija/90/835/90_2008/_pdf"
+   },
+   {
+    "title": "鉋かけ台 削り台 作業台, a guitar maker",
+    "url": "https://kiyond.blogspot.com/2014/08/blog-post_36.html"
+   }
+  ]
+ },
+ {
+  "id": "carving-stand",
+  "name": "carver's stand",
+  "also": [
+   "carving bench",
+   "sculptor's stand"
+  ],
+  "gloss": "high stand for carving",
+  "group": "benches",
+  "use": "For holding a carving at standing height so the carver can walk round it.",
+  "parts": [
+   "small thick top",
+   "three or four splayed legs",
+   "shelf for weight",
+   "carver's screw"
+  ],
+  "how": "The legs spread wide so that mallet blows do not tip it. The carving is fixed on the small top, often with a screw from below. The carver moves round the stand to work each side.",
+  "size": "One teacher sets the height two or three fingers below the elbow of the standing carver.",
+  "sources": [
+   {
+    "title": "Portable bench for carving standing up, Woodcarving Illustrated forum",
+    "url": "https://forum.woodcarvingillustrated.com/forum/woodcarving-illustrated/woodcarving/general-wood-carving/1088904-portable-bench-for-carving-standing-up"
+   },
+   {
+    "title": "Sculptor trestles and workbenches, bildhau.de",
+    "url": "https://www.bildhau.de/en/sculptors-tables-modelling-stands-workbenches"
+   },
+   {
+    "title": "Sculptor's Bench with Carving Support, Dictum",
+    "url": "https://www.dictum.com/en/dictum-sculptor-s-bench-with-carving-support/706145"
+   },
+   {
+    "title": "Woodcarvers' Benches, Woodcarving Workshops",
+    "url": "https://www.woodcarvingworkshops.tv/videos/techniques/holding-your-work-x5/benches"
+   }
+  ]
+ },
+ {
+  "id": "sawhorse",
+  "name": "sawhorse",
+  "also": [
+   "trestle",
+   "saw trestle",
+   "uma (Japan)"
+  ],
+  "gloss": "trestle for holding boards",
+  "group": "benches",
+  "use": "For holding up boards and sheets for sawing and other work, usually in pairs.",
+  "parts": [
+   "top beam",
+   "four splayed legs",
+   "braces"
+  ],
+  "how": "Two horses stand apart and the work lies across them. They also carry a temporary table top. The legs spread so that the horse does not tip.",
+  "variants": "The Japanese uma (馬) is a similar trestle, with legs notched into the beam.",
+  "sources": [
+   {
+    "title": "Sawhorse, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Sawhorse"
+   },
+   {
+    "title": "作業台「馬」の制作",
+    "url": "https://hajityoro.com/mokkou14-uma3"
+   },
+   {
+    "title": "Elements of Woodwork, Charles A. King",
+    "url": "https://www.gutenberg.org/files/69019/69019-h/69019-h.htm"
+   }
+  ]
+ },
+ {
+  "id": "saw-bench",
+  "name": "saw bench",
+  "also": [
+   "sawbench",
+   "saw stool"
+  ],
+  "gloss": "knee-high bench for hand sawing",
+  "group": "benches",
+  "use": "For ripping and crosscutting boards with a handsaw.",
+  "parts": [
+   "wide flat top",
+   "four splayed legs",
+   "stretchers"
+  ],
+  "how": "The board lies on the bench and is held down with the knee and the hand. The low height lets the arm push the saw in a straight line. A second bench holds the far end.",
+  "size": "About knee height. One design is 500 mm (19 3/4 in) high.",
+  "sources": [
+   {
+    "title": "This Year's Model: The 2008 Sawbench, Lost Art Press",
+    "url": "https://blog.lostartpress.com/2008/02/10/this-year%E2%80%99s-model-the-2008-sawbench/"
+   },
+   {
+    "title": "Sawbenches in the Shop, Lost Art Press",
+    "url": "https://blog.lostartpress.com/2022/09/20/sawbenches-in-the-shop/"
+   }
+  ]
+ },
+ {
+  "id": "sawbuck",
+  "name": "sawbuck",
+  "also": [
+   "sawing horse",
+   "buck"
+  ],
+  "gloss": "X-shaped stand for logs",
+  "group": "benches",
+  "use": "For holding a log off the ground while it is sawn into short lengths.",
+  "parts": [
+   "crossed end frames",
+   "rails"
+  ],
+  "how": "Two or more pairs of legs cross each other to make a V at the top. The log lies in the Vs and cannot roll. It is cut beyond the last pair, so the kerf opens and the saw does not stick.",
+  "size": "Heights from 500 to 600 mm (20 to 24 in) are given for work with a hand bow saw.",
+  "sources": [
+   {
+    "title": "Sawhorse, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Sawhorse"
+   },
+   {
+    "title": "Best Sawbucks, Thomas Acres",
+    "url": "https://thomasacres.com/best-sawbucks/"
+   },
+   {
+    "title": "The sawbuck, Firewood Hoarders Club",
+    "url": "https://firewoodhoardersclub.com/forums/threads/the-sawbuck-a-tool-youre-not-using-that-you-should-be.38420/"
+   }
+  ]
+ },
+ {
+  "id": "leg-vise",
+  "name": "leg vise",
+  "also": [
+   "leg vice"
+  ],
+  "gloss": "tall vise on the bench leg",
+  "group": "vises",
+  "use": "For holding boards on edge or upright at the front of the bench.",
+  "parts": [
+   "long wooden jaw",
+   "screw",
+   "handle",
+   "parallel guide with pins",
+   "bench leg"
+  ],
+  "how": "The bench leg is the fixed jaw and a long wooden plank is the moving one. The screw pulls the jaw in near the top. At the foot, a guide bar with a pin keeps the jaw parallel, so all the force goes into the work.",
+  "variants": "A crossed iron linkage can replace the pinned guide bar.",
+  "sources": [
+   {
+    "title": "Woodworking vise, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Woodworking_vise"
+   },
+   {
+    "title": "Vise, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Vise"
+   },
+   {
+    "title": "French Oak Roubo Workbenches, Highland Woodworking",
+    "url": "https://www.highlandwoodworking.com/blasts2013/frenchoak.html"
+   }
+  ]
+ },
+ {
+  "id": "face-vise",
+  "name": "face vise",
+  "also": [
+   "front vise",
+   "woodworker's vice",
+   "quick-release vise"
+  ],
+  "gloss": "metal vise on the bench front",
+  "group": "vises",
+  "use": "For holding boards for planing edges, sawing and chopping.",
+  "parts": [
+   "fixed jaw",
+   "moving jaw",
+   "wooden linings",
+   "screw",
+   "guide bars",
+   "handle",
+   "quick-release lever"
+  ],
+  "how": "The vise is fixed under the bench with its jaws level with the top. One screw moves the front jaw and two bars keep it straight. In a quick-release vise a lever lets go of the screw, and the jaw slides straight to the work.",
+  "variants": "Some have a sliding dog in the front jaw that works with a dog in the bench top.",
+  "sources": [
+   {
+    "title": "Woodworking vise, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Woodworking_vise"
+   },
+   {
+    "title": "All About Woodworking Vises, Hi-Spec",
+    "url": "https://hi-spec.com/blogs/news/all-about-woodworking-vises-types-uses-and-tips"
+   },
+   {
+    "title": "Top Woodworking Vises Explained, WoodDesigner",
+    "url": "https://wooddesigner.org/different-types-of-vise/"
+   }
+  ]
+ },
+ {
+  "id": "shoulder-vise",
+  "name": "shoulder vise",
+  "also": [
+   "dog-leg vise"
+  ],
+  "gloss": "vise with an open jaw space",
+  "group": "vises",
+  "use": "For holding boards upright for dovetails, and tapered work.",
+  "parts": [
+   "fixed arm",
+   "screw",
+   "loose jaw",
+   "handle"
+  ],
+  "how": "A thick arm stands out from the front of the bench and carries the screw. The screw pushes a jaw toward the bench edge. No bar or screw crosses the space between, so a board can go right down through it, and the force falls in the middle of the work.",
+  "uncertain": "Some modern guides use the name for any vise at the front of the bench.",
+  "sources": [
+   {
+    "title": "Woodworking vise, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Woodworking_vise"
+   },
+   {
+    "title": "Frank Klausz's Workbench, Lost Art Press",
+    "url": "https://blog.lostartpress.com/2024/04/02/frank-klauszs-workbench/"
+   }
+  ]
+ },
+ {
+  "id": "tail-vise",
+  "name": "tail vise",
+  "also": [
+   "end vise",
+   "Hinterzange"
+  ],
+  "gloss": "end vise with dogs",
+  "group": "vises",
+  "use": "For clamping a board flat on the bench top for planing.",
+  "parts": [
+   "sliding block",
+   "dog hole",
+   "screw",
+   "handle",
+   "guide rails"
+  ],
+  "how": "A wooden block at the right end of the bench slides along on one large screw. It has holes for bench dogs. The board is pinched between a dog in the block and a dog in the top.",
+  "origin": "Probably from northern Europe, perhaps Germany, in the 18th century.",
+  "sources": [
+   {
+    "title": "Woodworking vise, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Woodworking_vise"
+   },
+   {
+    "title": "Hobelbank, Geigenbau Leonhardt",
+    "url": "https://violin-leonhardt.de/service/lexikon/hobelbank.html"
+   },
+   {
+    "title": "Frank Klausz's Workbench, Lost Art Press",
+    "url": "https://blog.lostartpress.com/2024/04/02/frank-klauszs-workbench/"
+   }
+  ]
+ },
+ {
+  "id": "wagon-vise",
+  "name": "wagon vise",
+  "gloss": "sliding dog inside the bench top",
+  "group": "vises",
+  "use": "For clamping a board flat on the bench top, like a tail vise.",
+  "parts": [
+   "sliding block with dog",
+   "slot in the top",
+   "screw",
+   "handwheel or handle"
+  ],
+  "how": "A small block with a dog runs in a slot in the bench top. The screw at the end of the bench pushes it. The bench top is solid on both sides of the slot, so the end of the bench does not move or sag.",
+  "sources": [
+   {
+    "title": "Woodworking vise, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Woodworking_vise"
+   },
+   {
+    "title": "Benchcrafted workbench accessories, Fine Tools",
+    "url": "https://www.fine-tools.com/Workshop/Vices-Workbench-Hardware/BENCHCRAFTED-Workbench-Accessories/"
+   }
+  ]
+ },
+ {
+  "id": "moxon-vise",
+  "name": "twin-screw vise",
+  "also": [
+   "Moxon vise",
+   "double-screw vise"
+  ],
+  "gloss": "two-screw vise for wide boards",
+  "group": "vises",
+  "use": "For holding a wide board upright while dovetails are sawn, or a board on edge.",
+  "parts": [
+   "fixed jaw",
+   "moving jaw",
+   "two screws",
+   "two nuts or handles"
+  ],
+  "how": "The two screws stand far apart and the board goes down between them. Each screw is turned by itself, so the jaw presses along its whole width and can also follow a taper. It is clamped on top of the bench and brings the work up to a better height for sawing.",
+  "size": "Common models take boards about 350 mm (14 in) or 600 mm (24 in) wide.",
+  "origin": "Named after the double-screw vise shown by Joseph Moxon in the 17th century.",
+  "joint": "dovetail joint",
+  "sources": [
+   {
+    "title": "The Moxon Vise, Lake Erie Toolworks",
+    "url": "https://lakeerietoolworks.com/blogs/workshop/moxon-vise-guide"
+   },
+   {
+    "title": "Moxon, Benchcrafted",
+    "url": "https://benchcrafted.com/products/moxon"
+   },
+   {
+    "title": "Moxon's Ingenious Bench Vise, Popular Woodworking",
+    "url": "https://www.popularwoodworking.com/article/moxon-ingenious-bench-vise/"
+   }
+  ]
+ },
+ {
+  "id": "patternmakers-vise",
+  "name": "patternmaker's vise",
+  "also": [
+   "Emmert vise"
+  ],
+  "gloss": "vise that turns and tilts",
+  "group": "vises",
+  "use": "For holding odd-shaped and tapered work, as in making wooden casting patterns.",
+  "parts": [
+   "wide jaws",
+   "small carver's jaws",
+   "swivel head",
+   "tilt lock",
+   "screw"
+  ],
+  "how": "The whole head turns in a full circle and tilts up until the jaws lie level with the bench top. The front jaw can also swing a few degrees to hold tapered pieces. On some models a second, small pair of jaws is on the opposite side.",
+  "uncertain": "Sources differ on how far the jaws tilt and swing.",
+  "sources": [
+   {
+    "title": "Patternmaker's Vises, Fine Woodworking",
+    "url": "https://www.finewoodworking.com/1995/08/01/patternmakers-vises"
+   },
+   {
+    "title": "Emmert vise copy, WoodCentral",
+    "url": "https://www.woodcentral.com/articles/wcraft_vise.php"
+   }
+  ]
+ },
+ {
+  "id": "carvers-screw",
+  "name": "carver's screw",
+  "also": [
+   "bench screw"
+  ],
+  "gloss": "screw that holds carvings from below",
+  "group": "vises",
+  "use": "For fixing a carving to the bench with nothing in the way on top.",
+  "parts": [
+   "long steel screw",
+   "wood-screw tip",
+   "wing nut or handle"
+  ],
+  "how": "The pointed end is screwed into the back of the work. The shaft goes down through a hole in the bench. A big nut is tightened from below and pulls the work down. Loosening it lets the work turn.",
+  "variants": "Two such screws and a block make a holder that turns the work in every direction.",
+  "size": "One maker's screw is 180 mm long.",
+  "sources": [
+   {
+    "title": "Shop-Made Holding Devices, Woodcarving Illustrated",
+    "url": "https://woodcarvingillustrated.com/shop-made-holding-devices/"
+   },
+   {
+    "title": "Sculptor's Bench with Carving Support, Dictum",
+    "url": "https://www.dictum.com/en/dictum-sculptor-s-bench-with-carving-support/706145"
+   }
+  ]
+ },
+ {
+  "id": "hand-vise",
+  "name": "hand vise",
+  "also": [
+   "hand vice"
+  ],
+  "gloss": "small vise held in the hand",
+  "group": "vises",
+  "use": "For gripping small pieces while they are filed or shaped.",
+  "parts": [
+   "two short jaws",
+   "hinge or spring",
+   "screw",
+   "nut"
+  ],
+  "how": "The jaws close on the piece with a small screw. One hand holds the vise and turns the work, and the other uses the file.",
+  "variants": "Moxon described two kinds: broad jaws for most work, and a square-nosed kind for small round things.",
+  "uncertain": "Only one source was found, and it is about metalwork.",
+  "sources": [
+   {
+    "title": "Mechanick Exercises, Joseph Moxon (1703 edition)",
+    "url": "https://ota.bodleian.ox.ac.uk/repository/xmlui/bitstream/handle/20.500.12024/A51548/A51548.html?sequence=5&isAllowed=y"
+   }
+  ]
+ },
+ {
+  "id": "holdfast",
+  "name": "holdfast",
+  "also": [
+   "hold down"
+  ],
+  "gloss": "iron hook set by a blow",
+  "group": "bench-aids",
+  "use": "For holding work down on the bench top or against the bench leg.",
+  "parts": [
+   "round shank",
+   "curved arm",
+   "flat pad"
+  ],
+  "how": "The shank drops loosely into a hole in the bench until the pad rests on the work. A blow on the top of the bend jams the shank in the hole. A tap on the back of it lets go. A scrap of wood or leather protects the work.",
+  "size": "Holes of 19 mm (3/4 in) are usual.",
+  "sources": [
+   {
+    "title": "Holdfast (tool), Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Holdfast_(tool)"
+   },
+   {
+    "title": "Rules for Workbenches",
+    "url": "https://issuu.com/cedarlanepress/docs/issuu_preview_workbench_010881/s/17144439"
+   },
+   {
+    "title": "Knockdown English Workbench, Popular Woodworking",
+    "url": "https://www.popularwoodworking.com/article/knockdown-english-workbench/"
+   }
+  ]
+ },
+ {
+  "id": "bench-dog",
+  "name": "bench dog",
+  "gloss": "peg that stops the work",
+  "group": "bench-aids",
+  "use": "For holding the end of a board on the bench top.",
+  "parts": [
+   "peg",
+   "flat face",
+   "spring"
+  ],
+  "how": "The peg fits in a hole in the bench and is pushed up just below the surface of the work. A board is pinched between two dogs, one in the bench and one in the vise. A spring or tight fit keeps the dog at its height.",
+  "variants": "Square dogs hold better. Round dogs need only a drilled hole. They are made of wood or metal.",
+  "size": "Round dogs are 19 mm (3/4 in) or 20 mm. One author puts the holes about 75 mm (3 in) apart.",
+  "sources": [
+   {
+    "title": "Bench dog, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Bench_dog"
+   },
+   {
+    "title": "The Better Dog Hole: Round, Square and Where?, Lost Art Press",
+    "url": "https://blog.lostartpress.com/2007/11/13/the-better-dog-hole-round-square-and-where/"
+   },
+   {
+    "title": "Hobelbank, Geigenbau Leonhardt",
+    "url": "https://violin-leonhardt.de/service/lexikon/hobelbank.html"
+   }
+  ]
+ },
+ {
+  "id": "planing-stop",
+  "name": "planing stop",
+  "also": [
+   "bench stop"
+  ],
+  "gloss": "toothed stop for planing",
+  "group": "bench-aids",
+  "use": "For stopping the end of a board while it is planed.",
+  "parts": [
+   "square wooden post",
+   "iron head with teeth"
+  ],
+  "how": "The post fits tightly in a square hole near the left end of the bench. Mallet taps move it up or down and friction holds it there. The push of the plane drives the board onto the teeth, and no clamp is needed. The iron must stay lower than the path of the plane.",
+  "size": "The post is about 75 mm (3 in) square and 200 to 300 mm (8 to 12 in) long.",
+  "sources": [
+   {
+    "title": "Crucible Planing Stop, Lost Art Press",
+    "url": "https://lostartpress.com/products/crucible-planing-stop"
+   },
+   {
+    "title": "Planing Stop, Axe and Anvil Handworks",
+    "url": "https://axe-n-anvil.com/planing-stop"
+   },
+   {
+    "title": "Hold Everything (With Almost Nothing), Popular Woodworking",
+    "url": "https://www.popularwoodworking.com/techniques/hold-everything-almost-nothing/"
+   }
+  ]
+ },
+ {
+  "id": "does-foot",
+  "name": "doe's foot",
+  "gloss": "notched board that braces the work",
+  "group": "bench-aids",
+  "use": "For holding a wide board for planing across the grain, without a tail vise.",
+  "parts": [
+   "flat board",
+   "V-shaped notch"
+  ],
+  "how": "The notch is pushed against the back corner of the work and the board is held down with a holdfast. The other end of the work is against the planing stop. The plane pushes the work into both.",
+  "variants": "Sandpaper or rubbery sheet under it helps it grip.",
+  "sources": [
+   {
+    "title": "Devilishly Clever 'Doe's Foot', Popular Woodworking",
+    "url": "https://www.popularwoodworking.com/techniques/devilishly-clever-foot/"
+   },
+   {
+    "title": "Knockdown English Workbench, Popular Woodworking",
+    "url": "https://www.popularwoodworking.com/article/knockdown-english-workbench/"
+   },
+   {
+    "title": "Classic Bench, Benchcrafted",
+    "url": "https://benchcrafted.com/products/classic-bench"
+   }
+  ]
+ },
+ {
+  "id": "ban-qi",
+  "name": "ban qi",
+  "native": {
+   "text": "班妻",
+   "lang": "zh",
+   "say": "bān qī"
+  },
+  "also": [
+   "palm",
+   "Chinese palm"
+  ],
+  "gloss": "Chinese V-shaped bench stop",
+  "group": "bench-aids",
+  "use": "For stopping a board on a Chinese bench, flat or on edge.",
+  "parts": [
+   "two arms",
+   "rivet",
+   "spiked ends"
+  ],
+  "how": "Two pieces make a V at the end of the bench. A board lying flat is pushed against the two tips. A board on edge is pushed between the arms, which hold it upright.",
+  "variants": "Older ones are wood and later ones are iron.",
+  "size": "The iron parts of one example are 159 mm (6 1/4 in) long.",
+  "origin": "A V-shaped stop is seen in a Chinese scroll painting of the early 12th century. The name means the wife of Lu Ban.",
+  "sources": [
+   {
+    "title": "Ingenious Chinese Planing Stop, Popular Woodworking",
+    "url": "https://www.popularwoodworking.com/editors-blog/ingenious-chinese-planing-stop/"
+   },
+   {
+    "title": "Origin Stories: The \"Palm\" or Planing Stop, Lost Art Press",
+    "url": "https://blog.lostartpress.com/2016/10/12/origin-stories-the-palm-or-planing-stop/"
+   }
+  ]
+ },
+ {
+  "id": "bench-hook",
+  "name": "bench hook",
+  "gloss": "small board for steady sawing",
+  "group": "bench-aids",
+  "use": "For holding small pieces while they are cut with a backsaw or chisel.",
+  "parts": [
+   "flat base",
+   "lower stop",
+   "upper stop"
+  ],
+  "how": "The lower strip hooks over the front edge of the bench. The work is held by hand against the upper strip. The push of the saw keeps everything tight. The base also saves the bench top from cuts.",
+  "variants": "With saw cuts in the stop at 90 and 45 degrees it guides the saw.",
+  "sources": [
+   {
+    "title": "Handwork in Wood, William Noyes (1910)",
+    "url": "https://www.gutenberg.org/files/20846/20846-h/20846-h.htm"
+   },
+   {
+    "title": "Bench hook, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Bench_hook"
+   },
+   {
+    "title": "The Boy Craftsman, A. Neely Hall",
+    "url": "https://www.gutenberg.org/files/42650/42650-h/42650-h.htm"
+   }
+  ]
+ },
+ {
+  "id": "shooting-board",
+  "name": "shooting board",
+  "gloss": "guide for planing ends and edges",
+  "group": "bench-aids",
+  "use": "For planing the end or edge of a piece straight and at an exact angle.",
+  "parts": [
+   "base",
+   "raised bed",
+   "track for the plane",
+   "stop"
+  ],
+  "how": "The work lies on the raised bed against the stop. A plane lies on its side in the track and is pushed past the end of the work. The stop sets the angle and also stops the far edge from breaking out.",
+  "variants": "A stop at 90 degrees is for square ends. A stop at 45 degrees is for flat mitres.",
+  "sources": [
+   {
+    "title": "Shooting board, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Shooting_board"
+   },
+   {
+    "title": "Points to Know About: Shooting Boards, Lost Art Press",
+    "url": "https://blog.lostartpress.com/2021/02/16/points-to-know-about-shooting-boards/"
+   },
+   {
+    "title": "Handwork in Wood, William Noyes (1910)",
+    "url": "https://www.gutenberg.org/files/20846/20846-h/20846-h.htm"
+   }
+  ]
+ },
+ {
+  "id": "donkeys-ear",
+  "name": "donkey's ear shooting board",
+  "gloss": "shooting board for wide mitres",
+  "group": "bench-aids",
+  "use": "For planing mitres cut through the thickness of wide boards, such as skirting and box sides.",
+  "parts": [
+   "sloping bed at 45 degrees",
+   "stop",
+   "track for the plane",
+   "cleat for the vise"
+  ],
+  "how": "The bed slopes at 45 degrees, and the board lies on it against the stop. The plane runs on its side along the track and trims the end to the mitre. A block underneath is held in the vise.",
+  "joint": "mitre joint",
+  "sources": [
+   {
+    "title": "Woodwork Joints (Project Gutenberg)",
+    "url": "https://www.gutenberg.org/files/21531/21531-h/21531-h.htm"
+   },
+   {
+    "title": "Points to Know About: Shooting Boards, Lost Art Press",
+    "url": "https://blog.lostartpress.com/2021/02/16/points-to-know-about-shooting-boards/"
+   },
+   {
+    "title": "Shooting Boards, Popular Woodworking (PDF)",
+    "url": "https://www.popularwoodworking.com/wp-content/uploads/2010/11/ShootingBoard2.pdf"
+   }
+  ]
+ },
+ {
+  "id": "mitre-box",
+  "name": "mitre box",
+  "also": [
+   "miter box"
+  ],
+  "gloss": "box that guides the saw",
+  "group": "bench-aids",
+  "use": "For sawing mouldings and strips at 45 or 90 degrees.",
+  "parts": [
+   "base",
+   "two sides",
+   "saw slots"
+  ],
+  "how": "The work lies in the box against the far side. The saw runs in slots cut through both sides at the wanted angle. The slots keep the saw upright and at the right angle.",
+  "variants": "An iron mitre box has a saw on guides that swing to any angle.",
+  "joint": "mitre joint",
+  "sources": [
+   {
+    "title": "Handwork in Wood, William Noyes (1910)",
+    "url": "https://www.gutenberg.org/files/20846/20846-h/20846-h.htm"
+   },
+   {
+    "title": "Mitre box, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Mitre_box"
+   },
+   {
+    "title": "The Boy Craftsman, A. Neely Hall",
+    "url": "https://www.gutenberg.org/files/42650/42650-h/42650-h.htm"
+   }
+  ]
+ },
+ {
+  "id": "mitre-jack",
+  "name": "mitre jack",
+  "also": [
+   "miter jack"
+  ],
+  "gloss": "vise with sloping jaws for mitres",
+  "group": "bench-aids",
+  "use": "For trimming mitres on large mouldings and on mitred tenons with a plane or chisel.",
+  "parts": [
+   "fixed jaw",
+   "moving jaw",
+   "wooden screw",
+   "base block"
+  ],
+  "how": "The jaws have large faces at 45 degrees on one side, and 90 degrees on the other. The work is clamped so that it stands just above the face. A plane or chisel rests on the jaw face and trims the work down to it. The jaws must not be cut.",
+  "joint": "mitre joint",
+  "sources": [
+   {
+    "title": "Miter Jack, Red Rose Reproductions",
+    "url": "https://redrosereproductions.com/miter-jack/"
+   },
+   {
+    "title": "A Miter Jack of Excellence, Benchcrafted",
+    "url": "http://benchcrafted.blogspot.com/2014/07/a-miter-jack-of-excellence.html"
+   },
+   {
+    "title": "In praise of the Mitre Jack, UKworkshop",
+    "url": "https://www.ukworkshop.co.uk/threads/in-praise-of-the-mitre-jack.150387/"
+   }
+  ]
+ },
+ {
+  "id": "mitre-trimmer",
+  "name": "mitre trimmer",
+  "also": [
+   "miter trimmer",
+   "guillotine"
+  ],
+  "gloss": "lever knife for clean mitres",
+  "group": "bench-aids",
+  "use": "For shaving the ends of mouldings to a clean mitre and exact length.",
+  "parts": [
+   "iron bed",
+   "two angled knives",
+   "sliding carriage",
+   "long lever",
+   "adjustable fences"
+  ],
+  "how": "The piece is first sawn a little long. It is held against the fence and the lever pushes a large knife across the end. The knife takes a thin slice and leaves a smooth face. It trims the end and does not saw through thick wood.",
+  "size": "Some take work about 100 mm (4 in) high and 150 mm (6 in) wide.",
+  "origin": "Peter Dosch patented the Lion trimmer in 1900.",
+  "uncertain": "One source names an earlier trimmer patent of 1893.",
+  "sources": [
+   {
+    "title": "Miter Trimmer, Highland Woodworking",
+    "url": "https://www.highlandwoodworking.com/mitertrimmer.aspx"
+   },
+   {
+    "title": "Lion Machine Co. history, VintageMachinery.org",
+    "url": "http://vintagemachinery.org/mfgindex/detail.aspx?id=530"
+   },
+   {
+    "title": "Lion guillotine trimmer, Sawmill Creek",
+    "url": "https://sawmillcreek.org/archive/index.php/t-135026.html"
+   }
+  ]
+ },
+ {
+  "id": "birds-mouth-table",
+  "name": "bird's mouth",
+  "also": [
+   "V-board",
+   "fretsaw table",
+   "bench pin"
+  ],
+  "gloss": "notched table for fretwork",
+  "group": "bench-aids",
+  "use": "For holding thin wood flat while it is cut with a fretsaw or coping saw.",
+  "parts": [
+   "flat board",
+   "V-shaped notch",
+   "clamp"
+  ],
+  "how": "The board is clamped so that the notch stands out from the bench. The work lies flat over the notch and the saw moves up and down inside it. The wood is held up on both sides of the cut. The saw is fitted to cut on the down stroke.",
+  "uncertain": "Some say the bench pin is only the jeweller's tool.",
+  "sources": [
+   {
+    "title": "Fretwork Cutting Table, Bird's Mouth, or V-Board, Taylor Toolworks",
+    "url": "https://taytools.com/products/pinie-fretsaw-boards"
+   },
+   {
+    "title": "Bench Stops & Hooks: 8 Workholding Jigs, Woodcraft",
+    "url": "https://www.woodcraft.com/blogs/small-projects/bench-stops-and-hooks"
+   },
+   {
+    "title": "Coping Saws, KM Tools",
+    "url": "https://kmtools.com/blogs/news/how-to-use-coping-saws"
+   }
+  ]
+ },
+ {
+  "id": "bench-cradle",
+  "name": "V-block cradle",
+  "also": [
+   "V-block"
+  ],
+  "gloss": "grooved block for round work",
+  "group": "bench-aids",
+  "use": "For holding round or eight-sided pieces so they do not roll, while they are planed or drilled.",
+  "parts": [
+   "long block",
+   "V-shaped groove",
+   "end stop"
+  ],
+  "how": "The piece lies in the groove. A stop at the end takes the push of the plane. The piece is turned a little after each cut, as when a square stick is made round.",
+  "sources": [
+   {
+    "title": "DIY V-Block Jig, Woodsmith",
+    "url": "https://www.woodsmith.com/article/build-an-upgraded-v-block/"
+   },
+   {
+    "title": "Workshop Workholding: Vises, Holdfasts, and Bench Dogs",
+    "url": "https://hods.com/workshop-workholding-solutions/"
+   }
+  ]
+ },
+ {
+  "id": "sliding-deadman",
+  "name": "sliding deadman",
+  "also": [
+   "board jack",
+   "bench slave"
+  ],
+  "gloss": "support for long boards",
+  "group": "bench-aids",
+  "use": "For holding up the far end of a long board while its edge is planed.",
+  "parts": [
+   "upright board",
+   "row of holes",
+   "peg",
+   "rails above and below"
+  ],
+  "how": "One end of the board is held in the front vise. The deadman slides along the front of the bench to the other end. A peg in the right hole carries the lower edge of the board.",
+  "variants": "A free-standing post does the same work beside a bench without rails.",
+  "sources": [
+   {
+    "title": "Bench Deadman, Woodcraft",
+    "url": "https://www.woodcraft.com/blogs/small-projects/bench-deadman"
+   },
+   {
+    "title": "Making the Sliding Deadmen for My Workbench, BenchBlog",
+    "url": "https://benchblog.com/2015/04/making-the-sliding-deadmen-for-my-workbench-part-1/"
+   }
+  ]
+ },
+ {
+  "id": "f-clamp",
+  "name": "F-clamp",
+  "also": [
+   "bar clamp",
+   "speed clamp",
+   "Schraubzwinge"
+  ],
+  "gloss": "sliding jaw on a flat bar",
+  "group": "clamps",
+  "use": "For general gluing and holding.",
+  "parts": [
+   "flat bar",
+   "fixed jaw",
+   "sliding jaw",
+   "screw",
+   "swivel pad",
+   "handle"
+  ],
+  "how": "The lower jaw slides quickly along the bar to the work. When the screw is turned, the jaw tilts a little and locks on the bar. The screw then gives the pressure.",
+  "sources": [
+   {
+    "title": "F-clamp, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/F-clamp"
+   },
+   {
+    "title": "Clamp (tool), Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Clamp_(tool)"
+   },
+   {
+    "title": "Schraubzwinge, Wikipedia (German)",
+    "url": "https://de.wikipedia.org/wiki/Schraubzwinge"
+   }
+  ]
+ },
+ {
+  "id": "c-clamp",
+  "name": "C-clamp",
+  "also": [
+   "G-clamp",
+   "G-cramp",
+   "carriage-maker's clamp"
+  ],
+  "gloss": "strong frame with a screw",
+  "group": "clamps",
+  "use": "For pressing hard on a small area.",
+  "parts": [
+   "C-shaped frame",
+   "screw",
+   "swivel pad",
+   "cross handle"
+  ],
+  "how": "The frame does not bend or slide, so the screw can press hard. The opening is fixed by the size of the frame. A block of wood under each end keeps the work from dents.",
+  "variants": "Deep-throated ones reach further in from the edge.",
+  "sources": [
+   {
+    "title": "C-clamp, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/C-clamp"
+   },
+   {
+    "title": "Clamp (tool), Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Clamp_(tool)"
+   },
+   {
+    "title": "Handwork in Wood, William Noyes (1910)",
+    "url": "https://www.gutenberg.org/files/20846/20846-h/20846-h.htm"
+   }
+  ]
+ },
+ {
+  "id": "sash-clamp",
+  "name": "sash clamp",
+  "also": [
+   "sash cramp",
+   "bar cramp",
+   "cabinet clamp"
+  ],
+  "gloss": "long bar clamp for panels",
+  "group": "clamps",
+  "use": "For gluing boards edge to edge and for closing doors and frames.",
+  "parts": [
+   "long steel bar",
+   "fixed head with screw",
+   "sliding tail jaw",
+   "locking pin or ratchet"
+  ],
+  "how": "The tail jaw is set for the width of the work and locked with a pin or catch. The screw at the other end pulls the joints tight. Clamps are put above and below the panel in turn, so that it does not bow.",
+  "size": "Noyes lists cabinet clamps from 0.6 to 1.2 m (2 to 4 ft).",
+  "sources": [
+   {
+    "title": "Clamps and Cramps, The Carpentry Compendium",
+    "url": "https://www.carpentrycompendium.com/clamps-and-cramps"
+   },
+   {
+    "title": "Clamp (tool), Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Clamp_(tool)"
+   },
+   {
+    "title": "Handwork in Wood, William Noyes (1910)",
+    "url": "https://www.gutenberg.org/files/20846/20846-h/20846-h.htm"
+   }
+  ]
+ },
+ {
+  "id": "pipe-clamp",
+  "name": "pipe clamp",
+  "gloss": "clamp jaws on an iron pipe",
+  "group": "clamps",
+  "use": "For gluing wide panels and other long work.",
+  "parts": [
+   "iron pipe",
+   "screw head",
+   "sliding tail jaw",
+   "clutch plates"
+  ],
+  "how": "The two jaws are sold alone and fit on ordinary pipe of any length. The tail jaw has plates that tilt under load and bite on the pipe. The screw in the head gives the pressure.",
+  "size": "A common size fits 3/4 in pipe, which is about 27 mm on the outside.",
+  "sources": [
+   {
+    "title": "F-clamp, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/F-clamp"
+   },
+   {
+    "title": "Pipe clamp, US patent 4766785",
+    "url": "https://patents.justia.com/patent/4766785"
+   },
+   {
+    "title": "クランプの種類",
+    "url": "https://diytool.biz/clamp-type"
+   }
+  ]
+ },
+ {
+  "id": "handscrew",
+  "name": "handscrew",
+  "also": [
+   "hand screw",
+   "handscrew clamp"
+  ],
+  "gloss": "two wooden jaws and two screws",
+  "group": "clamps",
+  "use": "For gluing and holding, also on tapered work.",
+  "parts": [
+   "two wooden jaws",
+   "middle screw",
+   "end screw",
+   "two handles"
+  ],
+  "how": "The middle screw brings the jaws to the work. The end screw then pushes the tail ends apart, and this closes the tips. The jaws can be set parallel or at an angle. Wide wooden faces spread the force and do not mark the work.",
+  "variants": "Old ones have wooden screws, often hickory, and maple jaws. Newer ones have steel screws and swivel nuts.",
+  "size": "Jaws are from about 100 to 560 mm (4 to 22 in) long.",
+  "sources": [
+   {
+    "title": "Handwork in Wood, William Noyes (1910)",
+    "url": "https://www.gutenberg.org/files/20846/20846-h/20846-h.htm"
+   },
+   {
+    "title": "Woodworking Clamps Quick Start Guide, Woodcraft",
+    "url": "https://www.woodcraft.com/blogs/shop-knowledge-guides/woodworking-clamps-quick-start-guide"
+   },
+   {
+    "title": "Types of Clamps for Woodworking, Infinity Tools",
+    "url": "https://infinitytools.com/blogs/learn/types-of-clamps-for-woodworking"
+   }
+  ]
+ },
+ {
+  "id": "wooden-screw-clamp",
+  "name": "wooden screw clamp",
+  "native": {
+   "text": "Leimzwinge",
+   "lang": "de"
+  },
+  "also": [
+   "wooden G-clamp"
+  ],
+  "gloss": "wooden frame with a wooden screw",
+  "group": "clamps",
+  "use": "For gluing, before iron clamps became cheap.",
+  "parts": [
+   "wooden back",
+   "two fixed arms",
+   "wooden screw"
+  ],
+  "how": "The frame is three pieces of wood joined like a square C. A thick wooden screw goes through one arm and presses the work on the other. Both arms are fixed, so the screw has to be long.",
+  "origin": "Common until the early 20th century. An all-iron screw clamp for joiners was patented in Germany in 1881.",
+  "sources": [
+   {
+    "title": "Schraubzwinge, Wikipedia (German)",
+    "url": "https://de.wikipedia.org/wiki/Schraubzwinge"
+   },
+   {
+    "title": "Neuerungen an Tischlerwerkzeugen, Polytechnisches Journal",
+    "url": "https://dingler.bbaw.de/articles/ar243099.html"
+   }
+  ]
+ },
+ {
+  "id": "spring-clamp",
+  "name": "spring clamp",
+  "gloss": "large clip for light work",
+  "group": "clamps",
+  "use": "For light holding, as for thin strips and repairs.",
+  "parts": [
+   "two levers",
+   "coil spring",
+   "padded tips"
+  ],
+  "how": "Squeezing the handles opens the jaws and the spring closes them. The force is small and always the same. It is very quick to put on and take off.",
+  "sources": [
+   {
+    "title": "Clamp (tool), Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Clamp_(tool)"
+   },
+   {
+    "title": "クランプの種類",
+    "url": "https://diytool.biz/clamp-type"
+   },
+   {
+    "title": "Types of Clamps for Woodworking, Infinity Tools",
+    "url": "https://infinitytools.com/blogs/learn/types-of-clamps-for-woodworking"
+   }
+  ]
+ },
+ {
+  "id": "cam-clamp",
+  "name": "cam clamp",
+  "also": [
+   "Klemmsia",
+   "Klemmzwinge",
+   "luthier's clamp"
+  ],
+  "gloss": "light wooden clamp with a lever",
+  "group": "clamps",
+  "use": "For gluing delicate work, such as the plates of guitars and violins.",
+  "parts": [
+   "steel bar",
+   "wooden fixed jaw",
+   "wooden sliding jaw",
+   "cam lever",
+   "cork pads"
+  ],
+  "how": "The sliding jaw is pushed up to the work. The lever turns on a pin that is off centre and pushes the split end of the jaw against the work. The force is gentle, and cork pads protect the wood.",
+  "origin": "The idea of the Klemmsia came from a cabinetmaker in Hannover about 1914. It was patented in 1918.",
+  "sources": [
+   {
+    "title": "Cam Clamp, StewMac",
+    "url": "https://www.stewmac.com/luthier-tools-and-supplies/types-of-tools/clamps/cam-clamp/"
+   },
+   {
+    "title": "How To Make Inexpensive Cam Clamps, Fine Woodworking",
+    "url": "https://www.finewoodworking.com/2018/11/05/272-shopmade-cam-clamps"
+   },
+   {
+    "title": "Klemmzwinge, Wikipedia (German)",
+    "url": "https://de.wikipedia.org/wiki/Klemmzwinge"
+   }
+  ]
+ },
+ {
+  "id": "one-hand-clamp",
+  "name": "one-hand bar clamp",
+  "also": [
+   "quick-grip clamp",
+   "trigger clamp"
+  ],
+  "gloss": "clamp worked by a trigger",
+  "group": "clamps",
+  "use": "For quick holding when the other hand holds the work.",
+  "parts": [
+   "steel bar",
+   "fixed jaw",
+   "trigger head",
+   "release lever",
+   "soft pads"
+  ],
+  "how": "Each squeeze of the trigger moves the bar one small step and closes the jaws. A small lever lets go. It is quick, but presses less than a screw clamp.",
+  "sources": [
+   {
+    "title": "Clamp (tool), Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Clamp_(tool)"
+   },
+   {
+    "title": "Types of Clamps for Woodworking, Infinity Tools",
+    "url": "https://infinitytools.com/blogs/learn/types-of-clamps-for-woodworking"
+   },
+   {
+    "title": "クランプの種類",
+    "url": "https://diytool.biz/clamp-type"
+   }
+  ]
+ },
+ {
+  "id": "band-clamp",
+  "name": "band clamp",
+  "also": [
+   "strap clamp",
+   "web clamp"
+  ],
+  "gloss": "strap round the whole piece",
+  "group": "clamps",
+  "use": "For gluing round, many-sided or uneven shapes, such as chairs and frames.",
+  "parts": [
+   "strap",
+   "ratchet or screw head",
+   "corner blocks"
+  ],
+  "how": "The strap goes round the whole piece and the head pulls it tight. It presses inward from every side at the same time. Corner blocks spread the force on square frames.",
+  "sources": [
+   {
+    "title": "Clamp (tool), Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Clamp_(tool)"
+   },
+   {
+    "title": "Woodworking Clamps Quick Start Guide, Woodcraft",
+    "url": "https://www.woodcraft.com/blogs/shop-knowledge-guides/woodworking-clamps-quick-start-guide"
+   },
+   {
+    "title": "Types of Clamps for Woodworking, Infinity Tools",
+    "url": "https://infinitytools.com/blogs/learn/types-of-clamps-for-woodworking"
+   }
+  ]
+ },
+ {
+  "id": "corner-clamp",
+  "name": "mitre clamp",
+  "also": [
+   "corner clamp",
+   "mitre cramp"
+  ],
+  "gloss": "holds two parts at 90 degrees",
+  "group": "clamps",
+  "use": "For holding the corner of a frame while it is glued, nailed or screwed.",
+  "parts": [
+   "right-angled body",
+   "two screws",
+   "two pads"
+  ],
+  "how": "The two parts lie against a fixed right angle. A screw presses each one in place. The mitre stays in view, so the joint can be checked and nailed.",
+  "joint": "mitre joint",
+  "sources": [
+   {
+    "title": "Clamps and Cramps, The Carpentry Compendium",
+    "url": "https://www.carpentrycompendium.com/clamps-and-cramps"
+   },
+   {
+    "title": "Types of Clamps for Woodworking, Infinity Tools",
+    "url": "https://infinitytools.com/blogs/learn/types-of-clamps-for-woodworking"
+   },
+   {
+    "title": "クランプの種類と使い方とは?",
+    "url": "https://isamu-f.com/douguclamp/"
+   }
+  ]
+ },
+ {
+  "id": "mitre-spring-clamp",
+  "name": "spring mitre clamp",
+  "also": [
+   "clamp ring",
+   "Ulmia clamp"
+  ],
+  "gloss": "sharp steel ring for mitres",
+  "group": "clamps",
+  "use": "For pulling mitred corners of frames and mouldings together.",
+  "parts": [
+   "open spring steel ring",
+   "two sharp points",
+   "spreading pliers"
+  ],
+  "how": "Special pliers open the ring. Its points go into the outside faces on each side of the mitre. When the pliers are taken away the ring closes and draws the joint tight. The points leave small marks.",
+  "size": "The rings come in six sizes for mouldings from about 10 to 90 mm (3/8 to 3 1/2 in) wide.",
+  "joint": "mitre joint",
+  "sources": [
+   {
+    "title": "Set of 10 Spring Clamps Size F, Ulmia, Fine Tools",
+    "url": "https://www.fine-tools.com/Set-of-10-Spring-Clamps-Size-F-ULMIA/300416"
+   },
+   {
+    "title": "Ulmia Miter Clamp Set, LumberJocks",
+    "url": "https://www.lumberjocks.com/threads/ulmia-miter-clamp-set-and-spring-pinch-clamp.320642/"
+   }
+  ]
+ },
+ {
+  "id": "edge-clamp",
+  "name": "edge clamp",
+  "also": [
+   "three-way clamp",
+   "edging clamp"
+  ],
+  "gloss": "third screw presses on the edge",
+  "group": "clamps",
+  "use": "For gluing a strip of wood to the edge of a panel.",
+  "parts": [
+   "C-shaped frame",
+   "two facing screws",
+   "third screw at the back"
+  ],
+  "how": "Two screws grip the faces of the panel. The third screw comes from the back of the frame and presses the strip on the edge. No long clamp across the panel is needed.",
+  "variants": "Another type is a small screw unit that is fixed on an ordinary bar clamp.",
+  "sources": [
+   {
+    "title": "Edge Clamps, Rutlands",
+    "url": "https://www.rutlands.com/products/edge-clamps-60mm-x-70mm-pack-of-6"
+   },
+   {
+    "title": "Bessey Edge Clamp, Highland Woodworking",
+    "url": "https://www.highlandwoodworking.com/products/besseyedgeclamp"
+   }
+  ]
+ },
+ {
+  "id": "toggle-clamp",
+  "name": "toggle clamp",
+  "gloss": "lever clamp for jigs",
+  "group": "clamps",
+  "use": "For holding work quickly in a jig.",
+  "parts": [
+   "base plate",
+   "handle",
+   "links",
+   "arm",
+   "adjustable rubber tip"
+  ],
+  "how": "Pushing the handle moves a set of links. When the middle joint passes the line of the other two, the clamp locks, and the push of the work only holds it tighter. The tip is set by hand to suit the thickness of the work.",
+  "variants": "Hold-down types press from above. Push-pull types move a rod straight forward.",
+  "sources": [
+   {
+    "title": "How Do Toggle Clamps Work?, Carr Lane",
+    "url": "https://www.carrlane.com/engineering-resources/technical-information/manual-workholding/how-do-toggle-clamps-work"
+   },
+   {
+    "title": "Types of Toggle Clamps, Kakuta",
+    "url": "https://kakutausa.com/blog/types-of-toggle-clamps"
+   },
+   {
+    "title": "Clamp (tool), Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Clamp_(tool)"
+   }
+  ]
+ },
+ {
+  "id": "hatagane",
+  "name": "hatagane",
+  "native": {
+   "text": "端金",
+   "lang": "ja",
+   "say": "hatagane"
+  },
+  "also": [
+   "ハタガネ"
+  ],
+  "gloss": "slim Japanese bar clamp",
+  "group": "clamps",
+  "use": "For gluing thin boards edge to edge, and for boxes and sliding doors.",
+  "parts": [
+   "slim square bar",
+   "fixed end with screw",
+   "sliding jaw",
+   "locking screw"
+  ],
+  "how": "The sliding jaw is set to the width and fixed with its own small screw. The end screw gives the pressure. They are used in pairs, one above and one below, so the panel stays flat. Too much force bends the thin bar.",
+  "size": "Lengths of 150, 300, 450 and 600 mm are common. Bars are steel, brass or aluminium.",
+  "sources": [
+   {
+    "title": "端金, Kotobank",
+    "url": "https://kotobank.jp/word/%E7%AB%AF%E9%87%91-600984"
+   },
+   {
+    "title": "ハタガネの使い方, makit",
+    "url": "https://makit.jp/01710/"
+   },
+   {
+    "title": "大工道具のハタガネ, daiku-dougu.jp",
+    "url": "https://daiku-dougu.jp/8-hatagane.htm"
+   }
+  ]
+ },
+ {
+  "id": "pinch-dog",
+  "name": "pinch dog",
+  "also": [
+   "joiner's dog"
+  ],
+  "gloss": "steel staple that pulls a joint",
+  "group": "clamps",
+  "use": "For pulling two boards together at their ends while the glue dries.",
+  "parts": [
+   "steel bar",
+   "two tapered legs"
+  ],
+  "how": "It is hammered into the end grain with one leg on each side of the joint. The legs are tapered on the inside, so they draw the boards together as they go in. The holes are cut off later, or must not matter.",
+  "size": "Common widths are 38, 50 and 75 mm (1 1/2, 2 and 3 in).",
+  "sources": [
+   {
+    "title": "Handwork in Wood, William Noyes (1910)",
+    "url": "https://www.gutenberg.org/files/20846/20846-h/20846-h.htm"
+   },
+   {
+    "title": "Clamp (tool), Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Clamp_(tool)"
+   },
+   {
+    "title": "Pinch Dog, Highland Woodworking",
+    "url": "https://www.highlandwoodworking.com/products/pinchdog2"
+   },
+   {
+    "title": "Pinch Dogs, Infinity Tools",
+    "url": "https://infinitytools.com/products/infinity-tools-2-pinch-dogs-12-pc-pack"
+   }
+  ]
+ },
+ {
+  "id": "go-bar-deck",
+  "name": "go-bar deck",
+  "gloss": "bent rods that press down",
+  "group": "clamps",
+  "use": "For gluing braces to the thin plates of guitars and other instruments.",
+  "parts": [
+   "lower board",
+   "upper board",
+   "threaded rods or posts",
+   "flexible bars",
+   "dished form"
+  ],
+  "how": "The bars are a little longer than the space between the boards. Each is bent and put between the upper board and the brace, and it presses straight down as it tries to straighten. Many can stand close together. A hollow dish below gives the plate its curve.",
+  "sources": [
+   {
+    "title": "Building and Using the Go Bar Deck, Liutaio Mottola",
+    "url": "https://liutaiomottola.com/Tools/Go.htm"
+   },
+   {
+    "title": "Go Bar Decks, LMI",
+    "url": "https://www.lmii.com/blog/2018/06/09/go-bar-decks-full-text/"
+   },
+   {
+    "title": "Go-bar Clamping System, StewMac",
+    "url": "https://www.stewmac.com/luthier-tools-and-supplies/types-of-tools/go-bar-system/go-bar-clamping-system-for-modern-guitar/"
+   }
+  ]
+ },
+ {
+  "id": "folding-wedges",
+  "name": "folding wedges",
+  "also": [
+   "wedge clamp"
+  ],
+  "gloss": "pair of wedges used as a clamp",
+  "group": "clamps",
+  "use": "For pressing boards together or fixing work without screw clamps.",
+  "parts": [
+   "two equal wedges",
+   "batten or frame with stops"
+  ],
+  "how": "The two wedges lie with their slopes together and point in opposite directions. When their thick ends are knocked toward each other, the outside faces stay parallel and move apart. The boards lie between two stops, and the wedges fill the gap and press.",
+  "size": "One guide gives a slope of 10 to 15 degrees.",
+  "uncertain": "The slope comes from one guide.",
+  "sources": [
+   {
+    "title": "One use for folding wedges, Axminster Tools",
+    "url": "https://www.axminstertools.com/blogs/ideas-advice/top-tip-no-9-one-use-for-folding-wedges"
+   },
+   {
+    "title": "The power of wedges, Canadian Woodworking",
+    "url": "https://canadianwoodworking.com/techniques_and_tips/the-power-of-wedges/"
+   },
+   {
+    "title": "Use wedges to edge glue thin boards, Fine Woodworking",
+    "url": "https://www.finewoodworking.com/2011/05/05/use-wedges-to-edge-glue-thin-boards"
+   }
+  ]
+ },
+ {
+  "id": "flooring-cramp",
+  "name": "flooring cramp",
+  "also": [
+   "floor clamp",
+   "floorboard cramp"
+  ],
+  "gloss": "closes the joints of floorboards",
+  "group": "clamps",
+  "use": "For pressing tongued and grooved floorboards tight while they are nailed.",
+  "parts": [
+   "iron body",
+   "gripping cams",
+   "screw or lever",
+   "pushing shoe"
+  ],
+  "how": "The clamp stands on a joist and its cams grip the sides. Turning the handle pushes the shoe against the last board. A scrap piece protects the edge. At least two are used, some joists apart.",
+  "size": "One source gives joists from 35 to 65 mm wide.",
+  "sources": [
+   {
+    "title": "Flooring clamp, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flooring_clamp"
+   },
+   {
+    "title": "Flooring Clamp, Irwin Tools",
+    "url": "https://www.irwin.eu/tools/clamps/flooring-clamp"
+   }
+  ]
+ },
+ {
+  "id": "spool-clamp",
+  "name": "spool clamp",
+  "also": [
+   "violin clamp"
+  ],
+  "gloss": "two wooden discs on a bolt",
+  "group": "clamps",
+  "use": "For gluing the front and back of a violin or guitar to the sides.",
+  "parts": [
+   "two wooden spools",
+   "cork or leather lining",
+   "bolt",
+   "wing nut"
+  ],
+  "how": "The rims of the body sit between the two spools. The bolt stays outside the body and the wing nut is tightened with the fingers. Many are placed side by side all round the edge.",
+  "sources": [
+   {
+    "title": "Spool Clamps, Liutaio Mottola",
+    "url": "https://liutaiomottola.com/Tools/spoolClamps.htm"
+   },
+   {
+    "title": "Gluing Clamps (spool), Southwest Strings",
+    "url": "https://www.swstrings.com/product/gluing-clamps-spool/"
+   }
+  ]
+ },
+ {
+  "id": "spanish-windlass",
+  "name": "Spanish windlass",
+  "also": [
+   "tourniquet clamp"
+  ],
+  "gloss": "twisted cord and stick",
+  "group": "clamps",
+  "use": "For pulling the legs of a chair together while the joints are glued.",
+  "parts": [
+   "loop of cord",
+   "stick"
+  ],
+  "how": "The cord goes round all the legs and is tied. A stick is put through the loop and turned. The cord twists, gets shorter and pulls the joints in. The stick is then held against a rail so that it cannot turn back.",
+  "sources": [
+   {
+    "title": "Windlass, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Windlass"
+   },
+   {
+    "title": "How to Fix a Loose Chair Rung, Gluewise",
+    "url": "https://gluewise.com/articles/fix-wobbly-chair-spindles"
+   }
+  ]
+ },
+ {
+  "id": "spoke-dog",
+  "name": "spoke dog",
+  "also": [
+   "felloe clamp"
+  ],
+  "gloss": "wheelwright's lever for spokes",
+  "group": "clamps",
+  "use": "For pulling two spokes toward each other so that the curved rim piece goes on.",
+  "parts": [
+   "long wooden handle",
+   "row of holes",
+   "iron peg or hook"
+  ],
+  "how": "The handle is set against one spoke and the iron catches the next. Pulling the handle draws the spoke ends together, and the felloe is knocked on. The iron is moved to another hole for another size of wheel.",
+  "sources": [
+   {
+    "title": "Spoke dog, University of Reading",
+    "url": "https://www.reading.ac.uk/adlib/Details/collect/2065"
+   },
+   {
+    "title": "Spoke-dog, Collins English Dictionary",
+    "url": "https://www.collinsdictionary.com/us/dictionary/english/spoke-dog"
+   }
+  ]
+ },
+ {
+  "id": "oilstone",
+  "name": "oilstone",
+  "gloss": "stone used with oil",
+  "group": "stones",
+  "use": "For putting a keen edge on chisels, plane irons and other tools after grinding.",
+  "parts": [
+   "flat stone",
+   "wooden box or base"
+  ],
+  "how": "A few drops of oil go on the stone. They carry off the steel dust, as water does on a grindstone. The bevel is rubbed on the stone at a steady angle until a fine burr forms, and the flat back is then rubbed to remove it.",
+  "variants": "Natural stones from Arkansas are fine white Arkansas and coarser Washita. Made stones, such as India, cut faster.",
+  "sources": [
+   {
+    "title": "Handwork in Wood, William Noyes (1910)",
+    "url": "https://www.gutenberg.org/files/20846/20846-h/20846-h.htm"
+   },
+   {
+    "title": "Sharpening stone, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Sharpening_stone"
+   },
+   {
+    "title": "Wood-Carving, George Jack",
+    "url": "https://www.gutenberg.org/files/22107/22107-h/22107-h.htm"
+   },
+   {
+    "title": "Novaculite, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Novaculite"
+   }
+  ]
+ },
+ {
+  "id": "toishi",
+  "name": "Japanese waterstone",
+  "native": {
+   "text": "砥石",
+   "lang": "ja",
+   "say": "toishi"
+  },
+  "also": [
+   "whetstone"
+  ],
+  "gloss": "soft stone used with water",
+  "group": "stones",
+  "use": "For sharpening chisels, plane irons and knives.",
+  "parts": [
+   "flat stone",
+   "wooden base"
+  ],
+  "how": "The stone is wetted and the blade is rubbed on it. The surface wears away as it works, and this brings up fresh grit. The stone goes hollow with use and must be flattened often.",
+  "variants": "Ara-to (荒砥) is coarse, for chips and new bevels. Naka-to (中砥) is medium, about no. 1000. Shiage-to (仕上げ砥) is fine, from about no. 2000.",
+  "uncertain": "Makers draw the line between the three grades at different grit numbers.",
+  "sources": [
+   {
+    "title": "砥石, Honmamon",
+    "url": "https://www.honmamon.jp/c/gr13"
+   },
+   {
+    "title": "砥石の番手, Sakai Ichimonji Mitsuhide",
+    "url": "https://hocho.ichimonji.co.jp/maintenance/whetstone/whetstone-type/whetstone-number/"
+   },
+   {
+    "title": "ノミ・カンナの砥石選び",
+    "url": "https://www.menachite.com/gadget/toishi-chisel-plane-selection-guide/2026/"
+   },
+   {
+    "title": "砥石の種類と揃え方",
+    "url": "https://kitchen-knife-diary.net/grindstone-type/"
+   }
+  ]
+ },
+ {
+  "id": "diamond-plate",
+  "name": "diamond plate",
+  "also": [
+   "diamond stone"
+  ],
+  "gloss": "steel plate coated with diamond grit",
+  "group": "stones",
+  "use": "For sharpening hard steel quickly and for flattening waterstones.",
+  "parts": [
+   "flat steel plate",
+   "bonded diamond grit"
+  ],
+  "how": "Small diamonds are fixed to a flat metal plate. The plate stays flat, so the edge or the stone rubbed on it also becomes flat. It cuts fast and is used with a little water.",
+  "uncertain": "A maker warns that flattening stones wears out its plates. Many users say it does not.",
+  "sources": [
+   {
+    "title": "Flattening Water Stones with a Diamond Stone, Woodcraft",
+    "url": "https://www.woodcraft.com/blogs/magazine/expert-answers-flattening-water-stones-with-a-diamond-stone"
+   },
+   {
+    "title": "Move from water stones to diamonds or not?, Woodworking Masterclasses",
+    "url": "https://woodworkingmasterclasses.com/discussions/topic/move-from-water-stones-to-diamond-or-not/"
+   },
+   {
+    "title": "Flattening waterstones, Sawmill Creek",
+    "url": "https://sawmillcreek.org/threads/flattening-waterstones.244957/"
+   },
+   {
+    "title": "砥石の面直しにはダイヤモンド砥石がおすすめ",
+    "url": "https://sakuyakonoha.com/tool/how-to-flatten-waterstone/"
+   }
+  ]
+ },
+ {
+  "id": "slip-stone",
+  "name": "slip stone",
+  "also": [
+   "slipstone",
+   "slip"
+  ],
+  "gloss": "small shaped stone for gouges",
+  "group": "stones",
+  "use": "For sharpening the inside of gouges and other curved edges.",
+  "parts": [
+   "thin stone",
+   "rounded edges"
+  ],
+  "how": "The stone is held in the hand and rubbed along the inside of the gouge. Its rounded edge fits the hollow. It takes off the burr left by sharpening the outside.",
+  "variants": "Some are wedge-shaped, with a thick and a thin round edge. Special shapes fit moulding irons.",
+  "sources": [
+   {
+    "title": "Handwork in Wood, William Noyes (1910)",
+    "url": "https://www.gutenberg.org/files/20846/20846-h/20846-h.htm"
+   },
+   {
+    "title": "Wood-Carving, George Jack",
+    "url": "https://www.gutenberg.org/files/22107/22107-h/22107-h.htm"
+   },
+   {
+    "title": "A Manual of Wood-Carving, Charles G. Leland",
+    "url": "https://www.gutenberg.org/files/42949/42949-h/42949-h.htm"
+   }
+  ]
+ },
+ {
+  "id": "strop",
+  "name": "strop",
+  "gloss": "leather that polishes an edge",
+  "group": "stones",
+  "use": "For the last polish of an edge after the stones.",
+  "parts": [
+   "leather strip",
+   "wooden backing",
+   "polishing paste"
+  ],
+  "how": "The leather is rubbed with a fine polishing paste. The blade is pulled backward along it, away from the edge, so it does not cut the leather. A few strokes remove the last of the burr.",
+  "size": "One bench strop is 83 x 210 mm (3 1/4 x 8 1/4 in).",
+  "sources": [
+   {
+    "title": "Double-Sided Leather Paddle Strop, Blue Spruce Toolworks",
+    "url": "https://bluesprucetoolworks.com/products/double-sided-leather-paddle-strop"
+   },
+   {
+    "title": "Strops & sharpening compounds, Workshop Heaven",
+    "url": "https://workshopheaven.com/sharpening/strops-mops-compounds/"
+   },
+   {
+    "title": "Sharpening, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Sharpening"
+   },
+   {
+    "title": "Leather Honing Strop, Rockler",
+    "url": "https://www.rockler.com/rockler-leather-honing-strop"
+   }
+  ]
+ },
+ {
+  "id": "grindstone",
+  "name": "grindstone",
+  "also": [
+   "treadle grindstone"
+  ],
+  "gloss": "round stone turned by foot or hand",
+  "group": "stones",
+  "use": "For grinding chipped or worn edges back to shape.",
+  "parts": [
+   "round sandstone",
+   "axle",
+   "crank",
+   "foot treadle",
+   "wooden frame",
+   "water supply"
+  ],
+  "how": "The foot or a helper turns the stone. Water drips on it to keep the steel cool and to wash off the dust. The tool is held on the moving face at the right angle. The stone must not be left standing in water, because it then wears out of round.",
+  "origin": "The crank and treadle were added to the grindstone about 1480.",
+  "sources": [
+   {
+    "title": "Grindstone, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Grindstone"
+   },
+   {
+    "title": "Grinding Wheel, Greater West Bloomfield Historical Society",
+    "url": "https://www.gwbhs.org/grinding-wheel/"
+   },
+   {
+    "title": "Millers Falls Company treadle tools, Old Tool Heaven",
+    "url": "https://oldtoolheaven.com/millers-falls/treadle-tools/treadle-tools.htm"
+   },
+   {
+    "title": "Handwork in Wood, William Noyes (1910)",
+    "url": "https://www.gutenberg.org/files/20846/20846-h/20846-h.htm"
+   }
+  ]
+ },
+ {
+  "id": "sandpaper-plate",
+  "name": "sandpaper on glass",
+  "also": [
+   "Scary Sharp"
+  ],
+  "gloss": "sharpening on abrasive sheet",
+  "group": "stones",
+  "use": "For sharpening and flattening tools without stones.",
+  "parts": [
+   "flat glass or stone plate",
+   "sheets of abrasive paper or film"
+  ],
+  "how": "Wet abrasive paper is laid on a sheet of flat glass. The blade is rubbed on it as on a stone. Finer and finer papers are used in turn. The glass keeps everything flat and worn paper is thrown away.",
+  "origin": "The name Scary Sharp comes from an internet woodworking group in the 1990s. Sharpening on emery paper is older.",
+  "sources": [
+   {
+    "title": "The Sharpening FAQ, Brent Beach",
+    "url": "https://brentbeach.ca/Sharpen/jig%20faq.html"
+   },
+   {
+    "title": "Scary Sharp Tools With The Plate Glass Sharpening System, Toolmonger",
+    "url": "https://toolmonger.com/2007/09/06/scary-sharp-tools-with-the-plate-glass-sharpening-system/"
+   },
+   {
+    "title": "Flattening waterstones, Sawmill Creek",
+    "url": "https://sawmillcreek.org/threads/flattening-waterstones.244957/"
+   }
+  ]
+ },
+ {
+  "id": "flattening-stone",
+  "name": "flattening stone",
+  "native": {
+   "text": "面直し砥石",
+   "lang": "ja",
+   "say": "mennaoshi toishi"
+  },
+  "also": [
+   "flattening plate",
+   "lapping stone"
+  ],
+  "gloss": "makes worn waterstones flat",
+  "group": "stones",
+  "use": "For making a hollow waterstone flat again.",
+  "parts": [
+   "coarse flat block",
+   "grooves"
+  ],
+  "how": "A grid of pencil lines is drawn on the wet waterstone. The block is rubbed over it until all the lines are gone, and then the stone is flat.",
+  "variants": "A coarse diamond plate, or wet abrasive paper on glass, does the same work.",
+  "sources": [
+   {
+    "title": "砥石の面直しのやり方, King Toishi",
+    "url": "https://www.kingtoishi.com/journal/toishi-mennaoshi-daiyo"
+   },
+   {
+    "title": "砥石の面直しにはダイヤモンド砥石がおすすめ",
+    "url": "https://sakuyakonoha.com/tool/how-to-flatten-waterstone/"
+   }
+  ]
+ },
+ {
+  "id": "kanaban",
+  "name": "kanaban",
+  "native": {
+   "text": "金盤",
+   "lang": "ja",
+   "say": "kanaban"
+  },
+  "also": [
+   "lapping plate"
+  ],
+  "gloss": "flat iron plate for blade backs",
+  "group": "sharpening-aids",
+  "use": "For making the back of a Japanese plane iron or chisel flat.",
+  "parts": [
+   "flat soft iron plate",
+   "loose grit"
+  ],
+  "how": "A pinch of hard grit and two or three drops of water go on the plate. The back of the blade is pressed on it and rubbed. The grit breaks down finer and finer, until the strip behind the edge is flat and bright.",
+  "sources": [
+   {
+    "title": "かんな刃の裏押し方法",
+    "url": "https://kagusi.com/archives/3775945.html"
+   },
+   {
+    "title": "ノミ・カンナの砥石選び",
+    "url": "https://www.menachite.com/gadget/toishi-chisel-plane-selection-guide/2026/"
+   },
+   {
+    "title": "鉋刃の裏出し、裏押し、台馴らし",
+    "url": "http://blog.ginzado.ne.jp/shayo/2013/03/%E9%89%8B%E5%88%83%E3%81%AE%E8%A3%8F%E5%87%BA%E3%81%97%E3%80%81%E8%A3%8F%E6%8A%BC%E3%81%97%E3%80%81%E5%8F%B0%E9%A6%B4%E3%82%89%E3%81%97%E3%80%82.html"
+   }
+  ]
+ },
+ {
+  "id": "uradashi-anvil",
+  "name": "uradashi anvil",
+  "native": {
+   "text": "金床",
+   "lang": "ja",
+   "say": "kanatoko"
+  },
+  "also": [
+   "ura-dashi"
+  ],
+  "gloss": "for tapping out plane irons",
+  "group": "sharpening-aids",
+  "use": "For bringing the hollow back of a Japanese plane iron forward when the flat behind the edge has worn away.",
+  "parts": [
+   "small steel anvil with rounded edge",
+   "light hammer"
+  ],
+  "how": "The blade lies face down with its back tight on the rounded edge of the anvil. Light hammer taps on the soft iron of the bevel push the hard steel forward a little. Hard blows or a gap under the blade can crack the steel. The back is then flattened on the kanaban.",
+  "variants": "A jig that guides the hammer to one place is also made.",
+  "sources": [
+   {
+    "title": "鉋台打ち後編、金床, daiku-dougu.jp",
+    "url": "https://daiku-dougu.jp/561568.html"
+   },
+   {
+    "title": "鉋刃の裏出し 裏押し 裏砥ぎ, a guitar maker",
+    "url": "https://kiyond.blogspot.com/2017/11/blog-post_14.html"
+   },
+   {
+    "title": "鉋刃の裏出し、裏押し、台馴らし",
+    "url": "http://blog.ginzado.ne.jp/shayo/2013/03/%E9%89%8B%E5%88%83%E3%81%AE%E8%A3%8F%E5%87%BA%E3%81%97%E3%80%81%E8%A3%8F%E6%8A%BC%E3%81%97%E3%80%81%E5%8F%B0%E9%A6%B4%E3%82%89%E3%81%97%E3%80%82.html"
+   }
+  ]
+ },
+ {
+  "id": "honing-guide",
+  "name": "honing guide",
+  "also": [
+   "sharpening jig"
+  ],
+  "gloss": "holds a blade at a set angle",
+  "group": "sharpening-aids",
+  "use": "For keeping a chisel or plane iron at the same angle on the stone.",
+  "parts": [
+   "clamping jaws",
+   "screw",
+   "roller"
+  ],
+  "how": "The blade is clamped in the guide, which rolls on the stone. The distance the blade sticks out sets the angle. The same distance gives the same angle every time.",
+  "variants": "The side-clamping type has a narrow roller and can tip with thin blades. Types with a wide roller are steadier.",
+  "size": "On a common side-clamp guide, 38 mm (1 1/2 in) of blade gives 30 degrees.",
+  "sources": [
+   {
+    "title": "10 Honing Guides Compared, Woodsmith",
+    "url": "https://www.woodsmith.com/article/10-precision-honing-guides/"
+   },
+   {
+    "title": "How to Use a Honing Guide, WoodWiki",
+    "url": "https://www.woodwiki.org/guides/honing-guide-setup"
+   },
+   {
+    "title": "Blade Honing Guide Review, Woodworker's Journal",
+    "url": "https://www.woodworkersjournal.com/chisel-and-plane-honing-guide-reviews/"
+   }
+  ]
+ },
+ {
+  "id": "burnisher",
+  "name": "burnisher",
+  "gloss": "hard rod that turns a scraper burr",
+  "group": "sharpening-aids",
+  "use": "For making the cutting hook on a scraper.",
+  "parts": [
+   "polished hard steel rod",
+   "handle"
+  ],
+  "how": "The scraper edge is first filed and honed square. The rod is then pressed along the edge at a slight tilt. The steel of the edge is squeezed over into a tiny hook, which does the cutting. The rod must be harder than the scraper.",
+  "variants": "Rods are round, oval or three-sided. An old three-cornered file with its teeth ground off can be used.",
+  "sources": [
+   {
+    "title": "Burnisher, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Burnisher"
+   },
+   {
+    "title": "Card scraper, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Card_scraper"
+   },
+   {
+    "title": "Woodworking for Beginners, Charles G. Wheeler",
+    "url": "https://www.gutenberg.org/files/43604/43604-h/43604-h.htm"
+   }
+  ]
+ },
+ {
+  "id": "saw-file",
+  "name": "saw file",
+  "also": [
+   "taper file",
+   "three-square file"
+  ],
+  "gloss": "three-cornered file for saw teeth",
+  "group": "saw-sharpening",
+  "use": "For sharpening the teeth of handsaws.",
+  "parts": [
+   "three-sided tapered blade",
+   "tang",
+   "handle"
+  ],
+  "how": "The file sits in the gullet and sharpens the front of one tooth and the back of the next. For rip teeth it goes straight across. For crosscut teeth it goes at an angle, so that the teeth become little knives. Every other gullet is filed, and then the saw is turned.",
+  "variants": "The size must suit the teeth. A file that is too large rounds small teeth.",
+  "sources": [
+   {
+    "title": "File (tool), Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/File_(tool)"
+   },
+   {
+    "title": "How to Sharpen a Hand Saw: Files & Angles",
+    "url": "https://sensibledigs.com/how-to-sharpen-a-hand-saw/"
+   },
+   {
+    "title": "Saw Filing Treatise, Vintage Saws",
+    "url": "https://www.vintagesaws.com/library/primer/sharp.html"
+   },
+   {
+    "title": "Handwork in Wood, William Noyes (1910)",
+    "url": "https://www.gutenberg.org/files/20846/20846-h/20846-h.htm"
+   }
+  ]
+ },
+ {
+  "id": "metate-yasuri",
+  "name": "metate yasuri",
+  "native": {
+   "text": "目立て鑢",
+   "lang": "ja",
+   "say": "metate yasuri"
+  },
+  "gloss": "thin file for Japanese saws",
+  "group": "saw-sharpening",
+  "use": "For sharpening the teeth of Japanese saws.",
+  "parts": [
+   "thin flat file with sharp edges",
+   "handle"
+  ],
+  "how": "The saw is held between two boards. The thin edge of the file goes deep into the narrow gullet. It must be harder than the teeth of the saw.",
+  "variants": "One kind is for ordinary teeth. Another, the surikomi yasuri, is for larger teeth.",
+  "sources": [
+   {
+    "title": "Saw sharpening tools, Takenaka Carpentry Tools Museum (in Japanese)",
+    "url": "https://www.dougukan.jp/tools/47"
+   },
+   {
+    "title": "鋸の目立て, 木のメモ帳",
+    "url": "https://kinomemocho.com/hamono_noko_metate.html"
+   }
+  ]
+ },
+ {
+  "id": "saw-set",
+  "name": "saw set",
+  "also": [
+   "pistol-grip saw set",
+   "plier saw set"
+  ],
+  "gloss": "bends saw teeth outward",
+  "group": "saw-sharpening",
+  "use": "For bending the teeth of a saw a little to each side, so that the kerf is wider than the blade.",
+  "parts": [
+   "two handles",
+   "plunger",
+   "small anvil wheel",
+   "stop"
+  ],
+  "how": "The tool is placed on one tooth and squeezed. The plunger pushes the tip of the tooth against the sloping anvil. Every other tooth is bent to one side, and then the saw is turned for the rest. The anvil is turned to change the amount.",
+  "sources": [
+   {
+    "title": "Saw set, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Saw_set"
+   },
+   {
+    "title": "Collecting Saw Sets, CRAFTS of New Jersey",
+    "url": "https://craftsofnj.org/collecting-saw-sets"
+   },
+   {
+    "title": "Saw Sharpening Basics: Equipment, Blackburn Tools (PDF)",
+    "url": "https://www.blackburntools.com/articles/sharpening-pdfs/saw-sharpening-basics.pdf"
+   }
+  ]
+ },
+ {
+  "id": "saw-wrest",
+  "name": "saw wrest",
+  "also": [
+   "wrest saw set"
+  ],
+  "gloss": "notched plate for setting teeth",
+  "group": "saw-sharpening",
+  "use": "For setting saw teeth by hand, before plier sets were common.",
+  "parts": [
+   "iron plate with slots",
+   "handle"
+  ],
+  "how": "A slot of the right width is put over one tooth. The plate is moved like a lever and bends the tooth. The eye judges the amount, though later ones have a stop.",
+  "origin": "It is the oldest type of saw set. Plier sets replaced it in the early 20th century.",
+  "uncertain": "One museum says the Romans used it. No second source was found.",
+  "sources": [
+   {
+    "title": "Collecting Saw Sets, CRAFTS of New Jersey",
+    "url": "https://craftsofnj.org/collecting-saw-sets"
+   },
+   {
+    "title": "Wrest and Lever Type Saw Set, The Saw Set Collector's Resource",
+    "url": "http://members.acmenet.net/~con12a/saw%20set%20website/wrestsawset.htm"
+   },
+   {
+    "title": "A Brief History of Saw Setting, St. Augustine Lighthouse & Maritime Museum",
+    "url": "https://www.staugustinelighthouse.org/2015/12/02/whats-in-a-collection-a-brief-history-of-saw-setting/"
+   }
+  ]
+ },
+ {
+  "id": "hammer-saw-set",
+  "name": "hammer saw set",
+  "also": [
+   "setting anvil",
+   "setting block",
+   "setting hammer"
+  ],
+  "gloss": "sets teeth with a blow",
+  "group": "saw-sharpening",
+  "use": "For setting saw teeth, above all on larger saws.",
+  "parts": [
+   "anvil with sloping edge",
+   "punch or setting hammer",
+   "adjustable stops"
+  ],
+  "how": "The tooth lies over the sloping edge of a small anvil. A blow from a hammer, straight on the tooth or on a spring punch, bends it to the slope. The stops decide how much of the tooth is bent.",
+  "origin": "A well-known American patent is that of Herrick Aiken of 1830.",
+  "sources": [
+   {
+    "title": "Hammer Saw Set, The Saw Set Collector's Resource",
+    "url": "http://members.acmenet.net/~con12a/saw%20set%20website/hammerindex.htm"
+   },
+   {
+    "title": "Collecting Saw Sets, CRAFTS of New Jersey",
+    "url": "https://craftsofnj.org/collecting-saw-sets"
+   },
+   {
+    "title": "A Brief History of Saw Setting, St. Augustine Lighthouse & Maritime Museum",
+    "url": "https://www.staugustinelighthouse.org/2015/12/02/whats-in-a-collection-a-brief-history-of-saw-setting/"
+   }
+  ]
+ },
+ {
+  "id": "asari-tsuchi",
+  "name": "asari-tsuchi",
+  "native": {
+   "text": "アサリ槌",
+   "lang": "ja",
+   "say": "asari-tsuchi"
+  },
+  "gloss": "hammer for setting Japanese saws",
+  "group": "saw-sharpening",
+  "use": "For setting the teeth of Japanese saws.",
+  "parts": [
+   "small hammer with thin pointed ends",
+   "handle",
+   "small anvil"
+  ],
+  "how": "The teeth lie over the rounded edge of a small anvil. Every other tooth gets one light, even tap from the thin end of the hammer. The saw is then turned over. The teeth are hard and can break, so it needs practice.",
+  "sources": [
+   {
+    "title": "Saw sharpening tools, Takenaka Carpentry Tools Museum (in Japanese)",
+    "url": "https://www.dougukan.jp/tools/47"
+   },
+   {
+    "title": "鋸の目立て, 木のメモ帳",
+    "url": "https://kinomemocho.com/hamono_noko_metate.html"
+   },
+   {
+    "title": "各部の名称・目立の要領, Kijima Seikō",
+    "url": "http://www.kijimaseikou.com/products/meishou.html"
+   }
+  ]
+ },
+ {
+  "id": "saw-vise",
+  "name": "saw vise",
+  "also": [
+   "saw clamp",
+   "saw chops"
+  ],
+  "gloss": "long jaws for filing saws",
+  "group": "saw-sharpening",
+  "use": "For holding a saw blade still while its teeth are filed.",
+  "parts": [
+   "two long thin jaws",
+   "clamping lever or screw",
+   "bench clamp"
+  ],
+  "how": "The blade is held just below the teeth, along as much of its length as possible. This stops the shaking and noise that spoil the filing. The saw is moved along when one part is done.",
+  "variants": "Two strips of wood in a bench vise do the same work. In Japan the saw is held between two boards, the noko-basami.",
+  "sources": [
+   {
+    "title": "How to Sharpen a Hand Saw: Files & Angles",
+    "url": "https://sensibledigs.com/how-to-sharpen-a-hand-saw/"
+   },
+   {
+    "title": "Saw Sharpening Supplies Buyer's Guide, Wood and Shop",
+    "url": "https://woodandshop.com/hand-saw-sharpening-tools-supplies/"
+   },
+   {
+    "title": "Saws and Saw Sharpening Tools, Jon Zimmers Antique Tools",
+    "url": "https://www.jonzimmersantiquetools.com/tools/saws.html"
+   },
+   {
+    "title": "Saw Sharpening Basics: Equipment, Blackburn Tools (PDF)",
+    "url": "https://www.blackburntools.com/articles/sharpening-pdfs/saw-sharpening-basics.pdf"
+   }
+  ]
+ },
+ {
+  "id": "saw-jointer",
+  "name": "saw jointer",
+  "gloss": "levels the tips of the teeth",
+  "group": "saw-sharpening",
+  "use": "For filing all the teeth of a saw to one height before they are shaped.",
+  "parts": [
+   "holder",
+   "flat file",
+   "guide lugs"
+  ],
+  "how": "The holder keeps a flat file square to the blade. It is run along the tips of the teeth until each one has a small bright flat. Short teeth show at once because the file misses them.",
+  "uncertain": "The name is also used for a gauge for the raker teeth of crosscut saws.",
+  "sources": [
+   {
+    "title": "How to Sharpen a Hand Saw: Files & Angles",
+    "url": "https://sensibledigs.com/how-to-sharpen-a-hand-saw/"
+   },
+   {
+    "title": "Disston Saw Jointer, Old Tool Shop",
+    "url": "https://oldtoolshop.com.au/product/disston-saw-jointer/?v=f77d8ed2dc48"
+   },
+   {
+    "title": "Saw Filing Treatise, Vintage Saws",
+    "url": "https://www.vintagesaws.com/library/primer/sharp.html"
+   },
+   {
+    "title": "Saw Sharpening Supplies Buyer's Guide, Wood and Shop",
+    "url": "https://woodandshop.com/hand-saw-sharpening-tools-supplies/"
+   }
+  ]
+ },
+ {
+  "id": "veneer-hammer",
+  "name": "veneer hammer",
+  "gloss": "presses veneer down by hand",
+  "group": "veneer-tools",
+  "use": "For laying veneer with hot hide glue, without a press.",
+  "parts": [
+   "wide thin blade of brass or steel",
+   "wooden head",
+   "handle"
+  ],
+  "how": "It is not used for striking. The blade is pushed over the veneer from the middle outward, like a squeegee. It drives out air and extra glue. The metal also cools the glue, which then grips.",
+  "sources": [
+   {
+    "title": "Veneer hammer, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Veneer_hammer"
+   },
+   {
+    "title": "Traditional Hide Glue Veneering, Popular Woodworking",
+    "url": "https://www.popularwoodworking.com/techniques/traditional-hide-glue-veneering/"
+   },
+   {
+    "title": "Veneering Tools, The Woodworking Group",
+    "url": "https://www.thewoodworkinggroup.com/veneering-tools"
+   }
+  ]
+ },
+ {
+  "id": "veneer-saw",
+  "name": "veneer saw",
+  "gloss": "small saw for cutting veneer",
+  "group": "veneer-tools",
+  "use": "For cutting veneer straight along a rule.",
+  "parts": [
+   "short curved blade",
+   "fine teeth",
+   "offset handle"
+  ],
+  "how": "The flat side of the blade runs against a metal straightedge. The teeth have no set on that side, so the saw keeps tight to the rule. A few light strokes cut through.",
+  "sources": [
+   {
+    "title": "Traditional Hide Glue Veneering, Popular Woodworking",
+    "url": "https://www.popularwoodworking.com/techniques/traditional-hide-glue-veneering/"
+   },
+   {
+    "title": "Restoring Veneer on an Antique Table Top, WWGOA",
+    "url": "https://www.wwgoa.com/post/repair-veneer-on-an-antique"
+   },
+   {
+    "title": "Veneering Tools, The Woodworking Group",
+    "url": "https://www.thewoodworkinggroup.com/veneering-tools"
+   }
+  ]
+ },
+ {
+  "id": "veneer-punch",
+  "name": "veneer punch",
+  "gloss": "cuts matching patches",
+  "group": "veneer-tools",
+  "use": "For replacing a knot or damaged spot in veneer.",
+  "parts": [
+   "brass handle",
+   "sharp cutter of uneven shape",
+   "spring or foam ejector"
+  ],
+  "how": "One mallet blow cuts the bad spot out. The same punch cuts a patch of the same shape from a sound piece. The patch then fits exactly, and its wavy outline is hard to see.",
+  "size": "Sold from about 13 mm to 52 mm across.",
+  "sources": [
+   {
+    "title": "Veneer Punch 25mm, Veneer Systems",
+    "url": "https://veneersystems.com/product/veneer-punch-25mm/"
+   },
+   {
+    "title": "Veneer Punch 52mm, Veneer Systems",
+    "url": "https://veneersystems.com/product/veneer-punch-52mm/"
+   },
+   {
+    "title": "Lifting, Blistered, and Missing Veneer, Out of Wood",
+    "url": "https://outofwood.works/resources/veneer-repair/"
+   }
+  ]
+ },
+ {
+  "id": "stringing-cutter",
+  "name": "stringing cutter",
+  "also": [
+   "inlay cutter",
+   "radius cutter",
+   "string inlay tool"
+  ],
+  "gloss": "cuts thin grooves for inlay lines",
+  "group": "veneer-tools",
+  "use": "For cutting the narrow grooves that hold inlaid lines of wood, called stringing.",
+  "parts": [
+   "beam or arm",
+   "small scraping cutter",
+   "fence or centre point"
+  ],
+  "how": "The straight type has a fence that follows the edge, like a marking gauge. The radius type turns about a point and cuts curves. The groove is made a little deeper with each pass. A thin strip of wood is then glued in and cut flush.",
+  "size": "One radius cutter makes curves from 17 to 102 mm (11/16 to 4 in) in radius. Its cutter is 0.8 mm (.031 in) thick.",
+  "sources": [
+   {
+    "title": "4 Hand Tools for Stringing, Popular Woodworking",
+    "url": "https://www.popularwoodworking.com/editors-blog/4-hand-tools-stringing/"
+   },
+   {
+    "title": "Latta Inlay Tools, Red Rose Reproductions",
+    "url": "https://redrosereproductions.com/latta-inlay-tools/"
+   }
+  ]
+ },
+ {
+  "id": "inlay-slicing-gauge",
+  "name": "inlay slicing gauge",
+  "gloss": "cuts veneer into thin strips",
+  "group": "veneer-tools",
+  "use": "For cutting strips for inlaid lines from a sheet of veneer.",
+  "parts": [
+   "beam",
+   "fence",
+   "small knife"
+  ],
+  "how": "The fence runs along the straight edge of the veneer. The knife cuts through and frees a strip of even width.",
+  "variants": "The thicknessing gauge is its partner. Strips are pulled past its two cutters, one rough and one fine, until they fit the groove.",
+  "sources": [
+   {
+    "title": "Inlay Slicing Gauge, Classic Hand Tools",
+    "url": "https://www.classichandtools.com/inlay-slicing-gauge/p4269"
+   },
+   {
+    "title": "Latta Inlay Tools, Red Rose Reproductions",
+    "url": "https://redrosereproductions.com/latta-inlay-tools/"
+   },
+   {
+    "title": "4 Hand Tools for Stringing, Popular Woodworking",
+    "url": "https://www.popularwoodworking.com/editors-blog/4-hand-tools-stringing/"
+   },
+   {
+    "title": "Inlay Thicknessing Gauge, Classic Hand Tools",
+    "url": "https://www.classichandtools.com/inlay-thicknessing-gauge/p4268"
+   }
+  ]
+ },
+ {
+  "id": "shoulder-knife",
+  "name": "shoulder knife",
+  "gloss": "long knife held on the shoulder",
+  "group": "veneer-tools",
+  "use": "For cutting veneer for inlay and marquetry.",
+  "parts": [
+   "long curved wooden handle",
+   "small blade"
+  ],
+  "how": "The end of the handle rests on the shoulder. Both hands guide the blade, and the weight of the body presses it down. This gives more force and control than a short knife.",
+  "origin": "An old tool for inlay. The fretsaw later took over most of its work.",
+  "sources": [
+   {
+    "title": "Shoulder knife, MOT",
+    "url": "https://www.mot.be/resource/Tool/shoulder-knife?lang=en"
+   },
+   {
+    "title": "1975 Pfeil Shoulder Knife, Fine Woodworking",
+    "url": "https://www.finewoodworking.com/forum/1975-pfeil-shoulder-knife"
+   }
+  ]
+ },
+ {
+  "id": "caul",
+  "name": "caul",
+  "gloss": "board that spreads clamp pressure",
+  "group": "veneer-tools",
+  "use": "For pressing veneer or joints evenly.",
+  "parts": [
+   "stiff flat or curved board",
+   "paper or wax to stop sticking"
+  ],
+  "how": "The caul lies between the clamps and the work. It spreads the force of a few clamps over the whole surface. A strip that is slightly bowed presses the middle first when its ends are clamped.",
+  "variants": "A heated caul is used with hide glue. A bag of hot sand works on curved surfaces.",
+  "sources": [
+   {
+    "title": "Caul Veneering Technique, Rockler",
+    "url": "https://www.rockler.com/learn/veneering-wide-panels"
+   },
+   {
+    "title": "How to Make a Shop-Made Veneer Press, Rockler",
+    "url": "https://www.rockler.com/learn/shop-made-veneer-press"
+   },
+   {
+    "title": "How to Fix Veneer, Viridian Eclection",
+    "url": "https://viridianeclection.com/blogs/news/how-to-fix-veneer-repairing-lifting-bubbles-and-missing-pieces"
+   },
+   {
+    "title": "Applying veneer to an existing cabinet, WoodenBoat Forum",
+    "url": "https://forum.woodenboat.com/forum/building-repair/185679-"
+   }
+  ],
+  "uncertain": "The hot sand bag comes from one report by a woodworker."
+ },
+ {
+  "id": "veneer-press",
+  "name": "veneer press",
+  "gloss": "frame with screws and flat boards",
+  "group": "veneer-tools",
+  "use": "For gluing veneer to a panel under even pressure.",
+  "parts": [
+   "strong frame",
+   "several press screws",
+   "cross bearers",
+   "two flat platens"
+  ],
+  "how": "The panel lies between two flat boards. Bearers across the top carry the force of the screws. The middle is tightened first, so that the glue moves outward. The boards must be very flat.",
+  "size": "Press screws of 230 or 300 mm (9 or 12 in) are used by one builder.",
+  "sources": [
+   {
+    "title": "How to Make a Shop-Made Veneer Press, Rockler",
+    "url": "https://www.rockler.com/learn/shop-made-veneer-press"
+   },
+   {
+    "title": "Building a single screw veneer press, Fine Woodworking",
+    "url": "https://www.finewoodworking.com/forum/can-you-advise-on-building-a-single-screw-veneer-press"
+   },
+   {
+    "title": "Making a veneer cold press, Woodwork Forums",
+    "url": "https://www.woodworkforums.com/archive/index.php/t-147268.html"
+   }
+  ]
+ },
+ {
+  "id": "steam-box",
+  "name": "steam box",
+  "also": [
+   "steam chest"
+  ],
+  "gloss": "heats wood until it bends",
+  "group": "bending",
+  "use": "For making wood soft enough to bend.",
+  "parts": [
+   "long closed box or pipe",
+   "racks",
+   "boiler",
+   "hose",
+   "vent"
+  ],
+  "how": "Steam from a boiler fills the box round the wood. About one hour is needed for each 25 mm of thickness. The wood is then taken out and bent at once, because it cools in less than a minute or so. It is held in shape until it is dry.",
+  "sources": [
+   {
+    "title": "Steam box, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Steam_box"
+   },
+   {
+    "title": "Steam bending, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Steam_bending"
+   },
+   {
+    "title": "Guide to Bending Wood, Flexmakr",
+    "url": "https://flexmakr.com/blogs/wood-bending/guide-to-bending-wood"
+   }
+  ]
+ },
+ {
+  "id": "bending-strap",
+  "name": "bending strap",
+  "also": [
+   "compression strap"
+  ],
+  "gloss": "steel band that stops splitting",
+  "group": "bending",
+  "use": "For bending thick wood without breaking its outer side.",
+  "parts": [
+   "flexible steel strap",
+   "two end blocks",
+   "handles or levers"
+  ],
+  "how": "The hot wood is placed on the strap, tight between the end blocks. The strap is on the outside of the bend. It keeps the outer side from stretching, so the inner side is squeezed shorter instead. The strap comes off after an hour or so, or it can stain the wood.",
+  "sources": [
+   {
+    "title": "Specialty Treatments, Wood Handbook chapter 19, Forest Products Laboratory",
+    "url": "https://www.fpl.fs.usda.gov/documnts/fplgtr/fplgtr190/chapter_19.pdf"
+   },
+   {
+    "title": "Steam-bending properties of southern pine, US Forest Service",
+    "url": "https://research.fs.usda.gov/treesearch/24140"
+   },
+   {
+    "title": "Steam Bending, DT Online",
+    "url": "https://wiki.dtonline.org/index.php/Steam_Bending"
+   },
+   {
+    "title": "Bending Solid Wood to Form, USDA Agriculture Handbook 125",
+    "url": "http://www.woodbodger.com/wp-content/uploads/2012/05/Bending-Solid-Wood-To-Form.pdf"
+   }
+  ]
+ },
+ {
+  "id": "bending-form",
+  "name": "bending form",
+  "also": [
+   "former",
+   "bending jig"
+  ],
+  "gloss": "shape that wood is bent round",
+  "group": "bending",
+  "use": "For giving steamed or laminated wood its curve and holding it until it sets.",
+  "parts": [
+   "thick curved block",
+   "base",
+   "holes for clamps or pegs"
+  ],
+  "how": "One end of the hot wood is fixed to the form. The wood is then pulled round and clamped to it. It springs back a little when it comes off, and less if it has dried on the form.",
+  "sources": [
+   {
+    "title": "Bending Solid Wood to Form, USDA Agriculture Handbook 125",
+    "url": "http://www.woodbodger.com/wp-content/uploads/2012/05/Bending-Solid-Wood-To-Form.pdf"
+   },
+   {
+    "title": "Steam bending, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Steam_bending"
+   },
+   {
+    "title": "Steam Bending, DT Online",
+    "url": "https://wiki.dtonline.org/index.php/Steam_Bending"
+   }
+  ]
+ },
+ {
+  "id": "bending-iron",
+  "name": "bending iron",
+  "also": [
+   "hot pipe"
+  ],
+  "gloss": "hot pipe for thin wood",
+  "group": "bending",
+  "use": "For bending thin strips, such as the sides of guitars and violins.",
+  "parts": [
+   "oval or round metal tube",
+   "heater",
+   "stand or clamp"
+  ],
+  "how": "The thin wood is damped and rocked over the hot metal. The heat drives steam into the wood, and it bends under the pressure of the hands. It keeps the curve almost at once. Too much heat burns the wood.",
+  "size": "It is for wood up to about 3 mm (1/8 in) thick. The metal is at about 175 to 205 degrees C.",
+  "uncertain": "One guide gives a lower heat, about 125 to 150 degrees C.",
+  "sources": [
+   {
+    "title": "Bending Sides With a Bending Iron, StewMac",
+    "url": "https://www.stewmac.com/video-and-ideas/online-resources/learn-about-building-instruments-and-kits/bending-sides-with-a-bending-iron/"
+   },
+   {
+    "title": "The Luthier, Part III: Steam Bending",
+    "url": "https://shardsofthedarkage.blogspot.com/2015/10/the-luthier-part-iii-steam-bending.html"
+   },
+   {
+    "title": "Bending Sides With A Heated Pipe, Acoustic Guitar Forum",
+    "url": "https://www.acousticguitarforum.com/forums/showthread.php?t=510556"
+   },
+   {
+    "title": "Guide to Bending Wood, Flexmakr",
+    "url": "https://flexmakr.com/blogs/wood-bending/guide-to-bending-wood"
+   },
+   {
+    "title": "Guitar Side Bending Tools, The Art of Lutherie",
+    "url": "https://theartoflutherie.com/guitar-side-bending-tools/"
+   }
+  ]
+ },
+ {
+  "id": "glue-pot",
+  "name": "glue pot",
+  "also": [
+   "double boiler"
+  ],
+  "gloss": "double pot for hot glue",
+  "group": "glue-finish",
+  "use": "For melting hide glue without burning it.",
+  "parts": [
+   "outer pot for water",
+   "inner pot for glue",
+   "lid",
+   "handle"
+  ],
+  "how": "The glue is first soaked in cold water until soft. It goes in the inner pot, which hangs in hot water in the outer pot. The water keeps the glue from burning. The glue is used hot, and thin enough to run from the brush.",
+  "sources": [
+   {
+    "title": "Essentials of Woodworking, a Textbook for Schools",
+    "url": "https://www.gutenberg.org/cache/epub/71855/pg71855-images.html"
+   },
+   {
+    "title": "Handwork in Wood, William Noyes (1910)",
+    "url": "https://www.gutenberg.org/files/20846/20846-h/20846-h.htm"
+   },
+   {
+    "title": "Woodworking for Beginners, Charles G. Wheeler",
+    "url": "https://www.gutenberg.org/files/43604/43604-h/43604-h.htm"
+   },
+   {
+    "title": "Elements of Woodwork, Charles A. King",
+    "url": "https://www.gutenberg.org/files/69019/69019-h/69019-h.htm"
+   }
+  ]
+ },
+ {
+  "id": "glue-brush",
+  "name": "glue brush",
+  "gloss": "round bristle brush for glue",
+  "group": "glue-finish",
+  "use": "For spreading hot glue on joints and veneer.",
+  "parts": [
+   "stiff bristles",
+   "binding",
+   "wooden handle"
+  ],
+  "how": "The brush is dipped in the pot and wiped on the rim. The hot glue is brushed on quickly, because it begins to set as it cools.",
+  "sources": [
+   {
+    "title": "Handicraft for Boys",
+    "url": "https://www.gutenberg.org/files/69989/old/69989-h/69989-h.htm"
+   },
+   {
+    "title": "Essentials of Woodworking, a Textbook for Schools",
+    "url": "https://www.gutenberg.org/cache/epub/71855/pg71855-images.html"
+   }
+  ]
+ },
+ {
+  "id": "sanding-block",
+  "name": "sanding block",
+  "also": [
+   "sandpaper block",
+   "cork rubber"
+  ],
+  "gloss": "flat block for sandpaper",
+  "group": "glue-finish",
+  "use": "For smoothing flat surfaces with sandpaper by hand.",
+  "parts": [
+   "cork or wooden block",
+   "sheet of sandpaper"
+  ],
+  "how": "The paper is wrapped round the block and rubbed along the grain. The block bears on the high places first, so the surface stays flat. Fingers alone would rub hollows. Paper with finer grit is used step by step.",
+  "variants": "Cork gives a little and suits the last smoothing. A hard block is better for making a surface flat.",
+  "size": "Sanding often ends at grit 150, 180 or 220.",
+  "sources": [
+   {
+    "title": "Sanding block, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Sanding_block"
+   },
+   {
+    "title": "Woodworking Tip Of The Week, Westfarthing Woodworks",
+    "url": "https://www.westfarthingwoodworks.com/woodworking-tip-week-2/"
+   },
+   {
+    "title": "Rules for Sanding Wood, Popular Woodworking",
+    "url": "https://www.popularwoodworking.com/finishing/rules-for-sanding-wood/"
+   },
+   {
+    "title": "How to Sand Woodwork by Hand, Family Handyman",
+    "url": "https://www.familyhandyman.com/project/how-to-sand-woodwork-by-hand/"
+   }
+  ]
+ },
+ {
+  "id": "polishing-rubber",
+  "name": "polishing rubber",
+  "also": [
+   "tampon",
+   "fad",
+   "muñeca"
+  ],
+  "gloss": "cloth pad for French polish",
+  "group": "glue-finish",
+  "use": "For putting on shellac in many very thin coats.",
+  "parts": [
+   "core of cotton or wool wadding",
+   "smooth cloth cover"
+  ],
+  "how": "The wadding takes up the shellac and the cover lets it through slowly. The pad is moved in circles and long strokes without stopping. A drop of oil keeps it from sticking. Too much shellac in the pad leaves ridges.",
+  "size": "The pad is about as big as a large egg.",
+  "origin": "French polishing became common in the early 19th century.",
+  "sources": [
+   {
+    "title": "French polish, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/French_polish"
+   },
+   {
+    "title": "Shellac guide, Ernst P.",
+    "url": "https://ernstp.se/eu/kunskapsbanken/schellack-guide-franskpolering"
+   },
+   {
+    "title": "How to French Polish, Rothko & Frost",
+    "url": "https://rothkoandfrost.com/blogs/stuff-you-should-know/how-to-french-polish-with-shellac-traditional-technique-guide"
+   }
+  ]
+ },
+ {
+  "id": "varnish-brush",
+  "name": "varnish brush",
+  "also": [
+   "finishing brush"
+  ],
+  "gloss": "flat brush for finishes",
+  "group": "glue-finish",
+  "use": "For putting varnish, shellac or paint on wood.",
+  "parts": [
+   "bristles",
+   "metal ferrule",
+   "handle"
+  ],
+  "how": "The bristles hold the varnish and let it out evenly. It is laid on and then smoothed with light strokes along the grain, using only the tips.",
+  "variants": "Natural bristle is for oil varnish and shellac. Synthetic bristle is for finishes with water, which make natural bristle spread. An oval brush holds more and goes round mouldings.",
+  "size": "About 50 to 100 mm (2 to 4 in) wide for large surfaces and 25 to 38 mm (1 to 1 1/2 in) for narrow parts.",
+  "sources": [
+   {
+    "title": "How to Apply Varnish with a Brush, Woodsmith",
+    "url": "https://www.woodsmith.com/article/brushing-a-varnish-finish/"
+   },
+   {
+    "title": "Brushes for Applying a Finish, Canadian Woodworking",
+    "url": "https://www2.canadianwoodworking.com/tipstechniques/brushes-applying-finish"
+   },
+   {
+    "title": "Brushes, Rags, Cloths, and Pads, Fine Woodworking",
+    "url": "https://www.finewoodworking.com/project-guides/finishing/brushes-rags-cloths-and-pads"
+   }
+  ]
+ },
+ {
+  "id": "polissoir",
+  "name": "polissoir",
+  "gloss": "straw bundle for polishing wood",
+  "group": "glue-finish",
+  "use": "For polishing bare wood and working wax into it.",
+  "parts": [
+   "tight bundle of straw or rush",
+   "cord or cloth binding"
+  ],
+  "how": "The end of the bundle is rubbed hard along the grain. It presses the wood fibres flat and smooth. With wax, the rubbing makes heat and pushes the wax into the pores. The rest of the wax is wiped off with cloth.",
+  "variants": "It can be used dry or first soaked in melted wax.",
+  "origin": "Described by Roubo in 18th-century France.",
+  "uncertain": "Roubo names it only for waxing. Writers disagree if it was made of rush or broom straw.",
+  "sources": [
+   {
+    "title": "Make and Use a Straw Polissoir, Lost Art Press",
+    "url": "https://blog.lostartpress.com/2019/08/08/make-and-use-a-straw-polissoir/"
+   },
+   {
+    "title": "Practical Hints for Using Your Polissoir, Don Williams (PDF)",
+    "url": "https://s3.amazonaws.com/theBarn/Articles/Tools/Williams,Don-Practical_Hints_for_Using_Your_Polissoir.pdf"
+   },
+   {
+    "title": "The Redneck Polissoir, Popular Woodworking",
+    "url": "https://www.popularwoodworking.com/finishing/redneck-polissoir/"
+   }
+  ]
+ },
+ {
+  "id": "uzukuri",
+  "name": "uzukuri",
+  "native": {
+   "text": "浮造",
+   "lang": "ja",
+   "say": "uzukuri"
+  },
+  "also": [
+   "浮造り",
+   "うづくり"
+  ],
+  "gloss": "root brush that raises the grain",
+  "group": "glue-finish",
+  "use": "For wearing away the soft parts of the grain so that the hard lines stand up.",
+  "parts": [
+   "bundle of kaya grass roots",
+   "hemp cord"
+  ],
+  "how": "The end of the bundle is rubbed along the grain of soft wood such as cedar. The soft spring wood wears down and the hard summer wood stays. Coarse roots are used for old wood and fine roots for new wood.",
+  "variants": "Workshops also use brush wheels.",
+  "sources": [
+   {
+    "title": "浮造, Wikipedia (Japanese)",
+    "url": "https://ja.wikipedia.org/wiki/%E6%B5%AE%E9%80%A0"
+   },
+   {
+    "title": "木材の浮造仕上げとは, Okajima Mokuzai",
+    "url": "https://www.okajimawood.co.jp/column/202506_01/"
+   }
+  ]
+ },
+ {
+  "id": "tokusa",
+  "name": "horsetail",
+  "native": {
+   "text": "木賊",
+   "lang": "ja",
+   "say": "tokusa"
+  },
+  "also": [
+   "Dutch rush",
+   "scouring rush"
+  ],
+  "gloss": "rough plant stems for smoothing",
+  "group": "glue-finish",
+  "use": "For the last smoothing of fine wooden objects.",
+  "parts": [
+   "dried stems",
+   "small board as backing"
+  ],
+  "how": "The stems of this plant hold tiny grains of silica. They are dried, wetted again and rubbed on the wood. They cut very finely and leave a smooth, soft shine.",
+  "variants": "In Japan, dried leaves of the muku tree are used after it for an even finer finish.",
+  "origin": "Horsetail was sold from Holland in the Middle Ages, which gave the name Dutch rush.",
+  "sources": [
+   {
+    "title": "Horsetail, CAMEO, Museum of Fine Arts Boston",
+    "url": "https://cameo.mfa.org/wiki/Horsetail"
+   },
+   {
+    "title": "No Need to Rush your Work, Pegs and Tails",
+    "url": "https://pegsandtails.wordpress.com/2009/12/27/no-need-to-rush-your-work/"
+   },
+   {
+    "title": "木賊, Kokeshi Wiki",
+    "url": "https://kokeshiwiki.com/?p=29705"
+   },
+   {
+    "title": "木賊(とくさ), 京都発・町家・大工はんなり日記",
+    "url": "https://blog.goo.ne.jp/ariari_1946/e/92218564fb44acb7ad391d7282807172"
+   },
+   {
+    "title": "ムクの葉の利用について",
+    "url": "https://note.com/shunsuke1020/n/n5aee426cc54f"
+   }
+  ]
+ },
+ {
+  "id": "sharkskin-rasp",
+  "name": "sharkskin rasp",
+  "native": {
+   "text": "鮫鑢",
+   "lang": "ja",
+   "say": "same-yasuri"
+  },
+  "also": [
+   "shagreen",
+   "鮫皮"
+  ],
+  "gloss": "dried skin used like sandpaper",
+  "group": "glue-finish",
+  "use": "For smoothing wood before sandpaper was common.",
+  "parts": [
+   "dried shark or ray skin",
+   "wooden backing"
+  ],
+  "how": "The skin is covered with small hard points. It is dried, glued to a piece of wood and rubbed on the work like a fine file.",
+  "uncertain": "Sources say little about how joiners used it.",
+  "sources": [
+   {
+    "title": "鮫皮, Wikipedia (Japanese)",
+    "url": "https://ja.wikipedia.org/wiki/%E9%AE%AB%E7%9A%AE"
+   },
+   {
+    "title": "鮫皮, Kotobank",
+    "url": "https://kotobank.jp/word/%E9%AE%AB%E7%9A%AE-512046"
+   },
+   {
+    "title": "No Need to Rush your Work, Pegs and Tails",
+    "url": "https://pegsandtails.wordpress.com/2009/12/27/no-need-to-rush-your-work/"
+   }
+  ]
+ }
+]

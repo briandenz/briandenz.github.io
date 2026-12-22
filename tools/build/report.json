@@ -1,0 +1,7449 @@
+{
+ "a-frame-level": {
+  "pass": true,
+  "pieces": 8,
+  "tris": 1768,
+  "worst": 0,
+  "size": [
+   430,
+   378,
+   70
+  ]
+ },
+ "air-cleaner": {
+  "pass": true,
+  "pieces": 10,
+  "tris": 3600,
+  "worst": 0,
+  "size": [
+   760,
+   545,
+   610
+  ]
+ },
+ "anahiki": {
+  "pass": true,
+  "pieces": 3,
+  "tris": 3768,
+  "worst": 0,
+  "size": [
+   737,
+   130,
+   28
+  ]
+ },
+ "angle-divider": {
+  "pass": true,
+  "pieces": 9,
+  "tris": 2184,
+  "worst": 0,
+  "size": [
+   92,
+   21,
+   203
+  ]
+ },
+ "archimedean-drill": {
+  "pass": true,
+  "pieces": 5,
+  "tris": 8374,
+  "worst": 0,
+  "size": [
+   32,
+   226,
+   32
+  ]
+ },
+ "ari-shakuri-ganna": {
+  "pass": true,
+  "pieces": 6,
+  "tris": 2978,
+  "worst": 0,
+  "size": [
+   340,
+   145,
+   64
+  ]
+ },
+ "asari-tsuchi": {
+  "pass": true,
+  "pieces": 2,
+  "tris": 3010,
+  "worst": 0,
+  "size": [
+   229,
+   90,
+   14
+  ]
+ },
+ "ashibumi-rokuro": {
+  "pass": true,
+  "pieces": 18,
+  "tris": 9840,
+  "worst": 0.92,
+  "size": [
+   1450,
+   755,
+   400
+  ]
+ },
+ "atedai": {
+  "pass": true,
+  "pieces": 9,
+  "tris": 520,
+  "worst": 0,
+  "size": [
+   1000,
+   160,
+   280
+  ]
+ },
+ "auger-bit": {
+  "pass": true,
+  "pieces": 2,
+  "tris": 4750,
+  "worst": 0,
+  "size": [
+   50,
+   226,
+   31
+  ]
+ },
+ "azebiki": {
+  "pass": true,
+  "pieces": 5,
+  "tris": 4296,
+  "worst": 0,
+  "size": [
+   540,
+   136,
+   135
+  ]
+ },
+ "back-bent-gouge": {
+  "pass": true,
+  "pieces": 3,
+  "tris": 7996,
+  "worst": 0,
+  "size": [
+   256,
+   31,
+   31
+  ]
+ },
+ "back-knife-lathe": {
+  "pass": true,
+  "pieces": 25,
+  "tris": 12278,
+  "worst": 0,
+  "size": [
+   1410,
+   1222,
+   504
+  ]
+ },
+ "backing-knife": {
+  "pass": true,
+  "pieces": 5,
+  "tris": 9130,
+  "worst": 0.01,
+  "size": [
+   311,
+   36,
+   154
+  ]
+ },
+ "badger-plane": {
+  "pass": true,
+  "pieces": 6,
+  "tris": 2786,
+  "worst": 0,
+  "size": [
+   430,
+   160,
+   72
+  ]
+ },
+ "bae-daepae": {
+  "pass": true,
+  "pieces": 4,
+  "tris": 1852,
+  "worst": 0,
+  "size": [
+   210,
+   100,
+   76
+  ]
+ },
+ "band-clamp": {
+  "pass": true,
+  "pieces": 13,
+  "tris": 3488,
+  "worst": 0,
+  "size": [
+   323,
+   52,
+   365
+  ]
+ },
+ "band-headrig": {
+  "pass": true,
+  "pieces": 25,
+  "tris": 13632,
+  "worst": 53.95,
+  "size": [
+   4700,
+   3466,
+   2094
+  ]
+ },
+ "band-resaw": {
+  "pass": true,
+  "pieces": 26,
+  "tris": 13380,
+  "worst": 0,
+  "size": [
+   1040,
+   2170,
+   945
+  ]
+ },
+ "bandsaw": {
+  "pass": true,
+  "pieces": 23,
+  "tris": 12464,
+  "worst": 40.47,
+  "size": [
+   589,
+   1790,
+   460
+  ]
+ },
+ "bark-spud": {
+  "pass": true,
+  "pieces": 3,
+  "tris": 4866,
+  "worst": 0,
+  "size": [
+   1001,
+   42,
+   88
+  ]
+ },
+ "beading-parting-tool": {
+  "pass": true,
+  "pieces": 3,
+  "tris": 4772,
+  "worst": 0,
+  "size": [
+   388,
+   33,
+   29
+  ]
+ },
+ "beam-boring-machine": {
+  "pass": true,
+  "pieces": 19,
+  "tris": 14442,
+  "worst": 11.88,
+  "size": [
+   660,
+   696,
+   420
+  ]
+ },
+ "beam-saw": {
+  "pass": true,
+  "pieces": 21,
+  "tris": 5544,
+  "worst": 233.1,
+  "size": [
+   3320,
+   1500,
+   3250
+  ]
+ },
+ "beam-saw-portable": {
+  "pass": true,
+  "pieces": 11,
+  "tris": 9596,
+  "worst": 0.07,
+  "size": [
+   1114,
+   438,
+   330
+  ]
+ },
+ "bearded-axe": {
+  "pass": true,
+  "pieces": 4,
+  "tris": 5228,
+  "worst": 0,
+  "size": [
+   651,
+   187,
+   33
+  ]
+ },
+ "bedan": {
+  "pass": true,
+  "pieces": 3,
+  "tris": 4864,
+  "worst": 0,
+  "size": [
+   398,
+   34,
+   30
+  ]
+ },
+ "beetle": {
+  "pass": true,
+  "pieces": 5,
+  "tris": 4544,
+  "worst": 0,
+  "size": [
+   874,
+   264,
+   156
+  ]
+ },
+ "bell-hangers-bit": {
+  "pass": true,
+  "pieces": 4,
+  "tris": 3950,
+  "worst": 0,
+  "size": [
+   60,
+   398,
+   29
+  ]
+ },
+ "belt-disc-sander": {
+  "pass": true,
+  "pieces": 21,
+  "tris": 4400,
+  "worst": 1.61,
+  "size": [
+   722,
+   378,
+   401
+  ]
+ },
+ "belt-grinder": {
+  "pass": true,
+  "pieces": 14,
+  "tris": 7390,
+  "worst": 0,
+  "size": [
+   590,
+   465,
+   347
+  ]
+ },
+ "belt-sander-portable": {
+  "pass": true,
+  "pieces": 11,
+  "tris": 10642,
+  "worst": 0.06,
+  "size": [
+   354,
+   174,
+   101
+  ]
+ },
+ "belt-sander-stationary": {
+  "pass": true,
+  "pieces": 15,
+  "tris": 3560,
+  "worst": 29.79,
+  "size": [
+   805,
+   886,
+   448
+  ]
+ },
+ "ben-adze": {
+  "pass": true,
+  "pieces": 4,
+  "tris": 4212,
+  "worst": 0,
+  "size": [
+   851,
+   356,
+   71
+  ]
+ },
+ "bench-cradle": {
+  "pass": true,
+  "pieces": 3,
+  "tris": 136,
+  "worst": 0,
+  "size": [
+   578,
+   90,
+   92
+  ]
+ },
+ "bench-dog": {
+  "pass": true,
+  "pieces": 5,
+  "tris": 1386,
+  "worst": 0.85,
+  "size": [
+   230,
+   129,
+   104
+  ]
+ },
+ "bench-grinder": {
+  "pass": true,
+  "pieces": 15,
+  "tris": 12512,
+  "worst": 0,
+  "size": [
+   386,
+   299,
+   405
+  ]
+ },
+ "bench-hook": {
+  "pass": true,
+  "pieces": 5,
+  "tris": 268,
+  "worst": 0,
+  "size": [
+   460,
+   107,
+   405
+  ]
+ },
+ "bench-knife": {
+  "pass": true,
+  "pieces": 3,
+  "tris": 2460,
+  "worst": 0,
+  "size": [
+   154,
+   27,
+   32
+  ]
+ },
+ "bench-rabbet-plane": {
+  "pass": true,
+  "pieces": 13,
+  "tris": 7012,
+  "worst": 0,
+  "size": [
+   500,
+   127,
+   156
+  ]
+ },
+ "benchtop-planer": {
+  "pass": true,
+  "pieces": 29,
+  "tris": 10404,
+  "worst": 0,
+  "size": [
+   940,
+   492,
+   479
+  ]
+ },
+ "bending-form": {
+  "pass": true,
+  "pieces": 13,
+  "tris": 2036,
+  "worst": 0,
+  "size": [
+   490,
+   74,
+   245
+  ]
+ },
+ "bending-iron": {
+  "pass": true,
+  "pieces": 5,
+  "tris": 1476,
+  "worst": 0,
+  "size": [
+   311,
+   172,
+   178
+  ]
+ },
+ "bending-press": {
+  "pass": true,
+  "pieces": 13,
+  "tris": 4320,
+  "worst": 0,
+  "size": [
+   1560,
+   2320,
+   600
+  ]
+ },
+ "bending-strap": {
+  "pass": true,
+  "pieces": 12,
+  "tris": 3020,
+  "worst": 0,
+  "size": [
+   629,
+   72,
+   323
+  ]
+ },
+ "bevel-edge-chisel": {
+  "pass": true,
+  "pieces": 3,
+  "tris": 7608,
+  "worst": 0,
+  "size": [
+   265,
+   31,
+   31
+  ]
+ },
+ "bian-bao": {
+  "pass": true,
+  "pieces": 4,
+  "tris": 288,
+  "worst": 0,
+  "size": [
+   320,
+   120,
+   58
+  ]
+ },
+ "billhook": {
+  "pass": true,
+  "pieces": 4,
+  "tris": 3500,
+  "worst": 0,
+  "size": [
+   411,
+   107,
+   35
+  ]
+ },
+ "birdcage-awl": {
+  "pass": true,
+  "pieces": 3,
+  "tris": 2554,
+  "worst": 0,
+  "size": [
+   130,
+   27,
+   27
+  ]
+ },
+ "birds-mouth-table": {
+  "pass": true,
+  "pieces": 10,
+  "tris": 7804,
+  "worst": 1.2,
+  "size": [
+   280,
+   261,
+   557
+  ]
+ },
+ "bisaigue": {
+  "pass": true,
+  "pieces": 3,
+  "tris": 1278,
+  "worst": 0,
+  "size": [
+   1153,
+   36,
+   217
+  ]
+ },
+ "biscuit-joiner": {
+  "pass": true,
+  "pieces": 9,
+  "tris": 5664,
+  "worst": 0,
+  "size": [
+   490,
+   126,
+   230
+  ]
+ },
+ "bit-stop": {
+  "pass": true,
+  "pieces": 8,
+  "tris": 7366,
+  "worst": 0,
+  "size": [
+   64,
+   218,
+   49
+  ]
+ },
+ "block-plane": {
+  "pass": true,
+  "pieces": 8,
+  "tris": 4840,
+  "worst": 0,
+  "size": [
+   156,
+   43,
+   46
+  ]
+ },
+ "board-edger": {
+  "pass": true,
+  "pieces": 22,
+  "tris": 7734,
+  "worst": 41.21,
+  "size": [
+   3900,
+   1280,
+   890
+  ]
+ },
+ "bow-drill": {
+  "pass": true,
+  "pieces": 7,
+  "tris": 6496,
+  "worst": 0,
+  "size": [
+   504,
+   295,
+   125
+  ]
+ },
+ "bow-lathe": {
+  "pass": true,
+  "pieces": 12,
+  "tris": 9428,
+  "worst": 0.34,
+  "size": [
+   420,
+   235,
+   728
+  ]
+ },
+ "bow-saw": {
+  "pass": true,
+  "pieces": 12,
+  "tris": 13196,
+  "worst": 0,
+  "size": [
+   550,
+   279,
+   30
+  ]
+ },
+ "bowl-adze": {
+  "pass": true,
+  "pieces": 3,
+  "tris": 5140,
+  "worst": 0,
+  "size": [
+   242,
+   169,
+   65
+  ]
+ },
+ "bowl-coring-tool": {
+  "pass": true,
+  "pieces": 9,
+  "tris": 9246,
+  "worst": 0,
+  "size": [
+   660,
+   179,
+   263
+  ]
+ },
+ "bowl-gouge": {
+  "pass": true,
+  "pieces": 3,
+  "tris": 5494,
+  "worst": 0.01,
+  "size": [
+   540,
+   39,
+   35
+  ]
+ },
+ "bowl-horse": {
+  "pass": true,
+  "pieces": 14,
+  "tris": 4894,
+  "worst": 0,
+  "size": [
+   1512,
+   763,
+   428
+  ]
+ },
+ "bowl-lathe": {
+  "pass": true,
+  "pieces": 15,
+  "tris": 11130,
+  "worst": 65.92,
+  "size": [
+   1386,
+   1310,
+   547
+  ]
+ },
+ "box-scraper": {
+  "pass": true,
+  "pieces": 7,
+  "tris": 4208,
+  "worst": 0,
+  "size": [
+   308,
+   205,
+   68
+  ]
+ },
+ "brad-nailer": {
+  "pass": true,
+  "pieces": 16,
+  "tris": 13402,
+  "worst": 0.28,
+  "size": [
+   280,
+   210,
+   81
+  ]
+ },
+ "brad-point-bit": {
+  "pass": true,
+  "pieces": 2,
+  "tris": 3776,
+  "worst": 0,
+  "size": [
+   44,
+   157,
+   23
+  ]
+ },
+ "brad-pusher": {
+  "pass": true,
+  "pieces": 6,
+  "tris": 4582,
+  "worst": 0,
+  "size": [
+   64,
+   178,
+   52
+  ]
+ },
+ "bradawl": {
+  "pass": true,
+  "pieces": 3,
+  "tris": 3292,
+  "worst": 0,
+  "size": [
+   134,
+   25,
+   25
+  ]
+ },
+ "breast-auger": {
+  "pass": true,
+  "pieces": 5,
+  "tris": 7302,
+  "worst": 0.45,
+  "size": [
+   340,
+   564,
+   116
+  ]
+ },
+ "breast-drill": {
+  "pass": true,
+  "pieces": 12,
+  "tris": 15922,
+  "worst": 0,
+  "size": [
+   212,
+   518,
+   114
+  ]
+ },
+ "broad-axe": {
+  "pass": true,
+  "pieces": 4,
+  "tris": 4368,
+  "worst": 0,
+  "size": [
+   729,
+   248,
+   107
+  ]
+ },
+ "brush-sander": {
+  "pass": true,
+  "pieces": 25,
+  "tris": 5872,
+  "worst": 0,
+  "size": [
+   1335,
+   1250,
+   824
+  ]
+ },
+ "buck-saw": {
+  "pass": true,
+  "pieces": 10,
+  "tris": 6976,
+  "worst": 8.6,
+  "size": [
+   734,
+   572,
+   300
+  ]
+ },
+ "bullnose-plane": {
+  "pass": true,
+  "pieces": 6,
+  "tris": 2384,
+  "worst": 0,
+  "size": [
+   105,
+   42,
+   25
+  ]
+ },
+ "bundaxt": {
+  "pass": true,
+  "pieces": 4,
+  "tris": 5416,
+  "worst": 0,
+  "size": [
+   816,
+   264,
+   32
+  ]
+ },
+ "bung-borer": {
+  "pass": true,
+  "pieces": 5,
+  "tris": 6518,
+  "worst": 0,
+  "size": [
+   300,
+   349,
+   81
+  ]
+ },
+ "burnisher": {
+  "pass": true,
+  "pieces": 3,
+  "tris": 4264,
+  "worst": 0,
+  "size": [
+   230,
+   30,
+   30
+  ]
+ },
+ "butt-chisel": {
+  "pass": true,
+  "pieces": 3,
+  "tris": 6828,
+  "worst": 0,
+  "size": [
+   158,
+   33,
+   33
+  ]
+ },
+ "buzz-shave": {
+  "pass": true,
+  "pieces": 3,
+  "tris": 3980,
+  "worst": 0,
+  "size": [
+   410,
+   78,
+   50
+  ]
+ },
+ "c-clamp": {
+  "pass": true,
+  "pieces": 6,
+  "tris": 5694,
+  "worst": 0,
+  "size": [
+   211,
+   193,
+   76
+  ]
+ },
+ "cabinet-rasp": {
+  "pass": true,
+  "pieces": 3,
+  "tris": 6992,
+  "worst": 0,
+  "size": [
+   368,
+   30,
+   30
+  ]
+ },
+ "cabinet-scraper": {
+  "pass": true,
+  "pieces": 6,
+  "tris": 6526,
+  "worst": 0.02,
+  "size": [
+   272,
+   64,
+   66
+  ]
+ },
+ "cabinet-screwdriver": {
+  "pass": true,
+  "pieces": 3,
+  "tris": 4000,
+  "worst": 0,
+  "size": [
+   275,
+   34,
+   28
+  ]
+ },
+ "cabinet-table-saw": {
+  "pass": true,
+  "pieces": 25,
+  "tris": 12696,
+  "worst": 0,
+  "size": [
+   958,
+   995,
+   1126
+  ]
+ },
+ "cam-clamp": {
+  "pass": true,
+  "pieces": 10,
+  "tris": 1372,
+  "worst": 0,
+  "size": [
+   274,
+   338,
+   68
+  ]
+ },
+ "cant-hook": {
+  "pass": true,
+  "pieces": 7,
+  "tris": 6244,
+  "worst": 0,
+  "size": [
+   1280,
+   308,
+   420
+  ]
+ },
+ "captive-ring-tool": {
+  "pass": true,
+  "pieces": 3,
+  "tris": 5132,
+  "worst": 0,
+  "size": [
+   408,
+   35,
+   30
+  ]
+ },
+ "carbide-turning-tool": {
+  "pass": true,
+  "pieces": 5,
+  "tris": 5112,
+  "worst": 0,
+  "size": [
+   451,
+   38,
+   33
+  ]
+ },
+ "carcass-saw": {
+  "pass": true,
+  "pieces": 5,
+  "tris": 6582,
+  "worst": 0,
+  "size": [
+   374,
+   114,
+   22
+  ]
+ },
+ "card-scraper": {
+  "pass": true,
+  "pieces": 2,
+  "tris": 240,
+  "worst": 0,
+  "size": [
+   210,
+   84,
+   270
+  ]
+ },
+ "carpenters-adze": {
+  "pass": true,
+  "pieces": 3,
+  "tris": 5002,
+  "worst": 0.04,
+  "size": [
+   881,
+   237,
+   111
+  ]
+ },
+ "carpenters-axe": {
+  "pass": true,
+  "pieces": 4,
+  "tris": 5604,
+  "worst": 0,
+  "size": [
+   508,
+   175,
+   29
+  ]
+ },
+ "carpenters-chainsaw": {
+  "pass": true,
+  "pieces": 15,
+  "tris": 10054,
+  "worst": 0.16,
+  "size": [
+   643,
+   504,
+   275
+  ]
+ },
+ "carpenters-pencil": {
+  "pass": true,
+  "pieces": 5,
+  "tris": 340,
+  "worst": 0,
+  "size": [
+   176,
+   7,
+   15
+  ]
+ },
+ "carvers-mallet": {
+  "pass": true,
+  "pieces": 2,
+  "tris": 6916,
+  "worst": 0,
+  "size": [
+   251,
+   94,
+   93
+  ]
+ },
+ "carvers-screw": {
+  "pass": true,
+  "pieces": 4,
+  "tris": 9994,
+  "worst": 0,
+  "size": [
+   190,
+   295,
+   160
+  ]
+ },
+ "carving-axe": {
+  "pass": true,
+  "pieces": 4,
+  "tris": 5314,
+  "worst": 0,
+  "size": [
+   391,
+   160,
+   30
+  ]
+ },
+ "carving-chisel": {
+  "pass": true,
+  "pieces": 4,
+  "tris": 5684,
+  "worst": 0,
+  "size": [
+   249,
+   31,
+   31
+  ]
+ },
+ "carving-disc-grinder": {
+  "pass": true,
+  "pieces": 11,
+  "tris": 8294,
+  "worst": 0.28,
+  "size": [
+   344,
+   86,
+   208
+  ]
+ },
+ "carving-duplicator": {
+  "pass": true,
+  "pieces": 18,
+  "tris": 9708,
+  "worst": 5.96,
+  "size": [
+   840,
+   376,
+   680
+  ]
+ },
+ "carving-gouge": {
+  "pass": true,
+  "pieces": 3,
+  "tris": 6092,
+  "worst": 0,
+  "size": [
+   249,
+   31,
+   31
+  ]
+ },
+ "carving-punch": {
+  "pass": true,
+  "pieces": 2,
+  "tris": 2552,
+  "worst": 0,
+  "size": [
+   68,
+   118,
+   50
+  ]
+ },
+ "carving-skew": {
+  "pass": true,
+  "pieces": 4,
+  "tris": 5968,
+  "worst": 0,
+  "size": [
+   249,
+   31,
+   31
+  ]
+ },
+ "carving-stand": {
+  "pass": true,
+  "pieces": 9,
+  "tris": 8928,
+  "worst": 0,
+  "size": [
+   582,
+   1242,
+   512
+  ]
+ },
+ "case-clamp": {
+  "pass": true,
+  "pieces": 20,
+  "tris": 4004,
+  "worst": 0,
+  "size": [
+   1700,
+   2160,
+   664
+  ]
+ },
+ "cats-paw": {
+  "pass": true,
+  "pieces": 1,
+  "tris": 1758,
+  "worst": 0,
+  "size": [
+   299,
+   35,
+   23
+  ]
+ },
+ "caul": {
+  "pass": true,
+  "pieces": 12,
+  "tris": 10648,
+  "worst": 0,
+  "size": [
+   308,
+   142,
+   238
+  ]
+ },
+ "caulking-mallet": {
+  "pass": true,
+  "pieces": 7,
+  "tris": 4606,
+  "worst": 0,
+  "size": [
+   413,
+   328,
+   63
+  ]
+ },
+ "centre-bead-plane": {
+  "pass": true,
+  "pieces": 4,
+  "tris": 1306,
+  "worst": 0,
+  "size": [
+   286,
+   153,
+   70
+  ]
+ },
+ "centre-bit": {
+  "pass": true,
+  "pieces": 2,
+  "tris": 1262,
+  "worst": 0.41,
+  "size": [
+   62,
+   159,
+   29
+  ]
+ },
+ "centre-finder": {
+  "pass": true,
+  "pieces": 5,
+  "tris": 992,
+  "worst": 0,
+  "size": [
+   157,
+   53,
+   156
+  ]
+ },
+ "chain-mortiser": {
+  "pass": true,
+  "pieces": 15,
+  "tris": 5742,
+  "worst": 0,
+  "size": [
+   860,
+   696,
+   369
+  ]
+ },
+ "chainsaw": {
+  "pass": true,
+  "pieces": 14,
+  "tris": 13438,
+  "worst": 1.02,
+  "size": [
+   764,
+   223,
+   204
+  ]
+ },
+ "chainsaw-mill": {
+  "pass": true,
+  "pieces": 22,
+  "tris": 10136,
+  "worst": 95.77,
+  "size": [
+   1687,
+   711,
+   1090
+  ]
+ },
+ "chair-devil": {
+  "pass": true,
+  "pieces": 4,
+  "tris": 4720,
+  "worst": 0,
+  "size": [
+   236,
+   51,
+   260
+  ]
+ },
+ "chairmakers-brace": {
+  "pass": true,
+  "pieces": 3,
+  "tris": 6578,
+  "worst": 0,
+  "size": [
+   161,
+   382,
+   137
+  ]
+ },
+ "chalk-line": {
+  "pass": true,
+  "pieces": 38,
+  "tris": 4726,
+  "worst": 0.63,
+  "size": [
+   139,
+   43,
+   68
+  ]
+ },
+ "chamfer-spokeshave": {
+  "pass": true,
+  "pieces": 8,
+  "tris": 5934,
+  "worst": 0.22,
+  "size": [
+   249,
+   57,
+   61
+  ]
+ },
+ "chatter-tool": {
+  "pass": true,
+  "pieces": 5,
+  "tris": 5496,
+  "worst": 0,
+  "size": [
+   427,
+   34,
+   31
+  ]
+ },
+ "chinese-frame-saw": {
+  "pass": true,
+  "pieces": 12,
+  "tris": 13126,
+  "worst": 0.43,
+  "size": [
+   804,
+   547,
+   38
+  ]
+ },
+ "chip-carving-knife": {
+  "pass": true,
+  "pieces": 3,
+  "tris": 2566,
+  "worst": 0.05,
+  "size": [
+   140,
+   24,
+   42
+  ]
+ },
+ "chipping-canter": {
+  "pass": true,
+  "pieces": 47,
+  "tris": 13858,
+  "worst": 670.73,
+  "size": [
+   4300,
+   1460,
+   2204
+  ]
+ },
+ "chisel-plane": {
+  "pass": true,
+  "pieces": 6,
+  "tris": 4088,
+  "worst": 0,
+  "size": [
+   193,
+   58,
+   46
+  ]
+ },
+ "chiv": {
+  "pass": true,
+  "pieces": 8,
+  "tris": 4112,
+  "worst": 0,
+  "size": [
+   552,
+   170,
+   330
+  ]
+ },
+ "chokokuto": {
+  "pass": true,
+  "pieces": 8,
+  "tris": 9504,
+  "worst": 0,
+  "size": [
+   156,
+   12,
+   66
+  ]
+ },
+ "chona": {
+  "pass": true,
+  "pieces": 4,
+  "tris": 5262,
+  "worst": 0,
+  "size": [
+   768,
+   174,
+   97
+  ]
+ },
+ "circular-plane": {
+  "pass": true,
+  "pieces": 13,
+  "tris": 6128,
+  "worst": 0,
+  "size": [
+   246,
+   81,
+   64
+  ]
+ },
+ "circular-saw-portable": {
+  "pass": true,
+  "pieces": 12,
+  "tris": 9314,
+  "worst": 0.26,
+  "size": [
+   553,
+   215,
+   194
+  ]
+ },
+ "circular-sawmill": {
+  "pass": true,
+  "pieces": 27,
+  "tris": 11028,
+  "worst": 34.16,
+  "size": [
+   4300,
+   1200,
+   1460
+  ]
+ },
+ "clapboard-mill": {
+  "pass": true,
+  "pieces": 17,
+  "tris": 7334,
+  "worst": 158.34,
+  "size": [
+   2600,
+   1600,
+   960
+  ]
+ },
+ "claw-hammer": {
+  "pass": true,
+  "pieces": 4,
+  "tris": 5510,
+  "worst": 0,
+  "size": [
+   338,
+   133,
+   38
+  ]
+ },
+ "clogger-hollower": {
+  "pass": true,
+  "pieces": 6,
+  "tris": 8880,
+  "worst": 0.2,
+  "size": [
+   532,
+   421,
+   155
+  ]
+ },
+ "cnc-machining-centre": {
+  "pass": true,
+  "pieces": 33,
+  "tris": 3912,
+  "worst": 0,
+  "size": [
+   2800,
+   1500,
+   1810
+  ]
+ },
+ "cnc-router": {
+  "pass": true,
+  "pieces": 19,
+  "tris": 4750,
+  "worst": 0,
+  "size": [
+   1800,
+   1270,
+   1158
+  ]
+ },
+ "cnc-wood-lathe": {
+  "pass": true,
+  "pieces": 16,
+  "tris": 6944,
+  "worst": 11.32,
+  "size": [
+   1600,
+   1330,
+   670
+  ]
+ },
+ "coffin-smoother": {
+  "pass": true,
+  "pieces": 5,
+  "tris": 1060,
+  "worst": 0,
+  "size": [
+   190,
+   111,
+   66
+  ]
+ },
+ "combination-machine": {
+  "pass": true,
+  "pieces": 29,
+  "tris": 10044,
+  "worst": 0,
+  "size": [
+   1660,
+   1030,
+   1452
+  ]
+ },
+ "combination-plane": {
+  "pass": true,
+  "pieces": 12,
+  "tris": 12780,
+  "worst": 0,
+  "size": [
+   248,
+   133,
+   173
+  ]
+ },
+ "combination-square": {
+  "pass": true,
+  "pieces": 7,
+  "tris": 4790,
+  "worst": 0.27,
+  "size": [
+   305,
+   20,
+   101
+  ]
+ },
+ "compass-plane": {
+  "pass": true,
+  "pieces": 5,
+  "tris": 798,
+  "worst": 0,
+  "size": [
+   240,
+   144,
+   64
+  ]
+ },
+ "compass-saw": {
+  "pass": true,
+  "pieces": 4,
+  "tris": 6042,
+  "worst": 0,
+  "size": [
+   414,
+   99,
+   23
+  ]
+ },
+ "complex-moulding-plane": {
+  "pass": true,
+  "pieces": 4,
+  "tris": 900,
+  "worst": 0,
+  "size": [
+   286,
+   171,
+   49
+  ]
+ },
+ "compound-mitre-saw": {
+  "pass": true,
+  "pieces": 15,
+  "tris": 9836,
+  "worst": 0,
+  "size": [
+   622,
+   550,
+   592
+  ]
+ },
+ "concave-spokeshave": {
+  "pass": true,
+  "pieces": 4,
+  "tris": 4972,
+  "worst": 0,
+  "size": [
+   235,
+   39,
+   64
+  ]
+ },
+ "contractor-saw": {
+  "pass": true,
+  "pieces": 22,
+  "tris": 11608,
+  "worst": 4.58,
+  "size": [
+   1143,
+   1001,
+   1143
+  ]
+ },
+ "coopers-adze": {
+  "pass": true,
+  "pieces": 3,
+  "tris": 4916,
+  "worst": 0,
+  "size": [
+   207,
+   199,
+   84
+  ]
+ },
+ "coopers-axe": {
+  "pass": true,
+  "pieces": 4,
+  "tris": 3832,
+  "worst": 0,
+  "size": [
+   436,
+   182,
+   100
+  ]
+ },
+ "coopers-jointer": {
+  "pass": true,
+  "pieces": 6,
+  "tris": 1216,
+  "worst": 0,
+  "size": [
+   1907,
+   785,
+   276
+  ]
+ },
+ "coping-saw": {
+  "pass": true,
+  "pieces": 6,
+  "tris": 7690,
+  "worst": 0,
+  "size": [
+   291,
+   142,
+   30
+  ]
+ },
+ "copying-lathe": {
+  "pass": true,
+  "pieces": 15,
+  "tris": 7358,
+  "worst": 49.61,
+  "size": [
+   1334,
+   810,
+   664
+  ]
+ },
+ "cordless-drill": {
+  "pass": true,
+  "pieces": 13,
+  "tris": 13690,
+  "worst": 0,
+  "size": [
+   271,
+   231,
+   74
+  ]
+ },
+ "core-box-plane": {
+  "pass": true,
+  "pieces": 10,
+  "tris": 3160,
+  "worst": 0.5,
+  "size": [
+   315,
+   132,
+   184
+  ]
+ },
+ "corner-brace": {
+  "pass": true,
+  "pieces": 11,
+  "tris": 15342,
+  "worst": 0,
+  "size": [
+   285,
+   475,
+   156
+  ]
+ },
+ "corner-chisel": {
+  "pass": true,
+  "pieces": 3,
+  "tris": 4040,
+  "worst": 0,
+  "size": [
+   325,
+   37,
+   46
+  ]
+ },
+ "corner-clamp": {
+  "pass": true,
+  "pieces": 11,
+  "tris": 8072,
+  "worst": 0,
+  "size": [
+   337,
+   50,
+   337
+  ]
+ },
+ "corner-locking-machine": {
+  "pass": true,
+  "pieces": 18,
+  "tris": 10500,
+  "worst": 0,
+  "size": [
+   700,
+   1150,
+   1040
+  ]
+ },
+ "corner-rounding-plane": {
+  "pass": true,
+  "pieces": 4,
+  "tris": 1742,
+  "worst": 0,
+  "size": [
+   265,
+   92,
+   38
+  ]
+ },
+ "cornice-plane": {
+  "pass": true,
+  "pieces": 6,
+  "tris": 3500,
+  "worst": 0,
+  "size": [
+   475,
+   242,
+   243
+  ]
+ },
+ "countersink": {
+  "pass": true,
+  "pieces": 2,
+  "tris": 1254,
+  "worst": 0,
+  "size": [
+   52,
+   129,
+   30
+  ]
+ },
+ "cranked-chisel": {
+  "pass": true,
+  "pieces": 3,
+  "tris": 7730,
+  "worst": 0,
+  "size": [
+   373,
+   43,
+   30
+  ]
+ },
+ "crooked-knife": {
+  "pass": true,
+  "pieces": 4,
+  "tris": 7842,
+  "worst": 0.08,
+  "size": [
+   273,
+   42,
+   104
+  ]
+ },
+ "crosscut-handsaw": {
+  "pass": true,
+  "pieces": 4,
+  "tris": 10164,
+  "worst": 0,
+  "size": [
+   701,
+   186,
+   24
+  ]
+ },
+ "croze": {
+  "pass": true,
+  "pieces": 7,
+  "tris": 2600,
+  "worst": 0.01,
+  "size": [
+   552,
+   212,
+   330
+  ]
+ },
+ "cutting-gauge": {
+  "pass": true,
+  "pieces": 6,
+  "tris": 1392,
+  "worst": 0,
+  "size": [
+   192,
+   85,
+   59
+  ]
+ },
+ "cyclone-separator": {
+  "pass": true,
+  "pieces": 35,
+  "tris": 10858,
+  "worst": 144.64,
+  "size": [
+   1222,
+   2190,
+   622
+  ]
+ },
+ "d-adze": {
+  "pass": true,
+  "pieces": 5,
+  "tris": 7378,
+  "worst": 0,
+  "size": [
+   255,
+   106,
+   53
+  ]
+ },
+ "dado-plane": {
+  "pass": true,
+  "pieces": 7,
+  "tris": 1176,
+  "worst": 0,
+  "size": [
+   240,
+   127,
+   31
+  ]
+ },
+ "dado-set": {
+  "pass": true,
+  "pieces": 6,
+  "tris": 3768,
+  "worst": 0,
+  "size": [
+   204,
+   203,
+   17
+  ]
+ },
+ "daepae": {
+  "pass": true,
+  "pieces": 4,
+  "tris": 922,
+  "worst": 0,
+  "size": [
+   275,
+   90,
+   250
+  ]
+ },
+ "dainaoshi-ganna": {
+  "pass": true,
+  "pieces": 3,
+  "tris": 194,
+  "worst": 0,
+  "size": [
+   150,
+   88,
+   60
+  ]
+ },
+ "daniels-planer": {
+  "pass": true,
+  "pieces": 41,
+  "tris": 4588,
+  "worst": 0,
+  "size": [
+   3800,
+   1740,
+   2130
+  ]
+ },
+ "dead-blow-mallet": {
+  "pass": true,
+  "pieces": 6,
+  "tris": 4896,
+  "worst": 0,
+  "size": [
+   320,
+   136,
+   60
+  ]
+ },
+ "dendo-rokuro": {
+  "pass": true,
+  "pieces": 17,
+  "tris": 8550,
+  "worst": 0,
+  "size": [
+   1420,
+   750,
+   700
+  ]
+ },
+ "depth-gauge": {
+  "pass": true,
+  "pieces": 5,
+  "tris": 6788,
+  "worst": 0,
+  "size": [
+   150,
+   190,
+   60
+  ]
+ },
+ "detail-sander": {
+  "pass": true,
+  "pieces": 6,
+  "tris": 7928,
+  "worst": 0.58,
+  "size": [
+   192,
+   111,
+   89
+  ]
+ },
+ "diamond-plate": {
+  "pass": true,
+  "pieces": 4,
+  "tris": 9364,
+  "worst": 0,
+  "size": [
+   287,
+   129,
+   64
+  ]
+ },
+ "disc-sander": {
+  "pass": true,
+  "pieces": 17,
+  "tris": 3832,
+  "worst": 0,
+  "size": [
+   480,
+   1236,
+   623
+  ]
+ },
+ "disc-sharpener": {
+  "pass": true,
+  "pieces": 11,
+  "tris": 4712,
+  "worst": 0,
+  "size": [
+   240,
+   146,
+   397
+  ]
+ },
+ "dividers": {
+  "pass": true,
+  "pieces": 4,
+  "tris": 2964,
+  "worst": 0,
+  "size": [
+   102,
+   194,
+   19
+  ]
+ },
+ "does-foot": {
+  "pass": true,
+  "pieces": 5,
+  "tris": 2840,
+  "worst": 0,
+  "size": [
+   831,
+   414,
+   661
+  ]
+ },
+ "dogleg-carving-chisel": {
+  "pass": true,
+  "pieces": 3,
+  "tris": 5878,
+  "worst": 0,
+  "size": [
+   249,
+   34,
+   31
+  ]
+ },
+ "domino-joiner": {
+  "pass": true,
+  "pieces": 9,
+  "tris": 4928,
+  "worst": 0.05,
+  "size": [
+   513,
+   129,
+   230
+  ]
+ },
+ "donkeys-ear": {
+  "pass": true,
+  "pieces": 12,
+  "tris": 292,
+  "worst": 0,
+  "size": [
+   604,
+   333,
+   305
+  ]
+ },
+ "double-bit-axe": {
+  "pass": true,
+  "pieces": 5,
+  "tris": 5228,
+  "worst": 0,
+  "size": [
+   875,
+   304,
+   32
+  ]
+ },
+ "double-callipers": {
+  "pass": true,
+  "pieces": 3,
+  "tris": 2216,
+  "worst": 0,
+  "size": [
+   136,
+   9,
+   249
+  ]
+ },
+ "double-end-tenoner": {
+  "pass": true,
+  "pieces": 31,
+  "tris": 14068,
+  "worst": 0,
+  "size": [
+   1479,
+   1230,
+   1744
+  ]
+ },
+ "double-mitre-saw": {
+  "pass": true,
+  "pieces": 29,
+  "tris": 10568,
+  "worst": 0,
+  "size": [
+   1690,
+   1724,
+   610
+  ]
+ },
+ "double-square": {
+  "pass": true,
+  "pieces": 4,
+  "tris": 2196,
+  "worst": 0,
+  "size": [
+   102,
+   13,
+   77
+  ]
+ },
+ "dovetail-chisel": {
+  "pass": true,
+  "pieces": 3,
+  "tris": 7514,
+  "worst": 0,
+  "size": [
+   227,
+   26,
+   26
+  ]
+ },
+ "dovetail-marker": {
+  "pass": true,
+  "pieces": 4,
+  "tris": 332,
+  "worst": 0,
+  "size": [
+   196,
+   28,
+   148
+  ]
+ },
+ "dovetail-plane": {
+  "pass": true,
+  "pieces": 10,
+  "tris": 1716,
+  "worst": 0,
+  "size": [
+   228,
+   145,
+   76
+  ]
+ },
+ "dovetail-saw": {
+  "pass": true,
+  "pieces": 5,
+  "tris": 6474,
+  "worst": 0,
+  "size": [
+   292,
+   104,
+   22
+  ]
+ },
+ "dowel-centres": {
+  "pass": true,
+  "pieces": 5,
+  "tris": 4648,
+  "worst": 0,
+  "size": [
+   211,
+   26,
+   108
+  ]
+ },
+ "dowel-making-machine": {
+  "pass": true,
+  "pieces": 25,
+  "tris": 12142,
+  "worst": 0,
+  "size": [
+   1120,
+   600,
+   590
+  ]
+ },
+ "dowel-plate": {
+  "pass": true,
+  "pieces": 4,
+  "tris": 2040,
+  "worst": 0,
+  "size": [
+   184,
+   193,
+   124
+  ]
+ },
+ "dowelling-jig": {
+  "pass": true,
+  "pieces": 9,
+  "tris": 8858,
+  "worst": 0,
+  "size": [
+   170,
+   185,
+   123
+  ]
+ },
+ "downdraft-table": {
+  "pass": true,
+  "pieces": 13,
+  "tris": 8284,
+  "worst": 0,
+  "size": [
+   1020,
+   906,
+   670
+  ]
+ },
+ "downright-shave": {
+  "pass": true,
+  "pieces": 3,
+  "tris": 3970,
+  "worst": 0,
+  "size": [
+   410,
+   82,
+   102
+  ]
+ },
+ "dozuki": {
+  "pass": true,
+  "pieces": 4,
+  "tris": 5272,
+  "worst": 0,
+  "size": [
+   540,
+   67,
+   22
+  ]
+ },
+ "drawbore-pin": {
+  "pass": true,
+  "pieces": 3,
+  "tris": 3032,
+  "worst": 0,
+  "size": [
+   235,
+   32,
+   32
+  ]
+ },
+ "drawer-lock-chisel": {
+  "pass": true,
+  "pieces": 1,
+  "tris": 460,
+  "worst": 0,
+  "size": [
+   145,
+   16,
+   80
+  ]
+ },
+ "drawknife": {
+  "pass": true,
+  "pieces": 5,
+  "tris": 8764,
+  "worst": 0.02,
+  "size": [
+   296,
+   36,
+   151
+  ]
+ },
+ "drill-press": {
+  "pass": true,
+  "pieces": 14,
+  "tris": 10458,
+  "worst": 0,
+  "size": [
+   444,
+   1590,
+   702
+  ]
+ },
+ "drum-sander": {
+  "pass": true,
+  "pieces": 22,
+  "tris": 8344,
+  "worst": 0,
+  "size": [
+   1022,
+   1176,
+   924
+  ]
+ },
+ "drying-kiln": {
+  "pass": true,
+  "pieces": 21,
+  "tris": 14186,
+  "worst": 0,
+  "size": [
+   4548,
+   2904,
+   3930
+  ]
+ },
+ "duo-doweller": {
+  "pass": true,
+  "pieces": 9,
+  "tris": 7240,
+  "worst": 0.02,
+  "size": [
+   509,
+   129,
+   230
+  ]
+ },
+ "dust-collector": {
+  "pass": true,
+  "pieces": 12,
+  "tris": 12374,
+  "worst": 228.62,
+  "size": [
+   1265,
+   2265,
+   916
+  ]
+ },
+ "dust-extractor": {
+  "pass": true,
+  "pieces": 21,
+  "tris": 7912,
+  "worst": 0,
+  "size": [
+   768,
+   564,
+   712
+  ]
+ },
+ "edge-clamp": {
+  "pass": true,
+  "pieces": 12,
+  "tris": 11776,
+  "worst": 0,
+  "size": [
+   283,
+   208,
+   92
+  ]
+ },
+ "edge-sander": {
+  "pass": true,
+  "pieces": 19,
+  "tris": 2744,
+  "worst": 72.65,
+  "size": [
+   1739,
+   1081,
+   577
+  ]
+ },
+ "edge-trimming-plane": {
+  "pass": true,
+  "pieces": 5,
+  "tris": 2074,
+  "worst": 0,
+  "size": [
+   360,
+   124,
+   32
+  ]
+ },
+ "edgebander": {
+  "pass": true,
+  "pieces": 37,
+  "tris": 9250,
+  "worst": 417.14,
+  "size": [
+   3220,
+   1500,
+   1110
+  ]
+ },
+ "elbow-adze": {
+  "pass": true,
+  "pieces": 4,
+  "tris": 11316,
+  "worst": 0,
+  "size": [
+   329,
+   252,
+   51
+  ]
+ },
+ "electric-drill": {
+  "pass": true,
+  "pieces": 18,
+  "tris": 15214,
+  "worst": 0.02,
+  "size": [
+   338,
+   235,
+   148
+  ]
+ },
+ "english-joiners-bench": {
+  "pass": true,
+  "pieces": 20,
+  "tris": 6748,
+  "worst": 0,
+  "size": [
+   2100,
+   842,
+   781
+  ]
+ },
+ "expansive-bit": {
+  "pass": true,
+  "pieces": 4,
+  "tris": 2682,
+  "worst": 0,
+  "size": [
+   40,
+   112,
+   18
+  ]
+ },
+ "f-clamp": {
+  "pass": true,
+  "pieces": 8,
+  "tris": 6560,
+  "worst": 0,
+  "size": [
+   255,
+   365,
+   72
+  ]
+ },
+ "face-vise": {
+  "pass": true,
+  "pieces": 11,
+  "tris": 10456,
+  "worst": 0,
+  "size": [
+   500,
+   264,
+   513
+  ]
+ },
+ "felling-axe": {
+  "pass": true,
+  "pieces": 4,
+  "tris": 5418,
+  "worst": 0,
+  "size": [
+   861,
+   194,
+   33
+  ]
+ },
+ "felloe-saw": {
+  "pass": true,
+  "pieces": 10,
+  "tris": 5520,
+  "worst": 0,
+  "size": [
+   793,
+   353,
+   339
+  ]
+ },
+ "finger-jointer": {
+  "pass": true,
+  "pieces": 22,
+  "tris": 5910,
+  "worst": 0,
+  "size": [
+   1320,
+   827,
+   970
+  ]
+ },
+ "finger-plane": {
+  "pass": true,
+  "pieces": 4,
+  "tris": 1480,
+  "worst": 0,
+  "size": [
+   49,
+   24,
+   17
+  ]
+ },
+ "finish-nailer": {
+  "pass": true,
+  "pieces": 16,
+  "tris": 13850,
+  "worst": 0.22,
+  "size": [
+   309,
+   216,
+   88
+  ]
+ },
+ "firmer-chisel": {
+  "pass": true,
+  "pieces": 3,
+  "tris": 7982,
+  "worst": 0,
+  "size": [
+   265,
+   30,
+   30
+  ]
+ },
+ "firmer-gouge": {
+  "pass": true,
+  "pieces": 3,
+  "tris": 7910,
+  "worst": 0,
+  "size": [
+   261,
+   31,
+   31
+  ]
+ },
+ "fishtail-chisel": {
+  "pass": true,
+  "pieces": 3,
+  "tris": 6044,
+  "worst": 0,
+  "size": [
+   217,
+   28,
+   28
+  ]
+ },
+ "fishtail-gouge": {
+  "pass": true,
+  "pieces": 3,
+  "tris": 6044,
+  "worst": 0,
+  "size": [
+   249,
+   31,
+   31
+  ]
+ },
+ "fitschenbeitel": {
+  "pass": true,
+  "pieces": 4,
+  "tris": 6558,
+  "worst": 0,
+  "size": [
+   249,
+   32,
+   32
+  ]
+ },
+ "fixed-base-router": {
+  "pass": true,
+  "pieces": 7,
+  "tris": 7128,
+  "worst": 0,
+  "size": [
+   205,
+   259,
+   160
+  ]
+ },
+ "flat-file": {
+  "pass": true,
+  "pieces": 3,
+  "tris": 3992,
+  "worst": 0,
+  "size": [
+   332,
+   29,
+   29
+  ]
+ },
+ "flat-spokeshave": {
+  "pass": true,
+  "pieces": 6,
+  "tris": 5396,
+  "worst": 0,
+  "size": [
+   237,
+   36,
+   61
+  ]
+ },
+ "flattening-stone": {
+  "pass": true,
+  "pieces": 2,
+  "tris": 520,
+  "worst": 0,
+  "size": [
+   206,
+   58,
+   70
+  ]
+ },
+ "floor-drum-sander": {
+  "pass": true,
+  "pieces": 21,
+  "tris": 10308,
+  "worst": 7.61,
+  "size": [
+   1082,
+   978,
+   499
+  ]
+ },
+ "floor-edger": {
+  "pass": true,
+  "pieces": 12,
+  "tris": 12392,
+  "worst": 0,
+  "size": [
+   398,
+   475,
+   323
+  ]
+ },
+ "flooring-chisel": {
+  "pass": true,
+  "pieces": 2,
+  "tris": 1608,
+  "worst": 0,
+  "size": [
+   234,
+   20,
+   57
+  ]
+ },
+ "flooring-cramp": {
+  "pass": true,
+  "pieces": 11,
+  "tris": 6348,
+  "worst": 0,
+  "size": [
+   661,
+   229,
+   340
+  ]
+ },
+ "flooring-saw": {
+  "pass": true,
+  "pieces": 8,
+  "tris": 9664,
+  "worst": 0,
+  "size": [
+   484,
+   331,
+   190
+  ]
+ },
+ "flush-cut-saw": {
+  "pass": true,
+  "pieces": 7,
+  "tris": 5502,
+  "worst": 0,
+  "size": [
+   328,
+   56,
+   118
+  ]
+ },
+ "folding-drawknife": {
+  "pass": true,
+  "pieces": 5,
+  "tris": 6254,
+  "worst": 0,
+  "size": [
+   244,
+   28,
+   136
+  ]
+ },
+ "folding-rule": {
+  "pass": true,
+  "pieces": 25,
+  "tris": 6644,
+  "worst": 0,
+  "size": [
+   217,
+   22,
+   17
+  ]
+ },
+ "folding-wedges": {
+  "pass": true,
+  "pieces": 8,
+  "tris": 288,
+  "worst": 0,
+  "size": [
+   406,
+   62,
+   300
+  ]
+ },
+ "foot-mortiser": {
+  "pass": true,
+  "pieces": 26,
+  "tris": 3374,
+  "worst": 26.2,
+  "size": [
+   840,
+   1664,
+   750
+  ]
+ },
+ "fore-plane": {
+  "pass": true,
+  "pieces": 12,
+  "tris": 6862,
+  "worst": 0,
+  "size": [
+   457,
+   108,
+   73
+  ]
+ },
+ "forstner-bit": {
+  "pass": true,
+  "pieces": 2,
+  "tris": 1704,
+  "worst": 0.05,
+  "size": [
+   79,
+   126,
+   50
+  ]
+ },
+ "four-sided-planer": {
+  "pass": true,
+  "pieces": 35,
+  "tris": 7992,
+  "worst": 0,
+  "size": [
+   3000,
+   1186,
+   564
+  ]
+ },
+ "frame-press": {
+  "pass": true,
+  "pieces": 21,
+  "tris": 2602,
+  "worst": 0,
+  "size": [
+   2580,
+   1814,
+   890
+  ]
+ },
+ "framing-chisel": {
+  "pass": true,
+  "pieces": 3,
+  "tris": 4096,
+  "worst": 0,
+  "size": [
+   402,
+   37,
+   38
+  ]
+ },
+ "framing-hammer": {
+  "pass": true,
+  "pieces": 4,
+  "tris": 6822,
+  "worst": 0,
+  "size": [
+   435,
+   181,
+   43
+  ]
+ },
+ "framing-nailer": {
+  "pass": true,
+  "pieces": 16,
+  "tris": 13596,
+  "worst": 0,
+  "size": [
+   331,
+   240,
+   102
+  ]
+ },
+ "framing-square": {
+  "pass": true,
+  "pieces": 2,
+  "tris": 6082,
+  "worst": 0,
+  "size": [
+   610,
+   2,
+   406
+  ]
+ },
+ "fret-saw": {
+  "pass": true,
+  "pieces": 10,
+  "tris": 7308,
+  "worst": 0,
+  "size": [
+   495,
+   327,
+   170
+  ]
+ },
+ "froe": {
+  "pass": true,
+  "pieces": 3,
+  "tris": 3098,
+  "worst": 0,
+  "size": [
+   343,
+   443,
+   45
+  ]
+ },
+ "froe-club": {
+  "pass": true,
+  "pieces": 1,
+  "tris": 5016,
+  "worst": 0,
+  "size": [
+   530,
+   106,
+   108
+  ]
+ },
+ "gang-rip-saw": {
+  "pass": true,
+  "pieces": 33,
+  "tris": 15174,
+  "worst": 0,
+  "size": [
+   2000,
+   1250,
+   870
+  ]
+ },
+ "gang-saw": {
+  "pass": true,
+  "pieces": 28,
+  "tris": 15582,
+  "worst": 257.73,
+  "size": [
+   2860,
+   3330,
+   1520
+  ]
+ },
+ "genno": {
+  "pass": true,
+  "pieces": 2,
+  "tris": 1860,
+  "worst": 0,
+  "size": [
+   351,
+   80,
+   30
+  ]
+ },
+ "gents-saw": {
+  "pass": true,
+  "pieces": 4,
+  "tris": 5362,
+  "worst": 0,
+  "size": [
+   287,
+   52,
+   29
+  ]
+ },
+ "german-frame-saw": {
+  "pass": true,
+  "pieces": 12,
+  "tris": 14164,
+  "worst": 0.24,
+  "size": [
+   928,
+   439,
+   39
+  ]
+ },
+ "gimlet": {
+  "pass": true,
+  "pieces": 3,
+  "tris": 5684,
+  "worst": 0,
+  "size": [
+   80,
+   163,
+   22
+  ]
+ },
+ "gimlet-bit": {
+  "pass": true,
+  "pieces": 2,
+  "tris": 3920,
+  "worst": 0,
+  "size": [
+   40,
+   171,
+   20
+  ]
+ },
+ "glue-brush": {
+  "pass": true,
+  "pieces": 3,
+  "tris": 8736,
+  "worst": 0,
+  "size": [
+   221,
+   30,
+   30
+  ]
+ },
+ "glue-pot": {
+  "pass": true,
+  "pieces": 6,
+  "tris": 13148,
+  "worst": 0,
+  "size": [
+   164,
+   182,
+   133
+  ]
+ },
+ "glue-spreader": {
+  "pass": true,
+  "pieces": 23,
+  "tris": 9744,
+  "worst": 0,
+  "size": [
+   1183,
+   1290,
+   1720
+  ]
+ },
+ "go-bar-deck": {
+  "pass": true,
+  "pieces": 40,
+  "tris": 8486,
+  "worst": 0,
+  "size": [
+   620,
+   600,
+   480
+  ]
+ },
+ "gooseneck-scraper": {
+  "pass": true,
+  "pieces": 1,
+  "tris": 536,
+  "worst": 0,
+  "size": [
+   144,
+   1,
+   68
+  ]
+ },
+ "goosewing-axe": {
+  "pass": true,
+  "pieces": 4,
+  "tris": 4604,
+  "worst": 0,
+  "size": [
+   744,
+   196,
+   139
+  ]
+ },
+ "great-wheel-lathe": {
+  "pass": true,
+  "pieces": 31,
+  "tris": 13360,
+  "worst": 14.81,
+  "size": [
+   1610,
+   2036,
+   3518
+  ]
+ },
+ "green-wood-bow-saw": {
+  "pass": true,
+  "pieces": 5,
+  "tris": 4944,
+  "worst": 0,
+  "size": [
+   768,
+   345,
+   340
+  ]
+ },
+ "grindstone": {
+  "pass": true,
+  "pieces": 7,
+  "tris": 4040,
+  "worst": 23.17,
+  "size": [
+   740,
+   985,
+   394
+  ]
+ },
+ "gutter-adze": {
+  "pass": true,
+  "pieces": 3,
+  "tris": 5504,
+  "worst": 0,
+  "size": [
+   337,
+   61,
+   198
+  ]
+ },
+ "gutter-plane": {
+  "pass": true,
+  "pieces": 5,
+  "tris": 2326,
+  "worst": 0,
+  "size": [
+   530,
+   184,
+   124
+  ]
+ },
+ "half-back-saw": {
+  "pass": true,
+  "pieces": 5,
+  "tris": 10326,
+  "worst": 0,
+  "size": [
+   633,
+   165,
+   22
+  ]
+ },
+ "half-round-file": {
+  "pass": true,
+  "pieces": 3,
+  "tris": 6604,
+  "worst": 0,
+  "size": [
+   332,
+   29,
+   29
+  ]
+ },
+ "hammer-saw-set": {
+  "pass": true,
+  "pieces": 6,
+  "tris": 2170,
+  "worst": 0,
+  "size": [
+   143,
+   114,
+   88
+  ]
+ },
+ "hand-beader": {
+  "pass": true,
+  "pieces": 6,
+  "tris": 5008,
+  "worst": 0,
+  "size": [
+   260,
+   64,
+   68
+  ]
+ },
+ "hand-drill": {
+  "pass": true,
+  "pieces": 11,
+  "tris": 15690,
+  "worst": 0,
+  "size": [
+   87,
+   381,
+   75
+  ]
+ },
+ "hand-vise": {
+  "pass": true,
+  "pieces": 6,
+  "tris": 6130,
+  "worst": 0.66,
+  "size": [
+   65,
+   126,
+   41
+  ]
+ },
+ "handoru-giri": {
+  "pass": true,
+  "pieces": 5,
+  "tris": 12494,
+  "worst": 0,
+  "size": [
+   141,
+   390,
+   70
+  ]
+ },
+ "handscrew": {
+  "pass": true,
+  "pieces": 6,
+  "tris": 9384,
+  "worst": 0,
+  "size": [
+   308,
+   362,
+   120
+  ]
+ },
+ "hatagane": {
+  "pass": true,
+  "pieces": 9,
+  "tris": 4552,
+  "worst": 0.09,
+  "size": [
+   329,
+   61,
+   76
+  ]
+ },
+ "heat-gun": {
+  "pass": true,
+  "pieces": 14,
+  "tris": 13748,
+  "worst": 0.02,
+  "size": [
+   210,
+   230,
+   68
+  ]
+ },
+ "heel-shave": {
+  "pass": true,
+  "pieces": 4,
+  "tris": 4948,
+  "worst": 0,
+  "size": [
+   201,
+   52,
+   56
+  ]
+ },
+ "hinge-bit": {
+  "pass": true,
+  "pieces": 4,
+  "tris": 6196,
+  "worst": 0,
+  "size": [
+   12,
+   88,
+   12
+  ]
+ },
+ "hinge-boring-machine": {
+  "pass": true,
+  "pieces": 18,
+  "tris": 5828,
+  "worst": 2.29,
+  "size": [
+   840,
+   618,
+   565
+  ]
+ },
+ "hira-ganna": {
+  "pass": true,
+  "pieces": 5,
+  "tris": 490,
+  "worst": 0,
+  "size": [
+   275,
+   76,
+   82
+  ]
+ },
+ "hobelbank": {
+  "pass": true,
+  "pieces": 29,
+  "tris": 13654,
+  "worst": 0,
+  "size": [
+   1876,
+   950,
+   883
+  ]
+ },
+ "holdfast": {
+  "pass": true,
+  "pieces": 3,
+  "tris": 2628,
+  "worst": 0,
+  "size": [
+   480,
+   381,
+   360
+  ]
+ },
+ "hole-saw": {
+  "pass": true,
+  "pieces": 4,
+  "tris": 5744,
+  "worst": 0,
+  "size": [
+   104,
+   108,
+   76
+  ]
+ },
+ "hollow-auger": {
+  "pass": true,
+  "pieces": 6,
+  "tris": 5872,
+  "worst": 0.06,
+  "size": [
+   54,
+   246,
+   54
+  ]
+ },
+ "hollow-chisel-mortiser": {
+  "pass": true,
+  "pieces": 20,
+  "tris": 9160,
+  "worst": 0,
+  "size": [
+   642,
+   976,
+   440
+  ]
+ },
+ "hollowing-knife": {
+  "pass": true,
+  "pieces": 5,
+  "tris": 9222,
+  "worst": 0,
+  "size": [
+   297,
+   52,
+   153
+  ]
+ },
+ "hollowing-tool": {
+  "pass": true,
+  "pieces": 6,
+  "tris": 13928,
+  "worst": 0,
+  "size": [
+   824,
+   99,
+   163
+  ]
+ },
+ "hollows-and-rounds": {
+  "pass": true,
+  "pieces": 8,
+  "tris": 1674,
+  "worst": 0,
+  "size": [
+   320,
+   159,
+   152
+  ]
+ },
+ "honing-guide": {
+  "pass": true,
+  "pieces": 6,
+  "tris": 6212,
+  "worst": 0,
+  "size": [
+   230,
+   136,
+   52
+  ]
+ },
+ "hook-knife": {
+  "pass": true,
+  "pieces": 3,
+  "tris": 2802,
+  "worst": 0,
+  "size": [
+   196,
+   52,
+   29
+  ]
+ },
+ "hook-scraper": {
+  "pass": true,
+  "pieces": 4,
+  "tris": 2936,
+  "worst": 0.15,
+  "size": [
+   265,
+   37,
+   64
+  ]
+ },
+ "hook-tool": {
+  "pass": true,
+  "pieces": 3,
+  "tris": 6200,
+  "worst": 0,
+  "size": [
+   661,
+   39,
+   45
+  ]
+ },
+ "horizontal-boring-machine": {
+  "pass": true,
+  "pieces": 17,
+  "tris": 6918,
+  "worst": 46.67,
+  "size": [
+   1120,
+   1070,
+   640
+  ]
+ },
+ "horned-plane": {
+  "pass": true,
+  "pieces": 7,
+  "tris": 1968,
+  "worst": 0,
+  "size": [
+   253,
+   130,
+   66
+  ]
+ },
+ "hot-press": {
+  "pass": true,
+  "pieces": 23,
+  "tris": 2584,
+  "worst": 0,
+  "size": [
+   1864,
+   1640,
+   913
+  ]
+ },
+ "hybrid-table-saw": {
+  "pass": true,
+  "pieces": 24,
+  "tris": 11458,
+  "worst": 0,
+  "size": [
+   958,
+   995,
+   1133
+  ]
+ },
+ "impact-driver": {
+  "pass": true,
+  "pieces": 16,
+  "tris": 13528,
+  "worst": 0,
+  "size": [
+   222,
+   211,
+   74
+  ]
+ },
+ "infill-plane": {
+  "pass": true,
+  "pieces": 8,
+  "tris": 5010,
+  "worst": 0,
+  "size": [
+   244,
+   123,
+   64
+  ]
+ },
+ "inlay-slicing-gauge": {
+  "pass": true,
+  "pieces": 8,
+  "tris": 1088,
+  "worst": 0,
+  "size": [
+   280,
+   68,
+   230
+  ]
+ },
+ "inshave": {
+  "pass": true,
+  "pieces": 5,
+  "tris": 9964,
+  "worst": 0.01,
+  "size": [
+   234,
+   107,
+   151
+  ]
+ },
+ "inside-callipers": {
+  "pass": true,
+  "pieces": 3,
+  "tris": 1868,
+  "worst": 0,
+  "size": [
+   60,
+   8,
+   176
+  ]
+ },
+ "jack-plane": {
+  "pass": true,
+  "pieces": 12,
+  "tris": 6850,
+  "worst": 0,
+  "size": [
+   356,
+   105,
+   64
+  ]
+ },
+ "jamb-saw": {
+  "pass": true,
+  "pieces": 10,
+  "tris": 6908,
+  "worst": 0,
+  "size": [
+   432,
+   260,
+   260
+  ]
+ },
+ "jigsaw": {
+  "pass": true,
+  "pieces": 11,
+  "tris": 7562,
+  "worst": 0.29,
+  "size": [
+   428,
+   211,
+   124
+  ]
+ },
+ "jobsite-table-saw": {
+  "pass": true,
+  "pieces": 21,
+  "tris": 11108,
+  "worst": 0.34,
+  "size": [
+   634,
+   995,
+   850
+  ]
+ },
+ "joiners-mallet": {
+  "pass": true,
+  "pieces": 2,
+  "tris": 584,
+  "worst": 0,
+  "size": [
+   348,
+   152,
+   68
+  ]
+ },
+ "jointer": {
+  "pass": true,
+  "pieces": 22,
+  "tris": 10412,
+  "worst": 0,
+  "size": [
+   1840,
+   1015,
+   450
+  ]
+ },
+ "jointer-plane": {
+  "pass": true,
+  "pieces": 12,
+  "tris": 6860,
+  "worst": 0,
+  "size": [
+   560,
+   110,
+   73
+  ]
+ },
+ "jump-saw": {
+  "pass": true,
+  "pieces": 20,
+  "tris": 6374,
+  "worst": 0,
+  "size": [
+   2200,
+   1450,
+   749
+  ]
+ },
+ "kakeya": {
+  "pass": true,
+  "pieces": 3,
+  "tris": 2678,
+  "worst": 0,
+  "size": [
+   938,
+   235,
+   140
+  ]
+ },
+ "kakumentori-ganna": {
+  "pass": true,
+  "pieces": 12,
+  "tris": 10886,
+  "worst": 0,
+  "size": [
+   260,
+   120,
+   100
+  ]
+ },
+ "kama-nomi": {
+  "pass": true,
+  "pieces": 4,
+  "tris": 5734,
+  "worst": 0,
+  "size": [
+   238,
+   24,
+   24
+  ]
+ },
+ "kanaban": {
+  "pass": true,
+  "pieces": 3,
+  "tris": 600,
+  "worst": 0,
+  "size": [
+   230,
+   18,
+   105
+  ]
+ },
+ "kanazuchi": {
+  "pass": true,
+  "pieces": 2,
+  "tris": 2558,
+  "worst": 0,
+  "size": [
+   312,
+   107,
+   20
+  ]
+ },
+ "kantbeitel": {
+  "pass": true,
+  "pieces": 3,
+  "tris": 6418,
+  "worst": 0,
+  "size": [
+   339,
+   34,
+   34
+  ]
+ },
+ "kataba": {
+  "pass": true,
+  "pieces": 3,
+  "tris": 4628,
+  "worst": 0,
+  "size": [
+   608,
+   73,
+   23
+  ]
+ },
+ "kebiki": {
+  "pass": true,
+  "pieces": 4,
+  "tris": 688,
+  "worst": 0,
+  "size": [
+   215,
+   38,
+   119
+  ]
+ },
+ "keyhole-saw": {
+  "pass": true,
+  "pieces": 4,
+  "tris": 5072,
+  "worst": 0,
+  "size": [
+   361,
+   35,
+   35
+  ]
+ },
+ "kezuridai": {
+  "pass": true,
+  "pieces": 13,
+  "tris": 456,
+  "worst": 0,
+  "size": [
+   2286,
+   1225,
+   522
+  ]
+ },
+ "kikai-shakuri-ganna": {
+  "pass": true,
+  "pieces": 10,
+  "tris": 8944,
+  "worst": 0,
+  "size": [
+   355,
+   89,
+   106
+  ]
+ },
+ "kiridashi": {
+  "pass": true,
+  "pieces": 2,
+  "tris": 504,
+  "worst": 0,
+  "size": [
+   188,
+   4,
+   21
+  ]
+ },
+ "kiwa-ganna": {
+  "pass": true,
+  "pieces": 5,
+  "tris": 518,
+  "worst": 0,
+  "size": [
+   245,
+   76,
+   73
+  ]
+ },
+ "kizuchi": {
+  "pass": true,
+  "pieces": 3,
+  "tris": 2718,
+  "worst": 0,
+  "size": [
+   290,
+   112,
+   66
+  ]
+ },
+ "kote-nomi": {
+  "pass": true,
+  "pieces": 4,
+  "tris": 8470,
+  "worst": 0,
+  "size": [
+   312,
+   42,
+   29
+  ]
+ },
+ "krenov-plane": {
+  "pass": true,
+  "pieces": 9,
+  "tris": 2140,
+  "worst": 0,
+  "size": [
+   244,
+   85,
+   68
+  ]
+ },
+ "kugihiki": {
+  "pass": true,
+  "pieces": 6,
+  "tris": 4784,
+  "worst": 0,
+  "size": [
+   408,
+   38,
+   109
+  ]
+ },
+ "laser-cutter": {
+  "pass": true,
+  "pieces": 20,
+  "tris": 3990,
+  "worst": 12.7,
+  "size": [
+   960,
+   276,
+   738
+  ]
+ },
+ "lathing-hatchet": {
+  "pass": true,
+  "pieces": 4,
+  "tris": 4554,
+  "worst": 0,
+  "size": [
+   329,
+   192,
+   24
+  ]
+ },
+ "leg-vise": {
+  "pass": true,
+  "pieces": 8,
+  "tris": 7036,
+  "worst": 0,
+  "size": [
+   890,
+   850,
+   682
+  ]
+ },
+ "line-boring-machine": {
+  "pass": true,
+  "pieces": 17,
+  "tris": 7222,
+  "worst": 0,
+  "size": [
+   960,
+   1440,
+   660
+  ]
+ },
+ "line-level": {
+  "pass": true,
+  "pieces": 7,
+  "tris": 2956,
+  "worst": 0.02,
+  "size": [
+   330,
+   140,
+   30
+  ]
+ },
+ "line-shaft-shop": {
+  "pass": true,
+  "pieces": 25,
+  "tris": 12324,
+  "worst": 0,
+  "size": [
+   3600,
+   3040,
+   1560
+  ]
+ },
+ "lipped-adze": {
+  "pass": true,
+  "pieces": 3,
+  "tris": 5998,
+  "worst": 0.05,
+  "size": [
+   881,
+   102,
+   291
+  ]
+ },
+ "log-carrier": {
+  "pass": true,
+  "pieces": 14,
+  "tris": 12026,
+  "worst": 8.57,
+  "size": [
+   1283,
+   542,
+   660
+  ]
+ },
+ "log-scale-stick": {
+  "pass": true,
+  "pieces": 5,
+  "tris": 4174,
+  "worst": 0,
+  "size": [
+   634,
+   354,
+   200
+  ]
+ },
+ "log-scriber": {
+  "pass": true,
+  "pieces": 9,
+  "tris": 5610,
+  "worst": 0,
+  "size": [
+   427,
+   140,
+   31
+  ]
+ },
+ "log-splitter": {
+  "pass": true,
+  "pieces": 21,
+  "tris": 8896,
+  "worst": 0,
+  "size": [
+   1998,
+   825,
+   1060
+  ]
+ },
+ "log-tongs": {
+  "pass": true,
+  "pieces": 11,
+  "tris": 8538,
+  "worst": 7.44,
+  "size": [
+   428,
+   453,
+   460
+  ]
+ },
+ "long-bent-gouge": {
+  "pass": true,
+  "pieces": 3,
+  "tris": 8756,
+  "worst": 0.04,
+  "size": [
+   262,
+   45,
+   31
+  ]
+ },
+ "loop-scorp": {
+  "pass": true,
+  "pieces": 3,
+  "tris": 4718,
+  "worst": 0,
+  "size": [
+   172,
+   28,
+   29
+  ]
+ },
+ "low-angle-jack-plane": {
+  "pass": true,
+  "pieces": 9,
+  "tris": 6812,
+  "worst": 0,
+  "size": [
+   355,
+   103,
+   66
+  ]
+ },
+ "macaroni-tool": {
+  "pass": true,
+  "pieces": 3,
+  "tris": 5952,
+  "worst": 0,
+  "size": [
+   249,
+   31,
+   31
+  ]
+ },
+ "maebiki-oga": {
+  "pass": true,
+  "pieces": 2,
+  "tris": 1324,
+  "worst": 0,
+  "size": [
+   1017,
+   618,
+   33
+  ]
+ },
+ "marking-gauge": {
+  "pass": true,
+  "pieces": 4,
+  "tris": 1428,
+  "worst": 0,
+  "size": [
+   185,
+   86,
+   57
+  ]
+ },
+ "marking-knife": {
+  "pass": true,
+  "pieces": 3,
+  "tris": 1916,
+  "worst": 0,
+  "size": [
+   190,
+   16,
+   20
+  ]
+ },
+ "maru-ganna": {
+  "pass": true,
+  "pieces": 8,
+  "tris": 1082,
+  "worst": 0,
+  "size": [
+   295,
+   116,
+   179
+  ]
+ },
+ "maru-nomi": {
+  "pass": true,
+  "pieces": 4,
+  "tris": 6222,
+  "worst": 0,
+  "size": [
+   237,
+   31,
+   31
+  ]
+ },
+ "masakari": {
+  "pass": true,
+  "pieces": 4,
+  "tris": 4948,
+  "worst": 0,
+  "size": [
+   947,
+   282,
+   31
+  ]
+ },
+ "mast-drawknife": {
+  "pass": true,
+  "pieces": 5,
+  "tris": 8624,
+  "worst": 0.03,
+  "size": [
+   453,
+   42,
+   179
+  ]
+ },
+ "match-planes": {
+  "pass": true,
+  "pieces": 8,
+  "tris": 812,
+  "worst": 0,
+  "size": [
+   330,
+   186,
+   96
+  ]
+ },
+ "mawashibiki": {
+  "pass": true,
+  "pieces": 3,
+  "tris": 2962,
+  "worst": 0,
+  "size": [
+   441,
+   31,
+   23
+  ]
+ },
+ "membrane-press": {
+  "pass": true,
+  "pieces": 16,
+  "tris": 4724,
+  "worst": 0.59,
+  "size": [
+   2734,
+   2100,
+   1160
+  ]
+ },
+ "mentori-ganna": {
+  "pass": true,
+  "pieces": 4,
+  "tris": 454,
+  "worst": 0,
+  "size": [
+   200,
+   104,
+   54
+  ]
+ },
+ "metate-yasuri": {
+  "pass": true,
+  "pieces": 3,
+  "tris": 4808,
+  "worst": 0,
+  "size": [
+   235,
+   20,
+   22
+  ]
+ },
+ "midi-lathe": {
+  "pass": true,
+  "pieces": 18,
+  "tris": 14494,
+  "worst": 3.3,
+  "size": [
+   917,
+   436,
+   460
+  ]
+ },
+ "mitre-box": {
+  "pass": true,
+  "pieces": 8,
+  "tris": 4018,
+  "worst": 0,
+  "size": [
+   340,
+   168,
+   308
+  ]
+ },
+ "mitre-box-saw": {
+  "pass": true,
+  "pieces": 5,
+  "tris": 11096,
+  "worst": 0,
+  "size": [
+   747,
+   160,
+   23
+  ]
+ },
+ "mitre-jack": {
+  "pass": true,
+  "pieces": 7,
+  "tris": 4396,
+  "worst": 0,
+  "size": [
+   627,
+   206,
+   245
+  ]
+ },
+ "mitre-plane": {
+  "pass": true,
+  "pieces": 5,
+  "tris": 2734,
+  "worst": 0,
+  "size": [
+   230,
+   68,
+   56
+  ]
+ },
+ "mitre-spring-clamp": {
+  "pass": true,
+  "pieces": 3,
+  "tris": 2748,
+  "worst": 0.02,
+  "size": [
+   193,
+   22,
+   193
+  ]
+ },
+ "mitre-square": {
+  "pass": true,
+  "pieces": 4,
+  "tris": 928,
+  "worst": 0,
+  "size": [
+   287,
+   17,
+   177
+  ]
+ },
+ "mitre-trimmer": {
+  "pass": true,
+  "pieces": 10,
+  "tris": 3252,
+  "worst": 4.56,
+  "size": [
+   507,
+   564,
+   270
+  ]
+ },
+ "mitsume-giri": {
+  "pass": true,
+  "pieces": 4,
+  "tris": 2728,
+  "worst": 0,
+  "size": [
+   40,
+   266,
+   24
+  ]
+ },
+ "mizokiri": {
+  "pass": true,
+  "pieces": 12,
+  "tris": 6782,
+  "worst": 0.04,
+  "size": [
+   507,
+   207,
+   175
+  ]
+ },
+ "moisture-meter": {
+  "pass": true,
+  "pieces": 8,
+  "tris": 3752,
+  "worst": 0,
+  "size": [
+   220,
+   186,
+   90
+  ]
+ },
+ "mori-nomi": {
+  "pass": true,
+  "pieces": 4,
+  "tris": 5052,
+  "worst": 0,
+  "size": [
+   265,
+   31,
+   31
+  ]
+ },
+ "mortise-chisel": {
+  "pass": true,
+  "pieces": 3,
+  "tris": 4462,
+  "worst": 0,
+  "size": [
+   313,
+   47,
+   36
+  ]
+ },
+ "mortise-gauge": {
+  "pass": true,
+  "pieces": 8,
+  "tris": 2184,
+  "worst": 0,
+  "size": [
+   203,
+   82,
+   61
+  ]
+ },
+ "mortising-axe": {
+  "pass": true,
+  "pieces": 4,
+  "tris": 5358,
+  "worst": 0,
+  "size": [
+   808,
+   295,
+   36
+  ]
+ },
+ "moving-fillister": {
+  "pass": true,
+  "pieces": 10,
+  "tris": 1876,
+  "worst": 0,
+  "size": [
+   242,
+   144,
+   84
+  ]
+ },
+ "moxon-vise": {
+  "pass": true,
+  "pieces": 11,
+  "tris": 10168,
+  "worst": 0,
+  "size": [
+   800,
+   290,
+   420
+  ]
+ },
+ "mukomachi-nomi": {
+  "pass": true,
+  "pieces": 5,
+  "tris": 6788,
+  "worst": 0,
+  "size": [
+   250,
+   31,
+   31
+  ]
+ },
+ "nagadai-ganna": {
+  "pass": true,
+  "pieces": 5,
+  "tris": 490,
+  "worst": 0,
+  "size": [
+   405,
+   76,
+   78
+  ]
+ },
+ "nail-set": {
+  "pass": true,
+  "pieces": 3,
+  "tris": 1332,
+  "worst": 0,
+  "size": [
+   52,
+   144,
+   35
+  ]
+ },
+ "nankin-ganna": {
+  "pass": true,
+  "pieces": 3,
+  "tris": 3272,
+  "worst": 0,
+  "size": [
+   281,
+   32,
+   53
+  ]
+ },
+ "nata": {
+  "pass": true,
+  "pieces": 6,
+  "tris": 2722,
+  "worst": 0.09,
+  "size": [
+   353,
+   53,
+   28
+  ]
+ },
+ "nezumi-giri": {
+  "pass": true,
+  "pieces": 4,
+  "tris": 2870,
+  "worst": 0.14,
+  "size": [
+   40,
+   260,
+   24
+  ]
+ },
+ "niao-bao": {
+  "pass": true,
+  "pieces": 4,
+  "tris": 4004,
+  "worst": 0.51,
+  "size": [
+   244,
+   40,
+   50
+  ]
+ },
+ "nose-bit": {
+  "pass": true,
+  "pieces": 2,
+  "tris": 1120,
+  "worst": 0,
+  "size": [
+   46,
+   189,
+   25
+  ]
+ },
+ "nosing-plane": {
+  "pass": true,
+  "pieces": 6,
+  "tris": 986,
+  "worst": 0,
+  "size": [
+   315,
+   134,
+   54
+  ]
+ },
+ "offset-backsaw": {
+  "pass": true,
+  "pieces": 5,
+  "tris": 5948,
+  "worst": 0,
+  "size": [
+   441,
+   63,
+   54
+  ]
+ },
+ "oga": {
+  "pass": true,
+  "pieces": 7,
+  "tris": 10638,
+  "worst": 3.11,
+  "size": [
+   1793,
+   728,
+   63
+  ]
+ },
+ "oilstone": {
+  "pass": true,
+  "pieces": 3,
+  "tris": 644,
+  "worst": 0,
+  "size": [
+   236,
+   50,
+   76
+  ]
+ },
+ "oire-nomi": {
+  "pass": true,
+  "pieces": 5,
+  "tris": 6942,
+  "worst": 0,
+  "size": [
+   223,
+   31,
+   31
+  ]
+ },
+ "one-hand-clamp": {
+  "pass": true,
+  "pieces": 11,
+  "tris": 3508,
+  "worst": 0,
+  "size": [
+   348,
+   213,
+   120
+  ]
+ },
+ "one-man-crosscut-saw": {
+  "pass": true,
+  "pieces": 7,
+  "tris": 11656,
+  "worst": 0,
+  "size": [
+   1150,
+   321,
+   38
+  ]
+ },
+ "ono": {
+  "pass": true,
+  "pieces": 4,
+  "tris": 4946,
+  "worst": 0,
+  "size": [
+   813,
+   236,
+   31
+  ]
+ },
+ "optimising-crosscut-saw": {
+  "pass": true,
+  "pieces": 29,
+  "tris": 6736,
+  "worst": 0,
+  "size": [
+   4100,
+   1420,
+   980
+  ]
+ },
+ "orbital-sander": {
+  "pass": true,
+  "pieces": 8,
+  "tris": 8406,
+  "worst": 0.86,
+  "size": [
+   231,
+   131,
+   108
+  ]
+ },
+ "ornamental-turning-lathe": {
+  "pass": true,
+  "pieces": 27,
+  "tris": 13064,
+  "worst": 0,
+  "size": [
+   1000,
+   1622,
+   638
+  ]
+ },
+ "oscillating-multi-tool": {
+  "pass": true,
+  "pieces": 9,
+  "tris": 7504,
+  "worst": 0,
+  "size": [
+   459,
+   76,
+   56
+  ]
+ },
+ "outside-callipers": {
+  "pass": true,
+  "pieces": 3,
+  "tris": 1898,
+  "worst": 0,
+  "size": [
+   126,
+   8,
+   178
+  ]
+ },
+ "panel-gauge": {
+  "pass": true,
+  "pieces": 4,
+  "tris": 860,
+  "worst": 0,
+  "size": [
+   500,
+   63,
+   151
+  ]
+ },
+ "panel-raising-plane": {
+  "pass": true,
+  "pieces": 6,
+  "tris": 1080,
+  "worst": 0,
+  "size": [
+   396,
+   138,
+   160
+  ]
+ },
+ "panel-router": {
+  "pass": true,
+  "pieces": 26,
+  "tris": 7082,
+  "worst": 0,
+  "size": [
+   1800,
+   1902,
+   740
+  ]
+ },
+ "panel-saw": {
+  "pass": true,
+  "pieces": 4,
+  "tris": 10264,
+  "worst": 0,
+  "size": [
+   573,
+   163,
+   22
+  ]
+ },
+ "paring-chisel": {
+  "pass": true,
+  "pieces": 3,
+  "tris": 7514,
+  "worst": 0,
+  "size": [
+   392,
+   30,
+   30
+  ]
+ },
+ "paring-gouge": {
+  "pass": true,
+  "pieces": 3,
+  "tris": 7892,
+  "worst": 0,
+  "size": [
+   359,
+   30,
+   30
+  ]
+ },
+ "patternmaker-gouge": {
+  "pass": true,
+  "pieces": 3,
+  "tris": 9474,
+  "worst": 0.03,
+  "size": [
+   377,
+   44,
+   30
+  ]
+ },
+ "patternmakers-plane": {
+  "pass": true,
+  "pieces": 6,
+  "tris": 2470,
+  "worst": 0,
+  "size": [
+   292,
+   143,
+   150
+  ]
+ },
+ "patternmakers-vise": {
+  "pass": true,
+  "pieces": 10,
+  "tris": 7074,
+  "worst": 0,
+  "size": [
+   500,
+   230,
+   453
+  ]
+ },
+ "peavey": {
+  "pass": true,
+  "pieces": 7,
+  "tris": 6466,
+  "worst": 0,
+  "size": [
+   1432,
+   308,
+   420
+  ]
+ },
+ "pickaroon": {
+  "pass": true,
+  "pieces": 2,
+  "tris": 4548,
+  "worst": 0,
+  "size": [
+   888,
+   211,
+   40
+  ]
+ },
+ "pin-nailer": {
+  "pass": true,
+  "pieces": 16,
+  "tris": 14550,
+  "worst": 0.31,
+  "size": [
+   262,
+   198,
+   74
+  ]
+ },
+ "pin-router": {
+  "pass": true,
+  "pieces": 14,
+  "tris": 7386,
+  "worst": 119.04,
+  "size": [
+   900,
+   1734,
+   1020
+  ]
+ },
+ "pincers": {
+  "pass": true,
+  "pieces": 3,
+  "tris": 7044,
+  "worst": 0,
+  "size": [
+   243,
+   58,
+   24
+  ]
+ },
+ "pinch-dog": {
+  "pass": true,
+  "pieces": 3,
+  "tris": 260,
+  "worst": 0,
+  "size": [
+   212,
+   167,
+   24
+  ]
+ },
+ "pinch-rods": {
+  "pass": true,
+  "pieces": 6,
+  "tris": 2036,
+  "worst": 0,
+  "size": [
+   424,
+   48,
+   18
+  ]
+ },
+ "pipe-clamp": {
+  "pass": true,
+  "pieces": 13,
+  "tris": 7478,
+  "worst": 0,
+  "size": [
+   726,
+   129,
+   124
+  ]
+ },
+ "pit-saw": {
+  "pass": true,
+  "pieces": 8,
+  "tris": 6276,
+  "worst": 0,
+  "size": [
+   1088,
+   2214,
+   707
+  ]
+ },
+ "plane-hammer": {
+  "pass": true,
+  "pieces": 6,
+  "tris": 3892,
+  "worst": 0,
+  "size": [
+   244,
+   80,
+   21
+  ]
+ },
+ "planemakers-float": {
+  "pass": true,
+  "pieces": 3,
+  "tris": 3280,
+  "worst": 0,
+  "size": [
+   318,
+   31,
+   31
+  ]
+ },
+ "planer-knife-grinder": {
+  "pass": true,
+  "pieces": 15,
+  "tris": 6314,
+  "worst": 0,
+  "size": [
+   1280,
+   708,
+   587
+  ]
+ },
+ "planer-thicknesser": {
+  "pass": true,
+  "pieces": 20,
+  "tris": 7530,
+  "worst": 37.08,
+  "size": [
+   1120,
+   1000,
+   632
+  ]
+ },
+ "planing-stop": {
+  "pass": true,
+  "pieces": 4,
+  "tris": 304,
+  "worst": 0,
+  "size": [
+   550,
+   263,
+   320
+  ]
+ },
+ "plough-plane": {
+  "pass": true,
+  "pieces": 14,
+  "tris": 8348,
+  "worst": 0,
+  "size": [
+   232,
+   143,
+   178
+  ]
+ },
+ "plug-cutter": {
+  "pass": true,
+  "pieces": 2,
+  "tris": 1356,
+  "worst": 0,
+  "size": [
+   54,
+   89,
+   31
+  ]
+ },
+ "plumb-bob": {
+  "pass": true,
+  "pieces": 5,
+  "tris": 4536,
+  "worst": 0.09,
+  "size": [
+   48,
+   430,
+   101
+  ]
+ },
+ "plunge-router": {
+  "pass": true,
+  "pieces": 13,
+  "tris": 8344,
+  "worst": 0.21,
+  "size": [
+   380,
+   330,
+   200
+  ]
+ },
+ "pneumatic-drum-sander": {
+  "pass": true,
+  "pieces": 13,
+  "tris": 8836,
+  "worst": 5.03,
+  "size": [
+   594,
+   1140,
+   383
+  ]
+ },
+ "pneumatic-stapler": {
+  "pass": true,
+  "pieces": 16,
+  "tris": 11500,
+  "worst": 0.18,
+  "size": [
+   268,
+   206,
+   79
+  ]
+ },
+ "pocket-hole-jig": {
+  "pass": true,
+  "pieces": 9,
+  "tris": 8610,
+  "worst": 0,
+  "size": [
+   198,
+   253,
+   92
+  ]
+ },
+ "pocket-hole-machine": {
+  "pass": true,
+  "pieces": 9,
+  "tris": 6178,
+  "worst": 6.11,
+  "size": [
+   600,
+   452,
+   562
+  ]
+ },
+ "point-tool": {
+  "pass": true,
+  "pieces": 3,
+  "tris": 4982,
+  "worst": 0,
+  "size": [
+   376,
+   32,
+   28
+  ]
+ },
+ "pole-lathe": {
+  "pass": true,
+  "pieces": 24,
+  "tris": 9676,
+  "worst": 662.53,
+  "size": [
+   1400,
+   2189,
+   2580
+  ]
+ },
+ "polishing-rubber": {
+  "pass": true,
+  "pieces": 2,
+  "tris": 6254,
+  "worst": 0,
+  "size": [
+   320,
+   97,
+   190
+  ]
+ },
+ "polissoir": {
+  "pass": true,
+  "pieces": 3,
+  "tris": 15386,
+  "worst": 0,
+  "size": [
+   320,
+   126,
+   120
+  ]
+ },
+ "portable-bandsaw-mill": {
+  "pass": true,
+  "pieces": 26,
+  "tris": 15206,
+  "worst": 9.13,
+  "size": [
+   3010,
+   1720,
+   1556
+  ]
+ },
+ "portable-chain-mortiser": {
+  "pass": true,
+  "pieces": 15,
+  "tris": 8988,
+  "worst": 11.03,
+  "size": [
+   660,
+   671,
+   354
+  ]
+ },
+ "power-carver": {
+  "pass": true,
+  "pieces": 5,
+  "tris": 4634,
+  "worst": 0,
+  "size": [
+   363,
+   45,
+   44
+  ]
+ },
+ "power-planer": {
+  "pass": true,
+  "pieces": 12,
+  "tris": 10104,
+  "worst": 0,
+  "size": [
+   306,
+   141,
+   127
+  ]
+ },
+ "profile-gauge": {
+  "pass": true,
+  "pieces": 52,
+  "tris": 916,
+  "worst": 0,
+  "size": [
+   148,
+   148,
+   52
+  ]
+ },
+ "proportional-dividers": {
+  "pass": true,
+  "pieces": 5,
+  "tris": 1360,
+  "worst": 0,
+  "size": [
+   39,
+   15,
+   182
+  ]
+ },
+ "pry-bar": {
+  "pass": true,
+  "pieces": 1,
+  "tris": 2350,
+  "worst": 0,
+  "size": [
+   577,
+   113,
+   32
+  ]
+ },
+ "pump-drill": {
+  "pass": true,
+  "pieces": 12,
+  "tris": 6466,
+  "worst": 0.4,
+  "size": [
+   288,
+   422,
+   110
+  ]
+ },
+ "pump-log-auger": {
+  "pass": true,
+  "pieces": 6,
+  "tris": 4994,
+  "worst": 0,
+  "size": [
+   2084,
+   583,
+   340
+  ]
+ },
+ "push-drill": {
+  "pass": true,
+  "pieces": 6,
+  "tris": 8182,
+  "worst": 0,
+  "size": [
+   30,
+   302,
+   30
+  ]
+ },
+ "push-knife": {
+  "pass": true,
+  "pieces": 5,
+  "tris": 7606,
+  "worst": 0.85,
+  "size": [
+   349,
+   29,
+   29
+  ]
+ },
+ "qian-zuan": {
+  "pass": true,
+  "pieces": 9,
+  "tris": 8828,
+  "worst": 0.01,
+  "size": [
+   552,
+   402,
+   104
+  ]
+ },
+ "rabbet-plane": {
+  "pass": true,
+  "pieces": 3,
+  "tris": 236,
+  "worst": 0,
+  "size": [
+   240,
+   126,
+   32
+  ]
+ },
+ "radial-arm-saw": {
+  "pass": true,
+  "pieces": 21,
+  "tris": 10196,
+  "worst": 8.36,
+  "size": [
+   1140,
+   1536,
+   1150
+  ]
+ },
+ "radial-drill-press": {
+  "pass": true,
+  "pieces": 12,
+  "tris": 7168,
+  "worst": 82.43,
+  "size": [
+   1140,
+   1515,
+   680
+  ]
+ },
+ "radius-plane": {
+  "pass": true,
+  "pieces": 4,
+  "tris": 1800,
+  "worst": 0,
+  "size": [
+   210,
+   84,
+   210
+  ]
+ },
+ "raft-auger": {
+  "pass": true,
+  "pieces": 4,
+  "tris": 5594,
+  "worst": 0.25,
+  "size": [
+   480,
+   884,
+   132
+  ]
+ },
+ "random-orbital-sander": {
+  "pass": true,
+  "pieces": 7,
+  "tris": 8802,
+  "worst": 0.86,
+  "size": [
+   235,
+   131,
+   125
+  ]
+ },
+ "ratchet-brace": {
+  "pass": true,
+  "pieces": 8,
+  "tris": 12822,
+  "worst": 0,
+  "size": [
+   179,
+   458,
+   82
+  ]
+ },
+ "reamer": {
+  "pass": true,
+  "pieces": 4,
+  "tris": 606,
+  "worst": 0,
+  "size": [
+   68,
+   224,
+   33
+  ]
+ },
+ "reciprocating-saw": {
+  "pass": true,
+  "pieces": 7,
+  "tris": 8100,
+  "worst": 0,
+  "size": [
+   531,
+   126,
+   72
+  ]
+ },
+ "registered-chisel": {
+  "pass": true,
+  "pieces": 5,
+  "tris": 5060,
+  "worst": 0,
+  "size": [
+   270,
+   33,
+   33
+  ]
+ },
+ "rf-gluer": {
+  "pass": true,
+  "pieces": 28,
+  "tris": 4004,
+  "worst": 0,
+  "size": [
+   2330,
+   1750,
+   1228
+  ]
+ },
+ "riffler": {
+  "pass": true,
+  "pieces": 1,
+  "tris": 4732,
+  "worst": 0,
+  "size": [
+   186,
+   33,
+   10
+  ]
+ },
+ "right-angle-drill": {
+  "pass": true,
+  "pieces": 10,
+  "tris": 9642,
+  "worst": 0,
+  "size": [
+   599,
+   283,
+   182
+  ]
+ },
+ "ring-debarker": {
+  "pass": true,
+  "pieces": 49,
+  "tris": 15342,
+  "worst": 1215.17,
+  "size": [
+   4542,
+   1620,
+   2020
+  ]
+ },
+ "ring-tool": {
+  "pass": true,
+  "pieces": 3,
+  "tris": 5898,
+  "worst": 0,
+  "size": [
+   500,
+   36,
+   32
+  ]
+ },
+ "rip-saw": {
+  "pass": true,
+  "pieces": 4,
+  "tris": 9408,
+  "worst": 0,
+  "size": [
+   741,
+   192,
+   24
+  ]
+ },
+ "rokuro-ganna": {
+  "pass": true,
+  "pieces": 3,
+  "tris": 1692,
+  "worst": 0,
+  "size": [
+   670,
+   38,
+   30
+  ]
+ },
+ "roman-bench": {
+  "pass": true,
+  "pieces": 8,
+  "tris": 2980,
+  "worst": 0,
+  "size": [
+   2000,
+   582,
+   427
+  ]
+ },
+ "rose-engine-lathe": {
+  "pass": true,
+  "pieces": 16,
+  "tris": 15024,
+  "worst": 0,
+  "size": [
+   650,
+   408,
+   340
+  ]
+ },
+ "rosser-debarker": {
+  "pass": true,
+  "pieces": 37,
+  "tris": 13292,
+  "worst": 100.9,
+  "size": [
+   2700,
+   1634,
+   1130
+  ]
+ },
+ "rotary-tool": {
+  "pass": true,
+  "pieces": 7,
+  "tris": 5926,
+  "worst": 0.02,
+  "size": [
+   323,
+   50,
+   50
+  ]
+ },
+ "rotary-veneer-lathe": {
+  "pass": true,
+  "pieces": 17,
+  "tris": 9278,
+  "worst": 0,
+  "size": [
+   2880,
+   1260,
+   2320
+  ]
+ },
+ "roubo-bench": {
+  "pass": true,
+  "pieces": 18,
+  "tris": 8878,
+  "worst": 0,
+  "size": [
+   2200,
+   859,
+   761
+  ]
+ },
+ "roubo-frame-saw": {
+  "pass": true,
+  "pieces": 10,
+  "tris": 4976,
+  "worst": 0,
+  "size": [
+   1058,
+   501,
+   469
+  ]
+ },
+ "round-file": {
+  "pass": true,
+  "pieces": 3,
+  "tris": 7384,
+  "worst": 0,
+  "size": [
+   310,
+   27,
+   27
+  ]
+ },
+ "round-spokeshave": {
+  "pass": true,
+  "pieces": 6,
+  "tris": 5486,
+  "worst": 0,
+  "size": [
+   237,
+   36,
+   60
+  ]
+ },
+ "rounder-plane": {
+  "pass": true,
+  "pieces": 4,
+  "tris": 4226,
+  "worst": 0,
+  "size": [
+   271,
+   64,
+   288
+  ]
+ },
+ "router-dovetail-jig": {
+  "pass": true,
+  "pieces": 19,
+  "tris": 8478,
+  "worst": 0.12,
+  "size": [
+   500,
+   369,
+   316
+  ]
+ },
+ "router-plane": {
+  "pass": true,
+  "pieces": 9,
+  "tris": 7894,
+  "worst": 0,
+  "size": [
+   220,
+   123,
+   270
+  ]
+ },
+ "router-table": {
+  "pass": true,
+  "pieces": 19,
+  "tris": 5458,
+  "worst": 0,
+  "size": [
+   800,
+   549,
+   560
+  ]
+ },
+ "ryoba": {
+  "pass": true,
+  "pieces": 3,
+  "tris": 5084,
+  "worst": 0,
+  "size": [
+   589,
+   97,
+   24
+  ]
+ },
+ "sanding-block": {
+  "pass": true,
+  "pieces": 3,
+  "tris": 372,
+  "worst": 0,
+  "size": [
+   300,
+   54,
+   140
+  ]
+ },
+ "sandpaper-plate": {
+  "pass": true,
+  "pieces": 6,
+  "tris": 3460,
+  "worst": 0,
+  "size": [
+   320,
+   127,
+   124
+  ]
+ },
+ "sash-clamp": {
+  "pass": true,
+  "pieces": 11,
+  "tris": 5740,
+  "worst": 0,
+  "size": [
+   705,
+   146,
+   124
+  ]
+ },
+ "sash-fillister": {
+  "pass": true,
+  "pieces": 12,
+  "tris": 1556,
+  "worst": 0,
+  "size": [
+   242,
+   132,
+   146
+  ]
+ },
+ "sash-mortise-chisel": {
+  "pass": true,
+  "pieces": 3,
+  "tris": 6710,
+  "worst": 0,
+  "size": [
+   285,
+   32,
+   32
+  ]
+ },
+ "sash-moulding-plane": {
+  "pass": true,
+  "pieces": 4,
+  "tris": 914,
+  "worst": 0,
+  "size": [
+   290,
+   173,
+   27
+  ]
+ },
+ "sash-saw": {
+  "pass": true,
+  "pieces": 5,
+  "tris": 9616,
+  "worst": 0,
+  "size": [
+   445,
+   130,
+   23
+  ]
+ },
+ "sash-saw-mill": {
+  "pass": true,
+  "pieces": 17,
+  "tris": 7768,
+  "worst": 3087.22,
+  "size": [
+   4500,
+   3520,
+   2180
+  ]
+ },
+ "sashigane": {
+  "pass": true,
+  "pieces": 2,
+  "tris": 2116,
+  "worst": 0,
+  "size": [
+   500,
+   2,
+   250
+  ]
+ },
+ "saw-bench": {
+  "pass": true,
+  "pieces": 10,
+  "tris": 248,
+  "worst": 0,
+  "size": [
+   900,
+   500,
+   460
+  ]
+ },
+ "saw-blade-sharpener": {
+  "pass": true,
+  "pieces": 16,
+  "tris": 5948,
+  "worst": 18.98,
+  "size": [
+   1360,
+   357,
+   620
+  ]
+ },
+ "saw-file": {
+  "pass": true,
+  "pieces": 3,
+  "tris": 4408,
+  "worst": 0,
+  "size": [
+   270,
+   26,
+   26
+  ]
+ },
+ "saw-jointer": {
+  "pass": true,
+  "pieces": 4,
+  "tris": 1536,
+  "worst": 0,
+  "size": [
+   300,
+   97,
+   34
+  ]
+ },
+ "saw-rasp": {
+  "pass": true,
+  "pieces": 2,
+  "tris": 11168,
+  "worst": 0,
+  "size": [
+   378,
+   29,
+   31
+  ]
+ },
+ "saw-set": {
+  "pass": true,
+  "pieces": 7,
+  "tris": 4110,
+  "worst": 0.86,
+  "size": [
+   127,
+   135,
+   81
+  ]
+ },
+ "saw-vise": {
+  "pass": true,
+  "pieces": 7,
+  "tris": 4334,
+  "worst": 0,
+  "size": [
+   330,
+   206,
+   193
+  ]
+ },
+ "saw-wrest": {
+  "pass": true,
+  "pieces": 3,
+  "tris": 3736,
+  "worst": 0,
+  "size": [
+   198,
+   26,
+   32
+  ]
+ },
+ "sawbuck": {
+  "pass": true,
+  "pieces": 9,
+  "tris": 1252,
+  "worst": 0,
+  "size": [
+   1270,
+   665,
+   476
+  ]
+ },
+ "sawhorse": {
+  "pass": true,
+  "pieces": 9,
+  "tris": 236,
+  "worst": 0,
+  "size": [
+   1000,
+   700,
+   475
+  ]
+ },
+ "schreinerhammer": {
+  "pass": true,
+  "pieces": 4,
+  "tris": 3108,
+  "worst": 0,
+  "size": [
+   312,
+   111,
+   25
+  ]
+ },
+ "scraper-plane": {
+  "pass": true,
+  "pieces": 11,
+  "tris": 8654,
+  "worst": 0.78,
+  "size": [
+   240,
+   103,
+   80
+  ]
+ },
+ "scratch-awl": {
+  "pass": true,
+  "pieces": 3,
+  "tris": 4650,
+  "worst": 0,
+  "size": [
+   177,
+   32,
+   32
+  ]
+ },
+ "scratch-stock": {
+  "pass": true,
+  "pieces": 3,
+  "tris": 3272,
+  "worst": 0,
+  "size": [
+   205,
+   64,
+   25
+  ]
+ },
+ "screw-box-and-tap": {
+  "pass": true,
+  "pieces": 9,
+  "tris": 15654,
+  "worst": 0,
+  "size": [
+   317,
+   141,
+   130
+  ]
+ },
+ "screw-gun": {
+  "pass": true,
+  "pieces": 11,
+  "tris": 8994,
+  "worst": 0,
+  "size": [
+   308,
+   300,
+   180
+  ]
+ },
+ "screwdriver-bit": {
+  "pass": true,
+  "pieces": 3,
+  "tris": 3596,
+  "worst": 0,
+  "size": [
+   48,
+   165,
+   25
+  ]
+ },
+ "scroll-saw": {
+  "pass": true,
+  "pieces": 19,
+  "tris": 8104,
+  "worst": 6.57,
+  "size": [
+   812,
+   341,
+   350
+  ]
+ },
+ "scrub-plane": {
+  "pass": true,
+  "pieces": 7,
+  "tris": 6262,
+  "worst": 0,
+  "size": [
+   240,
+   96,
+   38
+  ]
+ },
+ "sen": {
+  "pass": true,
+  "pieces": 5,
+  "tris": 3750,
+  "worst": 0.73,
+  "size": [
+   353,
+   29,
+   157
+  ]
+ },
+ "shakuri-ganna": {
+  "pass": true,
+  "pieces": 3,
+  "tris": 258,
+  "worst": 0,
+  "size": [
+   360,
+   109,
+   72
+  ]
+ },
+ "sharkskin-rasp": {
+  "pass": true,
+  "pieces": 2,
+  "tris": 6972,
+  "worst": 0,
+  "size": [
+   249,
+   16,
+   62
+  ]
+ },
+ "shaving-horse": {
+  "pass": true,
+  "pieces": 12,
+  "tris": 2794,
+  "worst": 0,
+  "size": [
+   1512,
+   764,
+   428
+  ]
+ },
+ "shell-auger": {
+  "pass": true,
+  "pieces": 3,
+  "tris": 4358,
+  "worst": 0,
+  "size": [
+   330,
+   441,
+   54
+  ]
+ },
+ "shell-bit": {
+  "pass": true,
+  "pieces": 2,
+  "tris": 1126,
+  "worst": 0,
+  "size": [
+   48,
+   188,
+   24
+  ]
+ },
+ "shingle-mill": {
+  "pass": true,
+  "pieces": 13,
+  "tris": 5634,
+  "worst": 0,
+  "size": [
+   2100,
+   1321,
+   1050
+  ]
+ },
+ "shingling-hatchet": {
+  "pass": true,
+  "pieces": 4,
+  "tris": 4696,
+  "worst": 0,
+  "size": [
+   359,
+   185,
+   27
+  ]
+ },
+ "shinogi-nomi": {
+  "pass": true,
+  "pieces": 4,
+  "tris": 6696,
+  "worst": 0,
+  "size": [
+   360,
+   29,
+   29
+  ]
+ },
+ "ship-auger": {
+  "pass": true,
+  "pieces": 2,
+  "tris": 2478,
+  "worst": 0,
+  "size": [
+   92,
+   515,
+   47
+  ]
+ },
+ "shipwrights-adze": {
+  "pass": true,
+  "pieces": 3,
+  "tris": 5162,
+  "worst": 0.05,
+  "size": [
+   881,
+   330,
+   108
+  ]
+ },
+ "shirabiki": {
+  "pass": true,
+  "pieces": 2,
+  "tris": 4162,
+  "worst": 0,
+  "size": [
+   174,
+   6,
+   17
+  ]
+ },
+ "shooting-board": {
+  "pass": true,
+  "pieces": 8,
+  "tris": 308,
+  "worst": 0,
+  "size": [
+   662,
+   126,
+   350
+  ]
+ },
+ "shooting-plane": {
+  "pass": true,
+  "pieces": 14,
+  "tris": 4324,
+  "worst": 0,
+  "size": [
+   610,
+   140,
+   269
+  ]
+ },
+ "shopsmith": {
+  "pass": true,
+  "pieces": 19,
+  "tris": 8074,
+  "worst": 0,
+  "size": [
+   1421,
+   1061,
+   556
+  ]
+ },
+ "shoulder-knife": {
+  "pass": true,
+  "pieces": 3,
+  "tris": 2718,
+  "worst": 0.11,
+  "size": [
+   498,
+   57,
+   35
+  ]
+ },
+ "shoulder-plane": {
+  "pass": true,
+  "pieces": 6,
+  "tris": 2460,
+  "worst": 0,
+  "size": [
+   208,
+   55,
+   25
+  ]
+ },
+ "shoulder-vise": {
+  "pass": true,
+  "pieces": 8,
+  "tris": 5424,
+  "worst": 0,
+  "size": [
+   840,
+   450,
+   715
+  ]
+ },
+ "side-bead-plane": {
+  "pass": true,
+  "pieces": 5,
+  "tris": 996,
+  "worst": 0,
+  "size": [
+   286,
+   163,
+   36
+  ]
+ },
+ "side-hatchet": {
+  "pass": true,
+  "pieces": 4,
+  "tris": 3812,
+  "worst": 0,
+  "size": [
+   419,
+   161,
+   28
+  ]
+ },
+ "side-rabbet-plane": {
+  "pass": true,
+  "pieces": 6,
+  "tris": 640,
+  "worst": 0,
+  "size": [
+   230,
+   131,
+   70
+  ]
+ },
+ "side-round-plane": {
+  "pass": true,
+  "pieces": 4,
+  "tris": 896,
+  "worst": 0,
+  "size": [
+   286,
+   147,
+   62
+  ]
+ },
+ "single-end-tenoner": {
+  "pass": true,
+  "pieces": 23,
+  "tris": 7752,
+  "worst": 0,
+  "size": [
+   1480,
+   1290,
+   1200
+  ]
+ },
+ "skew-chisel-bench": {
+  "pass": true,
+  "pieces": 3,
+  "tris": 7620,
+  "worst": 0,
+  "size": [
+   261,
+   31,
+   31
+  ]
+ },
+ "sledgehammer": {
+  "pass": true,
+  "pieces": 4,
+  "tris": 2172,
+  "worst": 0,
+  "size": [
+   884,
+   168,
+   62
+  ]
+ },
+ "slick": {
+  "pass": true,
+  "pieces": 2,
+  "tris": 6298,
+  "worst": 0,
+  "size": [
+   693,
+   57,
+   80
+  ]
+ },
+ "sliding-bevel": {
+  "pass": true,
+  "pieces": 5,
+  "tris": 1748,
+  "worst": 0,
+  "size": [
+   172,
+   34,
+   207
+  ]
+ },
+ "sliding-compound-mitre-saw": {
+  "pass": true,
+  "pieces": 15,
+  "tris": 10352,
+  "worst": 0,
+  "size": [
+   720,
+   528,
+   917
+  ]
+ },
+ "sliding-deadman": {
+  "pass": true,
+  "pieces": 12,
+  "tris": 8938,
+  "worst": 0,
+  "size": [
+   1700,
+   852,
+   629
+  ]
+ },
+ "sliding-dovetail-saw": {
+  "pass": true,
+  "pieces": 6,
+  "tris": 6122,
+  "worst": 0,
+  "size": [
+   311,
+   168,
+   210
+  ]
+ },
+ "sliding-table-saw": {
+  "pass": true,
+  "pieces": 25,
+  "tris": 10126,
+  "worst": 108.87,
+  "size": [
+   3230,
+   1455,
+   2850
+  ]
+ },
+ "slip-stone": {
+  "pass": true,
+  "pieces": 3,
+  "tris": 3172,
+  "worst": 0,
+  "size": [
+   299,
+   52,
+   28
+  ]
+ },
+ "slot-mortiser": {
+  "pass": true,
+  "pieces": 16,
+  "tris": 7888,
+  "worst": 0,
+  "size": [
+   809,
+   600,
+   673
+  ]
+ },
+ "sloyd-knife": {
+  "pass": true,
+  "pieces": 3,
+  "tris": 2540,
+  "worst": 0.02,
+  "size": [
+   177,
+   24,
+   29
+  ]
+ },
+ "smoothing-plane": {
+  "pass": true,
+  "pieces": 12,
+  "tris": 6854,
+  "worst": 0,
+  "size": [
+   245,
+   105,
+   64
+  ]
+ },
+ "snipe-bill-plane": {
+  "pass": true,
+  "pieces": 4,
+  "tris": 854,
+  "worst": 0,
+  "size": [
+   286,
+   157,
+   48
+  ]
+ },
+ "soko-sarai-nomi": {
+  "pass": true,
+  "pieces": 3,
+  "tris": 7362,
+  "worst": 0,
+  "size": [
+   280,
+   33,
+   29
+  ]
+ },
+ "sori-dai-ganna": {
+  "pass": true,
+  "pieces": 6,
+  "tris": 638,
+  "worst": 0,
+  "size": [
+   225,
+   100,
+   60
+  ]
+ },
+ "spade-bit": {
+  "pass": true,
+  "pieces": 2,
+  "tris": 1018,
+  "worst": 0.92,
+  "size": [
+   70,
+   195,
+   32
+  ]
+ },
+ "spanish-windlass": {
+  "pass": true,
+  "pieces": 15,
+  "tris": 13400,
+  "worst": 0,
+  "size": [
+   379,
+   430,
+   350
+  ]
+ },
+ "spar-gauge": {
+  "pass": true,
+  "pieces": 5,
+  "tris": 1378,
+  "worst": 0,
+  "size": [
+   640,
+   122,
+   150
+  ]
+ },
+ "spar-plane": {
+  "pass": true,
+  "pieces": 4,
+  "tris": 752,
+  "worst": 0,
+  "size": [
+   355,
+   184,
+   84
+  ]
+ },
+ "speed-square": {
+  "pass": true,
+  "pieces": 3,
+  "tris": 732,
+  "worst": 0,
+  "size": [
+   355,
+   57,
+   189
+  ]
+ },
+ "spill-plane": {
+  "pass": true,
+  "pieces": 5,
+  "tris": 1032,
+  "worst": 0,
+  "size": [
+   350,
+   134,
+   125
+  ]
+ },
+ "spindle-gouge": {
+  "pass": true,
+  "pieces": 3,
+  "tris": 5642,
+  "worst": 0,
+  "size": [
+   395,
+   32,
+   28
+  ]
+ },
+ "spindle-moulder": {
+  "pass": true,
+  "pieces": 23,
+  "tris": 7936,
+  "worst": 0,
+  "size": [
+   812,
+   1086,
+   718
+  ]
+ },
+ "spindle-roughing-gouge": {
+  "pass": true,
+  "pieces": 3,
+  "tris": 5712,
+  "worst": 0,
+  "size": [
+   445,
+   34,
+   34
+  ]
+ },
+ "spindle-sander": {
+  "pass": true,
+  "pieces": 21,
+  "tris": 5814,
+  "worst": 0.04,
+  "size": [
+   490,
+   639,
+   465
+  ]
+ },
+ "spiral-ratchet-screwdriver": {
+  "pass": true,
+  "pieces": 6,
+  "tris": 12946,
+  "worst": 0,
+  "size": [
+   390,
+   32,
+   32
+  ]
+ },
+ "spirit-level": {
+  "pass": true,
+  "pieces": 10,
+  "tris": 3472,
+  "worst": 0,
+  "size": [
+   300,
+   56,
+   30
+  ]
+ },
+ "splitting-brake": {
+  "pass": true,
+  "pieces": 10,
+  "tris": 1836,
+  "worst": 0,
+  "size": [
+   1344,
+   1363,
+   808
+  ]
+ },
+ "splitting-maul": {
+  "pass": true,
+  "pieces": 4,
+  "tris": 4768,
+  "worst": 0,
+  "size": [
+   867,
+   202,
+   64
+  ]
+ },
+ "splitting-wedge": {
+  "pass": true,
+  "pieces": 5,
+  "tris": 708,
+  "worst": 0,
+  "size": [
+   620,
+   210,
+   217
+  ]
+ },
+ "spoke-pointer": {
+  "pass": true,
+  "pieces": 5,
+  "tris": 4312,
+  "worst": 0,
+  "size": [
+   54,
+   194,
+   54
+  ]
+ },
+ "spool-clamp": {
+  "pass": true,
+  "pieces": 10,
+  "tris": 6816,
+  "worst": 0,
+  "size": [
+   127,
+   102,
+   160
+  ]
+ },
+ "spoon-bent-gouge": {
+  "pass": true,
+  "pieces": 3,
+  "tris": 8192,
+  "worst": 0,
+  "size": [
+   253,
+   31,
+   31
+  ]
+ },
+ "spoon-bit": {
+  "pass": true,
+  "pieces": 2,
+  "tris": 1658,
+  "worst": 0,
+  "size": [
+   46,
+   193,
+   25
+  ]
+ },
+ "spray-gun": {
+  "pass": true,
+  "pieces": 12,
+  "tris": 9676,
+  "worst": 0.28,
+  "size": [
+   162,
+   299,
+   94
+  ]
+ },
+ "spring-clamp": {
+  "pass": true,
+  "pieces": 8,
+  "tris": 5598,
+  "worst": 0,
+  "size": [
+   260,
+   69,
+   36
+  ]
+ },
+ "spring-corner-chisel": {
+  "pass": true,
+  "pieces": 7,
+  "tris": 4308,
+  "worst": 0,
+  "size": [
+   47,
+   77,
+   47
+  ]
+ },
+ "stab-knife": {
+  "pass": true,
+  "pieces": 3,
+  "tris": 2086,
+  "worst": 0,
+  "size": [
+   154,
+   25,
+   35
+  ]
+ },
+ "stair-saw": {
+  "pass": true,
+  "pieces": 5,
+  "tris": 7906,
+  "worst": 0,
+  "size": [
+   312,
+   131,
+   44
+  ]
+ },
+ "steam-bending-machine": {
+  "pass": true,
+  "pieces": 131,
+  "tris": 5440,
+  "worst": 0,
+  "size": [
+   1958,
+   1139,
+   1530
+  ]
+ },
+ "steam-box": {
+  "pass": true,
+  "pieces": 16,
+  "tris": 5414,
+  "worst": 0,
+  "size": [
+   964,
+   410,
+   300
+  ]
+ },
+ "steel-rule": {
+  "pass": true,
+  "pieces": 2,
+  "tris": 2612,
+  "worst": 0,
+  "size": [
+   323,
+   1,
+   25
+  ]
+ },
+ "stirrup-adze": {
+  "pass": true,
+  "pieces": 5,
+  "tris": 1248,
+  "worst": 0,
+  "size": [
+   298,
+   176,
+   57
+  ]
+ },
+ "stock-knife": {
+  "pass": true,
+  "pieces": 7,
+  "tris": 8238,
+  "worst": 0.19,
+  "size": [
+   651,
+   474,
+   155
+  ]
+ },
+ "story-stick": {
+  "pass": true,
+  "pieces": 3,
+  "tris": 1212,
+  "worst": 0,
+  "size": [
+   768,
+   28,
+   240
+  ]
+ },
+ "stossaxt": {
+  "pass": true,
+  "pieces": 4,
+  "tris": 3386,
+  "worst": 0,
+  "size": [
+   297,
+   377,
+   33
+  ]
+ },
+ "straight-line-rip-saw": {
+  "pass": true,
+  "pieces": 23,
+  "tris": 7134,
+  "worst": 0,
+  "size": [
+   2000,
+   1250,
+   830
+  ]
+ },
+ "straightedge": {
+  "pass": true,
+  "pieces": 1,
+  "tris": 338,
+  "worst": 0,
+  "size": [
+   900,
+   66,
+   13
+  ]
+ },
+ "strap-lathe": {
+  "pass": true,
+  "pieces": 16,
+  "tris": 9740,
+  "worst": 1.3,
+  "size": [
+   1040,
+   413,
+   1082
+  ]
+ },
+ "stringing-cutter": {
+  "pass": true,
+  "pieces": 5,
+  "tris": 3196,
+  "worst": 0,
+  "size": [
+   180,
+   74,
+   211
+  ]
+ },
+ "stroke-sander": {
+  "pass": true,
+  "pieces": 23,
+  "tris": 5164,
+  "worst": 0,
+  "size": [
+   3400,
+   1383,
+   1095
+  ]
+ },
+ "strop": {
+  "pass": true,
+  "pieces": 4,
+  "tris": 3756,
+  "worst": 0,
+  "size": [
+   264,
+   138,
+   83
+  ]
+ },
+ "sumisashi": {
+  "pass": true,
+  "pieces": 3,
+  "tris": 3098,
+  "worst": 0,
+  "size": [
+   214,
+   6,
+   15
+  ]
+ },
+ "sumitsubo": {
+  "pass": true,
+  "pieces": 44,
+  "tris": 8914,
+  "worst": 0.12,
+  "size": [
+   234,
+   75,
+   90
+  ]
+ },
+ "sun-plane": {
+  "pass": true,
+  "pieces": 6,
+  "tris": 2250,
+  "worst": 0,
+  "size": [
+   552,
+   252,
+   573
+  ]
+ },
+ "super-surfacer": {
+  "pass": true,
+  "pieces": 19,
+  "tris": 7662,
+  "worst": 0,
+  "size": [
+   1400,
+   1528,
+   623
+  ]
+ },
+ "surform": {
+  "pass": true,
+  "pieces": 3,
+  "tris": 11084,
+  "worst": 0,
+  "size": [
+   251,
+   107,
+   41
+  ]
+ },
+ "swan-neck-chisel": {
+  "pass": true,
+  "pieces": 3,
+  "tris": 5288,
+  "worst": 0,
+  "size": [
+   335,
+   56,
+   33
+  ]
+ },
+ "swing-chisel-mortiser": {
+  "pass": true,
+  "pieces": 16,
+  "tris": 4186,
+  "worst": 0,
+  "size": [
+   690,
+   966,
+   500
+  ]
+ },
+ "swing-saw": {
+  "pass": true,
+  "pieces": 21,
+  "tris": 6486,
+  "worst": 148.16,
+  "size": [
+   1800,
+   2532,
+   1288
+  ]
+ },
+ "swingblade-mill": {
+  "pass": true,
+  "pieces": 18,
+  "tris": 5720,
+  "worst": 1008.92,
+  "size": [
+   3700,
+   1500,
+   1819
+  ]
+ },
+ "t-auger": {
+  "pass": true,
+  "pieces": 3,
+  "tris": 8666,
+  "worst": 0.03,
+  "size": [
+   340,
+   453,
+   59
+  ]
+ },
+ "t-rabbet-plane": {
+  "pass": true,
+  "pieces": 3,
+  "tris": 440,
+  "worst": 0,
+  "size": [
+   150,
+   114,
+   38
+  ]
+ },
+ "table-planes": {
+  "pass": true,
+  "pieces": 8,
+  "tris": 1784,
+  "worst": 0,
+  "size": [
+   316,
+   163,
+   177
+  ]
+ },
+ "tack-hammer": {
+  "pass": true,
+  "pieces": 4,
+  "tris": 4072,
+  "worst": 0,
+  "size": [
+   255,
+   147,
+   18
+  ]
+ },
+ "tail-vise": {
+  "pass": true,
+  "pieces": 8,
+  "tris": 6552,
+  "worst": 0,
+  "size": [
+   1056,
+   237,
+   360
+  ]
+ },
+ "tape-measure": {
+  "pass": true,
+  "pieces": 50,
+  "tris": 5526,
+  "worst": 0.8,
+  "size": [
+   100,
+   67,
+   35
+  ]
+ },
+ "taper-reamer": {
+  "pass": true,
+  "pieces": 6,
+  "tris": 1766,
+  "worst": 0,
+  "size": [
+   145,
+   332,
+   158
+  ]
+ },
+ "tataki-nomi": {
+  "pass": true,
+  "pieces": 5,
+  "tris": 6386,
+  "worst": 0,
+  "size": [
+   306,
+   37,
+   37
+  ]
+ },
+ "tebiki-rokuro": {
+  "pass": true,
+  "pieces": 14,
+  "tris": 8474,
+  "worst": 0,
+  "size": [
+   1250,
+   421,
+   912
+  ]
+ },
+ "template-joinery-machine": {
+  "pass": true,
+  "pieces": 25,
+  "tris": 4644,
+  "worst": 0,
+  "size": [
+   750,
+   640,
+   535
+  ]
+ },
+ "tenon-cutter": {
+  "pass": true,
+  "pieces": 3,
+  "tris": 9654,
+  "worst": 0,
+  "size": [
+   68,
+   216,
+   68
+  ]
+ },
+ "tenon-saw": {
+  "pass": true,
+  "pieces": 5,
+  "tris": 9510,
+  "worst": 0,
+  "size": [
+   465,
+   148,
+   23
+  ]
+ },
+ "tenoning-jig": {
+  "pass": true,
+  "pieces": 15,
+  "tris": 4090,
+  "worst": 2.36,
+  "size": [
+   480,
+   460,
+   630
+  ]
+ },
+ "texturing-tool": {
+  "pass": true,
+  "pieces": 4,
+  "tris": 5480,
+  "worst": 0,
+  "size": [
+   423,
+   32,
+   31
+  ]
+ },
+ "thicknesser": {
+  "pass": true,
+  "pieces": 29,
+  "tris": 10172,
+  "worst": 0,
+  "size": [
+   1260,
+   1075,
+   549
+  ]
+ },
+ "thread-chaser": {
+  "pass": true,
+  "pieces": 6,
+  "tris": 9556,
+  "worst": 0,
+  "size": [
+   310,
+   32,
+   73
+  ]
+ },
+ "tilting-table-saw": {
+  "pass": true,
+  "pieces": 16,
+  "tris": 8030,
+  "worst": 0,
+  "size": [
+   831,
+   992,
+   560
+  ]
+ },
+ "timber-dog": {
+  "pass": true,
+  "pieces": 4,
+  "tris": 2734,
+  "worst": 0.14,
+  "size": [
+   710,
+   381,
+   450
+  ]
+ },
+ "timber-scribe": {
+  "pass": true,
+  "pieces": 5,
+  "tris": 4132,
+  "worst": 0.32,
+  "size": [
+   210,
+   55,
+   30
+  ]
+ },
+ "timberjack": {
+  "pass": true,
+  "pieces": 8,
+  "tris": 6972,
+  "worst": 3,
+  "size": [
+   546,
+   1291,
+   420
+  ]
+ },
+ "toggle-clamp": {
+  "pass": true,
+  "pieces": 15,
+  "tris": 5976,
+  "worst": 0.72,
+  "size": [
+   312,
+   173,
+   110
+  ]
+ },
+ "toishi": {
+  "pass": true,
+  "pieces": 3,
+  "tris": 440,
+  "worst": 0,
+  "size": [
+   250,
+   100,
+   88
+  ]
+ },
+ "toki": {
+  "pass": true,
+  "pieces": 3,
+  "tris": 14474,
+  "worst": 0.01,
+  "size": [
+   455,
+   257,
+   72
+  ]
+ },
+ "tokusa": {
+  "pass": true,
+  "pieces": 10,
+  "tris": 8072,
+  "worst": 0,
+  "size": [
+   200,
+   19,
+   64
+  ]
+ },
+ "tomegata-jogi": {
+  "pass": true,
+  "pieces": 4,
+  "tris": 252,
+  "worst": 0,
+  "size": [
+   260,
+   34,
+   105
+  ]
+ },
+ "toothing-plane": {
+  "pass": true,
+  "pieces": 3,
+  "tris": 692,
+  "worst": 0,
+  "size": [
+   172,
+   127,
+   64
+  ]
+ },
+ "track-saw": {
+  "pass": true,
+  "pieces": 14,
+  "tris": 8878,
+  "worst": 0,
+  "size": [
+   540,
+   225,
+   320
+  ]
+ },
+ "trammel-points": {
+  "pass": true,
+  "pieces": 9,
+  "tris": 4960,
+  "worst": 0,
+  "size": [
+   560,
+   116,
+   18
+  ]
+ },
+ "transitional-plane": {
+  "pass": true,
+  "pieces": 13,
+  "tris": 6396,
+  "worst": 0,
+  "size": [
+   380,
+   146,
+   66
+  ]
+ },
+ "travisher": {
+  "pass": true,
+  "pieces": 4,
+  "tris": 6512,
+  "worst": 0.06,
+  "size": [
+   284,
+   81,
+   30
+  ]
+ },
+ "treadle-circular-saw": {
+  "pass": true,
+  "pieces": 17,
+  "tris": 13648,
+  "worst": 0,
+  "size": [
+   788,
+   831,
+   585
+  ]
+ },
+ "treadle-lathe": {
+  "pass": true,
+  "pieces": 25,
+  "tris": 13792,
+  "worst": 1,
+  "size": [
+   1520,
+   1152,
+   838
+  ]
+ },
+ "treadle-scroll-saw": {
+  "pass": true,
+  "pieces": 22,
+  "tris": 14932,
+  "worst": 0,
+  "size": [
+   710,
+   1080,
+   420
+  ]
+ },
+ "trim-router": {
+  "pass": true,
+  "pieces": 6,
+  "tris": 4152,
+  "worst": 0,
+  "size": [
+   108,
+   232,
+   104
+  ]
+ },
+ "trim-saw": {
+  "pass": true,
+  "pieces": 27,
+  "tris": 11002,
+  "worst": 0,
+  "size": [
+   3660,
+   1510,
+   1872
+  ]
+ },
+ "try-square": {
+  "pass": true,
+  "pieces": 4,
+  "tris": 1320,
+  "worst": 0,
+  "size": [
+   159,
+   18,
+   276
+  ]
+ },
+ "tsuba-nomi": {
+  "pass": true,
+  "pieces": 4,
+  "tris": 5820,
+  "worst": 0,
+  "size": [
+   299,
+   31,
+   31
+  ]
+ },
+ "tsubo-giri": {
+  "pass": true,
+  "pieces": 4,
+  "tris": 3134,
+  "worst": 0,
+  "size": [
+   40,
+   256,
+   24
+  ]
+ },
+ "tsuki-nomi": {
+  "pass": true,
+  "pieces": 4,
+  "tris": 6712,
+  "worst": 0,
+  "size": [
+   486,
+   29,
+   29
+  ]
+ },
+ "tui-bao": {
+  "pass": true,
+  "pieces": 5,
+  "tris": 2448,
+  "worst": 0,
+  "size": [
+   340,
+   86,
+   270
+  ]
+ },
+ "turning-parting-tool": {
+  "pass": true,
+  "pieces": 3,
+  "tris": 4756,
+  "worst": 0,
+  "size": [
+   383,
+   34,
+   29
+  ]
+ },
+ "turning-scraper": {
+  "pass": true,
+  "pieces": 3,
+  "tris": 4904,
+  "worst": 0,
+  "size": [
+   473,
+   40,
+   34
+  ]
+ },
+ "turning-skew": {
+  "pass": true,
+  "pieces": 3,
+  "tris": 5000,
+  "worst": 0,
+  "size": [
+   420,
+   36,
+   31
+  ]
+ },
+ "twca-cam": {
+  "pass": true,
+  "pieces": 3,
+  "tris": 2848,
+  "worst": 0.02,
+  "size": [
+   426,
+   79,
+   32
+  ]
+ },
+ "twist-drill": {
+  "pass": true,
+  "pieces": 2,
+  "tris": 3520,
+  "worst": 0,
+  "size": [
+   40,
+   153,
+   21
+  ]
+ },
+ "two-man-crosscut-saw": {
+  "pass": true,
+  "pieces": 7,
+  "tris": 6472,
+  "worst": 0,
+  "size": [
+   1520,
+   752,
+   520
+  ]
+ },
+ "twybil": {
+  "pass": true,
+  "pieces": 4,
+  "tris": 5194,
+  "worst": 0,
+  "size": [
+   413,
+   326,
+   43
+  ]
+ },
+ "uchinuki-nomi": {
+  "pass": true,
+  "pieces": 4,
+  "tris": 5388,
+  "worst": 0,
+  "size": [
+   259,
+   31,
+   31
+  ]
+ },
+ "uradashi-anvil": {
+  "pass": true,
+  "pieces": 5,
+  "tris": 932,
+  "worst": 0.12,
+  "size": [
+   302,
+   130,
+   120
+  ]
+ },
+ "usu-nomi": {
+  "pass": true,
+  "pieces": 4,
+  "tris": 6568,
+  "worst": 0,
+  "size": [
+   312,
+   24,
+   24
+  ]
+ },
+ "uzukuri": {
+  "pass": true,
+  "pieces": 3,
+  "tris": 9660,
+  "worst": 0,
+  "size": [
+   320,
+   100,
+   124
+  ]
+ },
+ "v-tool": {
+  "pass": true,
+  "pieces": 3,
+  "tris": 6506,
+  "worst": 0,
+  "size": [
+   249,
+   31,
+   31
+  ]
+ },
+ "vacuum-press": {
+  "pass": true,
+  "pieces": 14,
+  "tris": 7194,
+  "worst": 0.08,
+  "size": [
+   1610,
+   256,
+   820
+  ]
+ },
+ "varnish-brush": {
+  "pass": true,
+  "pieces": 3,
+  "tris": 5450,
+  "worst": 0,
+  "size": [
+   217,
+   22,
+   67
+  ]
+ },
+ "veiner": {
+  "pass": true,
+  "pieces": 3,
+  "tris": 7940,
+  "worst": 0,
+  "size": [
+   138,
+   35,
+   35
+  ]
+ },
+ "veneer-clipper": {
+  "pass": true,
+  "pieces": 11,
+  "tris": 5680,
+  "worst": 178.61,
+  "size": [
+   1680,
+   1640,
+   1880
+  ]
+ },
+ "veneer-guillotine": {
+  "pass": true,
+  "pieces": 13,
+  "tris": 2158,
+  "worst": 0,
+  "size": [
+   2020,
+   1790,
+   1200
+  ]
+ },
+ "veneer-hammer": {
+  "pass": true,
+  "pieces": 5,
+  "tris": 2368,
+  "worst": 1.66,
+  "size": [
+   451,
+   156,
+   240
+  ]
+ },
+ "veneer-press": {
+  "pass": true,
+  "pieces": 12,
+  "tris": 10184,
+  "worst": 0,
+  "size": [
+   460,
+   484,
+   464
+  ]
+ },
+ "veneer-punch": {
+  "pass": true,
+  "pieces": 5,
+  "tris": 3536,
+  "worst": 0,
+  "size": [
+   160,
+   124,
+   120
+  ]
+ },
+ "veneer-saw": {
+  "pass": true,
+  "pieces": 6,
+  "tris": 1822,
+  "worst": 0,
+  "size": [
+   340,
+   69,
+   180
+  ]
+ },
+ "veneer-saw-mill": {
+  "pass": true,
+  "pieces": 13,
+  "tris": 8116,
+  "worst": 0,
+  "size": [
+   6300,
+   2850,
+   1710
+  ]
+ },
+ "veneer-screw-press": {
+  "pass": true,
+  "pieces": 48,
+  "tris": 15208,
+  "worst": 0,
+  "size": [
+   1280,
+   833,
+   960
+  ]
+ },
+ "veneer-slicer": {
+  "pass": true,
+  "pieces": 15,
+  "tris": 1714,
+  "worst": 0,
+  "size": [
+   2010,
+   2660,
+   2370
+  ]
+ },
+ "veneer-splicer": {
+  "pass": true,
+  "pieces": 16,
+  "tris": 6060,
+  "worst": 0,
+  "size": [
+   2920,
+   1240,
+   1240
+  ]
+ },
+ "veneer-stitcher": {
+  "pass": true,
+  "pieces": 18,
+  "tris": 3042,
+  "worst": 183,
+  "size": [
+   1770,
+   1701,
+   1240
+  ]
+ },
+ "vernier-calliper": {
+  "pass": true,
+  "pieces": 5,
+  "tris": 3902,
+  "worst": 0,
+  "size": [
+   239,
+   8,
+   79
+  ]
+ },
+ "vertical-panel-saw": {
+  "pass": true,
+  "pieces": 15,
+  "tris": 8152,
+  "worst": 206.41,
+  "size": [
+   2700,
+   1965,
+   920
+  ]
+ },
+ "wagon-vise": {
+  "pass": true,
+  "pieces": 10,
+  "tris": 6288,
+  "worst": 0,
+  "size": [
+   1045,
+   158,
+   333
+  ]
+ },
+ "wakitori-ganna": {
+  "pass": true,
+  "pieces": 3,
+  "tris": 156,
+  "worst": 0.14,
+  "size": [
+   290,
+   80,
+   70
+  ]
+ },
+ "wari-kebiki": {
+  "pass": true,
+  "pieces": 5,
+  "tris": 716,
+  "worst": 0,
+  "size": [
+   296,
+   46,
+   280
+  ]
+ },
+ "warrington-hammer": {
+  "pass": true,
+  "pieces": 4,
+  "tris": 4574,
+  "worst": 0.01,
+  "size": [
+   313,
+   106,
+   22
+  ]
+ },
+ "waving-engine": {
+  "pass": true,
+  "pieces": 15,
+  "tris": 10604,
+  "worst": 5.91,
+  "size": [
+   1120,
+   505,
+   380
+  ]
+ },
+ "wet-grinder": {
+  "pass": true,
+  "pieces": 13,
+  "tris": 7186,
+  "worst": 0,
+  "size": [
+   260,
+   423,
+   440
+  ]
+ },
+ "wheel-gauge": {
+  "pass": true,
+  "pieces": 5,
+  "tris": 2276,
+  "worst": 0,
+  "size": [
+   188,
+   42,
+   42
+  ]
+ },
+ "wheelwrights-traveller": {
+  "pass": true,
+  "pieces": 5,
+  "tris": 4652,
+  "worst": 0,
+  "size": [
+   255,
+   299,
+   30
+  ]
+ },
+ "wide-belt-sander": {
+  "pass": true,
+  "pieces": 26,
+  "tris": 4272,
+  "worst": 66.37,
+  "size": [
+   1845,
+   1960,
+   696
+  ]
+ },
+ "winding-sticks": {
+  "pass": true,
+  "pieces": 4,
+  "tris": 872,
+  "worst": 0.1,
+  "size": [
+   380,
+   81,
+   413
+  ]
+ },
+ "wing-compass": {
+  "pass": true,
+  "pieces": 7,
+  "tris": 3364,
+  "worst": 0,
+  "size": [
+   102,
+   194,
+   19
+  ]
+ },
+ "wood-chipper": {
+  "pass": true,
+  "pieces": 16,
+  "tris": 5208,
+  "worst": 0,
+  "size": [
+   2400,
+   1925,
+   1299
+  ]
+ },
+ "wood-lathe": {
+  "pass": true,
+  "pieces": 18,
+  "tris": 15164,
+  "worst": 8.85,
+  "size": [
+   1460,
+   1214,
+   640
+  ]
+ },
+ "wood-rasp": {
+  "pass": true,
+  "pieces": 3,
+  "tris": 4936,
+  "worst": 0,
+  "size": [
+   353,
+   32,
+   32
+  ]
+ },
+ "wooden-brace": {
+  "pass": true,
+  "pieces": 11,
+  "tris": 8744,
+  "worst": 0.02,
+  "size": [
+   140,
+   442,
+   76
+  ]
+ },
+ "wooden-screw-clamp": {
+  "pass": true,
+  "pieces": 7,
+  "tris": 4788,
+  "worst": 0,
+  "size": [
+   275,
+   320,
+   94
+  ]
+ },
+ "wooden-spokeshave": {
+  "pass": true,
+  "pieces": 2,
+  "tris": 3138,
+  "worst": 0,
+  "size": [
+   284,
+   31,
+   28
+  ]
+ },
+ "woodworth-planer": {
+  "pass": true,
+  "pieces": 36,
+  "tris": 13956,
+  "worst": 158.64,
+  "size": [
+   2300,
+   900,
+   936
+  ]
+ },
+ "worm-drive-saw": {
+  "pass": true,
+  "pieces": 11,
+  "tris": 10342,
+  "worst": 0,
+  "size": [
+   682,
+   215,
+   184
+  ]
+ },
+ "xian-bao": {
+  "pass": true,
+  "pieces": 4,
+  "tris": 476,
+  "worst": 0,
+  "size": [
+   235,
+   108,
+   37
+  ]
+ },
+ "yari-ganna": {
+  "pass": true,
+  "pieces": 3,
+  "tris": 1896,
+  "worst": 0,
+  "size": [
+   566,
+   43,
+   26
+  ]
+ },
+ "yotsume-giri": {
+  "pass": true,
+  "pieces": 4,
+  "tris": 2634,
+  "worst": 0,
+  "size": [
+   40,
+   266,
+   24
+  ]
+ }
+}

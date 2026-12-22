@@ -1,0 +1,3522 @@
+[
+ {
+  "id": "folding-rule",
+  "name": "folding rule",
+  "also": [
+   "folding ruler",
+   "carpenter's rule",
+   "zigzag rule",
+   "two-foot rule"
+  ],
+  "gloss": "jointed rule for the pocket",
+  "group": "rules",
+  "use": "For measuring boards and openings. It folds short for the pocket.",
+  "parts": [
+   "wooden sections",
+   "brass hinges",
+   "scale",
+   "sliding extension on some"
+  ],
+  "how": "Open as many sections as the length needs and lay the scale on the work. For an inside measurement, open the rule as far as it will go in the gap, then slide out the brass extension to fill the rest. Add the two readings.",
+  "variants": "The older boxwood rule has two or four wide sections with brass hinges. Schools used the two-foot rule that folds once. The zigzag rule has many short sections that turn on pivots at their ends.",
+  "origin": "Folding rules are known from Italy by the end of the 16th century. A German maker credits the modern hinged form to Anton Ullrich in 1851.",
+  "uncertain": "Sources disagree on who made the first modern folding rule and when.",
+  "sources": [
+   {
+    "title": "What is a folding ruler?, Bauer",
+    "url": "https://www.bauer-massstabfabrik.de/en/folding-ruler-basics-guide/"
+   },
+   {
+    "title": "Folding rulers, Matheson History Museum",
+    "url": "https://mathesontools.weebly.com/blog/category/folding-ruler"
+   },
+   {
+    "title": "An old-school folding ruler, Small Boats Monthly",
+    "url": "https://smallboatsmonthly.com/article/an-old-school-folding-ruler/"
+   },
+   {
+    "title": "Handwork in Wood, William Noyes (1910)",
+    "url": "https://www.gutenberg.org/files/20846/20846-h/20846-h.htm"
+   }
+  ]
+ },
+ {
+  "id": "steel-rule",
+  "name": "steel rule",
+  "also": [
+   "steel ruler"
+  ],
+  "gloss": "stiff rule with fine marks",
+  "group": "rules",
+  "use": "For short, exact measurements and for setting other tools.",
+  "parts": [
+   "steel blade",
+   "etched scale",
+   "hook on some"
+  ],
+  "how": "Lay the edge of the rule on the work so that the marks touch the wood. Read or tick off the length. Marks on the end of the blade help to measure small depths and shoulders.",
+  "variants": "A hook rule has a small stop at the zero end. The hook sits against the edge of the board, so zero is always in the right place.",
+  "size": "One maker: the 6 inch rule is about 19 mm (3/4 in) wide and the 12 inch rule about 25 mm (1 in) wide. Both are 1.2 mm (3/64 in) thick.",
+  "sources": [
+   {
+    "title": "Starrett precision hook rule, Highland Woodworking",
+    "url": "https://www.highlandwoodworking.com/starrett-precision-hook-rule.aspx"
+   },
+   {
+    "title": "Hook rules, Woodpeckers",
+    "url": "https://www.woodpeck.com/hook-rules.html"
+   },
+   {
+    "title": "Handwork in Wood, William Noyes (1910)",
+    "url": "https://www.gutenberg.org/files/20846/20846-h/20846-h.htm"
+   }
+  ]
+ },
+ {
+  "id": "tape-measure",
+  "name": "tape measure",
+  "also": [
+   "measuring tape",
+   "pocket tape"
+  ],
+  "gloss": "spring tape in a case",
+  "group": "rules",
+  "use": "For measuring long boards and rooms. A long scale fits in a small case.",
+  "parts": [
+   "case",
+   "curved steel blade",
+   "end hook",
+   "coil spring"
+  ],
+  "how": "Hook the end over the board and pull the case away. The blade is curved across its width, so it stands out straight without support. The end hook slides by its own thickness, so that a pull from an edge and a push into a corner both read true.",
+  "origin": "Hiram Farrand patented the tape with a curved blade in 1922. Spring tapes without the curve are older. One was patented in the United States in 1864.",
+  "sources": [
+   {
+    "title": "Development of the pocket tape measure, Farm Collector",
+    "url": "https://www.farmcollector.com/equipment/tools/pocket-tape-measure-zmgz16augzhur/"
+   },
+   {
+    "title": "Collector's guide to tape measures, Woodworkers Institute",
+    "url": "https://woodworkersinstitute.com/collectors-guide-to-tape-measures/"
+   },
+   {
+    "title": "Why are tape measures curved?, The Taken for Granted",
+    "url": "https://thetakenforgranted.com/why-are-tape-measures-curved-its-not-what-you-think/"
+   }
+  ]
+ },
+ {
+  "id": "straightedge",
+  "name": "straightedge",
+  "also": [
+   "straight edge"
+  ],
+  "gloss": "true edge for testing",
+  "group": "rules",
+  "use": "For testing if a surface or edge is straight and flat, and for drawing long straight lines.",
+  "parts": [
+   "one true edge",
+   "body"
+  ],
+  "how": "Stand the edge on the work and look for light under it. Light in the middle shows a hollow. If the tool rocks, there is a hump.",
+  "variants": "Wooden ones are made from dry, stable, quartersawn hardwood and must be tested and trued again from time to time. Some have tapered ends. The long arm of a steel square can also serve.",
+  "size": "A common shop-made size is about 900 mm (36 in) long, 50 to 75 mm wide and 12 mm thick.",
+  "sources": [
+   {
+    "title": "Straightedge, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Straightedge"
+   },
+   {
+    "title": "Straightedge theory: full of holes?, Popular Woodworking",
+    "url": "https://www.popularwoodworking.com/woodworking-blogs/straightedge-theory-full-of-holes/"
+   },
+   {
+    "title": "4 steps to make a wooden straight edge, Wood and Shop",
+    "url": "https://woodandshop.com/how-to-make-a-wooden-straight-edge-for-woodworking/"
+   },
+   {
+    "title": "Woodworking for Beginners, Charles G. Wheeler (1899)",
+    "url": "https://www.gutenberg.org/files/43604/43604-h/43604-h.htm"
+   }
+  ]
+ },
+ {
+  "id": "winding-sticks",
+  "name": "winding sticks",
+  "also": [
+   "winding strips"
+  ],
+  "gloss": "pair of sticks that shows twist",
+  "group": "rules",
+  "use": "For finding twist, also called wind, in a board or frame.",
+  "parts": [
+   "front stick",
+   "back stick",
+   "inlay or dark edge on some"
+  ],
+  "how": "Set one stick across each end of the board. Bend down and look over the top of the near stick at the far one. If the two top edges are not parallel, the board is twisted. Plane the high corners and look again.",
+  "size": "Pairs are often 410 to 760 mm (16 to 30 in) long. Sticks longer than the board is wide make the twist look bigger and easier to see.",
+  "sources": [
+   {
+    "title": "Winding stick, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Winding_stick"
+   },
+   {
+    "title": "Winding sticks, Popular Woodworking",
+    "url": "https://www.popularwoodworking.com/techniques/winding-sticks/"
+   },
+   {
+    "title": "How to make and use winding sticks, Australian Wood Review",
+    "url": "https://www.woodreview.com.au/how-to/how-to-make-and-use-winding-sticks"
+   },
+   {
+    "title": "Woodworking for Beginners, Charles G. Wheeler (1899)",
+    "url": "https://www.gutenberg.org/files/43604/43604-h/43604-h.htm"
+   }
+  ]
+ },
+ {
+  "id": "depth-gauge",
+  "name": "depth gauge",
+  "also": [
+   "depth gage"
+  ],
+  "gloss": "stock with a sliding rod",
+  "group": "rules",
+  "use": "For measuring or testing the depth of a mortise, groove, rebate or hole.",
+  "parts": [
+   "stock or head",
+   "sliding rod or rule",
+   "locking screw"
+  ],
+  "how": "Set the flat head on the surface over the recess. Slide the rod down until it touches the bottom and lock it. Read the depth at the head, or use the set tool to test the next recess.",
+  "variants": "A narrow rod goes into small holes. A rule gives a number. A combination square can do the same work.",
+  "sources": [
+   {
+    "title": "Depth gauge, Tool Experts",
+    "url": "https://www.toolexperts.com/depth-gauge-and-angle-gage.html"
+   },
+   {
+    "title": "6-in-1 shop and pocket gauges, Woodpeckers",
+    "url": "https://woodpeck.com/products/6-in-1-shop-pocket-gauges"
+   },
+   {
+    "title": "The multitalented combination square, Woodcraft",
+    "url": "https://www.woodcraft.com/blogs/shop-knowledge-guides/the-multitalented-combination-square-a-whole-lot-of-tool-in-one-small-package"
+   }
+  ]
+ },
+ {
+  "id": "pinch-rods",
+  "name": "pinch rods",
+  "also": [
+   "bar gauge",
+   "pinch sticks",
+   "pinch rod"
+  ],
+  "gloss": "two sliding rods for inside lengths",
+  "group": "rules",
+  "use": "For testing if a case, drawer or frame is square by comparing its diagonals.",
+  "parts": [
+   "two rods with pointed ends",
+   "clamping collar"
+  ],
+  "how": "Slide the rods apart until the points touch two opposite corners. Lock the collar. Move the rods to the other two corners. If the length fits there too, the case is square. No numbers are read, so there is no reading error.",
+  "sources": [
+   {
+    "title": "Shop-made pinch rods, Popular Woodworking",
+    "url": "https://www.popularwoodworking.com/tricks/shop-made-pinch-rods/"
+   },
+   {
+    "title": "Crucible pinch rods, Highland Woodworking",
+    "url": "https://www.highlandwoodworking.com/crucible-pinch-rods.aspx"
+   }
+  ]
+ },
+ {
+  "id": "story-stick",
+  "name": "story stick",
+  "also": [
+   "story pole",
+   "storey pole",
+   "storey rod"
+  ],
+  "gloss": "stick that holds all the measurements",
+  "group": "rules",
+  "use": "For laying out the same measurements many times, such as joints, shelves or rows of shingles.",
+  "parts": [
+   "plain board",
+   "marks"
+  ],
+  "how": "Mark every height or position once on a narrow board, at full size. Hold the board against each workpiece and copy the marks. All the pieces then match, because no one measures again.",
+  "sources": [
+   {
+    "title": "Storey pole, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Storey_pole"
+   },
+   {
+    "title": "List of timber framing tools, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/List_of_timber_framing_tools"
+   }
+  ]
+ },
+ {
+  "id": "profile-gauge",
+  "name": "profile gauge",
+  "also": [
+   "contour gauge"
+  ],
+  "gloss": "row of pins that copies a shape",
+  "group": "rules",
+  "use": "For copying the shape of a moulding or an uneven edge, so that another piece can be cut to fit it.",
+  "parts": [
+   "sliding pins",
+   "frame",
+   "lock on some"
+  ],
+  "how": "Press the row of pins against the shape. Each pin moves alone, so the row takes the outline. Lift the gauge away and draw along the pins on the new piece.",
+  "sources": [
+   {
+    "title": "Profile gauge, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Profile_gauge"
+   },
+   {
+    "title": "Telescopic contour and profile gauge, Infinity Tools",
+    "url": "https://infinitytools.com/products/10-telescopic-profile-gauge"
+   },
+   {
+    "title": "How to copy moldings, Fine Homebuilding",
+    "url": "https://www.finehomebuilding.com/2020/02/26/copying-moldings"
+   }
+  ]
+ },
+ {
+  "id": "wheelwrights-traveller",
+  "name": "traveller",
+  "also": [
+   "traveler"
+  ],
+  "gloss": "wheel that rolls off a length",
+  "group": "rules",
+  "use": "For measuring around a cart wheel and the inside of its iron tyre.",
+  "parts": [
+   "disc",
+   "fork or handle",
+   "pointer or chalk mark"
+  ],
+  "how": "Make a chalk mark on the disc and on the rim of the wheel. Roll the disc once around the rim and count the turns. Then roll it around the inside of the tyre and compare.",
+  "size": "One example in the Museum of English Rural Life has a disc 178 mm (7 in) across.",
+  "sources": [
+   {
+    "title": "Wheelwright's traveller, National Museum of Ireland",
+    "url": "https://www.museum.ie/en-IE/Collections-Research/Collection/Making-a-cart-the-tools-of-the-trade/Artefact/Wheelwright%E2%80%99s-traveller/e3bfe460-5b96-464e-91b5-edf15b9c2e63"
+   },
+   {
+    "title": "Traveller, Museum of English Rural Life, University of Reading",
+    "url": "https://www.reading.ac.uk/adlib/Details/collect/1174"
+   },
+   {
+    "title": "Wheelwright's traveler, Portal to Texas History",
+    "url": "https://texashistory.unt.edu/ark:/67531/metapth32552/"
+   }
+  ]
+ },
+ {
+  "id": "log-scale-stick",
+  "name": "log scale stick",
+  "also": [
+   "log rule",
+   "scaling stick",
+   "lumber rule"
+  ],
+  "gloss": "stick that reads board feet",
+  "group": "rules",
+  "use": "For estimating how much sawn timber a log or a board will give.",
+  "parts": [
+   "long wooden stick",
+   "tables of figures",
+   "metal hook on some"
+  ],
+  "how": "Lay the stick across the small end of the log, inside the bark. Find the row for the length of the log and read the volume in board feet at the edge.",
+  "variants": "The figures follow a chosen rule, such as Doyle or Scribner. The rules give different answers for the same log. The Biltmore stick measures standing trees and often has a log scale on its back.",
+  "sources": [
+   {
+    "title": "Log scale stick with metal hook, Forest Service Museum",
+    "url": "https://forestservicemuseum.pastperfectonline.com/webobject/FC325E83-7C8A-41A4-904F-771535442799"
+   },
+   {
+    "title": "Lufkin Rule Co. tools, WorthPoint dictionary",
+    "url": "https://www.worthpoint.com/dictionary/p/tools/tools-manufacturers/lufkin-rule-co-tools"
+   },
+   {
+    "title": "Biltmore stick, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Biltmore_stick"
+   },
+   {
+    "title": "Using a Biltmore stick, Maine Forest Service",
+    "url": "https://oxfordcountyswcd.org/wp-content/uploads/2018/02/using-a-biltmore-stick.pdf"
+   }
+  ]
+ },
+ {
+  "id": "moisture-meter",
+  "name": "moisture meter",
+  "gloss": "shows how wet wood is",
+  "group": "rules",
+  "use": "For finding how much water is in wood before it is cut or glued.",
+  "parts": [
+   "body with display",
+   "two metal pins or a flat plate"
+  ],
+  "how": "A pin meter sends a small current between two pins pushed into the wood. Dry wood resists the current more than wet wood. A pinless meter is laid flat on the board and reads with an electromagnetic field. Set the wood species for a true reading.",
+  "variants": "Pin meters leave two small holes and suit rough or small pieces. Pinless meters leave no marks and are faster, but need a flat surface.",
+  "sources": [
+   {
+    "title": "Pin vs. pinless moisture meters, Wagner Meters",
+    "url": "https://www.wagnermeters.com/moisture-meters/wood-info/pin-pinless-meter-differences/"
+   },
+   {
+    "title": "Moisture meters' role in wood manufacturing, Woodworking Network",
+    "url": "https://www.woodworkingnetwork.com/best-practices-guide/solid-wood-machining/moisture-meters-critical-role-wood-manufacturing"
+   }
+  ]
+ },
+ {
+  "id": "try-square",
+  "name": "try square",
+  "also": [
+   "try-square"
+  ],
+  "gloss": "fixed square for the bench",
+  "group": "squares",
+  "use": "For testing if edges and faces meet at a right angle, and for drawing lines square across a board.",
+  "parts": [
+   "stock",
+   "blade",
+   "rivets",
+   "brass face on the stock"
+  ],
+  "how": "Press the stock against a true face or edge. To test, slide the blade down onto the wood and look for light. To mark, draw along the blade with a knife or pencil.",
+  "variants": "The stock is wood with a brass face, or all metal. On some, the inner end of the stock is cut at 45 degrees, so that it also marks mitres.",
+  "size": "One 9 inch pattern: blade 229 mm (9 in) inside the stock, stock 159 mm (6 1/4 in).",
+  "sources": [
+   {
+    "title": "Try square, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Try_square"
+   },
+   {
+    "title": "Handwork in Wood, William Noyes (1910)",
+    "url": "https://www.gutenberg.org/files/20846/20846-h/20846-h.htm"
+   },
+   {
+    "title": "Marples rosewood try square, 9 inch, Workshop Heaven",
+    "url": "https://workshopheaven.com/marples-rosewood-try-square-19b-9-inch.html"
+   }
+  ]
+ },
+ {
+  "id": "framing-square",
+  "name": "framing square",
+  "also": [
+   "steel square",
+   "carpenter's square",
+   "rafter square"
+  ],
+  "gloss": "large flat steel square",
+  "group": "squares",
+  "use": "For laying out rafters, stairs and large frames, and for testing large work.",
+  "parts": [
+   "body",
+   "tongue",
+   "heel",
+   "tables and scales"
+  ],
+  "how": "Hold a number on the body and a number on the tongue against the edge of the timber. The two numbers set the slope of the line, such as rise and run of a roof. Stamped tables give rafter lengths and other sums.",
+  "size": "Body 610 x 51 mm (24 x 2 in), tongue 406 x 38 mm (16 x 1 1/2 in).",
+  "origin": "Silas Hawes of Vermont made steel squares from about 1814. Carpenters used squares long before that.",
+  "uncertain": "Sources disagree on the exact date of the first steel squares by Hawes.",
+  "sources": [
+   {
+    "title": "Steel square, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Steel_square"
+   },
+   {
+    "title": "Framing or carpenter's square, agedweb.org",
+    "url": "https://www.agedweb.org/agmechanics/Square/FramingSquare.htm"
+   },
+   {
+    "title": "Woodworking for Beginners, Charles G. Wheeler (1899)",
+    "url": "https://www.gutenberg.org/files/43604/43604-h/43604-h.htm"
+   },
+   {
+    "title": "Handwork in Wood, William Noyes (1910)",
+    "url": "https://www.gutenberg.org/files/20846/20846-h/20846-h.htm"
+   },
+   {
+    "title": "A time for reflection, Green Mountain Timber Frames",
+    "url": "https://blog.greenmountaintimberframes.com/2020/12/27/reflections-on-hand-tools-and-history/"
+   }
+  ]
+ },
+ {
+  "id": "combination-square",
+  "name": "combination square",
+  "gloss": "head that slides on a rule",
+  "group": "squares",
+  "use": "For marking and testing 90 and 45 degree angles, and for measuring depths.",
+  "parts": [
+   "rule with a groove",
+   "head",
+   "locking nut",
+   "spirit vial and scriber on many"
+  ],
+  "how": "The head slides on the rule and locks at any point. One side of the head is square to the rule and the other is at 45 degrees. Lock the rule at a set length to run a pencil along a board, or to test the depth of a mortise.",
+  "variants": "Extra heads fit the same rule. A centre head finds the middle of round stock. A protractor head sets other angles.",
+  "sources": [
+   {
+    "title": "Combination square, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Combination_square"
+   },
+   {
+    "title": "The multitalented combination square, Woodcraft",
+    "url": "https://www.woodcraft.com/blogs/shop-knowledge-guides/the-multitalented-combination-square-a-whole-lot-of-tool-in-one-small-package"
+   },
+   {
+    "title": "Square (tool), Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Square_(tool)"
+   }
+  ]
+ },
+ {
+  "id": "double-square",
+  "name": "double square",
+  "gloss": "small square with a sliding blade",
+  "group": "squares",
+  "use": "For small work that a larger square will not reach, and for repeating a set length.",
+  "parts": [
+   "head",
+   "sliding blade",
+   "knurled nut"
+  ],
+  "how": "The blade slides through the head and locks anywhere with a nut. The head is square on both sides of the blade and has no 45 degree face, so it can be short.",
+  "size": "One small pattern has a blade 64 mm (2 1/2 in) long. A 4 inch blade is also sold.",
+  "sources": [
+   {
+    "title": "Starrett double squares, Lee Valley",
+    "url": "https://www.leevalley.com/en-us/shop/tools/hand-tools/marking-and-measuring/squares/67795-starrett-double-squares"
+   },
+   {
+    "title": "Special squares, Starrett",
+    "url": "https://www.starrett.com/products/precision-measuring-tools/precision-hand-tools/squares/special-squares"
+   }
+  ]
+ },
+ {
+  "id": "mitre-square",
+  "name": "mitre square",
+  "also": [
+   "miter square"
+  ],
+  "gloss": "fixed square at 45 degrees",
+  "group": "squares",
+  "use": "For marking and testing mitres.",
+  "parts": [
+   "stock",
+   "blade fixed at 45 degrees"
+  ],
+  "how": "Hold the stock against the edge of the work. The blade gives a line at 45 degrees on one side and 135 degrees on the other. Test a cut mitre in the same way and look for light.",
+  "variants": "The mitre square that Moxon shows is a handle with a tongue and does not look like the modern one.",
+  "origin": "Joseph Moxon described one in the 17th century.",
+  "joint": "mitre joint",
+  "sources": [
+   {
+    "title": "Miter square, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Miter_square"
+   },
+   {
+    "title": "Mechanick Exercises, Joseph Moxon, Oxford Text Archive",
+    "url": "https://ota.bodleian.ox.ac.uk/repository/xmlui/bitstream/handle/20.500.12024/A51548/A51548.html?sequence=5&isAllowed=y"
+   },
+   {
+    "title": "The Art of Joinery, Lost Art Press (Moxon with commentary)",
+    "url": "https://blog.lostartpress.com/wp-content/uploads/2022/07/AOJ_revised_Jan2020.pdf"
+   },
+   {
+    "title": "Woodworking for Beginners, Charles G. Wheeler (1899)",
+    "url": "https://www.gutenberg.org/files/43604/43604-h/43604-h.htm"
+   }
+  ]
+ },
+ {
+  "id": "sliding-bevel",
+  "name": "sliding bevel",
+  "also": [
+   "sliding T bevel",
+   "T-bevel",
+   "bevel gauge",
+   "adjustable bevel"
+  ],
+  "gloss": "square with a loose blade",
+  "group": "squares",
+  "use": "For copying an angle and marking it on other pieces. It can take any angle.",
+  "parts": [
+   "stock",
+   "slotted blade",
+   "thumbscrew or wing nut"
+  ],
+  "how": "Loosen the screw and lay the tool on the angle to copy, or on a protractor. Turn and slide the blade until it fits, then tighten the screw. Move the tool to the new piece and mark along the blade.",
+  "variants": "The Chinese form is called huo chi (活尺). Japanese carpenters use a slim metal one called jiyu-gane (自由金).",
+  "sources": [
+   {
+    "title": "Sliding T bevel, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Sliding_T_bevel"
+   },
+   {
+    "title": "Handwork in Wood, William Noyes (1910)",
+    "url": "https://www.gutenberg.org/files/20846/20846-h/20846-h.htm"
+   },
+   {
+    "title": "Woodworking for Beginners, Charles G. Wheeler (1899)",
+    "url": "https://www.gutenberg.org/files/43604/43604-h/43604-h.htm"
+   },
+   {
+    "title": "Mechanick Exercises, Joseph Moxon, Oxford Text Archive",
+    "url": "https://ota.bodleian.ox.ac.uk/repository/xmlui/bitstream/handle/20.500.12024/A51548/A51548.html?sequence=5&isAllowed=y"
+   },
+   {
+    "title": "榫卯（二）划线定位, tcpc.org.cn (Chinese)",
+    "url": "https://www.tcpc.org.cn/23472.html"
+   },
+   {
+    "title": "アルミ自由金, Shinwa listing on Rakuten (Japanese)",
+    "url": "https://item.rakuten.co.jp/loupe-studio/snwa-0325/"
+   }
+  ]
+ },
+ {
+  "id": "dovetail-marker",
+  "name": "dovetail marker",
+  "also": [
+   "dovetail template",
+   "dovetail gauge"
+  ],
+  "gloss": "small template for dovetail slopes",
+  "group": "squares",
+  "use": "For marking the slope of dovetails.",
+  "parts": [
+   "ledge or fence",
+   "sloping blade"
+  ],
+  "how": "Hook the ledge over the end of the board and mark along the sloping edge. Turn the marker over to draw the other side of the tail.",
+  "variants": "A slope of 1 in 6 is about 9.5 degrees and is often used for softwood. A slope of 1 in 8 is about 7 degrees and is often used for hardwood. Some makers say that the choice makes little difference.",
+  "joint": "dovetail",
+  "sources": [
+   {
+    "title": "Veritas dovetail markers, Lee Valley",
+    "url": "https://www.leevalley.com/en-us/shop/tools/hand-tools/marking-and-measuring/marking-accessories/73357-veritas-dovetail-markers"
+   },
+   {
+    "title": "Make a dovetail marking gauge with hand tools, Instructables",
+    "url": "https://www.instructables.com/Make-a-Dovetail-Marking-Gauge-With-Hand-Tools/"
+   }
+  ]
+ },
+ {
+  "id": "speed-square",
+  "name": "speed square",
+  "also": [
+   "rafter square",
+   "triangle square",
+   "rafter angle square"
+  ],
+  "gloss": "triangular square for roof work",
+  "group": "squares",
+  "use": "For marking square and sloping cuts on rafters and other framing timber.",
+  "parts": [
+   "triangular plate",
+   "thick fence on one edge",
+   "pivot corner",
+   "degree scale"
+  ],
+  "how": "Hook the fence over the edge of the timber. The other edges give lines at 90 and 45 degrees. For other angles, turn the plate about its pivot corner until the scale shows the number. It can also guide a circular saw.",
+  "sources": [
+   {
+    "title": "Speed square, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Speed_square"
+   },
+   {
+    "title": "Square (tool), Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Square_(tool)"
+   }
+  ]
+ },
+ {
+  "id": "centre-finder",
+  "name": "centre finder",
+  "also": [
+   "center finder",
+   "centre square",
+   "radial square"
+  ],
+  "gloss": "finds the middle of round stock",
+  "group": "squares",
+  "use": "For marking the centre on the end of a dowel, a log or a turning blank.",
+  "parts": [
+   "two fences in a V",
+   "straight blade through the middle of the V"
+  ],
+  "how": "Push the fences against the round piece and draw a line along the blade. Turn the piece by about a third and draw again. The centre is where the lines cross.",
+  "variants": "Some have a second pair of fences for square and eight-sided stock. A combination square can take a centre head.",
+  "sources": [
+   {
+    "title": "Square (tool), Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Square_(tool)"
+   },
+   {
+    "title": "Center finder, Lee Valley",
+    "url": "https://www.leevalley.com/en-ca/shop/tools/hand-tools/marking-and-measuring/marking-tools/111372-center-finder"
+   },
+   {
+    "title": "Center square and center line finder, Craftsmanspace",
+    "url": "https://www.craftsmanspace.com/free-projects/center-square-and-center-line-finder.html"
+   }
+  ]
+ },
+ {
+  "id": "angle-divider",
+  "name": "angle divider",
+  "also": [
+   "angle bisector"
+  ],
+  "gloss": "splits an angle into halves",
+  "group": "squares",
+  "use": "For finding half of an angle, so that two mouldings meet in a clean mitre.",
+  "parts": [
+   "body",
+   "two folding wings",
+   "cross bar at the end of the body"
+  ],
+  "how": "Open the two wings into the corner until they lie on both walls or mouldings. The wings are linked and move together, so the body lies on the line that halves the angle. Carry that angle to the saw.",
+  "sources": [
+   {
+    "title": "Stanley No. 30 angle divider, WorthPoint",
+    "url": "https://www.worthpoint.com/worthopedia/vtg-stanley-30-angle-divider-bevel-1854002495"
+   },
+   {
+    "title": "Stanley No. 30 angle divider, Jim Bode Tools",
+    "url": "https://www.jimbodetools.com/products/stanley-no-30-angle-divider-with-instructions-89309"
+   },
+   {
+    "title": "Angle divider for perfect miters, Instructables",
+    "url": "https://www.instructables.com/Angle-Divider-for-Perfect-Miters/"
+   },
+   {
+    "title": "Stanley No. 30 angle finder, Woodworking Talk",
+    "url": "https://www.woodworkingtalk.com/threads/stanley-30-angle-finder.238928/"
+   }
+  ],
+  "variants": "With the wings folded in, the cross bar of the steel Stanley type lets it work as a try square.",
+  "origin": "Stanley patented its No. 30 in 1903."
+ },
+ {
+  "id": "sashigane",
+  "name": "sashigane",
+  "native": {
+   "text": "差金",
+   "lang": "ja",
+   "say": "sashigane"
+  },
+  "also": [
+   "kanejaku",
+   "magarigane",
+   "指矩",
+   "曲尺"
+  ],
+  "gloss": "thin steel square of Japan",
+  "group": "squares",
+  "use": "For measuring, for testing right angles, and for setting out the slopes and joints of roofs.",
+  "parts": [
+   "long arm",
+   "short arm",
+   "scales on both faces"
+  ],
+  "how": "Hold one arm against the edge of the timber and mark along the other with a bamboo pen or pencil. The arms are thin and bend a little, so the tool can lie close to rough timber. Numbers on the two arms set slopes, as on a framing square.",
+  "sources": [
+   {
+    "title": "指矩, Wikipedia (Japanese)",
+    "url": "https://ja.wikipedia.org/wiki/%E6%8C%87%E7%9F%A9"
+   },
+   {
+    "title": "Japanese carpentry, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Japanese_carpentry"
+   },
+   {
+    "title": "The tools featured in The Craft of Carpentry, Japan House London",
+    "url": "https://www.japanhouselondon.uk/read-and-watch/the-tools-used-in-the-craft-of-carpentry/"
+   }
+  ]
+ },
+ {
+  "id": "tomegata-jogi",
+  "name": "tomegata jogi",
+  "native": {
+   "text": "留型定規",
+   "lang": "ja",
+   "say": "tomegata jōgi"
+  },
+  "also": [
+   "tome-gata sukoya",
+   "止型定規"
+  ],
+  "gloss": "Japanese guide for 45 degrees",
+  "group": "squares",
+  "use": "For marking and testing 45 degree mitres. Tome is the Japanese word for a mitre.",
+  "parts": [
+   "base",
+   "blade or plate with a 45 degree edge",
+   "90 degree edge"
+  ],
+  "how": "Press the base against the edge of the work and mark along the 45 degree edge. The other side gives 90 degrees. Use it after sawing to test the mitre.",
+  "joint": "mitre joint",
+  "sources": [
+   {
+    "title": "スコヤ・止型定規, Shinwa (Japanese)",
+    "url": "https://www.shinwasokutei.co.jp/feature/diy%E3%81%AB%E3%82%AA%E3%82%B9%E3%82%B9%E3%83%A1%E3%81%AE%E9%81%93%E5%85%B7%E3%80%8C%E3%82%B9%E3%82%B3%E3%83%A4%E3%83%BB%E6%AD%A2%E5%9E%8B%E5%AE%9A%E8%A6%8F%E3%80%8D/"
+   },
+   {
+    "title": "スコヤの種類と使い方 (Japanese)",
+    "url": "https://tsukuro-motto.com/sukoya/"
+   }
+  ]
+ },
+ {
+  "id": "marking-knife",
+  "name": "marking knife",
+  "also": [
+   "striking knife",
+   "layout knife"
+  ],
+  "gloss": "cuts a fine line across grain",
+  "group": "markers",
+  "use": "For cutting layout lines, mostly across the grain. The cut line also gives a chisel or saw a place to start.",
+  "parts": [
+   "blade",
+   "bevel on one side",
+   "handle"
+  ],
+  "how": "Lay the flat side of the blade against a square or against the other half of the joint. Draw it toward you with light pressure. The knife cuts the fibres, so the edge of the joint stays clean.",
+  "variants": "A blade with a bevel on one side is used for left or right lines. A double-sided spear point marks on both sides.",
+  "sources": [
+   {
+    "title": "Marking knife, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Marking_knife"
+   },
+   {
+    "title": "Marking out, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Marking_out"
+   }
+  ]
+ },
+ {
+  "id": "scratch-awl",
+  "name": "scratch awl",
+  "also": [
+   "scriber",
+   "scribe awl"
+  ],
+  "gloss": "steel point for scratching lines",
+  "group": "markers",
+  "use": "For scratching lines along the grain and for marking the centres of holes.",
+  "parts": [
+   "round steel point",
+   "handle"
+  ],
+  "how": "Draw the point along a rule or square like a pencil. For a hole, press the point in at the centre, so that the bit starts in the right place.",
+  "variants": "Across the grain a marking knife is better, because a point tears the fibres.",
+  "sources": [
+   {
+    "title": "Scratch awl, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Scratch_awl"
+   },
+   {
+    "title": "Handwork in Wood, William Noyes (1910)",
+    "url": "https://www.gutenberg.org/files/20846/20846-h/20846-h.htm"
+   },
+   {
+    "title": "List of timber framing tools, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/List_of_timber_framing_tools"
+   }
+  ]
+ },
+ {
+  "id": "carpenters-pencil",
+  "name": "carpenter's pencil",
+  "also": [
+   "carpenter pencil"
+  ],
+  "gloss": "flat pencil with a wide lead",
+  "group": "markers",
+  "use": "For marking rough timber and framing.",
+  "parts": [
+   "flat wooden body",
+   "wide flat lead"
+  ],
+  "how": "Cut the end to a chisel shape with a knife. The narrow edge draws a thin line. Turn the pencil a quarter turn for a wide line. The flat body does not roll away and the thick lead does not break easily.",
+  "origin": "An early flat pencil was made about 1560 by hollowing out a stick.",
+  "sources": [
+   {
+    "title": "Carpenter pencil, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Carpenter_pencil"
+   },
+   {
+    "title": "The many uses of the carpenter pencil, Acuity",
+    "url": "https://www.acuity.com/the-focus/contractor/the-many-uses-of-the-carpenter-pencil"
+   },
+   {
+    "title": "List of timber framing tools, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/List_of_timber_framing_tools"
+   }
+  ]
+ },
+ {
+  "id": "chalk-line",
+  "name": "chalk line",
+  "also": [
+   "chalk box",
+   "snap line"
+  ],
+  "gloss": "string that snaps a straight line",
+  "group": "markers",
+  "use": "For marking a long straight line on a board, a log or a floor.",
+  "parts": [
+   "string",
+   "reel or case with chalk",
+   "hook"
+  ],
+  "how": "Pull the chalky string tight between two marks. Lift it straight up in the middle and let it go. It hits the surface and leaves a line of chalk.",
+  "variants": "The old form is a loose string rubbed with a lump of chalk. The newer one winds into a case full of chalk powder. The case can also hang as a plumb bob.",
+  "sources": [
+   {
+    "title": "Chalk line, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Chalk_line"
+   },
+   {
+    "title": "Woodworking for Beginners, Charles G. Wheeler (1899)",
+    "url": "https://www.gutenberg.org/files/43604/43604-h/43604-h.htm"
+   },
+   {
+    "title": "List of timber framing tools, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/List_of_timber_framing_tools"
+   }
+  ]
+ },
+ {
+  "id": "sumitsubo",
+  "name": "sumitsubo",
+  "native": {
+   "text": "墨壺",
+   "lang": "ja",
+   "say": "sumitsubo"
+  },
+  "also": [
+   "ink pot",
+   "ink line"
+  ],
+  "gloss": "ink line of East Asia",
+  "group": "markers",
+  "use": "For marking long straight lines on timber with ink.",
+  "parts": [
+   "ink well with wet cotton",
+   "line wheel",
+   "line",
+   "karuko (pin)",
+   "wooden body"
+  ],
+  "how": "Stick the pin into one end of the timber and walk back. The line runs through the inked cotton as it leaves the wheel. Hold it tight on the second mark, lift it and let it snap down. The line hangs straight even from beam to beam, and crosses hollows.",
+  "variants": "The Chinese ink line, modou (墨斗), works in the same way and can also hang as a plumb line.",
+  "sources": [
+   {
+    "title": "墨壺, Wikipedia (Japanese)",
+    "url": "https://ja.wikipedia.org/wiki/%E5%A2%A8%E5%A3%BA"
+   },
+   {
+    "title": "Japanese carpentry, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Japanese_carpentry"
+   },
+   {
+    "title": "墨斗: structure and use, Sohu (Chinese)",
+    "url": "https://www.sohu.com/a/198872998_655328"
+   },
+   {
+    "title": "The tools featured in The Craft of Carpentry, Japan House London",
+    "url": "https://www.japanhouselondon.uk/read-and-watch/the-tools-used-in-the-craft-of-carpentry/"
+   }
+  ]
+ },
+ {
+  "id": "sumisashi",
+  "name": "sumisashi",
+  "native": {
+   "text": "墨差",
+   "lang": "ja",
+   "say": "sumisashi"
+  },
+  "also": [
+   "bamboo pen",
+   "墨指"
+  ],
+  "gloss": "bamboo pen for ink",
+  "group": "markers",
+  "use": "For drawing short lines, signs and letters on timber with ink from the sumitsubo.",
+  "parts": [
+   "split flat end for lines",
+   "round end for writing"
+  ],
+  "how": "Dip the flat end in the ink well and draw it along the square. The thin split end holds ink like a pen. The tip wears down, so the carpenter cuts it again with a chisel.",
+  "sources": [
+   {
+    "title": "墨壺, Wikipedia (Japanese)",
+    "url": "https://ja.wikipedia.org/wiki/%E5%A2%A8%E5%A3%BA"
+   },
+   {
+    "title": "けがき, Wikipedia (Japanese)",
+    "url": "https://ja.wikipedia.org/wiki/%E3%81%91%E3%81%8C%E3%81%8D"
+   },
+   {
+    "title": "Japanese carpentry, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Japanese_carpentry"
+   }
+  ]
+ },
+ {
+  "id": "shirabiki",
+  "name": "shirabiki",
+  "native": {
+   "text": "白引",
+   "lang": "ja",
+   "say": "shirabiki"
+  },
+  "also": [
+   "shiragaki",
+   "shirogaki",
+   "白柿",
+   "白書"
+  ],
+  "gloss": "Japanese marking knife",
+  "group": "markers",
+  "use": "For cutting very exact lines across the grain, such as the shoulders of a tenon.",
+  "parts": [
+   "one piece of steel",
+   "slanted edge with one bevel",
+   "grip wound with rattan on some"
+  ],
+  "how": "Hold the flat side against the square and pull. The bevel pushes the blade toward the square. Pull lightly, or the square will move.",
+  "variants": "A shirabiki with two blades marks two lines side by side.",
+  "uncertain": "The name and its characters change from region to region.",
+  "sources": [
+   {
+    "title": "白柿（白引）, daiku-dougu.jp (Japanese)",
+    "url": "https://daiku-dougu.jp/10-5.htm"
+   },
+   {
+    "title": "白柿, Miki Kajiya Mura (Japanese)",
+    "url": "https://www.miki-japan.com/carpenter/shiragaki.html"
+   },
+   {
+    "title": "Marking knife, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Marking_knife"
+   }
+  ]
+ },
+ {
+  "id": "dowel-centres",
+  "name": "dowel centres",
+  "also": [
+   "dowel centers",
+   "dowel centre points"
+  ],
+  "gloss": "points that copy hole positions",
+  "group": "markers",
+  "use": "For marking the second row of holes in a dowel joint from the first row.",
+  "parts": [
+   "metal plug",
+   "rim",
+   "sharp point in the centre"
+  ],
+  "how": "Bore the holes in the first piece and put a centre in each. Line up the second piece and press it on. The points leave a dent at the centre of each new hole.",
+  "size": "The plug must be the same diameter as the dowel.",
+  "joint": "dowel joint",
+  "sources": [
+   {
+    "title": "Using dowel centre points, Furnica",
+    "url": "https://furnica.co.uk/blogs/guides/align-wooden-dowels-dowel-centre-points"
+   },
+   {
+    "title": "Dowel joint, A&A Shop, University of Michigan",
+    "url": "https://sites.google.com/umich.edu/aa-shop/resources/process-project-guides/wood-joinery/dowel-joint"
+   }
+  ]
+ },
+ {
+  "id": "marking-gauge",
+  "name": "marking gauge",
+  "also": [
+   "marking gage",
+   "scratch gauge"
+  ],
+  "gloss": "scratches a line along an edge",
+  "group": "gauges",
+  "use": "For marking a line parallel to an edge, usually along the grain.",
+  "parts": [
+   "beam (stem)",
+   "head (stock or fence)",
+   "locking screw or wedge",
+   "steel pin"
+  ],
+  "how": "Set the distance from the pin to the head and lock the head. Press the head against the true edge and push the gauge away, with the beam tilted a little so that the pin trails. The pin scratches a line at an even distance from the edge.",
+  "variants": "Pin gauges work best with the grain. For lines across the grain, use a cutting gauge.",
+  "size": "One beech gauge: beam 185 x 18 x 17 mm, head 65 x 56 x 27 mm.",
+  "sources": [
+   {
+    "title": "Marking gauge, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Marking_gauge"
+   },
+   {
+    "title": "Handwork in Wood, William Noyes (1910)",
+    "url": "https://www.gutenberg.org/files/20846/20846-h/20846-h.htm"
+   },
+   {
+    "title": "Elementary Woodworking, Edwin W. Foster",
+    "url": "https://www.gutenberg.org/cache/epub/69725/pg69725-images.html"
+   },
+   {
+    "title": "Mechanick Exercises, Joseph Moxon, Oxford Text Archive",
+    "url": "https://ota.bodleian.ox.ac.uk/repository/xmlui/bitstream/handle/20.500.12024/A51548/A51548.html?sequence=5&isAllowed=y"
+   },
+   {
+    "title": "Joseph Marples beech marking tools, Workshop Heaven",
+    "url": "https://workshopheaven.com/marples-beech-marking-set/"
+   }
+  ]
+ },
+ {
+  "id": "cutting-gauge",
+  "name": "cutting gauge",
+  "also": [
+   "cutting gage"
+  ],
+  "gloss": "gauge with a small knife",
+  "group": "gauges",
+  "use": "For marking lines across the grain. It can also cut thin wood into strips.",
+  "parts": [
+   "beam (stem)",
+   "head (stock or fence)",
+   "locking screw or wedge",
+   "small blade",
+   "wedge that holds the blade"
+  ],
+  "how": "Set it and hold it like a marking gauge. A small blade takes the place of the pin, so it cuts the fibres instead of tearing them.",
+  "sources": [
+   {
+    "title": "Handwork in Wood, William Noyes (1910)",
+    "url": "https://www.gutenberg.org/files/20846/20846-h/20846-h.htm"
+   },
+   {
+    "title": "Marking gauge, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Marking_gauge"
+   }
+  ]
+ },
+ {
+  "id": "mortise-gauge",
+  "name": "mortise gauge",
+  "also": [
+   "mortise gage",
+   "mortice gauge"
+  ],
+  "gloss": "two pins for two lines",
+  "group": "gauges",
+  "use": "For marking both sides of a mortise and its tenon in one pass.",
+  "parts": [
+   "beam (stem)",
+   "head (stock or fence)",
+   "locking screw or wedge",
+   "fixed pin",
+   "sliding pin"
+  ],
+  "how": "Set the gap between the two pins to the width of the mortise chisel. Then set the head and lock it. One stroke marks two parallel lines. Use the same setting on the tenon.",
+  "variants": "Many have a single pin on the other side of the beam, so that one tool does both jobs.",
+  "joint": "mortise and tenon",
+  "sources": [
+   {
+    "title": "Mortise gauge, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Mortise_gauge"
+   },
+   {
+    "title": "Handwork in Wood, William Noyes (1910)",
+    "url": "https://www.gutenberg.org/files/20846/20846-h/20846-h.htm"
+   },
+   {
+    "title": "Elementary Woodworking, Edwin W. Foster",
+    "url": "https://www.gutenberg.org/cache/epub/69725/pg69725-images.html"
+   },
+   {
+    "title": "Joseph Marples beech marking tools, Workshop Heaven",
+    "url": "https://workshopheaven.com/marples-beech-marking-set/"
+   }
+  ]
+ },
+ {
+  "id": "panel-gauge",
+  "name": "panel gauge",
+  "gloss": "long gauge for wide boards",
+  "group": "gauges",
+  "use": "For marking a line far from the edge, to bring a wide board to an even width.",
+  "parts": [
+   "long beam",
+   "wide head",
+   "pin or knife",
+   "wedge or screw"
+  ],
+  "how": "Set and use it like a marking gauge. The head is wide so that the long beam does not swing.",
+  "size": "Beams are often 460 to 610 mm (18 to 24 in) long.",
+  "sources": [
+   {
+    "title": "Marking gauge, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Marking_gauge"
+   },
+   {
+    "title": "Marking gauges: types and uses, Tiny Workshops",
+    "url": "https://tinyworkshops.com/best-marking-gauges/"
+   },
+   {
+    "title": "Marking out, Fine Woodworking",
+    "url": "https://www.finewoodworking.com/1988/06/01/marking-out"
+   }
+  ]
+ },
+ {
+  "id": "wheel-gauge",
+  "name": "wheel gauge",
+  "also": [
+   "wheel marking gauge"
+  ],
+  "gloss": "gauge with a round cutter",
+  "group": "gauges",
+  "use": "For marking lines both along and across the grain.",
+  "parts": [
+   "round steel beam",
+   "head",
+   "small hardened wheel",
+   "screw"
+  ],
+  "how": "The wheel is a small disc with a sharp edge at the end of the beam. Push or pull the gauge with the head tight against the wood. The disc rolls and cuts a fine line, and does not follow the grain.",
+  "variants": "The wheel can pull back into the head on some, which protects the edge.",
+  "sources": [
+   {
+    "title": "Marking gauges: types and uses, Tiny Workshops",
+    "url": "https://tinyworkshops.com/best-marking-gauges/"
+   },
+   {
+    "title": "Best marking gauges, Woodsmith",
+    "url": "https://www.woodsmith.com/review/best-marking-gauge/"
+   },
+   {
+    "title": "Marking gauge, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Marking_gauge"
+   }
+  ]
+ },
+ {
+  "id": "butt-gauge",
+  "name": "butt gauge",
+  "also": [
+   "hinge gauge"
+  ],
+  "gloss": "small gauge for hinges",
+  "group": "gauges",
+  "use": "For marking the recess for a butt hinge on a door and its frame.",
+  "parts": [
+   "metal body",
+   "sliding bars",
+   "three small spurs"
+  ],
+  "how": "Set one spur to the width of the hinge leaf and another to its thickness. Hold the body against the edge of the door or the jamb and mark. A third spur makes the same mark on a frame with a rebate.",
+  "origin": "Stanley made the No. 95 from 1909 to 1942.",
+  "sources": [
+   {
+    "title": "Stanley No. 95 butt gauge, Time Tested Tools",
+    "url": "https://www.timetestedtools.net/stanley/stanley-95-butt-gauge/"
+   },
+   {
+    "title": "Door butt gauge, Fine Homebuilding",
+    "url": "https://www.finehomebuilding.com/1982/05/01/door-butt-gauge"
+   },
+   {
+    "title": "How to use a butt gauge, DoItYourself.com",
+    "url": "https://www.doityourself.com/stry/how-to-use-a-butt-gauge"
+   }
+  ]
+ },
+ {
+  "id": "grasshopper-gauge",
+  "name": "grasshopper gauge",
+  "gloss": "tall gauge that steps over obstacles",
+  "group": "gauges",
+  "use": "For marking a line where something is in the way or the edge is curved, as in carriage work or on handrails.",
+  "parts": [
+   "beam",
+   "tall fence that sits on the beam",
+   "pin or pencil"
+  ],
+  "how": "The fence sits on top of the beam and does not slide on it like a normal head. It reaches past the raised or curved part to touch the edge, so the gauge can follow the shape and mark an even distance from it.",
+  "uncertain": "Only short descriptions were found, and the way the fence sits on the beam is described by one source.",
+  "sources": [
+   {
+    "title": "Grasshopper marking gauge, 1886, eHive",
+    "url": "https://ehive.com/collections/4388/objects/209321/grasshopper-marking-gauge"
+   },
+   {
+    "title": "Marking gauge, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Marking_gauge"
+   },
+   {
+    "title": "What a woodworking marking gauge is, Frontier Tradesman",
+    "url": "https://frontiertradesman.com/what-a-woodworking-marking-gauge-is-and-what-it-does"
+   },
+   {
+    "title": "Grasshopper gauge, Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q105428928"
+   }
+  ]
+ },
+ {
+  "id": "spar-gauge",
+  "name": "spar gauge",
+  "also": [
+   "spar-maker's gauge",
+   "sparmaker's gauge"
+  ],
+  "gloss": "marks a square beam for eight sides",
+  "group": "gauges",
+  "use": "For marking a square mast or spar so that it can be planed to eight equal sides, and then round.",
+  "parts": [
+   "wooden body",
+   "two end pins",
+   "two markers"
+  ],
+  "how": "Lay the gauge across the timber and turn it until both end pins touch the sides. Pull it along. The two markers stay in the same proportion, so the lines are right even where the spar gets thinner.",
+  "size": "The spaces between pin, marker, marker and pin are close to 7 : 10 : 7.",
+  "sources": [
+   {
+    "title": "How to design and make a spar gauge, WoodenBoat",
+    "url": "https://skills.woodenboat.com/article/how-to-design-and-make-a-spar-gauge/"
+   },
+   {
+    "title": "Simple spar gauge, Instructables",
+    "url": "https://www.instructables.com/Simple-Spar-Gauge/"
+   },
+   {
+    "title": "The Octagonizer gauge, Hillbilly Daiku",
+    "url": "https://hillbillydaiku.com/2017/01/01/the-octagonizer-gauge/"
+   }
+  ]
+ },
+ {
+  "id": "kebiki",
+  "name": "kebiki",
+  "native": {
+   "text": "罫引",
+   "lang": "ja",
+   "say": "kebiki"
+  },
+  "also": [
+   "suji-kebiki",
+   "筋罫引"
+  ],
+  "gloss": "Japanese gauge with a blade",
+  "group": "gauges",
+  "use": "For cutting lines parallel to an edge. Joiners use it where an ink line is not exact enough.",
+  "parts": [
+   "beam",
+   "wide thin fence",
+   "single bevel blade",
+   "wedge or screw"
+  ],
+  "how": "Hold the fence against the edge and pull the gauge toward you. The small blade cuts the fibres cleanly and does not tear them as a pin can.",
+  "variants": "The suji-kebiki marks a line. The kama-kebiki (鎌罫引) is a kind of line gauge for small tenons. The two-blade kebiki marks both sides of a mortise at once.",
+  "sources": [
+   {
+    "title": "けがき, Wikipedia (Japanese)",
+    "url": "https://ja.wikipedia.org/wiki/%E3%81%91%E3%81%8C%E3%81%8D"
+   },
+   {
+    "title": "罫引, Encyclopedia Nipponica sample (Japanese)",
+    "url": "https://japanknowledge.com/contents/nipponica/sample_koumoku.html?entryid=2080"
+   },
+   {
+    "title": "罫引き, kenchikuyogo.com (Japanese)",
+    "url": "https://kenchikuyogo.com/?page_id=4600"
+   },
+   {
+    "title": "Kebiki with two blades, Osaka Tools",
+    "url": "https://osakatools.com/products/marking-gauge-kebiki-with-2-blades"
+   }
+  ]
+ },
+ {
+  "id": "wari-kebiki",
+  "name": "wari-kebiki",
+  "native": {
+   "text": "割罫引",
+   "lang": "ja",
+   "say": "wari-kebiki"
+  },
+  "also": [
+   "splitting gauge"
+  ],
+  "gloss": "Japanese gauge that splits thin boards",
+  "group": "gauges",
+  "use": "For cutting thin boards into strips of even width along the grain, for example for the bars of paper screens.",
+  "parts": [
+   "beam",
+   "fence",
+   "blade"
+  ],
+  "how": "Set the width and pull the gauge along the board. The blade cuts deep enough to part the thin board along the grain.",
+  "size": "It cuts boards up to about 18 mm thick.",
+  "sources": [
+   {
+    "title": "罫引き, kenchikuyogo.com (Japanese)",
+    "url": "https://kenchikuyogo.com/?page_id=4600"
+   },
+   {
+    "title": "罫引, Encyclopedia Nipponica sample (Japanese)",
+    "url": "https://japanknowledge.com/contents/nipponica/sample_koumoku.html?entryid=2080"
+   }
+  ]
+ },
+ {
+  "id": "dividers",
+  "name": "dividers",
+  "also": [
+   "compasses",
+   "wing dividers"
+  ],
+  "gloss": "two sharp points for stepping lengths",
+  "group": "compasses",
+  "use": "For stepping off equal spaces, copying lengths and scratching circles.",
+  "parts": [
+   "two pointed legs",
+   "hinge",
+   "wing or spring with screw"
+  ],
+  "how": "Open the points to the length and lock them. Walk the tool along a line, turning on one point and then the other. Change the opening a little until the last step lands on the end mark. The line is then divided evenly without a number.",
+  "variants": "Wing dividers have a curved bar and a lock screw. Spring dividers have a spring at the top and a nut for fine setting.",
+  "sources": [
+   {
+    "title": "Handwork in Wood, William Noyes (1910)",
+    "url": "https://www.gutenberg.org/files/20846/20846-h/20846-h.htm"
+   },
+   {
+    "title": "Compass (drawing tool), Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Compass_(drawing_tool)"
+   },
+   {
+    "title": "Calipers, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Calipers"
+   },
+   {
+    "title": "The Art of Joinery, Lost Art Press (Moxon with commentary)",
+    "url": "https://blog.lostartpress.com/wp-content/uploads/2022/07/AOJ_revised_Jan2020.pdf"
+   }
+  ]
+ },
+ {
+  "id": "wing-compass",
+  "name": "wing compass",
+  "also": [
+   "carpenter's compass",
+   "scribing compass"
+  ],
+  "gloss": "compass that holds a pencil",
+  "group": "compasses",
+  "use": "For drawing arcs and circles, and for scribing the edge of a board to an uneven wall.",
+  "parts": [
+   "pointed leg",
+   "pencil leg",
+   "wing",
+   "set screw"
+  ],
+  "how": "Set the opening along the wing and tighten the screw. Hold the point still and swing the pencil. To scribe, run the point along the wall while the pencil copies its shape onto the board.",
+  "sources": [
+   {
+    "title": "Handwork in Wood, William Noyes (1910)",
+    "url": "https://www.gutenberg.org/files/20846/20846-h/20846-h.htm"
+   },
+   {
+    "title": "Woodworking for Beginners, Charles G. Wheeler (1899)",
+    "url": "https://www.gutenberg.org/files/43604/43604-h/43604-h.htm"
+   },
+   {
+    "title": "Compass (drawing tool), Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Compass_(drawing_tool)"
+   }
+  ]
+ },
+ {
+  "id": "trammel-points",
+  "name": "trammel points",
+  "also": [
+   "trammels",
+   "trammel heads",
+   "beam compass"
+  ],
+  "gloss": "two heads on a beam for big circles",
+  "group": "compasses",
+  "use": "For drawing circles and arcs that are too large for a compass.",
+  "parts": [
+   "wooden or metal beam",
+   "two clamping heads",
+   "steel points",
+   "pencil holder"
+  ],
+  "how": "Clamp the two heads on the beam at the radius you need. Hold one point at the centre with one hand and swing the other head with the other hand. The length of the beam sets the largest circle.",
+  "variants": "For one job, a thin stick with a nail at one hole and a pencil in another does the same.",
+  "sources": [
+   {
+    "title": "Handwork in Wood, William Noyes (1910)",
+    "url": "https://www.gutenberg.org/files/20846/20846-h/20846-h.htm"
+   },
+   {
+    "title": "Beam compass, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Beam_compass"
+   },
+   {
+    "title": "Drawing big curves, Fine Woodworking",
+    "url": "https://www.finewoodworking.com/2005/01/01/drawing-big-curves"
+   },
+   {
+    "title": "Drawing curves, Canadian Woodworking",
+    "url": "https://canadianwoodworking.com/techniques_and_tips/drawing-curves/"
+   }
+  ]
+ },
+ {
+  "id": "outside-callipers",
+  "name": "outside callipers",
+  "also": [
+   "outside calipers"
+  ],
+  "gloss": "curved legs for thickness",
+  "group": "compasses",
+  "use": "For testing the diameter of turned work and other outside sizes.",
+  "parts": [
+   "two curved legs",
+   "hinge or spring",
+   "adjusting nut"
+  ],
+  "how": "Set the gap from a rule or a sample. Hold the points over the work while cutting. When the points just slip over, the size is right.",
+  "sources": [
+   {
+    "title": "Handwork in Wood, William Noyes (1910)",
+    "url": "https://www.gutenberg.org/files/20846/20846-h/20846-h.htm"
+   },
+   {
+    "title": "Calipers, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Calipers"
+   }
+  ]
+ },
+ {
+  "id": "inside-callipers",
+  "name": "inside callipers",
+  "also": [
+   "inside calipers"
+  ],
+  "gloss": "legs that turn outward",
+  "group": "compasses",
+  "use": "For testing the inside width of a hole, a bowl or a mortise.",
+  "parts": [
+   "two legs with feet turned outward",
+   "hinge or spring",
+   "adjusting nut"
+  ],
+  "how": "Put the legs in the opening and spread them until both feet touch. Take them out and read the gap on a rule, or set another tool to it.",
+  "sources": [
+   {
+    "title": "Handwork in Wood, William Noyes (1910)",
+    "url": "https://www.gutenberg.org/files/20846/20846-h/20846-h.htm"
+   },
+   {
+    "title": "Calipers, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Calipers"
+   }
+  ]
+ },
+ {
+  "id": "double-callipers",
+  "name": "double callipers",
+  "also": [
+   "dancing master calipers",
+   "double calipers"
+  ],
+  "gloss": "two pairs of jaws on one pivot",
+  "group": "compasses",
+  "use": "For carrying an inside size to an outside size, for example from a hole to the part that must fit it.",
+  "parts": [
+   "two crossed legs",
+   "pivot",
+   "outside jaws",
+   "inside jaws"
+  ],
+  "how": "The legs cross at a pivot. When one end is set in a hole, the other end shows the same distance as an outside gap. The turner then cuts the part to that gap.",
+  "variants": "The dancing master form has the shape of a person's legs. The toes and heels measure inside and outside sizes.",
+  "origin": "Many were made in small shops in the 18th and 19th centuries.",
+  "sources": [
+   {
+    "title": "Dancing Master calipers, Popular Woodworking",
+    "url": "https://www.popularwoodworking.com/woodworking-blogs/chris-schwarz-blog/dancing-master-calipers"
+   },
+   {
+    "title": "Holtzapffel and Company objects, Science Museum Group",
+    "url": "https://collection.sciencemuseumgroup.org.uk/search/objects/makers/Holtzapffel%20and%20Company"
+   },
+   {
+    "title": "Calipers, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Calipers"
+   }
+  ]
+ },
+ {
+  "id": "vernier-calliper",
+  "name": "vernier calliper",
+  "also": [
+   "vernier caliper",
+   "sliding caliper"
+  ],
+  "gloss": "sliding jaws with a fine scale",
+  "group": "compasses",
+  "use": "For exact measuring of thickness, inside width and depth, such as a tenon and its mortise.",
+  "parts": [
+   "main scale",
+   "fixed jaw",
+   "sliding jaw",
+   "small inside jaws",
+   "depth rod"
+  ],
+  "how": "Close the large jaws on the outside of a part, or open the small jaws in a gap. The depth rod comes out of the end. A second short scale on the slide shows the small fractions between the marks of the main scale.",
+  "variants": "Dial and digital callipers read in the same way with a needle or a display.",
+  "sources": [
+   {
+    "title": "Calipers, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Calipers"
+   },
+   {
+    "title": "Machinist's tools in the woodshop, Fine Woodworking",
+    "url": "https://www.finewoodworking.com/2024/11/07/machinists-tools-in-the-woodshop"
+   },
+   {
+    "title": "How to use a vernier caliper, Sikana",
+    "url": "https://www.sikana.tv/en/diy/woodworking/how-to-use-a-vernier-caliper"
+   }
+  ]
+ },
+ {
+  "id": "proportional-dividers",
+  "name": "proportional dividers",
+  "also": [
+   "reduction compass",
+   "proportional compass"
+  ],
+  "gloss": "two ends with a fixed ratio",
+  "group": "compasses",
+  "use": "For making a drawing larger or smaller, or for keeping two parts in one proportion.",
+  "parts": [
+   "two crossed legs with points at both ends",
+   "sliding pivot",
+   "thumb nut"
+  ],
+  "how": "Slide the pivot to the ratio and lock it. Open one end to a length on the drawing. The points at the other end then show that length times the ratio.",
+  "variants": "A shop-made pair can have one fixed ratio, such as 1.6 to 1.",
+  "sources": [
+   {
+    "title": "Proportional dividers, engineeringtraining.tpub.com",
+    "url": "https://engineeringtraining.tpub.com/14069/css/Proportional-Dividers-72.htm"
+   },
+   {
+    "title": "Proportional dividers, NC Woodworker",
+    "url": "https://ncwoodworker.net/forums/index.php?threads/proportional-dividers.76498/"
+   },
+   {
+    "title": "Compass (drawing tool), Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Compass_(drawing_tool)"
+   }
+  ]
+ },
+ {
+  "id": "spirit-level",
+  "name": "spirit level",
+  "also": [
+   "bubble level",
+   "carpenter's level"
+  ],
+  "gloss": "bubble that shows level",
+  "group": "levels",
+  "use": "For testing if a surface is level or a post is plumb.",
+  "parts": [
+   "straight body",
+   "vial with a bubble",
+   "vial for plumb"
+  ],
+  "how": "Set the body on the work. The vial is slightly curved, so the bubble goes to its highest point. When the bubble lies between the marks, the surface is level. Turn the level end for end to test the tool itself.",
+  "origin": "Melchisedech Thevenot made the first about 1661.",
+  "sources": [
+   {
+    "title": "Spirit level, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Spirit_level"
+   },
+   {
+    "title": "History of the spirit level and plumb line, Saniso",
+    "url": "https://www.saniso.nl/blog/history-of-the-spirit-level-and-the-plumb-line-how-builders-got-things-straight"
+   },
+   {
+    "title": "Handwork in Wood, William Noyes (1910)",
+    "url": "https://www.gutenberg.org/files/20846/20846-h/20846-h.htm"
+   }
+  ]
+ },
+ {
+  "id": "plumb-bob",
+  "name": "plumb bob",
+  "also": [
+   "plumb line",
+   "plummet"
+  ],
+  "gloss": "weight on a string",
+  "group": "levels",
+  "use": "For finding a true vertical line, and for carrying a point straight down.",
+  "parts": [
+   "pointed weight",
+   "string"
+  ],
+  "how": "Hang the bob and wait until it stops. The string is then vertical. Measure from a post to the string at the top and at the bottom. If the two are the same, the post is plumb.",
+  "variants": "In Japan the tool is called sagefuri (下げ振り). It is often hung from a small holder fixed to the post.",
+  "sources": [
+   {
+    "title": "Plumb bob, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Plumb_bob"
+   },
+   {
+    "title": "List of timber framing tools, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/List_of_timber_framing_tools"
+   },
+   {
+    "title": "Handwork in Wood, William Noyes (1910)",
+    "url": "https://www.gutenberg.org/files/20846/20846-h/20846-h.htm"
+   },
+   {
+    "title": "下げ振りの使い方, sixth-solvers (Japanese)",
+    "url": "https://www.sixth-solvers.co.jp/archives/244/"
+   }
+  ]
+ },
+ {
+  "id": "a-frame-level",
+  "name": "A-frame level",
+  "also": [
+   "plumb level",
+   "archipendulum"
+  ],
+  "gloss": "plumb line in an A-shaped frame",
+  "group": "levels",
+  "use": "For testing if a surface is level, before bubble levels were common.",
+  "parts": [
+   "two legs",
+   "crossbar with a mark",
+   "plumb line from the top"
+  ],
+  "how": "Stand the two feet on the surface. When the string crosses the mark on the bar, the two feet are level. Turn the frame around to test the mark.",
+  "variants": "A plumb rule is a straight board with a plumb line and tests vertical faces.",
+  "origin": "Used in ancient Egypt. One was found in the tomb of the craftsman Sennedjem. In Europe the type was used until the middle of the 19th century.",
+  "sources": [
+   {
+    "title": "History of the level, Johnson Level",
+    "url": "https://www.johnsonlevel.com/News/HistoryoftheLevelHowtheBu"
+   },
+   {
+    "title": "History of the spirit level and plumb line, Saniso",
+    "url": "https://www.saniso.nl/blog/history-of-the-spirit-level-and-the-plumb-line-how-builders-got-things-straight"
+   },
+   {
+    "title": "Plumb bob, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Plumb_bob"
+   }
+  ]
+ },
+ {
+  "id": "line-level",
+  "name": "line level",
+  "also": [
+   "string level"
+  ],
+  "gloss": "tiny level that hangs on a string",
+  "group": "levels",
+  "use": "For finding the same height at two points that are far apart.",
+  "parts": [
+   "small tube",
+   "vial",
+   "two hooks"
+  ],
+  "how": "Stretch a string very tight between the two points and hang the level at the middle. Move one end of the string up or down until the bubble is centred. It is good for rough layout only, because the string sags.",
+  "sources": [
+   {
+    "title": "String line level information, Johnson Level",
+    "url": "https://www.johnsonlevel.com/News/LineLevels"
+   },
+   {
+    "title": "How to use a level over long distances, Family Handyman",
+    "url": "https://www.familyhandyman.com/article/how-to-level-long-distances/"
+   }
+  ]
+ },
+ {
+  "id": "ratchet-brace",
+  "name": "ratchet brace",
+  "also": [
+   "bit brace",
+   "bit stock",
+   "carpenter's brace"
+  ],
+  "gloss": "crank that turns a bit",
+  "group": "braces",
+  "use": "For boring holes in wood with a bit, and for driving large screws.",
+  "parts": [
+   "head",
+   "crank (sweep)",
+   "handle",
+   "ratchet",
+   "chuck with two jaws"
+  ],
+  "how": "Lean on the head and turn the handle. The crank gives strong, slow turning force. The ratchet lets the handle swing back and forth when a wall stops a full turn. It can be set for either direction.",
+  "size": "The size is the sweep, the diameter of the circle that the handle makes.",
+  "sources": [
+   {
+    "title": "Handwork in Wood, William Noyes (1910)",
+    "url": "https://www.gutenberg.org/files/20846/20846-h/20846-h.htm"
+   },
+   {
+    "title": "Brace (tool), Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Brace_(tool)"
+   },
+   {
+    "title": "Elements of Woodwork, Charles A. King",
+    "url": "https://www.gutenberg.org/files/69019/old/69019-h/69019-h.htm"
+   },
+   {
+    "title": "Brace yourself, Fine Woodworking",
+    "url": "https://www.finewoodworking.com/2017/03/27/brace-yourself"
+   }
+  ]
+ },
+ {
+  "id": "wooden-brace",
+  "name": "wooden brace",
+  "also": [
+   "Sheffield brace",
+   "plated brace",
+   "piercer",
+   "wimble"
+  ],
+  "gloss": "older brace made of wood",
+  "group": "braces",
+  "use": "For boring holes with a bit, before iron braces took over.",
+  "parts": [
+   "wooden crank",
+   "turning head",
+   "socket",
+   "bits in wooden pads",
+   "brass plates on some"
+  ],
+  "how": "Each bit is fixed in its own wooden pad. The pad fits a square socket in the brace and is held by a pin, a screw or a spring. Lean on the head and turn the crank.",
+  "variants": "The plated Sheffield brace has brass plates let into the wood to make it stronger.",
+  "origin": "Plated braces are listed in a Sheffield price list of 1829. Moxon showed a wooden brace, the piercer, in the 17th century.",
+  "sources": [
+   {
+    "title": "Wooden braces, The Valley Woodworker",
+    "url": "http://thevalleywoodworker.blogspot.com/2017/10/wooden-braces.html"
+   },
+   {
+    "title": "Antique Brown and Flather brace, LumberJocks",
+    "url": "https://lumberjocks.com/topics/40104"
+   },
+   {
+    "title": "Early 19th century wood brace, antiquetools.com",
+    "url": "https://www.antiquetools.com/10-tools/10-Tools/19cBrace.html"
+   },
+   {
+    "title": "Mechanick Exercises, Joseph Moxon, Oxford Text Archive",
+    "url": "https://ota.bodleian.ox.ac.uk/repository/xmlui/bitstream/handle/20.500.12024/A51548/A51548.html?sequence=5&isAllowed=y"
+   },
+   {
+    "title": "Braces or wimbles, Peter Follansbee",
+    "url": "https://pfollansbee.wordpress.com/2010/01/29/braces-or-wimbles/"
+   }
+  ]
+ },
+ {
+  "id": "chairmakers-brace",
+  "name": "chairmaker's brace",
+  "also": [
+   "fixed brace"
+  ],
+  "gloss": "brace with one fixed bit",
+  "group": "braces",
+  "use": "For boring the leg and stretcher holes of chairs. The worker keeps a set, one brace for each size.",
+  "parts": [
+   "wooden crank",
+   "spoon bit fixed in the end",
+   "breast bib or pad"
+  ],
+  "how": "The worker wears a wooden bib with a hollow in it. The head of the brace sits in the hollow, so the chest pushes while a hand turns. The other hand guides the bit and sets the angle.",
+  "uncertain": "Some details come from collectors only.",
+  "sources": [
+   {
+    "title": "Brace and bit, Wycombe Museum",
+    "url": "https://wycombemuseum.org.uk/collections/brace-and-bit"
+   },
+   {
+    "title": "Wooden braces, The Valley Woodworker",
+    "url": "http://thevalleywoodworker.blogspot.com/2017/10/wooden-braces.html"
+   },
+   {
+    "title": "Brace (tool), Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Brace_(tool)"
+   }
+  ]
+ },
+ {
+  "id": "corner-brace",
+  "name": "corner brace",
+  "also": [
+   "corner bit brace"
+  ],
+  "gloss": "brace that works beside a wall",
+  "group": "braces",
+  "use": "For boring in a corner or close to a wall where a normal brace has no room.",
+  "parts": [
+   "head",
+   "crank",
+   "angled gear head",
+   "steadying handle",
+   "chuck"
+  ],
+  "how": "The crank stands at an angle to the bit, and gears pass the turn around the angle. One hand holds the steadying handle while the other swings the crank clear of the wall.",
+  "origin": "Millers Falls made its No. 502 from about 1907 to 1957.",
+  "sources": [
+   {
+    "title": "Millers Falls bit braces 502 to 873, Old Tool Heaven",
+    "url": "https://oldtoolheaven.com/millers-falls/brace/brace5.htm"
+   },
+   {
+    "title": "Millers Falls price guide, Old Tool Heaven",
+    "url": "https://oldtoolheaven.com/millers-falls/price/price.htm"
+   },
+   {
+    "title": "The Goodell Brothers' companies, Old Tool Heaven",
+    "url": "https://www.oldtoolheaven.com/related/goodell-brothers.htm"
+   }
+  ]
+ },
+ {
+  "id": "hand-drill",
+  "name": "hand drill",
+  "also": [
+   "eggbeater drill",
+   "wheel brace"
+  ],
+  "gloss": "small geared drill",
+  "group": "braces",
+  "use": "For boring small holes fast and without much force.",
+  "parts": [
+   "handle",
+   "crank",
+   "large gear wheel",
+   "pinion",
+   "three-jaw chuck"
+  ],
+  "how": "Hold the handle and turn the crank on the gear wheel. The large wheel turns a small pinion, so the bit turns several times for each turn of the hand.",
+  "size": "The Millers Falls No. 2 is about 370 mm (14 1/2 in) long and takes bits up to 10 mm (3/8 in).",
+  "sources": [
+   {
+    "title": "Handwork in Wood, William Noyes (1910)",
+    "url": "https://www.gutenberg.org/files/20846/20846-h/20846-h.htm"
+   },
+   {
+    "title": "Drill, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Drill"
+   },
+   {
+    "title": "Millers Falls hand drills 2 through 4D, Old Tool Heaven",
+    "url": "https://oldtoolheaven.com/millers-falls/hand_drills/drill2.htm"
+   },
+   {
+    "title": "Anatomy of the Millers Falls hand drill No. 2, wktools.com",
+    "url": "http://www.wktools.com/z_Reading/No2-1903-Anatomy/mfHD-No2-1903-Anatomy-01.asp"
+   }
+  ]
+ },
+ {
+  "id": "breast-drill",
+  "name": "breast drill",
+  "gloss": "large hand drill with a chest plate",
+  "group": "braces",
+  "use": "For larger holes than the hand drill can make.",
+  "parts": [
+   "curved chest plate",
+   "frame",
+   "crank",
+   "gears",
+   "side handle",
+   "chuck"
+  ],
+  "how": "Set the plate against the chest and lean on it. Hold the side handle and turn the crank. The body gives the pressure that a small hand drill lacks.",
+  "sources": [
+   {
+    "title": "Drill, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Drill"
+   },
+   {
+    "title": "Elements of Woodwork, Charles A. King",
+    "url": "https://www.gutenberg.org/files/69019/old/69019-h/69019-h.htm"
+   },
+   {
+    "title": "Brace (tool), Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Brace_(tool)"
+   }
+  ]
+ },
+ {
+  "id": "push-drill",
+  "name": "push drill",
+  "also": [
+   "automatic drill",
+   "Yankee drill"
+  ],
+  "gloss": "push the handle to turn it",
+  "group": "braces",
+  "use": "For quick small holes for screws and nails, with one hand.",
+  "parts": [
+   "handle with bit store",
+   "spiral shaft",
+   "return spring",
+   "chuck",
+   "fluted drill points"
+  ],
+  "how": "Push the handle down. The spiral inside turns the bit. When you let go, a spring pushes the handle back and the bit turns the other way, which clears the chips.",
+  "variants": "The drill points have straight flutes, not a twist.",
+  "sources": [
+   {
+    "title": "Yankee push drill, Garrett Wade",
+    "url": "https://garrettwade.com/products/garrett-wade-yankee-push-drill-includes-8-bits"
+   },
+   {
+    "title": "How the Stanley Yankee 41Y works, Engineer Fix",
+    "url": "https://engineerfix.com/how-the-stanley-yankee-41y-automatic-push-drill-works/"
+   },
+   {
+    "title": "Drill, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Drill"
+   }
+  ]
+ },
+ {
+  "id": "bow-drill",
+  "name": "bow drill",
+  "gloss": "drill turned by a bow",
+  "group": "braces",
+  "use": "For boring small holes. It is one of the oldest drills.",
+  "parts": [
+   "spindle with bit",
+   "bow with cord",
+   "hand piece or socket on top"
+  ],
+  "how": "Wind the cord once around the spindle. Press down on the top piece and move the bow back and forth. The spindle turns one way and then the other, so the bit is made to cut in both directions.",
+  "origin": "Bow drills are about 10,000 years old.",
+  "sources": [
+   {
+    "title": "Bow drill, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Bow_drill"
+   },
+   {
+    "title": "Drill, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Drill"
+   }
+  ]
+ },
+ {
+  "id": "pump-drill",
+  "name": "pump drill",
+  "gloss": "drill with a flywheel and cords",
+  "group": "braces",
+  "use": "For boring small holes, and also for making fire.",
+  "parts": [
+   "shaft",
+   "flywheel",
+   "crossbar",
+   "cord",
+   "bit"
+  ],
+  "how": "Turn the shaft to wind the cord around it. Push the crossbar down and the cord unwinds and spins the shaft. The flywheel keeps it turning, so the cord winds up again the other way.",
+  "variants": "The Japanese pump drill is called maikiri (舞錐). It was used in shipbuilding, among other work.",
+  "sources": [
+   {
+    "title": "Pump drill, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Pump_drill"
+   },
+   {
+    "title": "Drill, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Drill"
+   },
+   {
+    "title": "錐 (工具), Wikipedia (Japanese)",
+    "url": "https://ja.wikipedia.org/wiki/%E9%8C%90_(%E5%B7%A5%E5%85%B7)"
+   }
+  ]
+ },
+ {
+  "id": "archimedean-drill",
+  "name": "archimedean drill",
+  "also": [
+   "spiral drill",
+   "fret drill"
+  ],
+  "gloss": "bobbin on a twisted shaft",
+  "group": "braces",
+  "use": "For very small holes in thin wood, such as the starting hole for a fretsaw blade.",
+  "parts": [
+   "head",
+   "twisted shaft",
+   "sliding bobbin",
+   "small chuck"
+  ],
+  "how": "Hold the head with one hand and move the bobbin up and down with the other. The bobbin follows the twist and spins the shaft.",
+  "origin": "It was in use by the middle of the 19th century.",
+  "sources": [
+   {
+    "title": "Archimedean drill, late 19th century, Victorian Collections",
+    "url": "https://victoriancollections.net.au/items/63829058534bb8e82b056829"
+   },
+   {
+    "title": "Archimedean drill, Gilai Collectibles",
+    "url": "https://www.gilai.com/product_241/Archimedean-Drill."
+   }
+  ]
+ },
+ {
+  "id": "qian-zuan",
+  "name": "qian zuan",
+  "native": {
+   "text": "牵钻",
+   "lang": "zh",
+   "say": "qiān zuàn"
+  },
+  "also": [
+   "Chinese strap drill",
+   "扯钻",
+   "拉钻"
+  ],
+  "gloss": "Chinese drill pulled by a cord",
+  "group": "braces",
+  "use": "For boring small holes, for example for the pins that join boards edge to edge, or before a screw goes into hardwood.",
+  "parts": [
+   "turning cap or handle",
+   "hardwood shaft",
+   "pull bar",
+   "cord",
+   "square socket with bit"
+  ],
+  "how": "The cord is wound around the shaft and tied to both ends of the bar. Press down on the cap with one hand. Pull the bar back and forth with the other. The shaft turns one way and then the other.",
+  "variants": "The bits were often made from iron nails, with three or four edges. For larger holes Chinese carpenters used a cranked drill (弓摇钻).",
+  "sources": [
+   {
+    "title": "牵钻, jxcat.com (Chinese)",
+    "url": "https://jxcat.com/articles/16877"
+   },
+   {
+    "title": "Tools of Chinese woodwork, Tencent News (Chinese)",
+    "url": "https://view.inews.qq.com/k/20210602A0966L00?web_channel=wap&openApp=false"
+   }
+  ]
+ },
+ {
+  "id": "handoru-giri",
+  "name": "handoru-giri",
+  "native": {
+   "text": "ハンドル錐",
+   "lang": "ja",
+   "say": "handoru-giri"
+  },
+  "also": [
+   "kuriko-giri",
+   "繰子錐"
+  ],
+  "gloss": "Japanese brace with changing bits",
+  "group": "braces",
+  "use": "For deep or large holes, such as bolt holes, and for other bits.",
+  "parts": [
+   "head",
+   "iron or wooden crank",
+   "chuck",
+   "bits"
+  ],
+  "how": "It works like the Western brace. Press on the head and turn the crank. The bit is changed for the job: screw auger, spade, three-edged, adjustable or countersink.",
+  "variants": "The kuriko-giri often has a wooden crank and a tsubo bit. The bolt auger (ボールト錐) has a T-shaped handle.",
+  "origin": "The brace came from the West and was in use in some parts of Japan by the end of the Edo period. It spread in the Meiji period.",
+  "sources": [
+   {
+    "title": "Brace drills, Takenaka Carpentry Tools Museum (Japanese)",
+    "url": "https://www.dougukan.jp/tools/34-2"
+   },
+   {
+    "title": "錐 (工具), Wikipedia (Japanese)",
+    "url": "https://ja.wikipedia.org/wiki/%E9%8C%90_(%E5%B7%A5%E5%85%B7)"
+   },
+   {
+    "title": "Awls for building in early modern Japan, Takenaka museum bulletin (Japanese)",
+    "url": "https://www.jstage.jst.go.jp/article/dougukan/2/0/2_BTCTM0203/_article/-char/ja/"
+   }
+  ]
+ },
+ {
+  "id": "beam-boring-machine",
+  "name": "carpenter's boring machine",
+  "also": [
+   "beam drill",
+   "boring machine"
+  ],
+  "gloss": "frame with two cranks for beams",
+  "group": "braces",
+  "use": "For boring large, deep holes square into timbers. Most of the waste of a big mortise is bored out in this way.",
+  "parts": [
+   "wooden base",
+   "upright posts",
+   "two crank handles",
+   "gears",
+   "sliding carriage",
+   "auger bit"
+  ],
+  "how": "Set the base on the beam and sit on it. Turn both cranks. The gears drive the auger down and the posts keep it square to the face. A row of holes is then cleaned to a mortise with a chisel.",
+  "size": "Bits usually run from 22 to 51 mm (7/8 to 2 in).",
+  "safety": "The auger pulls itself in and turns with great force, so sit firmly on the base and keep hands and clothes away from the bit and gears.",
+  "origin": "In the United States these machines were in use by about 1830.",
+  "joint": "mortise and tenon",
+  "sources": [
+   {
+    "title": "Boring machine (carpentry), Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Boring_machine_(carpentry)"
+   },
+   {
+    "title": "List of timber framing tools, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/List_of_timber_framing_tools"
+   }
+  ]
+ },
+ {
+  "id": "t-auger",
+  "name": "T-handled auger",
+  "also": [
+   "auger",
+   "hand auger"
+  ],
+  "gloss": "long bit with a cross handle",
+  "group": "augers",
+  "use": "For boring large and deep holes in timber, for pegs, mortises and bolts.",
+  "parts": [
+   "cross handle",
+   "steel shank",
+   "twisted or shell-shaped body",
+   "lead screw on some"
+  ],
+  "how": "Set the point on the mark, hold the handle with both hands and walk it around. The long handle gives strong force. A screw at the tip pulls the auger in. Lift the auger now and then to clear chips.",
+  "variants": "Old ones have a spoon or shell body. Later ones have a twist that lifts the chips out.",
+  "sources": [
+   {
+    "title": "Drill, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Drill"
+   },
+   {
+    "title": "List of timber framing tools, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/List_of_timber_framing_tools"
+   },
+   {
+    "title": "Mechanick Exercises, Joseph Moxon, Oxford Text Archive",
+    "url": "https://ota.bodleian.ox.ac.uk/repository/xmlui/bitstream/handle/20.500.12024/A51548/A51548.html?sequence=5&isAllowed=y"
+   },
+   {
+    "title": "Gimlet (tool), Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Gimlet_(tool)"
+   }
+  ]
+ },
+ {
+  "id": "shell-auger",
+  "name": "shell auger",
+  "also": [
+   "nose auger",
+   "pod auger",
+   "downcutting auger"
+  ],
+  "gloss": "half-tube auger without a twist",
+  "group": "augers",
+  "use": "For deep round holes in wood, for example for chair legs and for the taps of casks.",
+  "parts": [
+   "cross handle",
+   "shank",
+   "half-tube body",
+   "turned-in cutting lip"
+  ],
+  "how": "Cut a small hollow first, so that the auger can start. Turn the cross handle and press. The lip cuts the bottom of the hole and the hollow body holds the chips. Pull it out to empty it.",
+  "variants": "Long pod augers were used to bore logs into water pipes. The body kept the hole near the centre of the log.",
+  "sources": [
+   {
+    "title": "Shell auger, 1800-1830, Winterthur Museum",
+    "url": "https://museumcollection.winterthur.org/object/4052"
+   },
+   {
+    "title": "Auger and awl, Dominy Collection, Winterthur",
+    "url": "https://dominycollections.winterthur.org/tools-of-the-trade/woodworking/awl/"
+   },
+   {
+    "title": "Shell auger, London Museum",
+    "url": "https://www.londonmuseum.org.uk/collections/v/object-268726/auger-shell-auger/"
+   }
+  ]
+ },
+ {
+  "id": "breast-auger",
+  "name": "breast auger",
+  "gloss": "auger pushed with the chest",
+  "group": "augers",
+  "use": "For boring holes for wooden pins in ship and house timbers in the early Middle Ages.",
+  "parts": [
+   "chest plate",
+   "turning cross handle",
+   "long shaft",
+   "spoon bit"
+  ],
+  "how": "Lean the chest on the plate to press the tool down. The shaft turns freely under the plate while both hands turn the cross handle.",
+  "origin": "The spoon bits in the Viking tool chest from Mastermyr on Gotland are thought to come from such augers. The Bayeux Tapestry seems to show one.",
+  "uncertain": "The complete tool is known mainly from pictures and from finds of the bits.",
+  "sources": [
+   {
+    "title": "Spoon augers, The Sutton Hoo Ship's Company",
+    "url": "https://saxonship.org/the-project/phase-2-build/ancient-tools-and-techniques/spoon-augers/"
+   },
+   {
+    "title": "Woodworking in the Viking Age, Viking Answer Lady",
+    "url": "https://www.vikinganswerlady.com/wood.shtml"
+   }
+  ]
+ },
+ {
+  "id": "pump-log-auger",
+  "name": "pump log auger",
+  "also": [
+   "pipe auger",
+   "pod auger"
+  ],
+  "gloss": "very long auger for wooden pipes",
+  "group": "augers",
+  "use": "For boring a log from end to end to make a water pipe or a pump.",
+  "parts": [
+   "cross handle",
+   "very long shaft",
+   "pod-shaped end",
+   "reamers"
+  ],
+  "how": "Fix the log on a bench frame and bore along its centre, from both ends if it is long. The pod end follows a straight path better than a twisted auger. Larger reamers then widen the hole.",
+  "sources": [
+   {
+    "title": "Water pipe history, The Vermont Journal",
+    "url": "https://vermontjournal.com/featured-articles/water-pipe-history/"
+   },
+   {
+    "title": "Philo Clapp pump log mill and shop, Bolton Trails",
+    "url": "https://boltontrails.org/wp-content/uploads/2019/11/Philo-Clapp-Pump-Mill-Description-R2.pdf"
+   }
+  ]
+ },
+ {
+  "id": "ship-auger",
+  "name": "ship auger",
+  "also": [
+   "ship's auger",
+   "barefoot auger",
+   "L'Hommedieu auger"
+  ],
+  "gloss": "twist auger with one cutting edge",
+  "group": "augers",
+  "use": "For long, straight holes in heavy timber, such as shaft holes and bolt holes in boats.",
+  "parts": [
+   "long shank",
+   "open single twist",
+   "one cutting lip",
+   "no side spur"
+  ],
+  "how": "Start the auger in a small hole and turn it. Without a screw point it does not follow the grain, so a long hole stays straight. The open twist carries the chips out.",
+  "variants": "The type without a lead screw is called barefoot. With a screw it bores faster but can wander.",
+  "origin": "Ezra L'Hommedieu patented a twist auger in 1809. His single-twist form came to be called the ship auger.",
+  "sources": [
+   {
+    "title": "Boatbuilding tool list, Highland Woodworking",
+    "url": "https://www.highlandwoodworking.com/pages/custom-boatbuilding-tools"
+   },
+   {
+    "title": "Ship auger, Merriam-Webster",
+    "url": "https://www.merriam-webster.com/dictionary/ship%20auger"
+   },
+   {
+    "title": "Ezra L'Hommedieu, Old Tool Heaven",
+    "url": "https://oldtoolheaven.com/auger-bits/l-hommedieu.html"
+   }
+  ]
+ },
+ {
+  "id": "raft-auger",
+  "name": "raft auger",
+  "gloss": "long auger for rafts and heavy timber",
+  "group": "augers",
+  "use": "For boring large, deep holes in heavy timber, and for the pins that hold the logs of a raft together.",
+  "parts": [
+   "long shank",
+   "twisted bit",
+   "crank handle, or an eye with a bar"
+  ],
+  "how": "Turn the long shank with its crank, or with a bar pushed through an eye at the end. The bit bores down into the log. A wooden pin then goes into the hole.",
+  "uncertain": "Sources differ. A dictionary describes a bar through an eye, and a tool writer describes a long cranked handle.",
+  "sources": [
+   {
+    "title": "A sharp auger, augurs well, Full Chisel Blog",
+    "url": "http://www.fullchisel.com/blog/?p=109"
+   },
+   {
+    "title": "Log raft glossary, Eureka Encyclopedia",
+    "url": "http://www.eurekaencyclopedia.com/index.php/Category:Log_Raft"
+   },
+   {
+    "title": "Rafting auger, Merriam-Webster",
+    "url": "https://www.merriam-webster.com/dictionary/rafting%20auger"
+   }
+  ],
+  "also": [
+   "rafting auger"
+  ]
+ },
+ {
+  "id": "gimlet",
+  "name": "gimlet",
+  "gloss": "small hand borer with a screw tip",
+  "group": "augers",
+  "use": "For small holes for screws and nails.",
+  "parts": [
+   "cross handle",
+   "thin shank",
+   "side-cutting body",
+   "screw point"
+  ],
+  "how": "Press the point in and turn the handle. The screw point pulls the tool into the wood, so little force is needed. Turn it back to take it out with the chips.",
+  "variants": "A shell gimlet has a groove along one side. A twist or auger gimlet has a spiral that clears chips better.",
+  "size": "One set covers holes from 2 to 5 mm (5/64 to 3/16 in).",
+  "sources": [
+   {
+    "title": "Gimlet (tool), Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Gimlet_(tool)"
+   },
+   {
+    "title": "Gimlets galore, Woodworkers Institute",
+    "url": "https://woodworkersinstitute.com/gimlets-galore/"
+   },
+   {
+    "title": "Auger gimlet set, Highland Woodworking",
+    "url": "https://www.highlandwoodworking.com/products/augergimletset"
+   },
+   {
+    "title": "Gimlets for woodworking, Wood News Online",
+    "url": "https://woodnewsonline.com/DTEW/1202feb/downtoearthwoodworker1.html"
+   },
+   {
+    "title": "Mechanick Exercises, Joseph Moxon, Oxford Text Archive",
+    "url": "https://ota.bodleian.ox.ac.uk/repository/xmlui/bitstream/handle/20.500.12024/A51548/A51548.html?sequence=5&isAllowed=y"
+   }
+  ]
+ },
+ {
+  "id": "bradawl",
+  "name": "bradawl",
+  "also": [
+   "brad-awl"
+  ],
+  "gloss": "awl with a small chisel tip",
+  "group": "augers",
+  "use": "For starting holes for small screws and nails, mostly in softwood.",
+  "parts": [
+   "short round blade",
+   "flat chisel edge",
+   "handle"
+  ],
+  "how": "Set the edge across the grain, so that it cuts the fibres and does not split them. Press and twist back and forth. The fibres are pushed aside and nothing is taken out.",
+  "sources": [
+   {
+    "title": "Bradawl, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Bradawl"
+   },
+   {
+    "title": "Handwork in Wood, William Noyes (1910)",
+    "url": "https://www.gutenberg.org/files/20846/20846-h/20846-h.htm"
+   },
+   {
+    "title": "Handwork in Wood, part seven: boring tools, Heritage School of Woodworking",
+    "url": "https://woodworking.sustainlife.org/handwork-wood-wood-hand-tools-part-seven-boring-tools/"
+   }
+  ]
+ },
+ {
+  "id": "birdcage-awl",
+  "name": "birdcage awl",
+  "also": [
+   "square awl"
+  ],
+  "gloss": "awl with a square tapered point",
+  "group": "augers",
+  "use": "For starting holes for screws.",
+  "parts": [
+   "four-sided tapered blade",
+   "handle"
+  ],
+  "how": "Press lightly and twist. The four corners scrape the sides, so the hole is reamed and not pushed open.",
+  "sources": [
+   {
+    "title": "Birdcage awl vs. bradawl, Scribd",
+    "url": "https://www.scribd.com/presentation/950131632/Birdcage-Awl"
+   },
+   {
+    "title": "Bradawl with tapered square tip, Faithfull Tools",
+    "url": "https://www.faithfulltools.com/p/FAIBRADSQ/Soft-Grip-Bradawl---Tapered-Square-Tip"
+   }
+  ]
+ },
+ {
+  "id": "yotsume-giri",
+  "name": "yotsume-giri",
+  "native": {
+   "text": "四つ目錐",
+   "lang": "ja",
+   "say": "yotsume-giri"
+  },
+  "also": [
+   "shiho-giri",
+   "四方錐"
+  ],
+  "gloss": "Japanese awl with four edges",
+  "group": "augers",
+  "use": "For thin holes for wooden and bamboo nails and small screws, mostly in soft woods.",
+  "parts": [
+   "long wooden handle",
+   "four-sided tapered point"
+  ],
+  "how": "Stand the point on the mark and roll the handle between both palms. The hands move down as they roll and press at the same time. The taper makes the hole narrower at the bottom.",
+  "sources": [
+   {
+    "title": "Hand-twisted awls, Takenaka Carpentry Tools Museum (Japanese)",
+    "url": "https://www.dougukan.jp/tools/33-2"
+   },
+   {
+    "title": "錐: types and use, Act Kougu (Japanese)",
+    "url": "https://act-kougu.com/column/gimlet_tool/"
+   },
+   {
+    "title": "大工道具 錐, DCM DIY club (Japanese)",
+    "url": "https://dcm-diyclub.com/diyer/article/21391"
+   }
+  ]
+ },
+ {
+  "id": "mitsume-giri",
+  "name": "mitsume-giri",
+  "native": {
+   "text": "三つ目錐",
+   "lang": "ja",
+   "say": "mitsume-giri"
+  },
+  "gloss": "Japanese awl with a three-edged tip",
+  "group": "augers",
+  "use": "For nail holes and for pilot holes for screws, where an even width is needed.",
+  "parts": [
+   "long wooden handle",
+   "thin round shank",
+   "three-edged tip"
+  ],
+  "how": "Roll the handle between the palms. Only the tip cuts and the shank behind it is thinner. The hole has the same width from top to bottom and the awl turns easily.",
+  "sources": [
+   {
+    "title": "Hand-twisted awls, Takenaka Carpentry Tools Museum (Japanese)",
+    "url": "https://www.dougukan.jp/tools/33-2"
+   },
+   {
+    "title": "錐: types and use, Act Kougu (Japanese)",
+    "url": "https://act-kougu.com/column/gimlet_tool/"
+   },
+   {
+    "title": "大工道具 錐, DCM DIY club (Japanese)",
+    "url": "https://dcm-diyclub.com/diyer/article/21391"
+   },
+   {
+    "title": "錐の使い方, MonotaRO (Japanese)",
+    "url": "https://www.monotaro.com/note/productinfo/kiri_howtouse/"
+   }
+  ]
+ },
+ {
+  "id": "tsubo-giri",
+  "name": "tsubo-giri",
+  "native": {
+   "text": "壺錐",
+   "lang": "ja",
+   "say": "tsubo-giri"
+  },
+  "also": [
+   "壷錐"
+  ],
+  "gloss": "Japanese awl with a gouge tip",
+  "group": "augers",
+  "use": "For clean round holes for plugs and dowels, and for locks.",
+  "parts": [
+   "handle",
+   "half-round hollow blade"
+  ],
+  "how": "Turn the tool so that the curved edge cuts a circle. The waste comes up in the hollow of the blade.",
+  "joint": "dowel joint",
+  "sources": [
+   {
+    "title": "Hand-twisted awls, Takenaka Carpentry Tools Museum (Japanese)",
+    "url": "https://www.dougukan.jp/tools/33-2"
+   },
+   {
+    "title": "錐: types and use, Act Kougu (Japanese)",
+    "url": "https://act-kougu.com/column/gimlet_tool/"
+   },
+   {
+    "title": "錐, Encyclopedia Nipponica sample (Japanese)",
+    "url": "https://japanknowledge.com/contents/nipponica/sample_koumoku.html?entryid=2079"
+   }
+  ]
+ },
+ {
+  "id": "nezumi-giri",
+  "name": "nezumi-giri",
+  "native": {
+   "text": "鼠歯錐",
+   "lang": "ja",
+   "say": "nezumiba-giri"
+  },
+  "also": [
+   "nezumiba-giri",
+   "mouse-tooth awl"
+  ],
+  "gloss": "Japanese awl with a forked tip",
+  "group": "augers",
+  "use": "For holes in bamboo and in hard wood, and for the starting hole of a fretsaw blade.",
+  "parts": [
+   "handle",
+   "flat blade with three points, the middle one longest"
+  ],
+  "how": "The long middle point holds the place while the two outer points cut the rim of the hole. This suits bamboo, which splits easily. The name means mouse-tooth awl.",
+  "sources": [
+   {
+    "title": "Hand-twisted awls, Takenaka Carpentry Tools Museum (Japanese)",
+    "url": "https://www.dougukan.jp/tools/33-2"
+   },
+   {
+    "title": "錐: types and use, Act Kougu (Japanese)",
+    "url": "https://act-kougu.com/column/gimlet_tool/"
+   },
+   {
+    "title": "大工道具 錐, DCM DIY club (Japanese)",
+    "url": "https://dcm-diyclub.com/diyer/article/21391"
+   },
+   {
+    "title": "鼠歯錐, Kotobank (Japanese)",
+    "url": "https://kotobank.jp/word/%E9%BC%A0%E6%AD%AF%E9%8C%90-352734"
+   },
+   {
+    "title": "鼠歯錐, Iwakura city cultural property database (Japanese)",
+    "url": "https://www.city.iwakura.aichi.jp/bunkazai_db/0000000621.html"
+   }
+  ]
+ },
+ {
+  "id": "centre-bit",
+  "name": "centre bit",
+  "also": [
+   "center bit"
+  ],
+  "gloss": "flat bit with point and nicker",
+  "group": "bits",
+  "use": "For shallow, clean holes in thin or soft wood.",
+  "parts": [
+   "tapered square shank",
+   "centre point",
+   "nicker (spur)",
+   "cutting lip"
+  ],
+  "how": "The centre point holds the bit in place. The nicker cuts a circle and the lip lifts out the wood inside it. There is no screw, so the worker must press.",
+  "variants": "It has no twist to lift chips, so it does not suit deep holes.",
+  "sources": [
+   {
+    "title": "Handwork in Wood, William Noyes (1910)",
+    "url": "https://www.gutenberg.org/files/20846/20846-h/20846-h.htm"
+   },
+   {
+    "title": "Essentials of Woodworking, Ira S. Griffith",
+    "url": "https://www.gutenberg.org/files/71855/71855-h/71855-h.htm"
+   },
+   {
+    "title": "Drill bit, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Drill_bit"
+   }
+  ]
+ },
+ {
+  "id": "spoon-bit",
+  "name": "spoon bit",
+  "gloss": "bit with an end like a spoon",
+  "group": "bits",
+  "use": "For chair sockets and other holes at an angle.",
+  "parts": [
+   "square tang",
+   "hollow half-round body",
+   "rounded spoon end"
+  ],
+  "how": "Start the bit upright and turn it until the spoon has cut a small hollow. Then tilt it to the angle you need and go on. The round end cuts sideways as well as down, so the angle can be changed while boring.",
+  "variants": "Do not use it in a power drill.",
+  "sources": [
+   {
+    "title": "Drill bit, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Drill_bit"
+   },
+   {
+    "title": "Spoon bits, Fine Woodworking",
+    "url": "https://www.finewoodworking.com/1983/12/01/spoon-bits"
+   },
+   {
+    "title": "The shell, the spoon, and the nose bit, The Valley Woodworker",
+    "url": "http://thevalleywoodworker.blogspot.com/2015/09/the-shell-spoon-and-nose-bit.html"
+   },
+   {
+    "title": "Spoon bit, Bristol Museums",
+    "url": "https://collections.bristolmuseums.org.uk/collections/dbed5592-ce36-33ea-b5b9-304572c3c59e/"
+   }
+  ]
+ },
+ {
+  "id": "shell-bit",
+  "name": "shell bit",
+  "also": [
+   "gouge bit",
+   "quill bit"
+  ],
+  "gloss": "half-tube bit with an open end",
+  "group": "bits",
+  "use": "For small holes across the grain, such as those for screws and pins.",
+  "parts": [
+   "tang",
+   "half-tube body",
+   "edge sharpened on the outside"
+  ],
+  "how": "Turn and press. The sharp end cuts a ring and the core stays in the hollow. It works best when it goes right through, because chips can block a deep hole.",
+  "sources": [
+   {
+    "title": "The shell, the spoon, and the nose bit, The Valley Woodworker",
+    "url": "http://thevalleywoodworker.blogspot.com/2015/09/the-shell-spoon-and-nose-bit.html"
+   },
+   {
+    "title": "Spoon bits, Fine Woodworking",
+    "url": "https://www.finewoodworking.com/1983/12/01/spoon-bits"
+   }
+  ]
+ },
+ {
+  "id": "nose-bit",
+  "name": "nose bit",
+  "also": [
+   "slit-nose bit"
+  ],
+  "gloss": "shell bit with a turned-in lip",
+  "group": "bits",
+  "use": "For boring into end grain and for deeper holes.",
+  "parts": [
+   "tang",
+   "half-tube body",
+   "lip bent across the end"
+  ],
+  "how": "The tip is slit, and one side is bent across the end. This lip shaves the bottom of the hole like a small chisel. The hollow body guides the bit and holds the chips. Sharpen the lip and not the outside.",
+  "sources": [
+   {
+    "title": "The shell, the spoon, and the nose bit, The Valley Woodworker",
+    "url": "http://thevalleywoodworker.blogspot.com/2015/09/the-shell-spoon-and-nose-bit.html"
+   },
+   {
+    "title": "Boring in the 18th century, Popular Woodworking",
+    "url": "https://www.popularwoodworking.com/tools/arts-mysteries-boring-in-the-18th-century/"
+   },
+   {
+    "title": "Turning and Mechanical Manipulation, Charles Holtzapffel: boring bits for wood",
+    "url": "https://chestofbooks.com/home-improvement/workshop/Turning-Mechanical/Chapter-XXV-Boring-Tools-Section-I-Boring-Bits-For-Wood.html"
+   }
+  ]
+ },
+ {
+  "id": "auger-bit",
+  "name": "auger bit",
+  "also": [
+   "twist bit for the brace"
+  ],
+  "gloss": "twisted bit that pulls itself in",
+  "group": "bits",
+  "use": "For clean, deep holes with a brace.",
+  "parts": [
+   "square tang",
+   "twist",
+   "two cutting lips",
+   "two spurs",
+   "lead screw"
+  ],
+  "how": "The lead screw pulls the bit into the wood. The spurs score the circle first. Then the lips lift the chips and the twist carries them out. Stop when the screw shows on the far side and finish from there, so that the wood does not break out.",
+  "variants": "The Jennings pattern has a double twist and cuts very clean holes. The solid-centre pattern, sold by Irwin, has one twist around a strong core. It is stiffer and clears chips well. A fine lead screw suits hardwood and a coarse one softwood.",
+  "origin": "The Jennings pattern dates from the middle of the 19th century. The solid-centre pattern dates from 1884.",
+  "sources": [
+   {
+    "title": "Handwork in Wood, William Noyes (1910)",
+    "url": "https://www.gutenberg.org/files/20846/20846-h/20846-h.htm"
+   },
+   {
+    "title": "Essentials of Woodworking, Ira S. Griffith",
+    "url": "https://www.gutenberg.org/files/71855/71855-h/71855-h.htm"
+   },
+   {
+    "title": "Drill bit, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Drill_bit"
+   },
+   {
+    "title": "Jennings pattern auger bit review, Highland Woodworking",
+    "url": "https://info.highlandwoodworking.com/woodworking-tips-1810oct/fisch-jennings-pattern-auger-bit-tool-review.html"
+   },
+   {
+    "title": "Auger bit patterns, Wonkee Donkee Tools",
+    "url": "https://www.wonkeedonkeetools.co.uk/auger-bits/what-are-the-different-auger-bit-patterns"
+   }
+  ]
+ },
+ {
+  "id": "expansive-bit",
+  "name": "expansive bit",
+  "also": [
+   "expansion bit",
+   "adjustable bit"
+  ],
+  "gloss": "one bit for many sizes",
+  "group": "bits",
+  "use": "For large holes of different sizes with one tool.",
+  "parts": [
+   "tang",
+   "lead screw",
+   "fixed small cutter",
+   "sliding cutter with spur",
+   "clamp screw"
+  ],
+  "how": "Loosen the screw, slide the cutter to the radius you need and tighten it. Bore a test hole and measure it. A large hole needs much force, so use a brace with a wide sweep.",
+  "size": "One Irwin bit covers about 22 to 76 mm (7/8 to 3 in).",
+  "sources": [
+   {
+    "title": "Handwork in Wood, William Noyes (1910)",
+    "url": "https://www.gutenberg.org/files/20846/20846-h/20846-h.htm"
+   },
+   {
+    "title": "Irwin No. 22 expansive brace bit, Ottawa Tool Library",
+    "url": "https://store.ottawatoollibrary.com/product/irwin-no-22-micro-dial-expansive-brace-bit-7-8-3/"
+   }
+  ]
+ },
+ {
+  "id": "forstner-bit",
+  "name": "Forstner bit",
+  "also": [
+   "Foerstner bit"
+  ],
+  "gloss": "rim-guided bit with a flat bottom",
+  "group": "bits",
+  "use": "For flat-bottomed holes, holes at an edge or in end grain, and overlapping holes.",
+  "parts": [
+   "shank",
+   "sharp round rim",
+   "two lifting cutters",
+   "small centre point"
+  ],
+  "how": "The sharp rim guides the bit, so it does not need a long centre screw. The two cutters lift the wood inside the rim. The hole has a flat floor. Large sizes need a drill press.",
+  "variants": "The first type had no real centre point. Modern ones have a small one.",
+  "origin": "Benjamin Forstner patented it in 1886.",
+  "sources": [
+   {
+    "title": "Handwork in Wood, William Noyes (1910)",
+    "url": "https://www.gutenberg.org/files/20846/20846-h/20846-h.htm"
+   },
+   {
+    "title": "Drill bit, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Drill_bit"
+   },
+   {
+    "title": "Benjamin Forstner, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Benjamin_Forstner"
+   }
+  ]
+ },
+ {
+  "id": "gimlet-bit",
+  "name": "gimlet bit",
+  "also": [
+   "German gimlet bit"
+  ],
+  "gloss": "cheap brace bit for screw holes",
+  "group": "bits",
+  "use": "For screw holes with a brace.",
+  "parts": [
+   "tang",
+   "side-cutting groove",
+   "small screw tip"
+  ],
+  "how": "The screw tip pulls the bit in and the side edge widens the hole. It centres well but can split thin wood. It is hard to sharpen.",
+  "sources": [
+   {
+    "title": "Handwork in Wood, William Noyes (1910)",
+    "url": "https://www.gutenberg.org/files/20846/20846-h/20846-h.htm"
+   },
+   {
+    "title": "Essentials of Woodworking, Ira S. Griffith",
+    "url": "https://www.gutenberg.org/files/71855/71855-h/71855-h.htm"
+   },
+   {
+    "title": "Drill bit, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Drill_bit"
+   }
+  ]
+ },
+ {
+  "id": "twist-drill",
+  "name": "twist drill",
+  "also": [
+   "twist bit"
+  ],
+  "gloss": "round steel drill with two flutes",
+  "group": "bits",
+  "use": "For small holes in wood and metal.",
+  "parts": [
+   "round shank",
+   "two spiral flutes",
+   "cone-shaped point"
+  ],
+  "how": "The two edges at the point cut and the flutes lift the chips. It has no centre point, so mark the place with an awl first or it may slide away.",
+  "variants": "The usual point angle is 118 degrees. Hard drills are safe where the bit may hit a nail.",
+  "sources": [
+   {
+    "title": "Drill bit, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Drill_bit"
+   },
+   {
+    "title": "Handwork in Wood, William Noyes (1910)",
+    "url": "https://www.gutenberg.org/files/20846/20846-h/20846-h.htm"
+   },
+   {
+    "title": "Essentials of Woodworking, Ira S. Griffith",
+    "url": "https://www.gutenberg.org/files/71855/71855-h/71855-h.htm"
+   }
+  ]
+ },
+ {
+  "id": "brad-point-bit",
+  "name": "brad point bit",
+  "also": [
+   "lip and spur bit",
+   "dowel bit"
+  ],
+  "gloss": "twist drill with a centre point",
+  "group": "bits",
+  "use": "For clean dowel holes with a drill.",
+  "parts": [
+   "round shank",
+   "spiral flutes",
+   "centre point",
+   "two sharp outer corners"
+  ],
+  "how": "The centre point keeps the bit on the mark. The outer corners cut the fibres at the rim before the rest of the edge lifts them, so the hole has a clean edge.",
+  "joint": "dowel joint",
+  "sources": [
+   {
+    "title": "Drill bit, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Drill_bit"
+   },
+   {
+    "title": "Brad point drill bits, Power Tool Guide",
+    "url": "https://powertoolguide.net/what-are-brad-point-drill-bits-used-for/"
+   }
+  ]
+ },
+ {
+  "id": "spade-bit",
+  "name": "spade bit",
+  "also": [
+   "flat bit",
+   "paddle bit"
+  ],
+  "gloss": "flat blade for a power drill",
+  "group": "bits",
+  "use": "For quick, rough holes in framing and boards.",
+  "parts": [
+   "shank with flats",
+   "flat blade",
+   "long centre point",
+   "two cutting edges"
+  ],
+  "how": "Start slowly on the centre point, then let the wide edges scrape the hole. The wood breaks out easily on the far side. Stop when the point shows and bore back from there.",
+  "sources": [
+   {
+    "title": "Drill bit, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Drill_bit"
+   },
+   {
+    "title": "What is a spade drill bit used for?, Power Tool Guide",
+    "url": "https://powertoolguide.net/what-is-a-spade-drill-bit-used-for/"
+   }
+  ]
+ },
+ {
+  "id": "countersink",
+  "name": "countersink",
+  "also": [
+   "rose countersink"
+  ],
+  "gloss": "cone cutter for screw heads",
+  "group": "bits",
+  "use": "For cutting a cone-shaped seat, so that the head of a screw lies level with the wood.",
+  "parts": [
+   "shank",
+   "cone with cutting edges"
+  ],
+  "how": "Bore the screw hole first. Then turn the countersink in the mouth of the hole until the screw head fits.",
+  "variants": "The rose countersink has many edges around the cone. Noyes calls it the best form.",
+  "sources": [
+   {
+    "title": "Handwork in Wood, William Noyes (1910)",
+    "url": "https://www.gutenberg.org/files/20846/20846-h/20846-h.htm"
+   },
+   {
+    "title": "Handwork in Wood, part seven: boring tools, Heritage School of Woodworking",
+    "url": "https://woodworking.sustainlife.org/handwork-wood-wood-hand-tools-part-seven-boring-tools/"
+   },
+   {
+    "title": "Countersink, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Countersink"
+   },
+   {
+    "title": "Elementary Woodworking, Edwin W. Foster",
+    "url": "https://www.gutenberg.org/cache/epub/69725/pg69725-images.html"
+   }
+  ]
+ },
+ {
+  "id": "screwdriver-bit",
+  "name": "screwdriver bit",
+  "gloss": "screwdriver blade for a brace or drill",
+  "group": "bits",
+  "use": "For driving screws with a brace or a drill.",
+  "parts": [
+   "shank",
+   "blade or tip that fits the screw"
+  ],
+  "how": "Fix the bit in the chuck. A brace gives far more turning force than a hand screwdriver, so large screws go in easily. Push hard, so that the tip stays in the slot.",
+  "size": "Modern bits have a 6.3 mm (1/4 in) six-sided shank.",
+  "sources": [
+   {
+    "title": "Essentials of Woodworking, Ira S. Griffith",
+    "url": "https://www.gutenberg.org/files/71855/71855-h/71855-h.htm"
+   },
+   {
+    "title": "Screwdriver bit, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Screwdriver_bit"
+   },
+   {
+    "title": "Handwork in Wood, William Noyes (1910)",
+    "url": "https://www.gutenberg.org/files/20846/20846-h/20846-h.htm"
+   }
+  ]
+ },
+ {
+  "id": "plug-cutter",
+  "name": "plug cutter",
+  "gloss": "cuts small plugs to hide screws",
+  "group": "bits",
+  "use": "For making wooden plugs that cover screw heads.",
+  "parts": [
+   "shank",
+   "hollow body",
+   "cutting teeth on the rim"
+  ],
+  "how": "Bore into a spare piece of the same wood. The hollow cutter leaves a round core standing. Break the core out with a screwdriver. Glue it over the screw, line up the grain and pare it flat.",
+  "variants": "A tapered cutter makes a plug that wedges into the hole and leaves no gap. A straight one makes short dowels.",
+  "sources": [
+   {
+    "title": "Veritas tapered Snug-Plug cutters, Lee Valley",
+    "url": "https://www.leevalley.com/en-us/shop/tools/power-tool-accessories/drill-bits/32320-veritas-imperial-tapered-snug-plug-cutters"
+   },
+   {
+    "title": "Wood plug cutter, Drill Review",
+    "url": "https://www.drillreview.com/posts/wood-plug-cutter"
+   }
+  ]
+ },
+ {
+  "id": "hole-saw",
+  "name": "hole saw",
+  "also": [
+   "holesaw"
+  ],
+  "gloss": "saw bent into a ring",
+  "group": "bits",
+  "use": "For large holes in thin wood, such as for pipes and door locks.",
+  "parts": [
+   "cup with saw teeth",
+   "arbor",
+   "pilot drill"
+  ],
+  "how": "The pilot drill bores first and keeps the cup in place. The teeth then cut only the rim of the hole, and a disc of wood stays in the cup.",
+  "uncertain": "Only one source describes how it works.",
+  "sources": [
+   {
+    "title": "Drill bit, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Drill_bit"
+   },
+   {
+    "title": "Types of drill bits, Fine Power Tools",
+    "url": "https://www.finepowertools.com/drills/drill-bits/"
+   }
+  ]
+ },
+ {
+  "id": "hinge-bit",
+  "name": "self-centring hinge bit",
+  "also": [
+   "Vix bit",
+   "self-centering bit"
+  ],
+  "gloss": "finds the middle of a screw hole",
+  "group": "bits",
+  "use": "For pilot holes in the exact middle of the holes of a hinge or lock plate.",
+  "parts": [
+   "shank",
+   "spring",
+   "sliding sleeve with a cone-shaped nose",
+   "twist drill inside"
+  ],
+  "how": "Choose the bit by the size of the screw. Push the nose into the countersunk hole of the hinge, and the cone finds the middle. The drill then comes out of the sleeve and bores. Drive one screw first, then drill the rest.",
+  "sources": [
+   {
+    "title": "Types of drill bits, Fine Power Tools",
+    "url": "https://www.finepowertools.com/drills/drill-bits/"
+   },
+   {
+    "title": "Self-centering bit, WoodWorkers Guild of America",
+    "url": "https://www.wwgoa.com/post/self-centering-drill-bit-vix-style"
+   },
+   {
+    "title": "How do self-centering drill bits work?, Fine Power Tools",
+    "url": "https://www.finepowertools.com/drills/self-centering-bit/"
+   }
+  ]
+ },
+ {
+  "id": "bell-hangers-bit",
+  "name": "bell hanger's bit",
+  "also": [
+   "bell hanger bit",
+   "installer bit"
+  ],
+  "gloss": "very long thin bit",
+  "group": "bits",
+  "use": "For long holes through walls and frames for wires.",
+  "parts": [
+   "long shank",
+   "fluted end",
+   "small hole in the flute"
+  ],
+  "how": "Bore right through the wall or frame. Tie the wire to the hole near the tip and pull the bit back. The wire comes through with it.",
+  "size": "Common sizes are 6, 10 and 13 mm (1/4, 3/8 and 1/2 in), 300 to 600 mm long.",
+  "sources": [
+   {
+    "title": "Hand brace bell hanger bit, Allied Bolt",
+    "url": "https://www.alliedboltinc.com/Tools/Hand-Brace-Bell-Hanger-Bit-For-Wood~301"
+   },
+   {
+    "title": "Bell hanger installer bits, Eagle Tool",
+    "url": "https://www.licensedelectrician.com/Store/ET/Bell-Hanger-Installer-Bits.htm"
+   }
+  ]
+ },
+ {
+  "id": "bit-stop",
+  "name": "bit stop",
+  "also": [
+   "bit gauge",
+   "depth stop",
+   "auger-bit gauge"
+  ],
+  "gloss": "clamp that sets the hole depth",
+  "group": "boring-aids",
+  "use": "For boring holes to one set depth.",
+  "parts": [
+   "clamp",
+   "screws or nuts",
+   "foot that meets the wood"
+  ],
+  "how": "Measure from the cutting lips to the stop, not from the tip of the screw. Clamp the stop on the bit. When the foot touches the surface, the hole is deep enough.",
+  "variants": "A block of wood with a hole through it, cut to the right length and slid over the bit, does the same.",
+  "sources": [
+   {
+    "title": "Handwork in Wood, William Noyes (1910)",
+    "url": "https://www.gutenberg.org/files/20846/20846-h/20846-h.htm"
+   },
+   {
+    "title": "Stanley No. 49 bit gauge, Jim Bode Tools",
+    "url": "https://www.jimbodetools.com/products/stanley-no-49-bit-gauge-110629"
+   }
+  ]
+ },
+ {
+  "id": "dowelling-jig",
+  "name": "dowelling jig",
+  "also": [
+   "doweling jig"
+  ],
+  "gloss": "guides the bit into an edge",
+  "group": "boring-aids",
+  "use": "For boring straight holes for dowels in the right place.",
+  "parts": [
+   "clamp",
+   "sliding bushing holder",
+   "steel bushings",
+   "scale"
+  ],
+  "how": "Choose the bushing for the bit and set it over the middle of the edge. Line up the index mark with the pencil line and clamp the jig. The bushing keeps the bit straight. Do the same from the marked face of the other piece.",
+  "joint": "dowel joint",
+  "sources": [
+   {
+    "title": "Doweling jig No. 59 instructions, Stanley",
+    "url": "https://support.stanleytools.com/hc/en-us/articles/360012683198-Doweling-Jig-No-59-Instructions"
+   },
+   {
+    "title": "Stanley doweling jig, Connecticut Historical Society",
+    "url": "http://emuseum.chs.org/emuseum/objects/32218/stanley-doweling-jig;jsessionid=21D7962752B2841E5AD6263A9AF27642"
+   },
+   {
+    "title": "Stanley No. 59 dowel jig, Sawmill Creek",
+    "url": "https://sawmillcreek.org/threads/stanley-no-59-dowel-jig-need-instructions.9131/"
+   }
+  ]
+ },
+ {
+  "id": "pocket-hole-jig",
+  "name": "pocket-hole jig",
+  "gloss": "guides a bit at a low angle",
+  "group": "boring-aids",
+  "use": "For boring slanted holes for screws that join two boards from the back.",
+  "parts": [
+   "body",
+   "slanted steel guide",
+   "clamp",
+   "stepped bit",
+   "depth collar"
+  ],
+  "how": "Clamp the board in the jig. A stepped bit bores a wide pocket for the screw head and a thin hole for its tip in one go. Clamp the two boards together and drive the screw through the pocket into the second board.",
+  "size": "The guide is set at about 15 degrees.",
+  "joint": "pocket-hole joint",
+  "sources": [
+   {
+    "title": "How pocket holes work, Kreg",
+    "url": "https://learn.kregtool.com/learn/how-pocket-hole-joints-work/"
+   },
+   {
+    "title": "Pocket-hole joinery guide, Infinity Tools",
+    "url": "https://infinitytools.com/blogs/learn/pocket-hole-joinery-screw-size-chart"
+   }
+  ]
+ },
+ {
+  "id": "dowel-plate",
+  "name": "dowel plate",
+  "gloss": "steel plate with sharp holes",
+  "group": "boring-aids",
+  "use": "For making dowels and pegs to an exact size.",
+  "parts": [
+   "thick steel plate",
+   "row of holes with sharp rims"
+  ],
+  "how": "Split or plane a stick to a little more than the size and point one end. Hold the plate over an opening and hammer the stick through the hole. The rim shaves off the extra wood. Use straight grain, or the stick will split.",
+  "sources": [
+   {
+    "title": "Make your own dowels, Fine Woodworking",
+    "url": "https://www.finewoodworking.com/project-guides/joinery/make-your-own-dowels"
+   },
+   {
+    "title": "Make your own dowels at home, Hackaday",
+    "url": "https://hackaday.com/2019/01/08/make-your-own-dowels-at-home/"
+   }
+  ]
+ },
+ {
+  "id": "hollow-auger",
+  "name": "hollow auger",
+  "gloss": "cuts a round tenon",
+  "group": "boring-aids",
+  "use": "For cutting round tenons on wheel spokes, chair rungs and ladder rungs.",
+  "parts": [
+   "shank for the brace",
+   "hollow body",
+   "one or two cutters",
+   "depth stop"
+  ],
+  "how": "First point the end of the spoke, so that the tool can find the centre. Fit the hollow auger in a brace and turn it over the end. The cutters shave a round tenon with a square shoulder. The stop sets the length.",
+  "variants": "Early ones cut one size. Later ones can be set to many sizes.",
+  "origin": "In the United States, 98 patents for hollow augers and similar tools were granted between 1835 and 1928.",
+  "sources": [
+   {
+    "title": "The Tool Shed No. 206, CRAFTS of New Jersey (2021)",
+    "url": "https://www.craftsofnj.org/images/sitemedia/toolshed/Tool-Shed-206_12-2021.pdf"
+   },
+   {
+    "title": "Hollow auger, Kentucky Historical Society",
+    "url": "https://kyhistory.pastperfectonline.com/webobject/8A7B0128-2379-404F-82E9-591425313804"
+   },
+   {
+    "title": "Tenon cutter or hollow auger for spokes, Farm Collector",
+    "url": "https://www.farmcollector.com/community/letters/tenon-cutter-hollow-auger/"
+   }
+  ]
+ },
+ {
+  "id": "spoke-pointer",
+  "name": "spoke pointer",
+  "also": [
+   "dowel pointer"
+  ],
+  "gloss": "points the end of a stick",
+  "group": "boring-aids",
+  "use": "For cutting a cone on the end of a spoke or dowel. It is used before the hollow auger, and to make dowels easy to drive.",
+  "parts": [
+   "shank for the brace",
+   "cone-shaped body",
+   "blade"
+  ],
+  "how": "Fit it in a brace and turn it on the end of the stick. The blade cuts a cone in the same way as a pencil sharpener.",
+  "sources": [
+   {
+    "title": "The Tool Shed No. 206, CRAFTS of New Jersey (2021)",
+    "url": "https://www.craftsofnj.org/images/sitemedia/toolshed/Tool-Shed-206_12-2021.pdf"
+   },
+   {
+    "title": "Spoke pointer, Matheson History Museum",
+    "url": "https://mathesontools.weebly.com/blog/category/spoke-pointer"
+   }
+  ]
+ },
+ {
+  "id": "reamer",
+  "name": "reamer",
+  "gloss": "makes a hole wider",
+  "group": "boring-aids",
+  "use": "For widening a hole that has already been bored.",
+  "parts": [
+   "tang",
+   "tapered blade with sharp edges"
+  ],
+  "how": "Put the narrow end in the hole and turn. The edges scrape the wall of the hole. The deeper it goes, the wider the hole becomes.",
+  "variants": "The blade is square, half-round or six-sided.",
+  "sources": [
+   {
+    "title": "Handwork in Wood, William Noyes (1910)",
+    "url": "https://www.gutenberg.org/files/20846/20846-h/20846-h.htm"
+   },
+   {
+    "title": "Handwork in Wood, part seven: boring tools, Heritage School of Woodworking",
+    "url": "https://woodworking.sustainlife.org/handwork-wood-wood-hand-tools-part-seven-boring-tools/"
+   }
+  ]
+ },
+ {
+  "id": "taper-reamer",
+  "name": "chairmaker's taper reamer",
+  "also": [
+   "tapered reamer"
+  ],
+  "gloss": "makes a cone-shaped socket",
+  "group": "boring-aids",
+  "use": "For turning a straight hole in a chair seat into a cone that fits a tapered leg.",
+  "parts": [
+   "cone-shaped wooden body",
+   "flat steel blade in a slot",
+   "handle or shank"
+  ],
+  "how": "Bore a straight hole first. Turn the reamer in it a few times, put in the leg and check the angle. Lean the reamer to correct it. A tapered leg grows tighter each time someone sits down.",
+  "variants": "Six degrees is a common taper for Windsor chairs. A maker also sells reamers at 12.8 degrees. The reamer must match the tool that cuts the tenon.",
+  "sources": [
+   {
+    "title": "Standard taper reamers, Lee Valley",
+    "url": "https://www.leevalley.com/en-us/shop/tools/hand-tools/drills/54864-standard-taper-reamers"
+   },
+   {
+    "title": "Tapered reamers, David Fisher",
+    "url": "https://davidffisher.com/2015/11/01/tapered-reamers/"
+   },
+   {
+    "title": "Chairmaking reamer, handtoolwoodworking.com",
+    "url": "https://handtoolwoodworking.com/reamers/"
+   },
+   {
+    "title": "Windsor chairs, The Woodhaven 2",
+    "url": "https://www.thewoodhaven2.co.uk/threads/windsor-chairs.8348/"
+   }
+  ]
+ },
+ {
+  "id": "rounder-plane",
+  "name": "rounder plane",
+  "also": [
+   "rounding plane",
+   "rotary plane"
+  ],
+  "gloss": "hollow plane that makes round rods",
+  "group": "boring-aids",
+  "use": "For making round rods, handles, chair legs and rungs.",
+  "parts": [
+   "wooden body",
+   "tapered hole",
+   "blade set at an angle"
+  ],
+  "how": "Turn the stick, or turn the plane around it. The wide end of the hole takes the rough stick and the blade shaves it round. The narrow end holds the finished rod and guides it.",
+  "variants": "The stail engine, also called a witchet, has screws that are tightened while you work, so that the rod comes out with a long taper.",
+  "size": "Each plane makes one diameter.",
+  "sources": [
+   {
+    "title": "Rounding planes by Ray Iles, Tools for Working Wood",
+    "url": "https://toolsforworkingwood.com/store/item/MS-IROUND.XX"
+   },
+   {
+    "title": "Rounding planes, Vintage Tool Patch",
+    "url": "https://blog.vintagetoolpatch.com/2022/04/16/rounding-planes.html"
+   }
+  ]
+ },
+ {
+  "id": "tenon-cutter",
+  "name": "tenon cutter",
+  "gloss": "round tenon cutter for a power drill",
+  "group": "boring-aids",
+  "use": "For round tenons on sticks and poles for rustic furniture and railings.",
+  "parts": [
+   "shank",
+   "bell-shaped body",
+   "one or two curved blades"
+  ],
+  "how": "Clamp the pole and run the cutter over its end with a slow hand drill. Hold the drill in line with the pole. The blades cut the tenon and a curved or sloping shoulder.",
+  "variants": "A tapered tenon cutter makes a cone, like a pencil sharpener. It is used with a taper reamer of the same angle.",
+  "size": "One maker sells tapered cutters from 16 to 51 mm (5/8 to 2 in).",
+  "safety": "Clamp the workpiece and hold the drill with both hands, because the cutter can catch and twist. The maker warns against using the tapered cutter in a drill press.",
+  "sources": [
+   {
+    "title": "Veritas power tenon cutters, Lee Valley",
+    "url": "https://www.leevalley.com/en-us/shop/tools/hand-tools/dowel-and-tenon-cutters/42299-veritas-power-tenon-cutters"
+   },
+   {
+    "title": "Veritas power tapered tenon cutters, Lee Valley",
+    "url": "https://www.leevalley.com/en-ca/shop/tools/hand-tools/dowel-and-tenon-cutters/63795-veritas-tapered-tenon-joinery-system"
+   },
+   {
+    "title": "Industrial tenon cutter, Woodsmith",
+    "url": "https://store.woodsmith.com/products/industrial-tenon-cutter"
+   }
+  ]
+ },
+ {
+  "id": "bung-borer",
+  "name": "bung borer",
+  "also": [
+   "bung auger",
+   "taper auger",
+   "bunghole reamer"
+  ],
+  "gloss": "cone-shaped borer for casks",
+  "group": "boring-aids",
+  "use": "For boring the tapered bung hole in the side of a cask.",
+  "parts": [
+   "cross handle",
+   "cone-shaped hollow body",
+   "side cutting edge",
+   "screw tip on some"
+  ],
+  "how": "The tip bores a small hole. The cone then widens it as the cooper turns the handle. The hole gets the same taper as the bung, so the bung seals it.",
+  "sources": [
+   {
+    "title": "Modified cooper's bung borer, Royal Museums Greenwich",
+    "url": "https://www.rmg.co.uk/collections/objects/rmgc-object-69309"
+   },
+   {
+    "title": "Bung borer, The Valley Woodworker",
+    "url": "http://thevalleywoodworker.blogspot.com/2020/03/bung-borer.html"
+   }
+  ]
+ },
+ {
+  "id": "screw-box-and-tap",
+  "name": "screw box and tap",
+  "also": [
+   "threadbox and tap",
+   "thread box"
+  ],
+  "gloss": "cuts threads in wood",
+  "group": "boring-aids",
+  "use": "For making wooden screws and the nuts that fit them, for clamps and vises.",
+  "parts": [
+   "screw box: two-part wooden block",
+   "V-shaped cutter",
+   "tap with thread",
+   "handles"
+  ],
+  "how": "Turn a dowel into the box. The V-shaped cutter carves a groove, and the thread in the box pulls the dowel through. For the nut, bore a hole and turn the tap into it. The teeth of the tap cut the matching thread.",
+  "sources": [
+   {
+    "title": "Screw box and tap, Dominy Collection, Winterthur",
+    "url": "https://dominycollections.winterthur.org/tools-of-the-trade/woodworking/screw-tap/"
+   },
+   {
+    "title": "Wooden screw threads, Traditional Tools Group",
+    "url": "https://tttg.org.au/article/screwbox"
+   },
+   {
+    "title": "The threadbox and tap, Vintage Tool Patch",
+    "url": "https://blog.vintagetoolpatch.com/2022/06/12/threadboxes.html"
+   },
+   {
+    "title": "Tap and die, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Tap_and_die"
+   }
+  ]
+ }
+]

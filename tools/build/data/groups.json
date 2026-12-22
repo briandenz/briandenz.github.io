@@ -1,0 +1,30 @@
+[
+{"id":"hand","name":"hand tools","families":[
+ {"id":"measuring","name":"measuring and marking","groups":[["rules","rules and gauges of size"],["squares","squares and bevels"],["markers","knives, awls and lines"],["gauges","marking gauges"],["compasses","compasses and calipers"],["levels","levels and plumb lines"]]},
+ {"id":"saws","name":"saws","groups":[["handsaws","handsaws"],["backsaws","backsaws"],["frame-saws","frame saws"],["special-saws","saws for special work"],["japanese-saws","Japanese saws"],["log-saws","saws for logs"]]},
+ {"id":"planes","name":"planes","groups":[["bench-planes","bench planes"],["joinery-planes","joinery planes"],["moulding-planes","moulding and shaping planes"],["japanese-planes","East Asian planes"],["coopers-planes","coopers' planes"]]},
+ {"id":"shaves","name":"shaves and scrapers","groups":[["spokeshaves","spokeshaves"],["drawknives","drawknives and scorps"],["scrapers","scrapers"]]},
+ {"id":"chisels","name":"chisels and gouges","groups":[["bench-chisels","bench chisels"],["mortise-chisels","mortise and heavy chisels"],["special-chisels","special chisels"],["gouges","gouges"],["japanese-chisels","Japanese chisels"]]},
+ {"id":"carving","name":"carving tools","groups":[["carving-gouges","carving gouges and chisels"],["carving-knives","knives"],["carving-other","punches and others"]]},
+ {"id":"turning","name":"turning tools","groups":[["turning-gouges","gouges"],["turning-chisels","chisels and parting tools"],["turning-scrapers","scrapers and hollowing tools"]]},
+ {"id":"axes","name":"axes, adzes and splitting tools","groups":[["axes-felling","axes and hatchets"],["adzes","adzes"],["splitting","splitting tools"],["log-tools","tools for logs and bark"]]},
+ {"id":"boring","name":"boring tools","groups":[["braces","braces and drills"],["augers","augers, gimlets and awls"],["bits","bits"],["boring-aids","reamers, guides and cutters for round tenons"]]},
+ {"id":"striking","name":"hammers and mallets","groups":[["hammers","hammers"],["mallets","mallets"],["fixing","nails and screws"]]},
+ {"id":"files","name":"files and rasps","groups":[["rasps","rasps"],["files-wood","files and floats"]]},
+ {"id":"holding","name":"benches, vises and clamps","groups":[["benches","benches and horses"],["vises","vises"],["bench-aids","bench appliances"],["clamps","clamps"]]},
+ {"id":"sharpening","name":"sharpening tools","groups":[["stones","stones and strops"],["sharpening-aids","guides and burnishers"],["saw-sharpening","saw sharpening"]]},
+ {"id":"finishing","name":"veneer, bending and finishing","groups":[["veneer-tools","veneer and inlay"],["bending","bending"],["glue-finish","glue, smoothing and finish"]]}
+]},
+{"id":"machine","name":"machines","families":[
+ {"id":"m-saws","name":"sawing machines","groups":[["table-saws","table and panel saws"],["arm-saws","mitre and arm saws"],["band-scroll","band and scroll saws"]]},
+ {"id":"m-planing","name":"planing machines","groups":[["planers","jointers and planers"]]},
+ {"id":"m-lathes","name":"lathes","groups":[["lathes-old","lathes driven by hand or foot"],["lathes-power","powered lathes"]]},
+ {"id":"m-boring","name":"boring and mortising machines","groups":[["drill-machines","drilling machines"],["mortisers","mortisers"]]},
+ {"id":"m-shaping","name":"shaping and jointing machines","groups":[["shapers","moulders and routers"],["joint-machines","tenoners, dovetailers and others"],["cnc","computer and copying machines"]]},
+ {"id":"m-sanding","name":"sanding machines","groups":[["sanders","sanders"]]},
+ {"id":"m-portable","name":"portable power tools","groups":[["p-saws","saws"],["p-shaping","planers, routers and jointers"],["p-drills","drills and drivers"],["p-sanders","sanders and grinders"],["p-fixing","nailers and others"]]},
+ {"id":"m-panels","name":"veneer, edges and presses","groups":[["veneer-machines","veneer machines"],["presses","presses and clamps"],["bending-machines","bending and edging"]]},
+ {"id":"m-mill","name":"sawmill machines","groups":[["mills","sawmills"],["mill-other","bark, edges and drying"]]},
+ {"id":"m-shop","name":"dust, sharpening and combined machines","groups":[["dust","dust extraction"],["m-sharpening","sharpening machines"],["combined","combined machines"]]}
+]}
+]

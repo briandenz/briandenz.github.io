@@ -1,0 +1,4601 @@
+[
+ {
+  "id": "strap-lathe",
+  "name": "strap lathe",
+  "also": [
+   "cord lathe"
+  ],
+  "gloss": "helper pulls a cord",
+  "group": "lathes-old",
+  "use": "Turns round wooden parts between two fixed points. It is the oldest kind of lathe we have a picture of.",
+  "parts": [
+   "two centres",
+   "base or frame",
+   "cord or strap",
+   "tool rest"
+  ],
+  "how": "A cord is wrapped round the work. A helper pulls its ends in turn, so the work spins one way and then the other. The turner holds the tool on a rest and cuts only while the wood turns toward the edge.",
+  "safety": "Keep hair, sleeves and the drive cord clear of the turning work, and stop before moving the tool rest.",
+  "origin": "A relief in the tomb of Petosiris in Egypt, about 300 BC, shows one.",
+  "uncertain": "Some writers put the Egyptian strap lathe much earlier, about 1300 BC. The picture itself is of about 300 BC.",
+  "sources": [
+   {
+    "title": "How I built Leonardo da Vinci's lathe, Stuart King",
+    "url": "https://stuartking.co.uk/how-i-built-leonardo-da-vincis-lathe/"
+   },
+   {
+    "title": "Lathe, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Lathe"
+   },
+   {
+    "title": "A brief history of woodturning, Carolus Chess",
+    "url": "https://sites.google.com/site/caroluschess/medieval-history/a-brief-history-of-woodturning"
+   }
+  ]
+ },
+ {
+  "id": "bow-lathe",
+  "name": "bow lathe",
+  "also": [
+   "fiddle-bow lathe"
+  ],
+  "gloss": "turned with a bow",
+  "group": "lathes-old",
+  "use": "Turns small round parts such as beads and thin spindles. One person can work it alone.",
+  "parts": [
+   "bow",
+   "bow string",
+   "two centres",
+   "base",
+   "tool rest"
+  ],
+  "how": "The bow string is looped once round the work. One hand moves the bow back and forth and the work turns both ways. The other hand holds the tool, which cuts on one direction only. Some turners hold the rest or the tool steady with a foot.",
+  "safety": "Keep hair, sleeves and the drive cord clear of the turning work, and stop before moving the tool rest.",
+  "origin": "Early bow lathes were used in Egypt and Rome, and there were forms in China, Persia and the Arab lands.",
+  "sources": [
+   {
+    "title": "Lathe, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Lathe"
+   },
+   {
+    "title": "Woodturning, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Woodturning"
+   },
+   {
+    "title": "A brief history of woodturning, Carolus Chess",
+    "url": "https://sites.google.com/site/caroluschess/medieval-history/a-brief-history-of-woodturning"
+   },
+   {
+    "title": "Drehmaschine, German Wikipedia",
+    "url": "https://de.wikipedia.org/wiki/Drehmaschine"
+   }
+  ]
+ },
+ {
+  "id": "pole-lathe",
+  "name": "pole lathe",
+  "also": [
+   "spring-pole lathe",
+   "Wippdrehbank",
+   "Wippdrechselbank"
+  ],
+  "gloss": "foot treadle and springy pole",
+  "group": "lathes-old",
+  "use": "Turns green wood into chair legs, spindles and bowls. The spring does the return stroke, so both hands stay on the tool.",
+  "parts": [
+   "bed",
+   "two poppets",
+   "centres",
+   "tool rest",
+   "treadle",
+   "cord",
+   "springy pole"
+  ],
+  "how": "A cord runs from a springy pole overhead, once or twice round the work, and down to a treadle. Pressing the treadle turns the wood toward the tool, and this is when the cut is made. When the foot lifts, the pole pulls the cord back and the wood turns the other way.",
+  "variants": "A bow over the lathe or an elastic (bungee) cord can take the place of the pole. These need no tall pole and are easier to move.",
+  "safety": "Keep hair, sleeves and the drive cord clear of the turning work, and stop before moving the tool rest.",
+  "origin": "Finds at York (Jórvík) show Vikings used it. The earliest picture noted in German sources is of the 13th century. It stayed in use in England until after the Second World War.",
+  "sources": [
+   {
+    "title": "Pole lathe, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Pole_lathe"
+   },
+   {
+    "title": "Virtuelles Museum 2016-1, Erzgebirgisches Spielzeugmuseum Seiffen",
+    "url": "https://www.spielzeugmuseum-seiffen.de/eigene_bilder/bulletin16-1.pdf"
+   },
+   {
+    "title": "Geschichte der Drechslerei, Wanderdrechsler",
+    "url": "https://www.wanderdrechsler.ch/geschichte/geschichte-der-drechslerei/"
+   },
+   {
+    "title": "Woodturning, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Woodturning"
+   }
+  ]
+ },
+ {
+  "id": "treadle-lathe",
+  "name": "treadle lathe",
+  "also": [
+   "foot lathe",
+   "flywheel lathe",
+   "Fußdrehbank"
+  ],
+  "gloss": "foot power and flywheel",
+  "group": "lathes-old",
+  "use": "Turns wood by foot with steady motion in one direction. It suits spindles and small bowls where there is no motor.",
+  "parts": [
+   "bed",
+   "headstock",
+   "tailstock",
+   "flywheel",
+   "crank",
+   "treadle",
+   "belt",
+   "tool rest"
+  ],
+  "how": "The foot pumps a treadle, and a crank changes this to turning. A heavy flywheel stores the motion and a belt takes it to the spindle. The work turns one way all the time, so the tool can keep cutting.",
+  "safety": "Keep hair, sleeves and the drive cord clear of the turning work, and stop before moving the tool rest.",
+  "origin": "German sources say it spread during the 18th century.",
+  "sources": [
+   {
+    "title": "Turning History, Hunter Tool Systems",
+    "url": "https://huntertoolsystems.com/trends/evolution-of-woodturning/"
+   },
+   {
+    "title": "Drehmaschine, German Wikipedia",
+    "url": "https://de.wikipedia.org/wiki/Drehmaschine"
+   },
+   {
+    "title": "Foot Powered Wood Turning, The Renaissance Woodworker",
+    "url": "https://www.renaissancewoodworker.com/foot-powered-wood-turning/"
+   }
+  ]
+ },
+ {
+  "id": "great-wheel-lathe",
+  "name": "great-wheel lathe",
+  "also": [
+   "wheel lathe"
+  ],
+  "gloss": "a helper cranks a big wheel",
+  "group": "lathes-old",
+  "use": "Turns large or heavy work with steady power. It needs a second person at the wheel.",
+  "parts": [
+   "great wheel",
+   "stand",
+   "crank",
+   "rope or belt",
+   "spindle pulley",
+   "bed",
+   "tool rest"
+  ],
+  "how": "A helper cranks a large wheel that stands apart from the lathe. A rope runs from its rim to a small pulley on the spindle, so the work turns fast. The turner has both hands and both feet free.",
+  "size": "One account gives a wheel of about 1800 mm (6 ft). A working copy in Williamsburg reached about 700 turns a minute.",
+  "safety": "Keep hair, sleeves and the drive cord clear of the turning work, and stop before moving the tool rest.",
+  "sources": [
+   {
+    "title": "The Cabinetmaker in Eighteenth-Century Williamsburg",
+    "url": "https://www.gutenberg.org/cache/epub/57211/pg57211-images.html"
+   },
+   {
+    "title": "Hand equivalent of wooden lathe?, Sawmill Creek forum",
+    "url": "https://sawmillcreek.org/threads/hand-equivalent-of-wooden-lathe.237036/"
+   },
+   {
+    "title": "Turning History, Hunter Tool Systems",
+    "url": "https://huntertoolsystems.com/trends/evolution-of-woodturning/"
+   }
+  ]
+ },
+ {
+  "id": "tebiki-rokuro",
+  "name": "tebiki rokuro",
+  "native": {
+   "text": "手引き轆轤",
+   "lang": "ja",
+   "say": "tebiki rokuro"
+  },
+  "also": [
+   "二人挽き轆轤 (futaribiki rokuro)",
+   "two-person rokuro"
+  ],
+  "gloss": "cord-pulled Japanese bowl lathe",
+  "group": "lathes-old",
+  "use": "Turns bowls, trays and kokeshi dolls. The work is held at one end only, so the inside can be hollowed.",
+  "parts": [
+   "spindle",
+   "two bearing posts",
+   "cord",
+   "iron claws",
+   "tool rest",
+   "base"
+  ],
+  "how": "A cord is wound round the spindle. A helper sits beside it and pulls the two ends in turn. The wood is driven onto iron claws at the end of the spindle. The turner faces the end and cuts with a long hooked tool on one direction of the turn.",
+  "safety": "Keep hair, sleeves and the drive cord clear of the turning work, and stop before moving the tool rest.",
+  "origin": "Used with little change for over a thousand years, until foot-driven lathes spread in the Meiji period. The tale that Prince Koretaka invented it in the 9th century is a legend.",
+  "sources": [
+   {
+    "title": "二人挽き轆轤, Kokeshi Wiki",
+    "url": "https://kokeshiwiki.com/?p=7067"
+   },
+   {
+    "title": "手挽きろくろ, Takenaka Carpentry Tools Museum",
+    "url": "https://www.dougukan.jp/wp-content/uploads/2015/01/ore-ev.pdf"
+   },
+   {
+    "title": "木地師, Japanese Wikipedia",
+    "url": "https://ja.wikipedia.org/wiki/%E6%9C%A8%E5%9C%B0%E5%B8%AB"
+   },
+   {
+    "title": "木地師とはどのような人たちですか？, Tokushima Prefectural Museum",
+    "url": "https://museum.bunmori.tokushima.jp/museum_documents/museumnews/mnews132/n132_7_qa.html"
+   }
+  ]
+ },
+ {
+  "id": "ashibumi-rokuro",
+  "name": "ashibumi rokuro",
+  "native": {
+   "text": "足踏み轆轤",
+   "lang": "ja",
+   "say": "ashibumi rokuro"
+  },
+  "also": [
+   "一人挽き轆轤 (hitoribiki rokuro)",
+   "one-person rokuro"
+  ],
+  "gloss": "Japanese foot-driven bowl lathe",
+  "group": "lathes-old",
+  "use": "Lets one person turn bowls, small round boxes and kokeshi without a helper.",
+  "parts": [
+   "spindle",
+   "two treadles",
+   "two cords",
+   "iron claws",
+   "tool rest",
+   "frame"
+  ],
+  "how": "Two cords are wound round the spindle in opposite directions and tied to two treadles. The feet press the treadles in turn and the spindle turns back and forth. Both hands stay on the tool.",
+  "variants": "A later type has a flywheel and a treadle board. It turns one way only, which made finer work such as screw threads possible.",
+  "safety": "Keep hair, sleeves and the drive cord clear of the turning work, and stop before moving the tool rest.",
+  "origin": "It spread among turners in the north-east of Japan from about 1884 to 1897.",
+  "uncertain": "Sources disagree about where it began. Both Hakone and Naruko are named.",
+  "sources": [
+   {
+    "title": "足踏みロクロ, Kokeshi Wiki",
+    "url": "https://kokeshiwiki.com/?p=937"
+   },
+   {
+    "title": "轆轤, Kokeshi Wiki",
+    "url": "https://kokeshiwiki.com/?p=6956"
+   },
+   {
+    "title": "ハズミ車応用足踏みロクロ, Kokeshi Wiki",
+    "url": "https://kokeshiwiki.com/?p=7275"
+   }
+  ]
+ },
+ {
+  "id": "wood-lathe",
+  "name": "wood lathe",
+  "also": [
+   "woodturning lathe"
+  ],
+  "gloss": "standard motor-driven lathe",
+  "group": "lathes-power",
+  "use": "Turns wood into round shapes, such as legs, spindles, bowls and boxes. The work spins and the tool is held by hand.",
+  "parts": [
+   "bed",
+   "headstock",
+   "spindle",
+   "drive centre",
+   "tailstock",
+   "tool rest",
+   "banjo",
+   "motor"
+  ],
+  "how": "Long work is held between the headstock and the tailstock. Bowls are screwed to a faceplate or held in a chuck on the headstock alone. The turner sets the rest close to the work, lays the tool on it and moves the edge into the spinning wood.",
+  "variants": "Size is given as swing (the largest diameter over the bed) and length between centres. A gap bed has a dip by the headstock for wider faceplate work. On some lathes the headstock turns or slides so that large bowls can be turned off the end of the bed.",
+  "size": "Full-size lathes start at about 400 mm (16 in) swing.",
+  "safety": "Work can catch clothing or fly off, so wear a face shield, no gloves or loose sleeves, and turn the work by hand to check that it clears before starting.",
+  "sources": [
+   {
+    "title": "Identify Wood Lathe Parts, Turn A Wood Bowl",
+    "url": "https://turnawoodbowl.com/identify-and-understand-parts-of-a-wood-lathe-and-accessories/"
+   },
+   {
+    "title": "Wood Lathes 101, Sawdust Making",
+    "url": "https://www.sawdustmaking.com/Lathes/lathes.html"
+   },
+   {
+    "title": "Lathe, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Lathe"
+   },
+   {
+    "title": "Woodworking eTool: Lathes, OSHA",
+    "url": "https://www.osha.gov/etools/woodworking/production/machines-tools/lathes"
+   },
+   {
+    "title": "Lathe safety guidance, Harvard EHS",
+    "url": "https://www.ehs.harvard.edu/sites/default/files/machine_shop_safety_osha_guidance_lathe.pdf"
+   }
+  ]
+ },
+ {
+  "id": "midi-lathe",
+  "name": "mini and midi lathe",
+  "also": [
+   "mini lathe",
+   "midi lathe",
+   "benchtop lathe"
+  ],
+  "gloss": "small lathe for the bench",
+  "group": "lathes-power",
+  "use": "Turns pens, small spindles and small bowls. It stands on a bench and can be carried.",
+  "parts": [
+   "short bed",
+   "headstock",
+   "tailstock",
+   "tool rest",
+   "banjo",
+   "motor"
+  ],
+  "how": "It works like the full-size lathe but is shorter and lighter. Many take an extra piece of bed for longer work. Heavy blanks that are out of balance make it shake, so blanks must be small.",
+  "size": "One guide gives about 250 mm (10 in) swing for a mini lathe and 300 to 350 mm (12 to 14 in) for a midi lathe.",
+  "safety": "Work can catch clothing or fly off, so wear a face shield, no gloves or loose sleeves, and turn the work by hand to check that it clears before starting.",
+  "uncertain": "Makers and guides do not agree on where mini ends and midi begins.",
+  "sources": [
+   {
+    "title": "Wood Lathe Sizes Explained, Build Construct",
+    "url": "https://build-construct.com/tools-and-equipment/wood-lathe-sizes-explained-mini-midi-and-full-size-machines/"
+   },
+   {
+    "title": "Wood Lathe Size Guide, DIY Info Zone",
+    "url": "https://diyinfozone.com/wood-lathe-size-guide/"
+   },
+   {
+    "title": "Wood Lathes 101, Sawdust Making",
+    "url": "https://www.sawdustmaking.com/Lathes/lathes.html"
+   },
+   {
+    "title": "Lathe safety guidance, Harvard EHS",
+    "url": "https://www.ehs.harvard.edu/sites/default/files/machine_shop_safety_osha_guidance_lathe.pdf"
+   }
+  ]
+ },
+ {
+  "id": "bowl-lathe",
+  "name": "bowl lathe",
+  "also": [
+   "faceplate lathe"
+  ],
+  "gloss": "short bed, large swing",
+  "group": "lathes-power",
+  "use": "Turns bowls and platters of large diameter. It is not made for long spindles.",
+  "parts": [
+   "heavy stand",
+   "headstock",
+   "spindle",
+   "faceplate",
+   "tool rest",
+   "motor"
+  ],
+  "how": "The bed is short and the swing is large, and often there is no tailstock. The blank is held on the headstock only, by a faceplate or chuck. The turner stands in front of the face and can reach the inside of the bowl.",
+  "safety": "Work can catch clothing or fly off, so wear a face shield, no gloves or loose sleeves, and turn the work by hand to check that it clears before starting.",
+  "sources": [
+   {
+    "title": "Lathe terms, Woodturners Resource",
+    "url": "http://www.woodturnersresource.com/extras/lathe_terms/lathe_terms.html"
+   },
+   {
+    "title": "Wood Lathes, Old Woodworking Machines",
+    "url": "https://www.old-woodworking-machines.com/wood-lathe/"
+   },
+   {
+    "title": "Lathe safety guidance, Harvard EHS",
+    "url": "https://www.ehs.harvard.edu/sites/default/files/machine_shop_safety_osha_guidance_lathe.pdf"
+   }
+  ]
+ },
+ {
+  "id": "dendo-rokuro",
+  "name": "electric rokuro",
+  "native": {
+   "text": "電動轆轤",
+   "lang": "ja",
+   "say": "dendō rokuro"
+  },
+  "also": [
+   "木工轆轤 (mokkō rokuro)"
+  ],
+  "gloss": "motor lathe for Japanese bowls",
+  "group": "lathes-power",
+  "use": "Turns blanks for lacquered bowls and trays. The turner works at the end of the spindle.",
+  "parts": [
+   "spindle",
+   "housing",
+   "motor and belt",
+   "chuck or claws",
+   "tool rest",
+   "foot switches"
+  ],
+  "how": "A motor turns the spindle and the work is held at one end only. On some machines two foot switches choose forward or reverse, so the turner can cut with the grain on the inside and the outside. An inverter sets the speed.",
+  "variants": "Water-driven rokuro came before the motor and also turned one way without a break.",
+  "safety": "Work can catch clothing or fly off, so wear a face shield, no gloves or loose sleeves, and turn the work by hand to check that it clears before starting.",
+  "sources": [
+   {
+    "title": "木工用ろくろの製造・修理, ろくろ屋",
+    "url": "https://r.goope.jp/6968/menu"
+   },
+   {
+    "title": "椀木地をつくるなら旋盤よりも轆轤が良い, 辻椀木地木工芸",
+    "url": "https://wankiji.com/2020/03/20/potters-wheel-reason/"
+   },
+   {
+    "title": "轆轤, Kokeshi Wiki",
+    "url": "https://kokeshiwiki.com/?p=6956"
+   },
+   {
+    "title": "Lathe safety guidance, Harvard EHS",
+    "url": "https://www.ehs.harvard.edu/sites/default/files/machine_shop_safety_osha_guidance_lathe.pdf"
+   }
+  ]
+ },
+ {
+  "id": "copying-lathe",
+  "name": "copying lathe",
+  "also": [
+   "Blanchard lathe",
+   "gunstock lathe",
+   "duplicating lathe"
+  ],
+  "gloss": "cuts copies of a pattern",
+  "group": "lathes-power",
+  "use": "Makes irregular shapes such as gunstocks, shoe lasts and axe handles, each a copy of one pattern.",
+  "parts": [
+   "frame",
+   "pattern",
+   "blank",
+   "guide wheel",
+   "cutter wheel",
+   "carriage",
+   "drive belts"
+  ],
+  "how": "The pattern and the blank turn together at the same slow speed. A guide wheel rolls on the pattern while a cutter wheel of the same size spins against the blank. The two are linked, so the cutter moves in and out as the guide does, and both travel along the length.",
+  "safety": "The turning cutters can take a hand, so OSHA requires a hood that covers the blades except where they touch the stock.",
+  "origin": "Thomas Blanchard of Massachusetts, about 1818 to 1822.",
+  "uncertain": "Sources give 1818, 1819 and 1822 for the invention.",
+  "sources": [
+   {
+    "title": "Copying lathe, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Copying_lathe"
+   },
+   {
+    "title": "Thomas Blanchard's Wood Copying Lathe, The Henry Ford",
+    "url": "https://www.thehenryford.org/collections/explore/articles/thomas-blanchards-wood-copying-lathe"
+   },
+   {
+    "title": "12 Machines of Christmas, American Precision Museum",
+    "url": "https://americanprecision.org/learning-resources/12-machines-of-christmas/"
+   },
+   {
+    "title": "29 CFR 1910.213, Woodworking machinery requirements, OSHA",
+    "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.213"
+   }
+  ]
+ },
+ {
+  "id": "back-knife-lathe",
+  "name": "back-knife lathe",
+  "also": [
+   "automatic turning lathe"
+  ],
+  "gloss": "shaped knife finishes the turning",
+  "group": "lathes-power",
+  "use": "Makes many copies of stair spindles and other turned parts.",
+  "parts": [
+   "bed",
+   "headstock",
+   "tailstock",
+   "tool carriage",
+   "roughing tools",
+   "long back knife"
+  ],
+  "how": "The work turns between centres. A carriage carries roughing tools along the front. Behind it, a long knife already ground to the finished shape comes down on the work and cuts the profile in one pass.",
+  "safety": "Cutters and the long knife are exposed near the work, so OSHA requires hoods or shields that cover cutting heads as completely as possible.",
+  "origin": "Shown in a trade book of 1925. A 1960 United States patent describes one with an air-balanced knife.",
+  "sources": [
+   {
+    "title": "Back-knife lathe (Carpentry and Joinery, 1925), Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Back-knife_lathe_(Carpentry_and_Joinery,_1925).jpg"
+   },
+   {
+    "title": "US2939496A, Back-knife wood-turning lathe",
+    "url": "https://patents.google.com/patent/US2939496A/en"
+   },
+   {
+    "title": "29 CFR 1910.213, Woodworking machinery requirements, OSHA",
+    "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.213"
+   }
+  ]
+ },
+ {
+  "id": "bobbin-lathe",
+  "name": "bobbin lathe",
+  "gloss": "mill lathe for cotton bobbins",
+  "group": "lathes-power",
+  "use": "Made wooden bobbins and reels for the textile mills in great numbers.",
+  "parts": [
+   "bed",
+   "headstock spindle",
+   "belt drive",
+   "cutters",
+   "hand levers"
+  ],
+  "how": "A block with a hole bored through it was put on the lathe. A roughing lathe cut it close to size and it was dried. Then a finishing lathe cut the exact shape. Later lathes had set steps, so less skill was needed.",
+  "safety": "The work was dangerous because hands came close to spinning blocks and belts; today OSHA requires cutting heads on turning lathes to be covered by hoods or shields.",
+  "origin": "The new lathe shop at Stott Park Bobbin Mill in the Lake District dates from 1876.",
+  "sources": [
+   {
+    "title": "History of Stott Park Bobbin Mill, English Heritage",
+    "url": "https://www.english-heritage.org.uk/visit/places/stott-park-bobbin-mill/history/"
+   },
+   {
+    "title": "Stott Park Bobbin Mill, Britain Express",
+    "url": "https://www.britainexpress.com/History/stott-park.htm"
+   },
+   {
+    "title": "Bobbin Mills, Cumbrian Industries",
+    "url": "https://www.cumbria-industries.org.uk/2019/12/bobbin-mills/"
+   },
+   {
+    "title": "29 CFR 1910.213, Woodworking machinery requirements, OSHA",
+    "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.213"
+   }
+  ]
+ },
+ {
+  "id": "cnc-wood-lathe",
+  "name": "CNC wood lathe",
+  "also": [
+   "automatic lathe",
+   "CNC turning lathe"
+  ],
+  "gloss": "lathe run by a computer",
+  "group": "lathes-power",
+  "use": "Turns table legs, chair legs and stair balusters in batches with little handwork.",
+  "parts": [
+   "bed",
+   "headstock",
+   "tailstock",
+   "tool carriage",
+   "cutters",
+   "controller",
+   "loader"
+  ],
+  "how": "A program moves a cutter along and across the turning blank. Some machines load and unload the blanks themselves. Some also have a spinning cutter, so that they can mill flutes or carve while the work stands still or turns slowly.",
+  "variants": "A copy lathe of this kind with several stations can also shape parts that are not round, such as chair backs and arms.",
+  "safety": "Moving cutters and flying pieces are the danger, so keep the hood or door closed while it runs.",
+  "uncertain": "The details come mostly from machine sellers.",
+  "sources": [
+   {
+    "title": "CNC Wood Turning Lathe Machines, StyleCNC",
+    "url": "https://www.stylecnc.com/wood-lathe/"
+   },
+   {
+    "title": "Single-Knife CNC Wood Turning Lathe, Catek",
+    "url": "https://www.catekcnc.com/products/turning-cnc-wood-lathe/single-knife-lathe-with-loading-and-unloading.html"
+   },
+   {
+    "title": "CNC Wood Copying Lathe, Catek",
+    "url": "https://www.catekcnc.com/products/multifunctional-cnc-wood-lathe/4-station-cnc-wood-copying-lathe.html"
+   },
+   {
+    "title": "29 CFR 1910.213, Woodworking machinery requirements, OSHA",
+    "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.213"
+   }
+  ]
+ },
+ {
+  "id": "rose-engine-lathe",
+  "name": "rose engine lathe",
+  "also": [
+   "rose engine"
+  ],
+  "gloss": "headstock rocks to cut patterns",
+  "group": "lathes-power",
+  "use": "Cuts flower-like and wavy patterns in wood, ivory and metal.",
+  "parts": [
+   "bed",
+   "rocking headstock",
+   "rosettes",
+   "rubber or touch",
+   "spring",
+   "slide rest",
+   "fixed cutter"
+  ],
+  "how": "Discs with wavy edges, called rosettes, sit on the spindle. A fixed rubber presses on one, so the whole headstock rocks as it turns. A cutter held still in a slide rest then cuts a wavy line in place of a circle.",
+  "safety": "The work turns slowly, but keep fingers and loose clothing away from the rosettes, belts and cutter.",
+  "origin": "Rose work is thought to have begun in Bavaria in the late 15th century.",
+  "sources": [
+   {
+    "title": "Rose engine lathe, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Rose_engine_lathe"
+   },
+   {
+    "title": "Ornamental turning, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Ornamental_turning"
+   },
+   {
+    "title": "A Brief History of Ornamental Turning, ornamentalturner.com",
+    "url": "https://www.ornamentalturner.com/Archive/HISTORY.HTM"
+   },
+   {
+    "title": "Holtzapffel No. 1636, Plumier",
+    "url": "https://plumier.org/machines/holtzapffel-no-1636/"
+   }
+  ]
+ },
+ {
+  "id": "ornamental-turning-lathe",
+  "name": "ornamental turning lathe",
+  "also": [
+   "Holtzapffel lathe",
+   "OT lathe"
+  ],
+  "gloss": "cuts patterns with small cutters",
+  "group": "lathes-power",
+  "use": "Decorates turned boxes and other small work in hard wood and ivory with exact repeated cuts.",
+  "parts": [
+   "bed",
+   "fixed headstock",
+   "index plate",
+   "slide rest",
+   "cutting frames",
+   "overhead drive",
+   "treadle"
+  ],
+  "how": "The work is held still at set angles by an index plate on the headstock. A small spinning cutter in the slide rest makes one cut. The work is then turned to the next mark and the cut is made again.",
+  "variants": "Unlike the rose engine, the headstock does not rock. This made it simpler and cheaper.",
+  "safety": "The small spinning cutter and its drive cord can cut or catch fingers, so stop it before indexing or touching the work.",
+  "origin": "John Holtzapffel sold it in London from the end of the 18th century.",
+  "sources": [
+   {
+    "title": "A Brief History of Ornamental Turning, ornamentalturner.com",
+    "url": "https://www.ornamentalturner.com/Archive/HISTORY.HTM"
+   },
+   {
+    "title": "Ornamental turning, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Ornamental_turning"
+   },
+   {
+    "title": "Holtzapffel No. 1636, Plumier",
+    "url": "https://plumier.org/machines/holtzapffel-no-1636/"
+   }
+  ]
+ },
+ {
+  "id": "disc-sander",
+  "name": "disc sander",
+  "also": [
+   "Tellerschleifmaschine"
+  ],
+  "gloss": "flat spinning disc and table",
+  "group": "sanders",
+  "use": "Squares ends, trims mitres and rounds outside curves on small parts.",
+  "parts": [
+   "disc",
+   "table",
+   "mitre gauge",
+   "motor",
+   "disc guard",
+   "dust port"
+  ],
+  "how": "Abrasive paper is stuck to a flat metal disc that spins upright. The work lies on a table in front of it. Use only the side of the disc that moves down toward the table, so the work is held down.",
+  "safety": "The disc or belt pulls the work and makes fine dust, so guard all of it except where you sand, keep the table close, and use dust extraction.",
+  "sources": [
+   {
+    "title": "What Is a Sanding Machine Used For?, Ironline Tools",
+    "url": "https://ironlinetools.com/blogs/woodworking/what-is-a-sanding-machine-used-for-every-type-explained"
+   },
+   {
+    "title": "A Deeper Look at Benchtop Sanders, Extreme How To",
+    "url": "http://blog.extremehowto.com/2017/05/09/deeper-look-benchtop-sanders/"
+   },
+   {
+    "title": "Schleifmaschinen in der Holzbearbeitung, waisch.ch",
+    "url": "https://waisch.ch/holz/anlagen-und-maschinen/holzbearbeitung/polieren-und-schleifen/schleifmaschinen"
+   },
+   {
+    "title": "Sanders (Disc, Bobbin and Belt), HSE",
+    "url": "https://www.hse.gov.uk/woodworking/sanders.htm"
+   },
+   {
+    "title": "Woodworking eTool: Sanders, OSHA",
+    "url": "https://www.osha.gov/etools/woodworking/production/machines-tools/sanders"
+   }
+  ]
+ },
+ {
+  "id": "belt-sander-stationary",
+  "name": "stationary belt sander",
+  "also": [
+   "bench belt sander"
+  ],
+  "gloss": "fixed belt, moving work",
+  "group": "sanders",
+  "use": "Smooths flat faces, edges and outside curves on parts that are held by hand.",
+  "parts": [
+   "belt",
+   "drive roller",
+   "idler roller",
+   "platen",
+   "table or stop",
+   "motor"
+  ],
+  "how": "An endless belt runs over two rollers and a flat plate behind it. The machine stands still and the work is pressed on the belt over the plate. A stop or table keeps the belt from pulling the work away. The end roller can sand hollow curves.",
+  "safety": "The belt can throw the work and trap fingers, so use the stop, guard the points where the belt meets the pulleys and cover the run that is not in use.",
+  "sources": [
+   {
+    "title": "Belt sander, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Belt_sander"
+   },
+   {
+    "title": "Sanders (Disc, Bobbin and Belt), HSE",
+    "url": "https://www.hse.gov.uk/woodworking/sanders.htm"
+   },
+   {
+    "title": "29 CFR 1910.213, Woodworking machinery requirements, OSHA",
+    "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.213"
+   }
+  ]
+ },
+ {
+  "id": "belt-disc-sander",
+  "name": "belt and disc sander",
+  "also": [
+   "combination sander"
+  ],
+  "gloss": "two sanders on one motor",
+  "group": "sanders",
+  "use": "Gives a small shop a belt for faces and long edges and a disc for ends.",
+  "parts": [
+   "belt",
+   "rollers",
+   "platen",
+   "disc",
+   "table",
+   "motor"
+  ],
+  "how": "One motor drives a belt and a disc. The disc has a small table for squaring ends. The belt can often be set flat or upright.",
+  "safety": "The disc or belt pulls the work and makes fine dust, so guard all of it except where you sand, keep the table close, and use dust extraction.",
+  "sources": [
+   {
+    "title": "Belt sander, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Belt_sander"
+   },
+   {
+    "title": "A Deeper Look at Benchtop Sanders, Extreme How To",
+    "url": "http://blog.extremehowto.com/2017/05/09/deeper-look-benchtop-sanders/"
+   },
+   {
+    "title": "Sanders (Disc, Bobbin and Belt), HSE",
+    "url": "https://www.hse.gov.uk/woodworking/sanders.htm"
+   },
+   {
+    "title": "29 CFR 1910.213, Woodworking machinery requirements, OSHA",
+    "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.213"
+   }
+  ]
+ },
+ {
+  "id": "edge-sander",
+  "name": "edge sander",
+  "also": [
+   "Kantenschleifmaschine"
+  ],
+  "gloss": "long belt standing on edge",
+  "group": "sanders",
+  "use": "Smooths and trues the straight or gently curved edges of boards, doors and veneered parts.",
+  "parts": [
+   "upright belt",
+   "two upright rollers",
+   "platen",
+   "table",
+   "end table",
+   "motor"
+  ],
+  "how": "The belt runs round two upright rollers, so its face is square to the table. The work lies on the table and its edge is pressed to the belt over a flat plate. Many can move the belt up and down to spread the wear.",
+  "variants": "For tight inside curves a spindle sander is better.",
+  "safety": "The belt drags the work along and can pull fingers in, so use the stop, guard the rollers and connect extraction.",
+  "sources": [
+   {
+    "title": "Kantenschleifmaschine, German Wikipedia",
+    "url": "https://de.wikipedia.org/wiki/Kantenschleifmaschine"
+   },
+   {
+    "title": "Kantenschleifmaschine: Aufbau, Einsatz, Heimwerker-Berater",
+    "url": "https://heimwerker-berater.de/kantenschleifmaschine/"
+   },
+   {
+    "title": "What Is a Sanding Machine Used For?, Ironline Tools",
+    "url": "https://ironlinetools.com/blogs/woodworking/what-is-a-sanding-machine-used-for-every-type-explained"
+   },
+   {
+    "title": "29 CFR 1910.213, Woodworking machinery requirements, OSHA",
+    "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.213"
+   }
+  ]
+ },
+ {
+  "id": "drum-sander",
+  "name": "drum sander",
+  "also": [
+   "thickness sander"
+  ],
+  "gloss": "paper-wrapped drum and conveyor",
+  "group": "sanders",
+  "use": "Brings boards and panels to even thickness and removes planer marks. It suits small shops and short or figured pieces.",
+  "parts": [
+   "drum",
+   "abrasive strip",
+   "conveyor belt",
+   "pressure rollers",
+   "height crank",
+   "motor"
+  ],
+  "how": "Abrasive strip is wound round a drum that lies across the machine. A moving belt carries the board under it. Take very light cuts and lower the drum a little each time.",
+  "variants": "On an open-end machine one side of the drum has no support. A panel wider than the drum is sanded in two passes, turned end for end. One such machine sands 480 mm (19 in) in one pass and 965 mm (38 in) in two.",
+  "safety": "Fingers can be drawn under the drum, so the drum must be enclosed except at the feed, and dust extraction must run.",
+  "sources": [
+   {
+    "title": "What Is a Sanding Machine Used For?, Ironline Tools",
+    "url": "https://ironlinetools.com/blogs/woodworking/what-is-a-sanding-machine-used-for-every-type-explained"
+   },
+   {
+    "title": "Sanding solutions, Woodshop News",
+    "url": "https://www.woodshopnews.com/features/sanding-solutions-2024"
+   },
+   {
+    "title": "29 CFR 1910.213, Woodworking machinery requirements, OSHA",
+    "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.213"
+   }
+  ]
+ },
+ {
+  "id": "wide-belt-sander",
+  "name": "wide-belt sander",
+  "also": [
+   "widebelt sander",
+   "Breitbandschleifmaschine",
+   "calibrating sander"
+  ],
+  "gloss": "sands whole panels to thickness",
+  "group": "sanders",
+  "use": "Sands panels, doors and glued-up tops flat and to an exact thickness in a factory or large shop.",
+  "parts": [
+   "wide belt",
+   "contact drum",
+   "platen",
+   "tensioning roller",
+   "conveyor",
+   "control panel",
+   "emergency stop"
+  ],
+  "how": "A wide belt runs round rollers inside a tall cabinet. A conveyor feeds the panel under it. A hard contact drum takes off wood and sets the thickness. A softer drum or a flat pad gives the last smooth pass.",
+  "variants": "Machines may have one or more heads. Veneered panels need a platen and very light cuts.",
+  "safety": "The feed can pull hands in and the belt makes much dust, so keep hands off the conveyor, use the emergency stop and never run it without extraction.",
+  "sources": [
+   {
+    "title": "Sander, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Sander"
+   },
+   {
+    "title": "Schleifmaschinen in der Holzbearbeitung, waisch.ch",
+    "url": "https://waisch.ch/holz/anlagen-und-maschinen/holzbearbeitung/polieren-und-schleifen/schleifmaschinen"
+   },
+   {
+    "title": "Pro Series Widebelt Sander Manual, Laguna Tools",
+    "url": "https://lagunatools.com/wp-content/uploads/2024/05/374351-pro_wood_widebelt_sander_052024.pdf"
+   },
+   {
+    "title": "Widebelt sanding tips, Woodworking Network",
+    "url": "https://woodworkingnetwork.com/articles/widebelt_sanding_tips_127702098.html"
+   },
+   {
+    "title": "29 CFR 1910.213, Woodworking machinery requirements, OSHA",
+    "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.213"
+   }
+  ]
+ },
+ {
+  "id": "spindle-sander",
+  "name": "oscillating spindle sander",
+  "also": [
+   "bobbin sander",
+   "Spindelschleifer"
+  ],
+  "gloss": "upright drum, turns and slides",
+  "group": "sanders",
+  "use": "Smooths inside curves and cut-outs that a flat belt or disc cannot reach.",
+  "parts": [
+   "spindle",
+   "rubber drum",
+   "abrasive sleeve",
+   "table",
+   "table inserts",
+   "motor"
+  ],
+  "how": "A small drum stands up through a hole in the table. It turns and also moves up and down, which keeps the paper cool and leaves fewer lines. Choose the largest drum that fits the curve and keep the work moving.",
+  "safety": "Fingers can be caught where the drum meets the table, so use the insert that fits closest and set the guard to cover the part of the drum not in use.",
+  "sources": [
+   {
+    "title": "A Deeper Look at Benchtop Sanders, Extreme How To",
+    "url": "http://blog.extremehowto.com/2017/05/09/deeper-look-benchtop-sanders/"
+   },
+   {
+    "title": "What Is a Sanding Machine Used For?, Ironline Tools",
+    "url": "https://ironlinetools.com/blogs/woodworking/what-is-a-sanding-machine-used-for-every-type-explained"
+   },
+   {
+    "title": "Sander, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Sander"
+   },
+   {
+    "title": "Sanders (Disc, Bobbin and Belt), HSE",
+    "url": "https://www.hse.gov.uk/woodworking/sanders.htm"
+   }
+  ]
+ },
+ {
+  "id": "stroke-sander",
+  "name": "stroke sander",
+  "also": [
+   "long-belt sander",
+   "Langbandschleifmaschine",
+   "ponceuse à longue bande"
+  ],
+  "gloss": "long belt pressed by a pad",
+  "group": "sanders",
+  "use": "Sands large flat faces such as table tops, doors and veneered panels.",
+  "parts": [
+   "long belt",
+   "two end drums",
+   "sliding table",
+   "rails",
+   "pressure pad",
+   "dust hood"
+  ],
+  "how": "A long narrow belt runs level above a table that slides in and out. The worker presses a pad on the back of the belt and moves it from side to side. At the same time the other hand moves the table. Pressure in one spot too long makes a hollow.",
+  "variants": "The pad is moved by hand or pushed by air. Some machines can be changed to sand edges.",
+  "size": "The sliding table is often 2500 to 3000 mm long.",
+  "safety": "Set the table stops so the belt cannot pass over the table edge, keep hands off the running belt, and use extraction.",
+  "sources": [
+   {
+    "title": "Langbandschleifmaschine, German Wikipedia",
+    "url": "https://de.wikipedia.org/wiki/Langbandschleifmaschine"
+   },
+   {
+    "title": "Stroke Sander Belts, Maverick Abrasives",
+    "url": "https://www.maverickabrasives.com/products/6-x-300-sanding-belts-2-pack"
+   },
+   {
+    "title": "ponceuse à table mobile, Office québécois de la langue française",
+    "url": "https://vitrinelinguistique.oqlf.gouv.qc.ca/fiche-gdt/fiche/2095992/ponceuse-a-table-mobile"
+   },
+   {
+    "title": "Arbeiten an der Langbandschleifmaschine, BGHM",
+    "url": "https://www.bghm.de/arbeitsschuetzer/praxishilfen/arbeitsschutz-kompakt/055-arbeiten-an-der-langbandschleifmaschine"
+   }
+  ]
+ },
+ {
+  "id": "pneumatic-drum-sander",
+  "name": "pneumatic drum sander",
+  "also": [
+   "inflatable drum sander",
+   "pump-sleeve sander"
+  ],
+  "gloss": "soft air-filled sanding drum",
+  "group": "sanders",
+  "use": "Sands curved and shaped parts such as chair legs, arms and carved seats.",
+  "parts": [
+   "air-filled drum",
+   "rubber bladder",
+   "abrasive sleeve",
+   "shaft",
+   "motor",
+   "air valve"
+  ],
+  "how": "A sleeve of abrasive cloth slips over a soft drum. Air pumped in grips the sleeve and sets how firm it is. The worker holds the part against the drum, and the drum gives and follows the curve.",
+  "size": "Drums from one maker are 57 to 210 mm (2 1/4 to 8 1/4 in) across.",
+  "safety": "The drum can grab the work and throw it, so hold parts firmly, stay below the marked air pressure and guard the part of the drum not in use.",
+  "sources": [
+   {
+    "title": "Pump Bag Pneumatic Inflatable Sanding Drum, Sand-Rite",
+    "url": "https://www.sand-rite.com/store/Sand-Rite-Pump-Bag-Pneumatic-Inflatable-Sanding-Drum-p142590448"
+   },
+   {
+    "title": "Sandboss Inflatable Drum Kit, Woodworking Shop",
+    "url": "https://www.woodworkingshop.com/product/HT50000/"
+   },
+   {
+    "title": "29 CFR 1910.213, Woodworking machinery requirements, OSHA",
+    "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.213"
+   }
+  ]
+ },
+ {
+  "id": "brush-sander",
+  "name": "brush sander",
+  "also": [
+   "flap sander",
+   "Bürstenschleifmaschine"
+  ],
+  "gloss": "brushes with strips of abrasive",
+  "group": "sanders",
+  "use": "Smooths mouldings and shaped doors, and rubs down coats of finish, without losing the profile.",
+  "parts": [
+   "rotating brush heads",
+   "abrasive strips",
+   "backing bristles",
+   "conveyor",
+   "motor"
+  ],
+  "how": "Strips of abrasive cloth are backed by stiff brushes on a turning head. The bristles push the strips into the hollows of the profile. It takes off little wood, so it is used after shaping and not for making parts flat.",
+  "safety": "Strips and dust fly from the spinning head, so keep guards closed, wear eye protection and use extraction.",
+  "sources": [
+   {
+    "title": "Houfek Final Brush Sanding Machine, Wood Industry",
+    "url": "https://woodindustry.ca/houfek-final-brush-sanding-machine/"
+   },
+   {
+    "title": "Industrial Brush Sanding Machines, Timesavers",
+    "url": "https://timesaversinc.com/wood-solutions/brush-sanding/"
+   },
+   {
+    "title": "29 CFR 1910.213, Woodworking machinery requirements, OSHA",
+    "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.213"
+   }
+  ]
+ },
+ {
+  "id": "circular-saw-portable",
+  "name": "circular saw",
+  "also": [
+   "sidewinder",
+   "Skilsaw",
+   "Handkreissäge",
+   "丸ノコ (marunoko)"
+  ],
+  "gloss": "hand-held saw with round blade",
+  "group": "p-saws",
+  "use": "Cuts boards and sheets to length and width at the bench or on site.",
+  "parts": [
+   "blade",
+   "motor",
+   "upper guard",
+   "lower guard",
+   "base plate",
+   "depth lever",
+   "trigger",
+   "handle"
+  ],
+  "how": "Support the board so the cut can open, and set the blade a little deeper than the wood is thick. The base plate slides on the board and the lower guard swings back as the blade goes in. The teeth cut upward, so the good face goes down.",
+  "variants": "In a sidewinder the motor sits beside the blade and turns it directly or through simple gears. It is lighter and faster than a worm-drive saw.",
+  "size": "A sidewinder turns at about 6,000 turns a minute.",
+  "safety": "The blade can kick back or cut a hand, so the lower guard must close by itself as soon as the saw leaves the work and must never be tied open.",
+  "origin": "Art Emmons built the first sidewinder for Porter-Cable in 1928.",
+  "sources": [
+   {
+    "title": "Sidewinder vs Worm Drive Circular Saws, Pro Tool Reviews",
+    "url": "https://www.protoolreviews.com/sidewinder-vs-worm-drive-circular-saws/"
+   },
+   {
+    "title": "History of the Circular Saw, asktooltalk.com",
+    "url": "https://www.asktooltalk.com/articles/toolhistory/divide.php"
+   },
+   {
+    "title": "29 CFR 1910.243, Guarding of portable powered tools, OSHA",
+    "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.243"
+   }
+  ]
+ },
+ {
+  "id": "worm-drive-saw",
+  "name": "worm-drive saw",
+  "also": [
+   "worm-drive circular saw"
+  ],
+  "gloss": "long, slow, strong circular saw",
+  "group": "p-saws",
+  "use": "Rips and cuts thick framing timber where more turning force is needed.",
+  "parts": [
+   "blade",
+   "worm gear",
+   "motor in line with blade",
+   "guards",
+   "base plate",
+   "rear handle"
+  ],
+  "how": "The motor lies behind the blade and turns it through a worm gear. The blade runs slower but with more force. The saw is long and heavy, and its weight helps it follow the line when cutting down a board.",
+  "size": "About 4,500 turns a minute.",
+  "safety": "The blade can kick back or cut a hand, so the lower guard must close by itself as soon as the saw leaves the work and must never be tied open.",
+  "origin": "Edmond Michel made the first one in the early 1920s. The Skilsaw Model 77 came out in 1937.",
+  "uncertain": "Sources give both 1923 and 1924 for the first saw.",
+  "sources": [
+   {
+    "title": "Sidewinder vs Worm Drive Circular Saws, Pro Tool Reviews",
+    "url": "https://www.protoolreviews.com/sidewinder-vs-worm-drive-circular-saws/"
+   },
+   {
+    "title": "Who Invented the Circular Saw, Pro Tool Reviews",
+    "url": "https://www.protoolreviews.com/who-invented-circular-saw-skilsaw-history/"
+   },
+   {
+    "title": "Skilsaw, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Skilsaw"
+   },
+   {
+    "title": "29 CFR 1910.243, Guarding of portable powered tools, OSHA",
+    "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.243"
+   }
+  ]
+ },
+ {
+  "id": "beam-saw-portable",
+  "name": "hand-held beam saw",
+  "also": [
+   "timber-framing circular saw"
+  ],
+  "gloss": "very large hand-held circular saw",
+  "group": "p-saws",
+  "use": "Cuts through heavy beams in timber framing.",
+  "parts": [
+   "large blade",
+   "motor",
+   "guards",
+   "long base plate",
+   "two handles",
+   "fence"
+  ],
+  "how": "It works like a circular saw, but the blade is much larger. Thick beams are cut from two sides, and the two cuts must meet. The face is then planed clean if it will show.",
+  "size": "A common saw has a 415 mm (16 5/16 in) blade and cuts about 160 mm (6 1/4 in) deep.",
+  "safety": "The blade can kick back or cut a hand, so the lower guard must close by itself as soon as the saw leaves the work and must never be tied open.",
+  "sources": [
+   {
+    "title": "Beam chainsaws, Sawmill Creek forum",
+    "url": "https://sawmillcreek.org/threads/beam-chainsaws.291493/"
+   },
+   {
+    "title": "Timberwolf Tools catalogue 2017",
+    "url": "https://www.timberwolftools.com/documents/TWT_Catalog_2017_HI.pdf"
+   },
+   {
+    "title": "29 CFR 1910.243, Guarding of portable powered tools, OSHA",
+    "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.243"
+   }
+  ]
+ },
+ {
+  "id": "track-saw",
+  "name": "track saw",
+  "also": [
+   "plunge saw",
+   "Tauchsäge"
+  ],
+  "gloss": "plunge saw on a guide rail",
+  "group": "p-saws",
+  "use": "Makes long, straight, clean cuts in sheets and boards without a table saw.",
+  "parts": [
+   "guide rail",
+   "splinter strip",
+   "blade",
+   "spring housing",
+   "depth stop",
+   "riving knife",
+   "base with groove"
+  ],
+  "how": "The rail lies on the marked line and the saw runs on it in a groove. The blade stays hidden until the saw is pushed down to a set depth. A rubber strip on the rail is cut to the line of the blade on first use, and after that it holds the fibres down and shows where the cut will be.",
+  "safety": "Kickback is the main danger, above all when plunging in mid-board, so hold the rail firmly, use the riving knife if fitted and let the blade return into its case.",
+  "origin": "Festool brought out a guide rail in 1962 and a plunge-cut saw in 1980.",
+  "sources": [
+   {
+    "title": "Plunge saw, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Plunge_saw"
+   },
+   {
+    "title": "Plunge Saws, Axminster Tools",
+    "url": "https://www.axminstertools.com/ideas-advice/plunge-saw-buying-guide/"
+   },
+   {
+    "title": "Track Saws and Circular Saw Fundamentals, Rockler",
+    "url": "https://www.rockler.com/learn/track-saw-circular-saw-fundamentals"
+   },
+   {
+    "title": "TS 55 Plunge Cut Track Saw, Saratoga Quality Hardware",
+    "url": "https://saratogaqualityhardware.com/2021/08/plunge-cut-track-saw/"
+   },
+   {
+    "title": "29 CFR 1910.243, Guarding of portable powered tools, OSHA",
+    "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.243"
+   }
+  ]
+ },
+ {
+  "id": "jigsaw",
+  "name": "jigsaw",
+  "also": [
+   "saber saw"
+  ],
+  "gloss": "small blade cuts curves",
+  "group": "p-saws",
+  "use": "Cuts curves, notches and inside holes in boards and sheets.",
+  "parts": [
+   "narrow blade",
+   "plunger",
+   "base plate",
+   "blade roller",
+   "trigger",
+   "handle"
+  ],
+  "how": "A motor moves a short narrow blade up and down. The base plate must stay flat on the work while the saw is steered along the line. For an inside cut, drill a hole first and start from there. Most blades cut on the up stroke, so the top face can chip.",
+  "variants": "Orbital action also swings the blade forward. It cuts faster but leaves a rougher edge.",
+  "safety": "The open blade can cut fingers under the work, so keep both hands above it and unplug before changing blades.",
+  "origin": "Albert Kaufmann of Scintilla in Switzerland, 1946. It was sold as Lesto from 1947.",
+  "sources": [
+   {
+    "title": "Jigsaw (tool), Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Jigsaw_(tool)"
+   },
+   {
+    "title": "Bosch History in Switzerland",
+    "url": "https://q-iis10-05.webspace.bosch.com/stories/bosch-history-in-switzerland/"
+   },
+   {
+    "title": "Hand and Power Tools (OSHA 3080)",
+    "url": "https://www.osha.gov/sites/default/files/publications/OSHA3080.pdf"
+   }
+  ]
+ },
+ {
+  "id": "reciprocating-saw",
+  "name": "reciprocating saw",
+  "also": [
+   "Sawzall"
+  ],
+  "gloss": "rough saw for demolition",
+  "group": "p-saws",
+  "use": "Cuts old frames, nailed wood and branches where a clean cut does not matter.",
+  "parts": [
+   "long blade",
+   "shoe",
+   "motor",
+   "reciprocating shaft",
+   "front grip",
+   "trigger"
+  ],
+  "how": "The blade sticks out in front and moves back and forth. The shoe is pressed hard on the work so the saw does not shake. The right blade can cut through nails and wood together.",
+  "safety": "The blade is open and can hit hidden wires or pipes, so check the wall first and keep both hands on the grips.",
+  "origin": "Milwaukee brought out the Sawzall in 1951.",
+  "sources": [
+   {
+    "title": "Reciprocating saw, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Reciprocating_saw"
+   },
+   {
+    "title": "Milwaukee Tool, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Milwaukee_Tool"
+   },
+   {
+    "title": "Hand and Power Tools (OSHA 3080)",
+    "url": "https://www.osha.gov/sites/default/files/publications/OSHA3080.pdf"
+   }
+  ]
+ },
+ {
+  "id": "chainsaw",
+  "name": "chainsaw",
+  "also": [
+   "chain saw"
+  ],
+  "gloss": "toothed chain on a bar",
+  "group": "p-saws",
+  "use": "Fells trees, cuts logs to length and roughs out large carvings.",
+  "parts": [
+   "guide bar",
+   "saw chain",
+   "drive sprocket",
+   "engine or motor",
+   "chain brake",
+   "hand guard",
+   "two handles"
+  ],
+  "how": "A motor drives a loop of cutters round a flat bar. The chain pulls itself into the wood. Cut with the part of the bar near the body and keep the tip free, because a chain that catches at the tip throws the saw back.",
+  "variants": "Petrol, plug-in and battery saws do the same job. Carving saws have a small-tipped bar.",
+  "safety": "Kickback at the bar tip can kill, so use a saw with a chain brake, wear protective clothing and get training first.",
+  "origin": "Andreas Stihl made a two-person electric saw in 1926 and a petrol saw in 1929.",
+  "uncertain": "Sources disagree on the weight of the first saw and on who made the first petrol one.",
+  "sources": [
+   {
+    "title": "Chainsaw, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Chainsaw"
+   },
+   {
+    "title": "STIHL History: 1920ies",
+    "url": "https://history.stihl.com/1926-1929.aspx"
+   },
+   {
+    "title": "The Safety Features of a Modern Chainsaw, Clemson University",
+    "url": "https://blogs.clemson.edu/fnr/2023/09/05/the-safety-features-of-a-modern-chainsaw/"
+   },
+   {
+    "title": "Working with chainsaws, HSE",
+    "url": "https://www.hse.gov.uk/treework/safety-topics/chainsaw-operator.htm"
+   },
+   {
+    "title": "29 CFR 1910.243, Guarding of portable powered tools, OSHA",
+    "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.243"
+   }
+  ]
+ },
+ {
+  "id": "carpenters-chainsaw",
+  "name": "carpenter's chain saw",
+  "also": [
+   "Zimmerei-Kettensäge",
+   "beam cutter"
+  ],
+  "gloss": "chain saw on a base plate",
+  "group": "p-saws",
+  "use": "Makes straight and angled cuts in deep beams for timber framing.",
+  "parts": [
+   "bar and chain",
+   "base plate",
+   "tilting frame",
+   "parallel fence",
+   "motor",
+   "handles"
+  ],
+  "how": "It is held and guided like a circular saw, with a flat base on the beam. The bar goes right through the timber, so a deep beam is cut from one side. The base tilts for angled cuts.",
+  "size": "One maker's models cut up to 260 or 400 mm deep and weigh about 13 to 14 kg.",
+  "safety": "The chain comes out below the beam where you cannot see it, so clear the space under the cut and keep both hands on the saw.",
+  "uncertain": "The details come from one maker, Mafell.",
+  "sources": [
+   {
+    "title": "ZSX Ec Zimmerei-Kettensäge manual, Mafell",
+    "url": "https://produkte.mafell.de/media/15/36/c3/1748030578/zsxec_170841_0525_b_zoom.pdf"
+   },
+   {
+    "title": "Zimmerei-Kettensäge ZSX Ec brochure, Mafell",
+    "url": "https://www.mafell.de/fileadmin/user_upload/downloads/Produktkataloge/Saegen/mafell_prospekt_zsx_a4_0309_a4_s.pdf"
+   },
+   {
+    "title": "Beam chainsaws, Sawmill Creek forum",
+    "url": "https://sawmillcreek.org/threads/beam-chainsaws.291493/"
+   },
+   {
+    "title": "Hand and Power Tools (OSHA 3080)",
+    "url": "https://www.osha.gov/sites/default/files/publications/OSHA3080.pdf"
+   }
+  ]
+ },
+ {
+  "id": "portable-timber-bandsaw",
+  "name": "portable carpenter's band saw",
+  "also": [
+   "Zimmerei-Handbandsäge",
+   "portable timber-framing band saw"
+  ],
+  "gloss": "band saw carried to the beam",
+  "group": "p-saws",
+  "use": "Cuts curved braces, shaped rafter ends and notches in timbers that are too heavy to lift onto a machine.",
+  "parts": [
+   "band blade",
+   "two wheels",
+   "blade guides",
+   "frame",
+   "base plate",
+   "handles",
+   "motor"
+  ],
+  "how": "The timber stays still and the saw is moved over it by two hands. A narrow blade follows curves. The blade guides can turn, so the saw can work at an angle to the frame.",
+  "size": "One common model cuts 305 mm (12 in) deep, uses a blade 6 to 8 mm wide and weighs about 14 kg.",
+  "safety": "The blade is open at the cut, so keep the guard down to the timber and never reach under the beam while it runs.",
+  "sources": [
+   {
+    "title": "Mafell Z5Ec Portable Band Saw, US Tool & Fastener",
+    "url": "https://www.ustoolandfastener.com/mafell-z5ec-12-portable-band-saw-925323/"
+   },
+   {
+    "title": "Zimmerei-Handbandsäge Mafell Z 5 Ec, Layer",
+    "url": "https://shop.layer-grosshandel.de/_werkzeugmaschinen/saegen/bandsaegen/zimmerei-handbandsaege-mafell-z-5-ec.html"
+   },
+   {
+    "title": "MAFELL Z5 Ec Handbandsäge, Neureiter",
+    "url": "https://neureiter-shop.at/produkte/elektrowerkzeuge-mit-zubehor/mafell/sagen/handbandsage/mafell-z5-ec-handbandsage.html"
+   },
+   {
+    "title": "Hand and Power Tools (OSHA 3080)",
+    "url": "https://www.osha.gov/sites/default/files/publications/OSHA3080.pdf"
+   }
+  ]
+ },
+ {
+  "id": "jamb-saw",
+  "name": "jamb saw",
+  "also": [
+   "undercut saw",
+   "door-jamb saw"
+  ],
+  "gloss": "cuts door frames at floor level",
+  "group": "p-saws",
+  "use": "Trims the bottom of door frames and casings so that new flooring can slide under.",
+  "parts": [
+   "small flat-mounted blade",
+   "base",
+   "height setting",
+   "guard",
+   "motor",
+   "handle"
+  ],
+  "how": "The blade lies flat and close to the floor. Its height is set to the thickness of the new floor and a little more. The base slides on the floor while the blade cuts into the frame. Inside corners are finished with a hand saw or an oscillating tool.",
+  "safety": "The blade works close to the floor and can hit nails, so look for metal first, wear eye protection and keep hands behind the guard.",
+  "sources": [
+   {
+    "title": "Jamb Saw Uses, Tips and Reviews, Fine Power Tools",
+    "url": "https://www.finepowertools.com/saws/jamb-saw/"
+   },
+   {
+    "title": "What Is A Jamb Saw?, Flooring Materials",
+    "url": "https://www.flooringmaterials.co.uk/news/what-is-a-jamb-saw"
+   },
+   {
+    "title": "29 CFR 1910.243, Guarding of portable powered tools, OSHA",
+    "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.243"
+   }
+  ]
+ },
+ {
+  "id": "power-planer",
+  "name": "electric hand planer",
+  "also": [
+   "power planer",
+   "電気カンナ (denki kanna)"
+  ],
+  "gloss": "spinning knives in a hand tool",
+  "group": "p-shaping",
+  "use": "Takes wood off door edges, posts and beams faster than a hand plane.",
+  "parts": [
+   "front shoe",
+   "rear shoe",
+   "cutter drum",
+   "knives",
+   "depth knob",
+   "side fence",
+   "chip outlet",
+   "trigger"
+  ],
+  "how": "A drum with two knives spins between two flat shoes. The height of the front shoe sets the depth of cut. Press on the front at the start and on the rear at the end. Plane end grain from both ends toward the middle to stop splitting.",
+  "variants": "A V groove in the front shoe helps to cut a chamfer. Very wide types are made for beams.",
+  "size": "Cuts of 0.5 to 1 mm at a time are usual for trimming.",
+  "safety": "The drum keeps turning after the switch is off, so wait until it stops before you put the tool down, and check for nails first.",
+  "sources": [
+   {
+    "title": "How to Use a Hand Planer, ShearTak",
+    "url": "https://www.sheartak.com/blogs/news/how-to-use-a-hand-planer-setup-feed-technique-6-common-applications-and-when-it-is-the-right-tool"
+   },
+   {
+    "title": "Electric Planer: Door Trimming, BuildWiz",
+    "url": "https://www.buildwiz.uk/knowledge/tools/other-power-tools/planer"
+   },
+   {
+    "title": "電動カンナとは, Mirix",
+    "url": "https://mirix.co.jp/column/electric-planer-guide/"
+   },
+   {
+    "title": "Safety is Specific, Power Tool Institute",
+    "url": "https://www.powertoolinstitute.com/safety-is-specific.pdf"
+   }
+  ]
+ },
+ {
+  "id": "fixed-base-router",
+  "name": "fixed-base router",
+  "also": [
+   "router",
+   "hand-held router"
+  ],
+  "gloss": "router set to one depth",
+  "group": "p-shaping",
+  "use": "Cuts edge mouldings, rebates and grooves that run right through. It is often mounted under a router table.",
+  "parts": [
+   "motor",
+   "round base",
+   "collet",
+   "bit",
+   "depth ring",
+   "two handles"
+  ],
+  "how": "Set the depth and lock it before the cut. The motor stays at that height in the base. Move the base over the work and guide it with a fence, a template or a bearing on the bit.",
+  "safety": "The bit can grab and throw the tool, so clamp the work, feed against the turn of the bit, wear eye protection and unplug before changing bits.",
+  "origin": "Oscar and Rudy Onsrud made an air-driven router in 1915.",
+  "sources": [
+   {
+    "title": "Plunge Router vs. Fixed-Base Router, Bob Vila",
+    "url": "https://www.bobvila.com/articles/plunge-router-vs-fixed-base/"
+   },
+   {
+    "title": "Fixed-Base vs Plunge Router, WoodWiki",
+    "url": "https://www.woodwiki.org/guides/fixed-base-vs-plunge-router-which-one-should-you-buy-first"
+   },
+   {
+    "title": "Router (woodworking), Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Router_(woodworking)"
+   },
+   {
+    "title": "Free Power Tool Safety Guide, diyproject.ai",
+    "url": "https://diyproject.ai/cheatsheets/power-tool-safety"
+   }
+  ]
+ },
+ {
+  "id": "plunge-router",
+  "name": "plunge router",
+  "gloss": "router that drops into the cut",
+  "group": "p-shaping",
+  "use": "Cuts mortises, stopped grooves and inlay recesses that start in the middle of a board.",
+  "parts": [
+   "motor",
+   "two spring columns",
+   "base",
+   "collet",
+   "bit",
+   "depth stop",
+   "plunge lock",
+   "handles"
+  ],
+  "how": "The motor slides on two spring columns. Set the base in place, start the motor, push down to the stop and lock it. Cut in several shallow steps. When the lock is let go the bit rises out of the wood.",
+  "safety": "The bit can grab and throw the tool, so clamp the work, feed against the turn of the bit, wear eye protection and unplug before changing bits.",
+  "origin": "The German firm Elu brought it out about 1949.",
+  "uncertain": "Some writers say that Carter in the United States patented the idea earlier, in the 1930s.",
+  "sources": [
+   {
+    "title": "Plunge Router vs. Fixed-Base Router, Bob Vila",
+    "url": "https://www.bobvila.com/articles/plunge-router-vs-fixed-base/"
+   },
+   {
+    "title": "Fixed-Base vs Plunge Router, WoodWiki",
+    "url": "https://www.woodwiki.org/guides/fixed-base-vs-plunge-router-which-one-should-you-buy-first"
+   },
+   {
+    "title": "Plunge router, Wikipedia (Router)",
+    "url": "https://en.wikipedia.org/wiki/Plunge_router"
+   },
+   {
+    "title": "A Brief Router History, Tools Magazine",
+    "url": "http://toolsmag.weebly.com/home/a-brief-router-history"
+   },
+   {
+    "title": "Free Power Tool Safety Guide, diyproject.ai",
+    "url": "https://diyproject.ai/cheatsheets/power-tool-safety"
+   }
+  ]
+ },
+ {
+  "id": "trim-router",
+  "name": "trim router",
+  "also": [
+   "laminate trimmer",
+   "palm router"
+  ],
+  "gloss": "small one-hand router",
+  "group": "p-shaping",
+  "use": "Trims laminate and veneer edges and cuts small roundings, hinge recesses and grooves.",
+  "parts": [
+   "small motor",
+   "square or round base",
+   "collet",
+   "bit",
+   "depth setting",
+   "edge guide"
+  ],
+  "how": "It is held in one hand by the motor body. A bit with a bearing follows the edge below and cuts the top sheet level with it. Take light cuts because the motor is small.",
+  "variants": "Some can take a small plunge base.",
+  "size": "About 1 to 1.25 horsepower.",
+  "safety": "The bit can grab and throw the tool, so clamp the work, feed against the turn of the bit, wear eye protection and unplug before changing bits.",
+  "sources": [
+   {
+    "title": "Trim Router vs Plunge Router, Kreg",
+    "url": "https://learn.kregtool.com/learn/trim-router-vs-plunge-router/"
+   },
+   {
+    "title": "Router (woodworking), Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Router_(woodworking)"
+   },
+   {
+    "title": "Free Power Tool Safety Guide, diyproject.ai",
+    "url": "https://diyproject.ai/cheatsheets/power-tool-safety"
+   }
+  ]
+ },
+ {
+  "id": "biscuit-joiner",
+  "name": "biscuit joiner",
+  "also": [
+   "plate joiner",
+   "Lamello"
+  ],
+  "gloss": "cuts slots for oval wood plates",
+  "group": "p-shaping",
+  "use": "Joins and lines up panels, mitres and cabinet corners with thin oval plates of pressed wood.",
+  "parts": [
+   "small circular blade",
+   "sliding fence",
+   "spring base",
+   "depth stop",
+   "motor",
+   "handle"
+  ],
+  "how": "Mark across both parts. Press the fence on the wood and push the motor forward, so the small blade cuts a curved slot. Put glue in both slots, push in the plate and close the joint. The slot is a little longer than the plate, so the parts can still slide into line.",
+  "size": "The blade is about 100 mm (4 in) across and 4 mm thick.",
+  "safety": "The blade is hidden until it is pushed out, so clamp small parts and never hold the work where the blade comes out.",
+  "origin": "Hermann Steiner of Switzerland, 1956. The first portable Lamello came in 1968.",
+  "joint": "biscuit joint",
+  "sources": [
+   {
+    "title": "Biscuit joiner, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Biscuit_joiner"
+   },
+   {
+    "title": "Domino versus Biscuit, Axminster Tools",
+    "url": "https://www.axminstertools.com/ideas-advice/let-battle-commence-domino-versus-biscuit/"
+   },
+   {
+    "title": "Hand and Power Tools (OSHA 3080)",
+    "url": "https://www.osha.gov/sites/default/files/publications/OSHA3080.pdf"
+   }
+  ]
+ },
+ {
+  "id": "domino-joiner",
+  "name": "loose-tenon jointer",
+  "also": [
+   "Domino joiner"
+  ],
+  "gloss": "cuts mortises for loose tenons",
+  "group": "p-shaping",
+  "use": "Cuts matching mortises for ready-made loose tenons in frames, legs and panels.",
+  "parts": [
+   "router-like cutter",
+   "swinging head",
+   "fence",
+   "depth lever",
+   "width dial",
+   "locating pins",
+   "motor"
+  ],
+  "how": "The cutter spins like a drill and swings from side to side at the same time. Pushing the motor forward makes a round-ended mortise. Cut one in each part, glue in a loose tenon and close the joint.",
+  "variants": "A wider mortise setting leaves room to slide the parts into line.",
+  "safety": "Fingers near the front edge can meet the cutter, so clamp the work and hold the tool by both grips.",
+  "origin": "Festool, 2007.",
+  "joint": "loose tenon joint",
+  "sources": [
+   {
+    "title": "Domino joiner, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Domino_joiner"
+   },
+   {
+    "title": "Domino versus Biscuit, Axminster Tools",
+    "url": "https://www.axminstertools.com/ideas-advice/let-battle-commence-domino-versus-biscuit/"
+   },
+   {
+    "title": "Hand and Power Tools (OSHA 3080)",
+    "url": "https://www.osha.gov/sites/default/files/publications/OSHA3080.pdf"
+   }
+  ]
+ },
+ {
+  "id": "duo-doweller",
+  "name": "twin-spindle dowel jointer",
+  "also": [
+   "duo doweller"
+  ],
+  "gloss": "drills two dowel holes at once",
+  "group": "p-shaping",
+  "use": "Drills pairs of dowel holes in panels and frames.",
+  "parts": [
+   "two drill bits",
+   "fence",
+   "depth stop",
+   "sliding body",
+   "motor",
+   "handle"
+  ],
+  "how": "Two bits stand side by side in the front. Hold the fence on the edge of the work and push the motor forward, so both holes are drilled square and at the right distance. Do the same in the other part and join them with dowels.",
+  "size": "Holes are 32 mm apart and up to 40 mm deep.",
+  "safety": "Both bits come out of the front together, so clamp the work and keep hands away from the drilling side.",
+  "uncertain": "The type is known mainly from one maker, Mafell.",
+  "joint": "dowel joint",
+  "sources": [
+   {
+    "title": "Mafell DD40 Duo-Dowel System, Woodworker's Journal",
+    "url": "https://www.woodworkersjournal.com/mafell-dd40-duo-dowel-system/"
+   },
+   {
+    "title": "Mafell DuoDoweler, Canadian Woodworking",
+    "url": "https://canadianwoodworking.com/tools/mafell-duodoweler-ddf-40/"
+   },
+   {
+    "title": "Hand and Power Tools (OSHA 3080)",
+    "url": "https://www.osha.gov/sites/default/files/publications/OSHA3080.pdf"
+   }
+  ]
+ },
+ {
+  "id": "portable-chain-mortiser",
+  "name": "portable chain mortiser",
+  "also": [
+   "chain mortiser"
+  ],
+  "gloss": "cuts deep mortises in beams",
+  "group": "p-shaping",
+  "use": "Cuts mortises in heavy timbers for timber framing and log houses.",
+  "parts": [
+   "cutting chain",
+   "guide bar",
+   "column",
+   "clamp",
+   "lever",
+   "depth stop",
+   "motor"
+  ],
+  "how": "The frame is clamped to the beam. A lever pushes a running chain on a short bar straight down into the wood. The hole is moved along and the cut is made again until the mortise is long enough. The bottom is rounded, so it is finished with a chisel if needed.",
+  "size": "One common model cuts up to 130 mm long, 32 mm wide and 155 mm deep (5 1/8 by 1 1/4 by 6 1/8 in) and weighs about 17 kg.",
+  "safety": "The running chain is open below the frame, so clamp the machine to the timber and keep both hands on the lever and handle.",
+  "joint": "mortise and tenon",
+  "sources": [
+   {
+    "title": "Makita Chain Mortiser 7104L, Acme Tools",
+    "url": "https://www.acmetools.com/makita-chain-mortiser-7104l/088381006415.html"
+   },
+   {
+    "title": "Chain Mortisers, Timberwolf Tools",
+    "url": "https://www.timberwolftools.com/timber-framing/chain-mortisers"
+   },
+   {
+    "title": "Hand and Power Tools (OSHA 3080)",
+    "url": "https://www.osha.gov/sites/default/files/publications/OSHA3080.pdf"
+   }
+  ]
+ },
+ {
+  "id": "mizokiri",
+  "name": "mizokiri grooving machine",
+  "native": {
+   "text": "溝切り",
+   "lang": "ja",
+   "say": "mizokiri"
+  },
+  "also": [
+   "電気溝切り (denki mizokiri)",
+   "electric groover"
+  ],
+  "gloss": "cuts grooves in posts and rails",
+  "group": "p-shaping",
+  "use": "Cuts long grooves for panels, sills and sliding doors in Japanese house carpentry.",
+  "parts": [
+   "grooving cutter",
+   "base plate",
+   "depth setting",
+   "side guide",
+   "motor",
+   "handle"
+  ],
+  "how": "A thick grooving cutter takes the place of a saw blade. A side guide runs along the edge of the timber and the base sets the depth. For a wider groove the guide is moved and the cut is made again.",
+  "safety": "The cutter can climb out or kick back, so let it reach full speed before it touches the wood and feed it slowly.",
+  "uncertain": "Only one source that describes its use was found. It shows a 3 mm cutter on a home machine that also saws and planes.",
+  "sources": [
+   {
+    "title": "電気溝切り（日立電気大工）, ほどほどDIY",
+    "url": "https://hodohododiy.com/denkidaiku-groove_cutting/"
+   },
+   {
+    "title": "29 CFR 1910.243, Guarding of portable powered tools, OSHA",
+    "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.243"
+   }
+  ]
+ },
+ {
+  "id": "power-carver",
+  "name": "reciprocating carver",
+  "also": [
+   "power chisel",
+   "reciprocating carving tool"
+  ],
+  "gloss": "motor taps a carving gouge",
+  "group": "p-shaping",
+  "use": "Carves hard wood with less effort. It makes chips and not much dust.",
+  "parts": [
+   "handpiece",
+   "chisel or gouge blade",
+   "moving shaft",
+   "motor or flexible shaft"
+  ],
+  "how": "The blade does not move until it is pressed on the wood. Then the motor drives it back and forth in short quick strokes. The carver steers it like a hand gouge.",
+  "variants": "It can be a tool with its own motor or a handpiece on a flexible shaft.",
+  "size": "One handpiece has a stroke of 3.2 mm (1/8 in).",
+  "safety": "The blade goes on cutting if it slips, so clamp the work and keep the other hand behind the edge.",
+  "sources": [
+   {
+    "title": "Foredom Reciprocating Handpiece, ChippingAway",
+    "url": "https://www.chippingaway.com/shop/power-woodcarving-tools/foredom-carving-power-tools/foredom-handpieces/foredom-reciprocating-handpiece/"
+   },
+   {
+    "title": "Reciprocating power carvers, AAW forum",
+    "url": "https://www.aawforum.org/community/threads/reciprocating-power-carvers.20310/"
+   },
+   {
+    "title": "Best Power Carving Tools, The Whittling Guide",
+    "url": "https://thewhittlingguide.com/carving/best-power-carving-tool/"
+   },
+   {
+    "title": "Hand and Power Tools (OSHA 3080)",
+    "url": "https://www.osha.gov/sites/default/files/publications/OSHA3080.pdf"
+   }
+  ]
+ },
+ {
+  "id": "rotary-tool",
+  "name": "rotary tool",
+  "also": [
+   "flex-shaft tool",
+   "die grinder"
+  ],
+  "gloss": "small fast motor for burrs",
+  "group": "p-shaping",
+  "use": "Carves detail and texture, and cleans up small places.",
+  "parts": [
+   "small motor",
+   "collet",
+   "burr",
+   "body",
+   "flexible shaft"
+  ],
+  "how": "A burr spins very fast in a small collet. Move it lightly over the wood, because pressure burns the wood and wears the burr.",
+  "variants": "In a flexible-shaft machine the motor hangs or stands away from the work, and the hand holds only a light grip.",
+  "safety": "Fine dust and broken burrs fly off, so wear eye protection and a dust mask and use extraction.",
+  "sources": [
+   {
+    "title": "Best Power Carving Tools, The Whittling Guide",
+    "url": "https://thewhittlingguide.com/carving/best-power-carving-tool/"
+   },
+   {
+    "title": "Power Tools for Wood Carving, Toolstash",
+    "url": "https://toolstash.com/articles/ultimate-guide-power-tools-wood-carving"
+   },
+   {
+    "title": "Hand and Power Tools (OSHA 3080)",
+    "url": "https://www.osha.gov/sites/default/files/publications/OSHA3080.pdf"
+   }
+  ]
+ },
+ {
+  "id": "carving-disc-grinder",
+  "name": "angle grinder with carving disc",
+  "also": [
+   "power carving disc",
+   "Arbortech"
+  ],
+  "gloss": "rough shaping with a toothed disc",
+  "group": "p-shaping",
+  "use": "Hollows bowls and seats and roughs out sculpture very fast.",
+  "parts": [
+   "angle grinder",
+   "carving disc",
+   "guard",
+   "side handle",
+   "trigger"
+  ],
+  "how": "A disc with carbide teeth or a ring of saw chain takes the place of the grinding wheel. Work with light sweeping strokes and use only the edge the maker shows. Finish with sanding discs or hand tools.",
+  "safety": "The disc can catch and kick back hard, so use only discs made for the grinder, keep its guard and side handle on, hold it with two hands and wear a face shield.",
+  "sources": [
+   {
+    "title": "Best Power Carving Tools, The Whittling Guide",
+    "url": "https://thewhittlingguide.com/carving/best-power-carving-tool/"
+   },
+   {
+    "title": "Power Tools for Wood Carving, Toolstash",
+    "url": "https://toolstash.com/articles/ultimate-guide-power-tools-wood-carving"
+   },
+   {
+    "title": "Router and grinder motor manual, Metabo",
+    "url": "https://manuals.plus/metabo/600737000-fme-737-router-and-grinder-motor-manual.pdf"
+   }
+  ]
+ },
+ {
+  "id": "electric-drill",
+  "name": "corded electric drill",
+  "also": [
+   "power drill"
+  ],
+  "gloss": "plug-in hand drill",
+  "group": "p-drills",
+  "use": "Bores holes in wood where steady power is needed for a long time.",
+  "parts": [
+   "motor",
+   "gears",
+   "chuck",
+   "trigger",
+   "handle",
+   "cable",
+   "side handle"
+  ],
+  "how": "The chuck holds the bit and the trigger sets the speed. Hold the drill in line with the hole and pull back often to clear chips. Put scrap wood behind the work so the back does not split.",
+  "safety": "A bit that jams twists the drill and can hurt the wrist, so clamp the work, use the side handle on strong drills and do not wear gloves or loose sleeves.",
+  "origin": "Fein of Stuttgart made a hand-held electric drill in 1895. Black & Decker added a pistol grip and trigger.",
+  "uncertain": "Sources date the Black & Decker grip to 1914, 1916 or 1917.",
+  "sources": [
+   {
+    "title": "Drill, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Drill"
+   },
+   {
+    "title": "Fein (company), Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Fein_(company)"
+   },
+   {
+    "title": "History of the Electric Drill, Electrical Contractor",
+    "url": "https://www.ecmag.com/magazine/articles/article-detail/your-business-100-years-innovation-history-electric-drill"
+   },
+   {
+    "title": "Safety is Specific, Power Tool Institute",
+    "url": "https://www.powertoolinstitute.com/safety-is-specific.pdf"
+   }
+  ]
+ },
+ {
+  "id": "cordless-drill",
+  "name": "cordless drill driver",
+  "also": [
+   "cordless drill"
+  ],
+  "gloss": "battery drill with clutch",
+  "group": "p-drills",
+  "use": "Bores holes and drives screws at the bench and on site.",
+  "parts": [
+   "battery",
+   "motor",
+   "two-speed gears",
+   "clutch ring",
+   "keyless chuck",
+   "trigger",
+   "reverse switch"
+  ],
+  "how": "Use low speed for screws and high speed for small holes. The clutch slips when a set force is reached, so screws are not driven too deep. Bore a pilot hole in hard wood or near an end.",
+  "variants": "A hammer drill adds blows along the bit. It is for masonry and does not help in wood.",
+  "safety": "A bit that jams twists the drill and can hurt the wrist, so clamp the work, use the side handle on strong drills and do not wear gloves or loose sleeves.",
+  "origin": "Black & Decker brought out a cordless drill in 1961.",
+  "sources": [
+   {
+    "title": "Impact Driver vs Drill, Pro Tool Reviews",
+    "url": "https://www.protoolreviews.com/impact-driver-vs-drill-difference/"
+   },
+   {
+    "title": "Drill, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Drill"
+   },
+   {
+    "title": "History of the Electric Drill, Electrical Contractor",
+    "url": "https://www.ecmag.com/magazine/articles/article-detail/your-business-100-years-innovation-history-electric-drill"
+   },
+   {
+    "title": "Safety is Specific, Power Tool Institute",
+    "url": "https://www.powertoolinstitute.com/safety-is-specific.pdf"
+   }
+  ]
+ },
+ {
+  "id": "impact-driver",
+  "name": "impact driver",
+  "gloss": "drives long screws with quick blows",
+  "group": "p-drills",
+  "use": "Drives long and thick screws and lag bolts into wood.",
+  "parts": [
+   "battery",
+   "motor",
+   "spring",
+   "hammer",
+   "anvil",
+   "hex holder",
+   "trigger"
+  ],
+  "how": "At first it turns like a drill. When the screw gets hard to turn, a spring-loaded hammer inside strikes the anvil again and again round the axis. This gives strong turning force without twisting the wrist. Let up on the trigger early, because it has no clutch to stop at a set depth.",
+  "size": "It takes 6.35 mm (1/4 in) hex bits and gives about 3,000 to 4,000 blows a minute.",
+  "safety": "It is loud and can snap bits, so wear ear and eye protection and use bits made for impact.",
+  "sources": [
+   {
+    "title": "Impact Driver vs Drill, Pro Tool Reviews",
+    "url": "https://www.protoolreviews.com/impact-driver-vs-drill-difference/"
+   },
+   {
+    "title": "Impact Drivers: How they Work, ProTradeCraft",
+    "url": "https://www.protradecraft.com/home/article/55180259/impact-drivers-how-they-work-and-how-to-use-them"
+   },
+   {
+    "title": "Hand and Power Tools (OSHA 3080)",
+    "url": "https://www.osha.gov/sites/default/files/publications/OSHA3080.pdf"
+   }
+  ]
+ },
+ {
+  "id": "right-angle-drill",
+  "name": "right-angle drill",
+  "also": [
+   "angle drill",
+   "stud and joist drill"
+  ],
+  "gloss": "drill for narrow spaces",
+  "group": "p-drills",
+  "use": "Bores holes between studs, joists and inside cabinets, where a normal drill is too long.",
+  "parts": [
+   "motor",
+   "bevel gears",
+   "short head",
+   "chuck",
+   "long handle",
+   "side handle"
+  ],
+  "how": "Gears turn the drive through a right angle, so the head is short. Large types bore wide holes through house frames and have a lot of force. Brace the handle against the frame before starting.",
+  "safety": "A bit that jams twists the drill and can hurt the wrist, so clamp the work, use the side handle on strong drills and do not wear gloves or loose sleeves.",
+  "sources": [
+   {
+    "title": "The Best Right-Angle Drills, Bob Vila",
+    "url": "https://www.bobvila.com/reviews/best-right-angle-drills/"
+   },
+   {
+    "title": "Best Right-Angle Drills for Tight Spaces, Home Tools Advisor",
+    "url": "https://hometoolsadvisor.com/best-right-angle-drills-tight-spaces/"
+   },
+   {
+    "title": "Safety is Specific, Power Tool Institute",
+    "url": "https://www.powertoolinstitute.com/safety-is-specific.pdf"
+   }
+  ]
+ },
+ {
+  "id": "screw-gun",
+  "name": "screw gun",
+  "also": [
+   "drywall screwdriver"
+  ],
+  "gloss": "stops at a set screw depth",
+  "group": "p-drills",
+  "use": "Drives many screws to the same depth, mostly for plasterboard and sheet material.",
+  "parts": [
+   "motor",
+   "bit",
+   "depth nosepiece",
+   "sleeve",
+   "clutch",
+   "trigger"
+  ],
+  "how": "The bit turns only while the screw is pushed. When the nosepiece touches the sheet the clutch lets go and the screw stops at the set depth. A collar on the nose changes the depth.",
+  "safety": "The bit can slip off the screw into a hand, so keep the free hand away from the nose.",
+  "sources": [
+   {
+    "title": "Drywall Screw Guns, Build Construct",
+    "url": "https://build-construct.com/building/tools/drywall-screw-guns-faster-depth-control-fastening-for-professional-quality-wall/"
+   },
+   {
+    "title": "US6543971, Depth sensitive clutch mechanism for drill",
+    "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/6543971"
+   },
+   {
+    "title": "Hand and Power Tools (OSHA 3080)",
+    "url": "https://www.osha.gov/sites/default/files/publications/OSHA3080.pdf"
+   }
+  ]
+ },
+ {
+  "id": "belt-sander-portable",
+  "name": "hand-held belt sander",
+  "also": [
+   "portable belt sander"
+  ],
+  "gloss": "strong flat sander with a belt",
+  "group": "p-sanders",
+  "use": "Takes off wood, old finish and uneven joints quickly on large flat faces.",
+  "parts": [
+   "abrasive belt",
+   "front roller",
+   "drive roller",
+   "platen",
+   "tracking knob",
+   "front knob",
+   "dust bag"
+  ],
+  "how": "An endless belt runs over two rollers. Start the motor before the belt touches the wood and keep the tool moving along the grain. If it stops or tips, it leaves a groove. It is too rough for thin veneer.",
+  "safety": "Fine dust harms the lungs, so connect an M or H class extractor and wear a mask; also guard the point where the belt runs onto the roller.",
+  "sources": [
+   {
+    "title": "Sanders in the Shop, Woodsmith",
+    "url": "https://www.woodsmith.com/article/sanders-in-the-shop/"
+   },
+   {
+    "title": "Sheet Sander vs. Belt Sander vs. Orbital, Ironline Tools",
+    "url": "https://ironlinetools.com/blogs/woodworking/sheet-sander-vs-belt-sander-vs-orbital-which-sander-do-you-need"
+   },
+   {
+    "title": "Belt sander, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Belt_sander"
+   },
+   {
+    "title": "Woodworking eTool: Handheld Belt Sanders, OSHA",
+    "url": "https://www.osha.gov/etools/woodworking/production/machines-tools/handheld-sander"
+   },
+   {
+    "title": "Construction dust: Cutting and sanding wood, HSE",
+    "url": "https://www.hse.gov.uk/construction/healthrisks/hazardous-substances/cutting-and-sanding-wood.htm"
+   }
+  ]
+ },
+ {
+  "id": "random-orbital-sander",
+  "name": "random orbital sander",
+  "also": [
+   "random orbit sander"
+  ],
+  "gloss": "round pad, few scratches",
+  "group": "p-sanders",
+  "use": "Smooths wood for finishing. It is the most used hand sander.",
+  "parts": [
+   "round pad",
+   "abrasive disc",
+   "motor",
+   "pad brake",
+   "dust holes",
+   "dust bag or hose"
+  ],
+  "how": "The pad spins and also moves in small ellipses, so the scratches do not line up. It can be moved across the grain. Keep the pad flat and let the weight of the tool do the work.",
+  "variants": "It cannot reach into square corners. Use a sheet or detail sander there.",
+  "size": "The common pad is 125 mm (5 in).",
+  "safety": "Fine wood dust harms the lungs, so use on-tool extraction with an M or H class unit and wear a mask such as FFP3.",
+  "sources": [
+   {
+    "title": "Random orbital sander, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Random_orbital_sander"
+   },
+   {
+    "title": "Sanders in the Shop, Woodsmith",
+    "url": "https://www.woodsmith.com/article/sanders-in-the-shop/"
+   },
+   {
+    "title": "Construction dust: Cutting and sanding wood, HSE",
+    "url": "https://www.hse.gov.uk/construction/healthrisks/hazardous-substances/cutting-and-sanding-wood.htm"
+   }
+  ]
+ },
+ {
+  "id": "orbital-sander",
+  "name": "orbital sheet sander",
+  "also": [
+   "finishing sander",
+   "sheet sander",
+   "palm sander"
+  ],
+  "gloss": "square pad for light sanding",
+  "group": "p-sanders",
+  "use": "Does light sanding on flat faces and up to inside edges.",
+  "parts": [
+   "flat square or oblong pad",
+   "clamps",
+   "sheet paper",
+   "motor",
+   "dust port"
+  ],
+  "how": "A flat pad moves in very small circles without spinning. A cut piece of sandpaper is held by clamps. It is slow, and it can leave small curl marks, so end with a light rub along the grain by hand.",
+  "safety": "Fine wood dust harms the lungs, so use on-tool extraction with an M or H class unit and wear a mask such as FFP3.",
+  "sources": [
+   {
+    "title": "Sanders in the Shop, Woodsmith",
+    "url": "https://www.woodsmith.com/article/sanders-in-the-shop/"
+   },
+   {
+    "title": "Sheet Sander vs. Belt Sander vs. Orbital, Ironline Tools",
+    "url": "https://ironlinetools.com/blogs/woodworking/sheet-sander-vs-belt-sander-vs-orbital-which-sander-do-you-need"
+   },
+   {
+    "title": "Types of Sanders, Sanders Core",
+    "url": "https://www.sanderscore.com/types-of-sanders/"
+   },
+   {
+    "title": "Construction dust: Cutting and sanding wood, HSE",
+    "url": "https://www.hse.gov.uk/construction/healthrisks/hazardous-substances/cutting-and-sanding-wood.htm"
+   }
+  ]
+ },
+ {
+  "id": "detail-sander",
+  "name": "detail sander",
+  "also": [
+   "delta sander",
+   "mouse sander",
+   "corner sander"
+  ],
+  "gloss": "pointed pad for corners",
+  "group": "p-sanders",
+  "use": "Sands corners, shutters and small places that larger sanders cannot reach.",
+  "parts": [
+   "pointed pad",
+   "hook-and-loop sheet",
+   "motor",
+   "body",
+   "dust port"
+  ],
+  "how": "A small three-cornered pad moves very fast through a small path. Use the point in the corner and turn the sheet when one point is worn.",
+  "safety": "Fine wood dust harms the lungs, so use on-tool extraction with an M or H class unit and wear a mask such as FFP3.",
+  "sources": [
+   {
+    "title": "Types of Sanders, Sanders Core",
+    "url": "https://www.sanderscore.com/types-of-sanders/"
+   },
+   {
+    "title": "Sanders in the Shop, Woodsmith",
+    "url": "https://www.woodsmith.com/article/sanders-in-the-shop/"
+   },
+   {
+    "title": "Construction dust: Cutting and sanding wood, HSE",
+    "url": "https://www.hse.gov.uk/construction/healthrisks/hazardous-substances/cutting-and-sanding-wood.htm"
+   }
+  ]
+ },
+ {
+  "id": "oscillating-multi-tool",
+  "name": "oscillating multi-tool",
+  "also": [
+   "multi-tool",
+   "MultiMaster"
+  ],
+  "gloss": "blade swings through a small arc",
+  "group": "p-sanders",
+  "use": "Makes flush cuts and plunge cuts, scrapes and sands in tight places.",
+  "parts": [
+   "motor",
+   "swinging spindle",
+   "clamp",
+   "saw blade",
+   "sanding pad",
+   "scraper"
+  ],
+  "how": "The spindle does not turn round. It swings through a few degrees at high speed. The blade can cut in the middle of a surface or flat along a floor. Move it a little from side to side to clear dust.",
+  "size": "The arc is about 3 degrees.",
+  "safety": "The blade can jump at the start of a plunge cut and makes fine dust, so hold the tool with two hands and wear eye protection and a mask.",
+  "origin": "Fein developed the principle in 1967 for a saw to cut plaster casts. The patent ran out in 2008 or 2009.",
+  "sources": [
+   {
+    "title": "Oscillating multi-tool, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Oscillating_multi-tool"
+   },
+   {
+    "title": "History of the FEIN MULTIMASTER, Fein",
+    "url": "https://fein.com/en_us/blog/history-of-the-fein-multimaster/"
+   },
+   {
+    "title": "What Is A Jamb Saw?, Flooring Materials",
+    "url": "https://www.flooringmaterials.co.uk/news/what-is-a-jamb-saw"
+   },
+   {
+    "title": "Construction dust: Cutting and sanding wood, HSE",
+    "url": "https://www.hse.gov.uk/construction/healthrisks/hazardous-substances/cutting-and-sanding-wood.htm"
+   }
+  ]
+ },
+ {
+  "id": "floor-drum-sander",
+  "name": "drum floor sander",
+  "also": [
+   "floor sander"
+  ],
+  "gloss": "walk-behind sander for floors",
+  "group": "p-sanders",
+  "use": "Levels wooden floors and takes off old finish.",
+  "parts": [
+   "drum",
+   "abrasive belt or sheet",
+   "lift lever",
+   "motor",
+   "handle",
+   "dust bag"
+  ],
+  "how": "The worker walks behind it. A lever lowers the turning drum to the floor only while the machine is moving. If it stands still with the drum down, it cuts a hollow. Go from coarse to fine paper.",
+  "variants": "A large orbital floor sander is slower but much less likely to mark the floor.",
+  "size": "Paper usually goes from grit 36 or 40 to about 120.",
+  "safety": "It pulls strongly and makes much fine dust, so keep hold of it, empty the bag often, keep the cable behind you and wear a mask.",
+  "sources": [
+   {
+    "title": "Drum Floor Sander Guide, Glamorwood",
+    "url": "https://tools.glamorwood.com/woodworking-tools/machines/drum-floor-sander/"
+   },
+   {
+    "title": "Sanding Hardwood Floors, Wood Floor Report",
+    "url": "https://woodfloorreport.com/floors/sanding/"
+   },
+   {
+    "title": "Construction dust: Cutting and sanding wood, HSE",
+    "url": "https://www.hse.gov.uk/construction/healthrisks/hazardous-substances/cutting-and-sanding-wood.htm"
+   }
+  ]
+ },
+ {
+  "id": "floor-edger",
+  "name": "floor edger",
+  "also": [
+   "edger",
+   "edge sander for floors"
+  ],
+  "gloss": "sands the floor along walls",
+  "group": "p-sanders",
+  "use": "Sands the strip near walls and in doorways that the drum sander cannot reach.",
+  "parts": [
+   "disc",
+   "two handles",
+   "motor",
+   "casters",
+   "dust bag"
+  ],
+  "how": "A disc spins flat on the floor under the front of the machine. Move it in small curves and keep it moving. Use the same grit as the drum sander at each step.",
+  "size": "It covers a strip about 150 mm (6 in) wide or more.",
+  "safety": "Fine wood dust harms the lungs, so use on-tool extraction with an M or H class unit and wear a mask such as FFP3.",
+  "sources": [
+   {
+    "title": "Floor Edger Sander, Sanders Core",
+    "url": "https://www.sanderscore.com/floor-edger/"
+   },
+   {
+    "title": "Sanding Hardwood Floors, Wood Floor Report",
+    "url": "https://woodfloorreport.com/floors/sanding/"
+   },
+   {
+    "title": "Construction dust: Cutting and sanding wood, HSE",
+    "url": "https://www.hse.gov.uk/construction/healthrisks/hazardous-substances/cutting-and-sanding-wood.htm"
+   }
+  ]
+ },
+ {
+  "id": "framing-nailer",
+  "name": "framing nailer",
+  "also": [
+   "nail gun",
+   "stud nailer"
+  ],
+  "gloss": "drives large nails for house frames",
+  "group": "p-fixing",
+  "use": "Nails studs, decks, fences and roof frames.",
+  "parts": [
+   "magazine",
+   "nose contact",
+   "piston",
+   "driver blade",
+   "trigger",
+   "air fitting or battery"
+  ],
+  "how": "Press the nose on the wood and pull the trigger. Air, a spring or burnt gas drives a blade that pushes the nail in with one blow. The nose must be pressed in before a nail can leave.",
+  "variants": "A sequential trigger fires one nail for each pull. A contact trigger fires each time the nose touches, which is faster but has twice the injury risk.",
+  "safety": "A nail can go through the wood into a hand, so use a full sequential trigger, wear eye protection and keep the other hand well away from the nail path.",
+  "origin": "Wikipedia names Morris Pynoos as designer of an early nail gun.",
+  "uncertain": "Sources differ on the nail gauges for this type.",
+  "sources": [
+   {
+    "title": "Nail gun, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Nail_gun"
+   },
+   {
+    "title": "Types of Nail Guns Explained, ProNailers",
+    "url": "https://pronailers.co.uk/blogs/news/complete-guide-to-nail-gun-types"
+   },
+   {
+    "title": "Nail Gun Safety: A Guide for Construction Contractors, NIOSH and OSHA",
+    "url": "https://www.osha.gov/sites/default/files/publications/NAILGUNFINAL_508_02_OPTIMIZED.pdf"
+   }
+  ]
+ },
+ {
+  "id": "finish-nailer",
+  "name": "finish nailer",
+  "also": [
+   "second-fix nailer"
+  ],
+  "gloss": "medium nails for trim",
+  "group": "p-fixing",
+  "use": "Fixes skirting boards, door casings and other heavy trim.",
+  "parts": [
+   "angled or straight magazine",
+   "nose contact",
+   "piston",
+   "driver blade",
+   "trigger",
+   "depth dial"
+  ],
+  "how": "It works like the framing nailer but drives thinner nails with small heads. The depth dial sets the head just below the surface, and the small hole is then filled.",
+  "size": "15 or 16 gauge nails.",
+  "safety": "A nail can go through the wood into a hand, so use a full sequential trigger, wear eye protection and keep the other hand well away from the nail path.",
+  "sources": [
+   {
+    "title": "Types of Nail Guns Explained, ProNailers",
+    "url": "https://pronailers.co.uk/blogs/news/complete-guide-to-nail-gun-types"
+   },
+   {
+    "title": "Nail Gun Buying Guide, Screwfix",
+    "url": "https://www.screwfix.com/guides/tools/power-tools/nail-gun-buying-guide"
+   },
+   {
+    "title": "Nail gun, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Nail_gun"
+   },
+   {
+    "title": "Nail Gun Safety: A Guide for Construction Contractors, NIOSH and OSHA",
+    "url": "https://www.osha.gov/sites/default/files/publications/NAILGUNFINAL_508_02_OPTIMIZED.pdf"
+   }
+  ]
+ },
+ {
+  "id": "brad-nailer",
+  "name": "brad nailer",
+  "also": [
+   "brad gun",
+   "18-gauge nailer"
+  ],
+  "gloss": "thin nails for small trim",
+  "group": "p-fixing",
+  "use": "Fixes thin trim, small boxes and beading without splitting them.",
+  "parts": [
+   "straight magazine",
+   "nose contact",
+   "piston",
+   "driver blade",
+   "trigger"
+  ],
+  "how": "It drives thin brads that leave a small hole. The brads often only hold the part until the glue is dry. A brad can turn along the grain and come out of the side.",
+  "size": "18 gauge brads.",
+  "safety": "A nail can go through the wood into a hand, so use a full sequential trigger, wear eye protection and keep the other hand well away from the nail path.",
+  "sources": [
+   {
+    "title": "Types of Nail Guns Explained, ProNailers",
+    "url": "https://pronailers.co.uk/blogs/news/complete-guide-to-nail-gun-types"
+   },
+   {
+    "title": "Nail gun, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Nail_gun"
+   },
+   {
+    "title": "Nail Gun Buying Guide, Screwfix",
+    "url": "https://www.screwfix.com/guides/tools/power-tools/nail-gun-buying-guide"
+   },
+   {
+    "title": "Nail Gun Safety: A Guide for Construction Contractors, NIOSH and OSHA",
+    "url": "https://www.osha.gov/sites/default/files/publications/NAILGUNFINAL_508_02_OPTIMIZED.pdf"
+   }
+  ]
+ },
+ {
+  "id": "pin-nailer",
+  "name": "pin nailer",
+  "also": [
+   "pinner",
+   "micro pinner"
+  ],
+  "gloss": "nearly invisible pins",
+  "group": "p-fixing",
+  "use": "Holds very small mouldings and glued parts while the glue dries.",
+  "parts": [
+   "slim nose",
+   "magazine",
+   "piston",
+   "driver blade",
+   "trigger"
+  ],
+  "how": "It shoots hair-thin pins that have no head or almost none. They leave marks that hardly show, but they hold little, so glue is needed as well.",
+  "size": "21 or 23 gauge pins.",
+  "safety": "A nail can go through the wood into a hand, so use a full sequential trigger, wear eye protection and keep the other hand well away from the nail path.",
+  "sources": [
+   {
+    "title": "Types of Nail Guns Explained, ProNailers",
+    "url": "https://pronailers.co.uk/blogs/news/complete-guide-to-nail-gun-types"
+   },
+   {
+    "title": "Nail gun, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Nail_gun"
+   },
+   {
+    "title": "Nail Gun Safety: A Guide for Construction Contractors, NIOSH and OSHA",
+    "url": "https://www.osha.gov/sites/default/files/publications/NAILGUNFINAL_508_02_OPTIMIZED.pdf"
+   }
+  ]
+ },
+ {
+  "id": "pneumatic-stapler",
+  "name": "power stapler",
+  "also": [
+   "staple gun",
+   "crown stapler"
+  ],
+  "gloss": "drives U-shaped staples",
+  "group": "p-fixing",
+  "use": "Fixes cabinet backs, sheet material and upholstery.",
+  "parts": [
+   "magazine",
+   "nose",
+   "piston",
+   "driver",
+   "trigger",
+   "air fitting"
+  ],
+  "how": "Compressed air pushes a piston and the driver sends the staple into the wood. The bridge of the staple, called the crown, holds thin material better than a nail head does.",
+  "variants": "Narrow-crown staples show less and suit cabinets. Wide-crown staples hold soft and thin material better.",
+  "size": "Narrow-crown staples are about 6 mm (1/4 in) wide and often 18 gauge.",
+  "safety": "A nail can go through the wood into a hand, so use a full sequential trigger, wear eye protection and keep the other hand well away from the nail path.",
+  "sources": [
+   {
+    "title": "How a Pneumatic Stapler Works, Engineer Fix",
+    "url": "https://engineerfix.com/how-a-pneumatic-stapler-works-and-what-you-need/"
+   },
+   {
+    "title": "Pneumatic Stapler & Cabinetry Tool, Blind Stapler",
+    "url": "https://www.blindstapler.com/"
+   },
+   {
+    "title": "Nail Gun Safety: A Guide for Construction Contractors, NIOSH and OSHA",
+    "url": "https://www.osha.gov/sites/default/files/publications/NAILGUNFINAL_508_02_OPTIMIZED.pdf"
+   }
+  ]
+ },
+ {
+  "id": "heat-gun",
+  "name": "heat gun",
+  "also": [
+   "hot-air gun"
+  ],
+  "gloss": "blows very hot air",
+  "group": "p-fixing",
+  "use": "Softens old paint and finish for scraping. It can also soften hot-melt glue on edge banding.",
+  "parts": [
+   "heating coil",
+   "fan",
+   "nozzle",
+   "heat switch",
+   "handle",
+   "stand"
+  ],
+  "how": "Hold it a few inches from the surface and keep it moving. When the paint bubbles, lift it with a scraper. Stop if the wood darkens or veneer begins to lift.",
+  "safety": "It can start a fire inside gaps and make toxic fumes from lead paint, so test old paint, keep water near and never use it on wood wet with solvent.",
+  "sources": [
+   {
+    "title": "Remove Paint From Wood Without Chemicals, Woodworking Advisor",
+    "url": "https://woodworkingadvisor.com/how-to-remove-paint-from-wood-without-chemicals/"
+   },
+   {
+    "title": "How to Strip Finish From Wood, Woodworking Advisor",
+    "url": "https://woodworkingadvisor.com/how-to-strip-finish-from-wood/"
+   },
+   {
+    "title": "Heat gun manual, Axminster Tools",
+    "url": "https://axminstertools.com/media/downloads/310025_manual.pdf"
+   }
+  ]
+ },
+ {
+  "id": "spray-gun",
+  "name": "spray gun",
+  "also": [
+   "HVLP gun"
+  ],
+  "gloss": "puts on finish as a mist",
+  "group": "p-fixing",
+  "use": "Puts a thin even coat of lacquer or other finish on furniture and doors.",
+  "parts": [
+   "cup",
+   "fluid needle",
+   "nozzle",
+   "air cap",
+   "trigger",
+   "air hose",
+   "turbine or compressor"
+  ],
+  "how": "Air breaks the finish into a fine mist. Hold the gun square to the work, move at an even speed and overlap each pass. Thin the finish as the maker says.",
+  "variants": "High-volume, low-pressure (HVLP) guns work at 5 psi or less at the tip and waste less finish. They run from a turbine or, with a conversion gun, from a compressor.",
+  "safety": "Vapour can explode and mist harms the lungs, so spray in a vented booth with no flame or spark near and wear the right respirator.",
+  "sources": [
+   {
+    "title": "High quality finishing with HVLP, Canadian Woodworking",
+    "url": "https://canadianwoodworking.com/techniques_and_tips/high-quality-finishing-with-hvlp/"
+   },
+   {
+    "title": "HVLP for spraying shellac, Paul Sellers",
+    "url": "https://paulsellers.com/2017/05/hvlp-spraying-shellac/"
+   },
+   {
+    "title": "29 CFR 1910.107, Spray finishing, OSHA",
+    "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.107"
+   }
+  ]
+ },
+ {
+  "id": "rotary-veneer-lathe",
+  "name": "rotary veneer lathe",
+  "also": [
+   "peeling lathe",
+   "Furnierschälmaschine"
+  ],
+  "gloss": "peels a log into a sheet",
+  "group": "veneer-machines",
+  "use": "Peels a log into one long sheet of veneer, mostly for plywood.",
+  "parts": [
+   "spindles",
+   "log",
+   "long knife",
+   "pressure bar",
+   "knife carriage",
+   "conveyor"
+  ],
+  "how": "The log turns against a long fixed knife. The knife moves in slowly, and the wood comes off like paper from a roll. A pressure bar close to the edge presses on the wood and helps to keep the sheet whole.",
+  "variants": "A spindleless lathe does not hold the log by its ends and can peel it to a smaller core.",
+  "safety": "The turning log and the long knife can crush or cut, so guard the cutting area and stop the machine before clearing broken sheets.",
+  "uncertain": "One maker claims to have brought it out in 1870. No independent date was found.",
+  "sources": [
+   {
+    "title": "Lathe, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Lathe"
+   },
+   {
+    "title": "A guide to manufacturing rotary veneer from small logs, Queensland Government",
+    "url": "https://era.dpi.qld.gov.au/id/eprint/5799/1/A%20guide%20to%20manufacturing%20rotary%20veneer%20ad%20products%20from%20small%20logs.pdf"
+   },
+   {
+    "title": "Furnierschälmaschinen, Lueger (1904)",
+    "url": "http://www.zeno.org/Lueger-1904/A/Furniersch%C3%A4lmaschinen"
+   },
+   {
+    "title": "Techniques for Peeling, Slicing, and Drying Veneer, USDA Forest Products Laboratory (1974)",
+    "url": "https://www.fpl.fs.usda.gov/documnts/fplrp/fplrp228.pdf"
+   },
+   {
+    "title": "29 CFR 1910.212, General requirements for all machines, OSHA",
+    "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.212"
+   }
+  ]
+ },
+ {
+  "id": "veneer-slicer",
+  "name": "veneer slicer",
+  "also": [
+   "slicing machine",
+   "Furniermessermaschine"
+  ],
+  "gloss": "cuts flat sheets from a flitch",
+  "group": "veneer-machines",
+  "use": "Cuts thin decorative veneer with the same figure as sawn boards.",
+  "parts": [
+   "frame",
+   "dogs",
+   "flitch",
+   "long knife",
+   "pressure bar",
+   "feed"
+  ],
+  "how": "A squared part of a log, called a flitch, is heated and clamped to a heavy frame. The frame moves it up and down against a fixed knife and one sheet comes off at each stroke. The sheets are kept in order so that the figure can be matched.",
+  "variants": "In half-round slicing the flitch turns past the knife. This gives wider sheets.",
+  "safety": "The knife is long and very sharp, so OSHA requires guards on veneer slicer and clipper knives that keep fingers from getting under the blade.",
+  "sources": [
+   {
+    "title": "Manufacturing Fine Hardwood Face Veneers, Purdue Extension",
+    "url": "https://www.extension.purdue.edu/extmedia/fnr/fnr-240.pdf"
+   },
+   {
+    "title": "Quality Hardwood Veneer, University of Tennessee Extension",
+    "url": "https://fwf.tennessee.edu/wp-content/uploads/sites/24/2022/03/PB1744.pdf"
+   },
+   {
+    "title": "Techniques for Peeling, Slicing, and Drying Veneer, USDA Forest Products Laboratory (1974)",
+    "url": "https://www.fpl.fs.usda.gov/documnts/fplrp/fplrp228.pdf"
+   },
+   {
+    "title": "Veneer Cutters and Wringers, UpCodes",
+    "url": "https://up.codes/s/veneer-cutters-and-wringers"
+   },
+   {
+    "title": "29 CFR 1910.213, Woodworking machinery requirements, OSHA",
+    "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.213"
+   }
+  ]
+ },
+ {
+  "id": "veneer-saw-mill",
+  "name": "veneer saw mill",
+  "also": [
+   "segment veneer saw"
+  ],
+  "gloss": "huge saw of thin segments",
+  "group": "veneer-machines",
+  "use": "Sawed veneer from logs before knife-cut veneer became usual.",
+  "parts": [
+   "large wheel",
+   "saw segments",
+   "carriage",
+   "log clamps"
+  ],
+  "how": "Saw segments were fixed round the rim of a large cast wheel. The log was moved past the saw and a thin sheet came off. Worn segments could be changed one by one.",
+  "size": "Saws at the Battersea mill were about 5500 mm (18 ft) and 2700 mm (9 ft) across.",
+  "safety": "The open rim of a saw this size could cut or throw wood; today a circular saw must be covered by a hood outside the cut.",
+  "origin": "Marc Brunel's mill at Battersea, London, from about 1808.",
+  "sources": [
+   {
+    "title": "Survey of London, Battersea, chapter 8 (draft)",
+    "url": "https://www.ucl.ac.uk/bartlett/architecture/sites/bartlett/files/49.8._industry_chapter.pdf"
+   },
+   {
+    "title": "Marc Brunel, Stories of Inventors and Discoverers (1860)",
+    "url": "https://todayinsci.com/B/Brunel_Marc/BrunelMarc-StoriesOfInventorsAndDiscoverers(1860).htm"
+   },
+   {
+    "title": "Brunel, designs for a machine to cut furniture veneers, Bonhams",
+    "url": "https://www.bonhams.com/auction/24116/lot/83/brunel-marc-isambard-autograph-watercolour-designs-for-a-machine-to-cut-furniture-veneers-c1808/"
+   },
+   {
+    "title": "29 CFR 1910.213, Woodworking machinery requirements, OSHA",
+    "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.213"
+   }
+  ]
+ },
+ {
+  "id": "veneer-clipper",
+  "name": "veneer clipper",
+  "gloss": "chops the sheet to width",
+  "group": "veneer-machines",
+  "use": "Cuts the long sheet from the veneer lathe to size and cuts out bad places.",
+  "parts": [
+   "feed table",
+   "long knife",
+   "anvil",
+   "drive",
+   "guard"
+  ],
+  "how": "The sheet moves under a long knife. The knife drops fast and cuts across it. Then the sheet moves on for the next cut.",
+  "safety": "The knife is long and very sharp, so OSHA requires guards on veneer slicer and clipper knives that keep fingers from getting under the blade.",
+  "uncertain": "The sources name the machine and its guards but say little about how it is built.",
+  "sources": [
+   {
+    "title": "Techniques for Peeling, Slicing, and Drying Veneer, USDA Forest Products Laboratory (1974)",
+    "url": "https://www.fpl.fs.usda.gov/documnts/fplrp/fplrp228.pdf"
+   },
+   {
+    "title": "Veneer Cutters and Wringers, UpCodes",
+    "url": "https://up.codes/s/veneer-cutters-and-wringers"
+   },
+   {
+    "title": "29 CFR 1910.213, eCFR",
+    "url": "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1910/subpart-O/section-1910.213"
+   }
+  ]
+ },
+ {
+  "id": "veneer-guillotine",
+  "name": "veneer guillotine",
+  "also": [
+   "Furnierpaketschere",
+   "veneer pack cutter"
+  ],
+  "gloss": "cuts straight edges on a pack",
+  "group": "veneer-machines",
+  "use": "Cuts straight clean edges on a pack of veneer sheets, ready for joining side by side.",
+  "parts": [
+   "table",
+   "back stop",
+   "pressure beam",
+   "knife",
+   "two-hand controls"
+  ],
+  "how": "A pack of sheets is laid under a beam that presses it flat. A long knife comes down and cuts the whole pack at once. The edges are then good enough to join.",
+  "variants": "A single-knife machine cuts one edge at a time. Some machines have more knives and trim several edges.",
+  "safety": "It can cut off fingers, so power guillotines need two-hand controls or an automatic guard that clears the hands.",
+  "sources": [
+   {
+    "title": "Casati veneer guillotine, splicing and stitching machines, NEY",
+    "url": "https://www.ney.co.uk/machines/05-foil/06-casati.html"
+   },
+   {
+    "title": "Kuper, Stiles Machinery",
+    "url": "https://stilesmachinery.com/brand/kuper/"
+   },
+   {
+    "title": "Veneering Equipment, WOODWEB",
+    "url": "https://www.woodweb.com/knowledge_base/Veneering_Equipment.html"
+   },
+   {
+    "title": "Furnierzusammensetzmaschine, Surplex",
+    "url": "https://www.surplex.com/de/c/holzbearbeitung/holzoberflachenbehandlung/furniersplei%C3%9Fmaschinen/0a4cd733-9f94-4949-9b30-59b7f642f3e3"
+   },
+   {
+    "title": "Veneer Cutters and Wringers, UpCodes",
+    "url": "https://up.codes/s/veneer-cutters-and-wringers"
+   }
+  ]
+ },
+ {
+  "id": "veneer-splicer",
+  "name": "veneer splicer",
+  "also": [
+   "veneer jointing machine"
+  ],
+  "gloss": "glues veneer edge to edge",
+  "group": "veneer-machines",
+  "use": "Joins narrow sheets into one wide sheet with an almost invisible joint.",
+  "parts": [
+   "feed",
+   "guide",
+   "glued edge",
+   "heater",
+   "pressure rollers"
+  ],
+  "how": "Glue is put on the straight edges first. Two sheets run through side by side and are pushed together. Heat sets the glue as they pass.",
+  "safety": "Heated parts burn and the feed can trap fingers, so keep guards on the feed and let the machine cool before cleaning.",
+  "sources": [
+   {
+    "title": "Casati veneer guillotine, splicing and stitching machines, NEY",
+    "url": "https://www.ney.co.uk/machines/05-foil/06-casati.html"
+   },
+   {
+    "title": "Kuper, Stiles Machinery",
+    "url": "https://stilesmachinery.com/brand/kuper/"
+   },
+   {
+    "title": "Veneering Equipment, WOODWEB",
+    "url": "https://www.woodweb.com/knowledge_base/Veneering_Equipment.html"
+   },
+   {
+    "title": "US6347656, Veneer-jointing machine",
+    "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/6347656"
+   },
+   {
+    "title": "29 CFR 1910.213, Woodworking machinery requirements, OSHA",
+    "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.213"
+   }
+  ]
+ },
+ {
+  "id": "veneer-stitcher",
+  "name": "veneer stitcher",
+  "also": [
+   "zigzag veneer machine",
+   "Furnierzusammensetzmaschine"
+  ],
+  "gloss": "zigzag of glue thread",
+  "group": "veneer-machines",
+  "use": "Holds sheets of veneer side by side until they are pressed.",
+  "parts": [
+   "feed rollers",
+   "guide",
+   "thread reel",
+   "heated thread guide",
+   "pressure wheel"
+  ],
+  "how": "Two sheets pass side by side under a heated thread guide. The guide swings and lays a thin thread of hot glue in a zigzag over the joint. The thread is sanded off later or turned to the inside before pressing.",
+  "safety": "The thread guide is hot and the rollers can pinch, so keep fingers behind the feed guides.",
+  "sources": [
+   {
+    "title": "Furnierzusammensetzmaschine, Surplex",
+    "url": "https://www.surplex.com/de/c/holzbearbeitung/holzoberflachenbehandlung/furniersplei%C3%9Fmaschinen/0a4cd733-9f94-4949-9b30-59b7f642f3e3"
+   },
+   {
+    "title": "Casati veneer guillotine, splicing and stitching machines, NEY",
+    "url": "https://www.ney.co.uk/machines/05-foil/06-casati.html"
+   },
+   {
+    "title": "Veneering Equipment, WOODWEB",
+    "url": "https://www.woodweb.com/knowledge_base/Veneering_Equipment.html"
+   },
+   {
+    "title": "Kuper, Stiles Machinery",
+    "url": "https://stilesmachinery.com/brand/kuper/"
+   },
+   {
+    "title": "29 CFR 1910.213, Woodworking machinery requirements, OSHA",
+    "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.213"
+   }
+  ]
+ },
+ {
+  "id": "glue-spreader",
+  "name": "glue spreader",
+  "also": [
+   "glue roller machine"
+  ],
+  "gloss": "rollers coat a panel with glue",
+  "group": "veneer-machines",
+  "use": "Puts an even coat of glue on panels, cores and veneer before pressing.",
+  "parts": [
+   "rubber glue roller",
+   "doctor roller",
+   "lower roller",
+   "glue trough",
+   "gap screws",
+   "motor"
+  ],
+  "how": "The panel passes between rollers. A rubber roller carries the glue. A second roller, the doctor roller, sits close to it, and the gap between them sets how thick the glue is. Wash the rollers before the glue sets.",
+  "variants": "A two-roller machine coats one side. A four-roller machine coats both sides in one pass.",
+  "safety": "Rollers can pull in a hand, so OSHA requires a half-round guard over the feed rolls that comes within 3/8 inch (10 mm) of the stock.",
+  "sources": [
+   {
+    "title": "Glue Spreaders, WOODWEB",
+    "url": "https://woodweb.com/knowledge_base/Glue_Spreaders.html"
+   },
+   {
+    "title": "Glue Spreader, Veneer Systems",
+    "url": "https://veneersystems.com/product/glue-spreader/"
+   },
+   {
+    "title": "29 CFR 1910.213, eCFR",
+    "url": "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1910/subpart-O/section-1910.213"
+   },
+   {
+    "title": "29 CFR 1910.213, Woodworking machinery requirements, OSHA",
+    "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.213"
+   }
+  ]
+ },
+ {
+  "id": "veneer-screw-press",
+  "name": "veneer screw press",
+  "also": [
+   "shop-made veneer press"
+  ],
+  "gloss": "screws press a flat stack",
+  "group": "presses",
+  "use": "Presses veneer on flat panels in a small shop without heat.",
+  "parts": [
+   "frame posts",
+   "cross beams",
+   "press screws",
+   "platens",
+   "slightly curved bearers"
+  ],
+  "how": "The glued panel lies between two flat stiff boards. Screws in a frame press down through strong bearers. Tighten from the middle outward and look for a bead of glue all round the edge. Leave it until the glue is dry.",
+  "variants": "Bearers with a slight curve give pressure in the middle first. Threaded rods or clamps can take the place of press screws.",
+  "safety": "The frame can break if it is overloaded and fingers can be pinched, so tighten evenly by hand and keep hands out of the stack.",
+  "sources": [
+   {
+    "title": "How to Make a Shop-Made Veneer Press, Rockler",
+    "url": "https://www.rockler.com/learn/shop-made-veneer-press"
+   },
+   {
+    "title": "Workshop Veneer Press, Newton Makes",
+    "url": "https://www.newtonmakes.com/blog/workshop-veneer-press"
+   },
+   {
+    "title": "29 CFR 1910.212, General requirements for all machines, OSHA",
+    "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.212"
+   }
+  ]
+ },
+ {
+  "id": "vacuum-press",
+  "name": "vacuum press",
+  "also": [
+   "vacuum bag press",
+   "vacuum bag"
+  ],
+  "gloss": "air does the pressing",
+  "group": "presses",
+  "use": "Presses veneer on flat or curved work and holds bent laminations on a form.",
+  "parts": [
+   "vacuum pump",
+   "plastic bag",
+   "hose",
+   "valve",
+   "bag seal",
+   "platen"
+  ],
+  "how": "The glued work goes in an airtight bag. A pump sucks the air out and the air outside presses on all of it evenly. Leave it under vacuum until the glue has set.",
+  "variants": "A small kit uses a hand pump and a one-way valve in place of an electric pump.",
+  "safety": "Hollow or weak forms can collapse under the pressure, so support them well, and keep the pump belt covered.",
+  "sources": [
+   {
+    "title": "Applying Veneer with a Vacuum Bag, WoodWorkers Guild of America",
+    "url": "https://www.wwgoa.com/video/applying-veneer-with-a-vacuum-bag-004758/"
+   },
+   {
+    "title": "Thin Air Press Vacuum Bag Kit, Rockler",
+    "url": "https://www.rockler.com/roarockit-thin-air-press-vacuum-bag-kit-26-x-28"
+   },
+   {
+    "title": "Membrane Press vs Traditional Press, UK Woodworking Machinery",
+    "url": "https://www.ukwoodworkingmachinery.co.uk/post/membrane-press-vs-traditional-press-which-is-better"
+   },
+   {
+    "title": "29 CFR 1910.212, General requirements for all machines, OSHA",
+    "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.212"
+   }
+  ]
+ },
+ {
+  "id": "hot-press",
+  "name": "hot press",
+  "also": [
+   "hydraulic veneer press"
+  ],
+  "gloss": "heated plates press flat panels",
+  "group": "presses",
+  "use": "Presses veneer or laminate on many flat panels in a short time.",
+  "parts": [
+   "heated platens",
+   "hydraulic cylinders",
+   "frame",
+   "pressure gauge",
+   "thermostat",
+   "safety bar"
+  ],
+  "how": "The panel goes between two flat metal plates heated by oil, water, steam or electricity. Hydraulic cylinders close them. The heat makes the glue set fast, so the next panel can go in soon.",
+  "variants": "A cold press is built in the same way but has no heat, so the work stays in it longer.",
+  "safety": "The plates crush and burn, so keep hands out while loading, use the safety bar and wear heat-proof gloves.",
+  "sources": [
+   {
+    "title": "How to Choose the Right Veneer Press, UK Woodworking Machinery",
+    "url": "https://www.ukwoodworkingmachinery.co.uk/post/how-to-choose-the-right-veneer-press-for-your-workshop"
+   },
+   {
+    "title": "Woodworking hot press machines, Italpresse",
+    "url": "https://www.italpresse.com/en/woodworking-presses/woodworking-hot-press-machines/"
+   },
+   {
+    "title": "Membrane Press vs Traditional Press, UK Woodworking Machinery",
+    "url": "https://www.ukwoodworkingmachinery.co.uk/post/membrane-press-vs-traditional-press-which-is-better"
+   },
+   {
+    "title": "29 CFR 1910.212, General requirements for all machines, OSHA",
+    "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.212"
+   }
+  ]
+ },
+ {
+  "id": "membrane-press",
+  "name": "membrane press",
+  "gloss": "stretches foil over shaped doors",
+  "group": "presses",
+  "use": "Covers shaped parts, such as moulded panels, with foil or veneer.",
+  "parts": [
+   "lower table",
+   "heated top plate",
+   "rubber membrane",
+   "vacuum pump",
+   "air pressure line",
+   "frame"
+  ],
+  "how": "The glued parts lie on the table with foil above them. The foil is heated until it is soft. Vacuum and warm air under pressure push it down over the edges and into the grooves. On some presses a rubber sheet does the pressing.",
+  "variants": "It handles curves that a flat press cannot, but each cycle is longer.",
+  "safety": "Hands can be crushed as the press closes, so keep everyone clear of the opening and use the guards or two-hand controls fitted.",
+  "sources": [
+   {
+    "title": "US5820724, Membrane press, work base, and elevating assembly",
+    "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/5820724"
+   },
+   {
+    "title": "Membrane Press vs Traditional Press, UK Woodworking Machinery",
+    "url": "https://www.ukwoodworkingmachinery.co.uk/post/membrane-press-vs-traditional-press-which-is-better"
+   },
+   {
+    "title": "How to Choose the Right Veneer Press, UK Woodworking Machinery",
+    "url": "https://www.ukwoodworkingmachinery.co.uk/post/how-to-choose-the-right-veneer-press-for-your-workshop"
+   },
+   {
+    "title": "29 CFR 1910.212, General requirements for all machines, OSHA",
+    "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.212"
+   }
+  ]
+ },
+ {
+  "id": "frame-press",
+  "name": "frame press",
+  "also": [
+   "frame clamp",
+   "door clamp",
+   "Rahmenpresse"
+  ],
+  "gloss": "squares and squeezes door frames",
+  "group": "presses",
+  "use": "Presses glued door, window and cabinet frames tight, flat and square.",
+  "parts": [
+   "steel frame",
+   "fixed fences",
+   "moving beams",
+   "cylinders",
+   "face clamps",
+   "controls"
+  ],
+  "how": "The glued frame is laid against two fences that are square to each other. Air or oil cylinders push beams against the other two sides. The joints close and the frame comes out square.",
+  "safety": "Hands can be crushed as the press closes, so keep everyone clear of the opening and use the guards or two-hand controls fitted.",
+  "sources": [
+   {
+    "title": "Hydraulic Frame Presses, Soukup America",
+    "url": "https://soukupamerica.com/products/clamping-squaring-equipment/fp-frame-press"
+   },
+   {
+    "title": "Clamping & Assembly Machines, Scott+Sargeant",
+    "url": "https://www.scosarg.com/new-machines/assembly/clamping-machines"
+   },
+   {
+    "title": "Case Clamps for Cabinet Assembly, Würth Baer Machinery",
+    "url": "https://www.wurthbaermachinery.com/case-clamps-for-cabinet-assembly/"
+   },
+   {
+    "title": "29 CFR 1910.212, General requirements for all machines, OSHA",
+    "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.212"
+   }
+  ]
+ },
+ {
+  "id": "case-clamp",
+  "name": "case clamp",
+  "also": [
+   "carcase press",
+   "carcase cramp",
+   "Korpuspresse"
+  ],
+  "gloss": "squeezes a whole cabinet",
+  "group": "presses",
+  "use": "Presses a glued cabinet together from the top and the sides in one step.",
+  "parts": [
+   "frame",
+   "fixed base",
+   "moving top beam",
+   "moving side beam",
+   "pressure pads",
+   "cylinders or motor"
+  ],
+  "how": "The cabinet is put together with glue and set in the machine. Beams move in from the top and the side and press all joints at once. The square frame of the machine pulls the cabinet square.",
+  "variants": "Oil pressure is strong but can leak on the work. Air is clean but less even. Others are driven by an electric motor. Long lines have a conveyor through the press.",
+  "safety": "Hands can be crushed as the press closes, so keep everyone clear of the opening and use the guards or two-hand controls fitted.",
+  "sources": [
+   {
+    "title": "Case Clamps for Cabinet Assembly, Würth Baer Machinery",
+    "url": "https://www.wurthbaermachinery.com/case-clamps-for-cabinet-assembly/"
+   },
+   {
+    "title": "The Right Case Clamp, Woodworking Network",
+    "url": "https://www.woodworkingnetwork.com/magazine/right-case-clamp-makes-sure-your-cabinets-are-all-square"
+   },
+   {
+    "title": "Clamping & Assembly Machines, Scott+Sargeant",
+    "url": "https://www.scosarg.com/new-machines/assembly/clamping-machines"
+   },
+   {
+    "title": "29 CFR 1910.212, General requirements for all machines, OSHA",
+    "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.212"
+   }
+  ]
+ },
+ {
+  "id": "rf-gluer",
+  "name": "radio-frequency gluing press",
+  "also": [
+   "RF press",
+   "high-frequency press"
+  ],
+  "gloss": "radio waves cure the glue",
+  "group": "presses",
+  "use": "Sets the glue in edge-glued panels and other glued parts in seconds or minutes.",
+  "parts": [
+   "generator",
+   "electrodes",
+   "press frame",
+   "cylinders",
+   "shield",
+   "controls"
+  ],
+  "how": "The glued part is pressed between or beside metal plates. A radio-frequency field between the plates heats the glue line. The glue sets while the part is still in the press.",
+  "size": "Common machines work at about 27 MHz.",
+  "safety": "The electrodes can burn and arc, so keep the shields closed, keep metal out of the press and follow the maker's rules.",
+  "sources": [
+   {
+    "title": "Radio-Frequency Heating Applied to Wood Gluing, IEEE",
+    "url": "https://ieeexplore.ieee.org/document/1694590/"
+   },
+   {
+    "title": "Radio Frequency Gluing Technique for Wood-to-Wood Bonding: Review",
+    "url": "https://www.scirp.org/journal/paperinformation?paperid=125052"
+   },
+   {
+    "title": "Wood bending press, Ormamacchine",
+    "url": "https://www.ormamacchine.it/en/wood-press/bending-presses/"
+   },
+   {
+    "title": "29 CFR 1910.212, General requirements for all machines, OSHA",
+    "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.212"
+   }
+  ]
+ },
+ {
+  "id": "edgebander",
+  "name": "edgebander",
+  "also": [
+   "edge banding machine",
+   "Kantenanleimmaschine"
+  ],
+  "gloss": "glues a strip on panel edges",
+  "group": "bending-machines",
+  "use": "Covers the raw edges of plywood and board panels with strips of plastic, veneer or wood.",
+  "parts": [
+   "feed track",
+   "glue pot",
+   "pressure rollers",
+   "end saws",
+   "top and bottom trimmers",
+   "scrapers",
+   "buffing wheels"
+  ],
+  "how": "The panel moves through on a track. A roller puts hot glue on the edge or the strip, and rollers press the strip on. Small saws cut the ends. Cutters trim the top and bottom flush, and scrapers and buffers clean the edge.",
+  "variants": "Some machines have no glue pot. They blow hot air on a strip that already has a thin glue layer.",
+  "safety": "The glue pot burns and moving trimmers cut, so keep the hood shut and isolate the machine before clearing a jam.",
+  "sources": [
+   {
+    "title": "What Does an Edgebander Do?, Framatech",
+    "url": "https://www.framatech.com/blogs/the-ultimate-edgebanding-resource-hub/what-does-an-edgebander-do"
+   },
+   {
+    "title": "Guide to Edgebanders, Würth Machinery",
+    "url": "https://www.wurthmachinery.com/blog/guide-to-edgebanders/"
+   },
+   {
+    "title": "Woodworking industry case studies, HSE",
+    "url": "https://www.hse.gov.uk/woodworking/casestudies.htm"
+   },
+   {
+    "title": "29 CFR 1910.213, Woodworking machinery requirements, OSHA",
+    "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.213"
+   }
+  ]
+ },
+ {
+  "id": "portable-edgebander",
+  "name": "hand-held edgebander",
+  "also": [
+   "portable edge bander"
+  ],
+  "gloss": "glues edging on curves",
+  "group": "bending-machines",
+  "use": "Puts edging on curved panels and on a few parts at a time.",
+  "parts": [
+   "handle",
+   "glue pot or heater",
+   "strip feed",
+   "pressure roller",
+   "guide",
+   "trigger"
+  ],
+  "how": "A strip runs through the tool. Glue is melted on it, or heat softens glue that is already there. The worker pushes the tool along the edge, or fixes the tool to a table and moves the panel.",
+  "safety": "The glue is about 120 to 200 degrees Celsius, so wear gloves that resist heat and unplug it before cleaning.",
+  "sources": [
+   {
+    "title": "US4597821, Portable edge bander for hand held and table mounted operation",
+    "url": "https://patents.justia.com/patent/4597821"
+   },
+   {
+    "title": "CBC.E Portable Edge Bander, Burns Tools",
+    "url": "https://www.burnstools.com/cbc-e-maksiwa-portable-edgebander"
+   },
+   {
+    "title": "What Does an Edgebander Do?, Framatech",
+    "url": "https://www.framatech.com/blogs/the-ultimate-edgebanding-resource-hub/what-does-an-edgebander-do"
+   },
+   {
+    "title": "Woodworking industry case studies, HSE",
+    "url": "https://www.hse.gov.uk/woodworking/casestudies.htm"
+   }
+  ]
+ },
+ {
+  "id": "steam-bending-machine",
+  "name": "steam bending machine",
+  "also": [
+   "Holzbiegemaschine"
+  ],
+  "gloss": "bends hot wood round a form",
+  "group": "bending-machines",
+  "use": "Bends steamed solid wood for chair backs, arms and hoops.",
+  "parts": [
+   "steam chest",
+   "boiler",
+   "form",
+   "tension strap",
+   "bending arms"
+  ],
+  "how": "The wood is steamed until it is soft. A metal strap is fixed along its outside face. The machine pulls the wood and strap round a form, and the strap stops the outer fibres from stretching and breaking. The piece dries on the form until it keeps the shape.",
+  "safety": "Steam scalds and a strap under load can spring back, so wear long gloves, stand clear of the strap and open the steam chest away from you.",
+  "origin": "One maker says that Michael Thonet first used steam bending on a factory scale, around 1840.",
+  "uncertain": "Sources describe the method and the strap well but say little about the machine itself.",
+  "sources": [
+   {
+    "title": "Steam-bent wood, Winkler Holzbiegewerk",
+    "url": "https://www.woodbending.ch/de/Dampfgebogenes-Holz"
+   },
+   {
+    "title": "Steam bending, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Steam_bending"
+   },
+   {
+    "title": "Milled wood is not curved, Thonet",
+    "url": "https://www.thonet.de/en/magazine/history-brand/detail/milled-wood-is-not-curved-unless-you-bend-it"
+   },
+   {
+    "title": "29 CFR 1910.212, General requirements for all machines, OSHA",
+    "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.212"
+   }
+  ]
+ },
+ {
+  "id": "bending-press",
+  "name": "bending press",
+  "gloss": "presses wood between two moulds",
+  "group": "bending-machines",
+  "use": "Presses chair parts and other curved pieces to shape between moulds.",
+  "parts": [
+   "upper mould",
+   "lower mould",
+   "frame",
+   "hydraulic cylinder",
+   "RF generator"
+  ],
+  "how": "Soft steamed wood is laid on the lower mould. The upper mould comes down and forces it to the curve. A radio-frequency field heats and dries the wood before the press opens.",
+  "safety": "Hands can be crushed as the press closes, so keep everyone clear of the opening and use the guards or two-hand controls fitted.",
+  "uncertain": "The details come mostly from one maker, Ormamacchine.",
+  "sources": [
+   {
+    "title": "Wood bending press, Ormamacchine",
+    "url": "https://www.ormamacchine.it/en/wood-press/bending-presses/"
+   },
+   {
+    "title": "Steam-bent wood, Winkler Holzbiegewerk",
+    "url": "https://www.woodbending.ch/de/Dampfgebogenes-Holz"
+   },
+   {
+    "title": "Radio Frequency Gluing Technique for Wood-to-Wood Bonding: Review",
+    "url": "https://www.scirp.org/journal/paperinformation?paperid=125052"
+   },
+   {
+    "title": "29 CFR 1910.212, General requirements for all machines, OSHA",
+    "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.212"
+   }
+  ]
+ },
+ {
+  "id": "sash-saw-mill",
+  "name": "sash sawmill",
+  "also": [
+   "up-and-down sawmill",
+   "Venetian saw",
+   "Venezianer Gatter",
+   "scie battante",
+   "haut-fer"
+  ],
+  "gloss": "one blade in a moving frame",
+  "group": "mills",
+  "use": "Sawed logs into planks by water power. The blade goes up and down in a wooden frame.",
+  "parts": [
+   "water wheel",
+   "crank",
+   "connecting rod",
+   "sash frame",
+   "blade",
+   "log carriage",
+   "ratchet feed"
+  ],
+  "how": "A water wheel turns a crank. A rod from the crank moves the frame and its stretched blade up and down. A ratchet pushes the log carriage forward a little at each stroke. After each cut the carriage goes back and the log is moved over.",
+  "safety": "The saw can take a limb and the log can roll or be thrown, so guard all of the blade outside the cut and keep people out of line with it.",
+  "origin": "Leonardo da Vinci drew a crank-driven saw frame about 1480.",
+  "sources": [
+   {
+    "title": "Evolution of the Early Sawmill, Farm Collector",
+    "url": "https://www.farmcollector.com/equipment/sawmill-evolution-zmlz16julzhur/"
+   },
+   {
+    "title": "Die Venezianer Gattersäge, Lignorama",
+    "url": "https://www.lignorama.com/venezianer-gattersage-2/"
+   },
+   {
+    "title": "Head saw, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Head_saw"
+   },
+   {
+    "title": "scierie Lamboley, base Mérimée",
+    "url": "https://pop.culture.gouv.fr/notice/merimee/IA70000133"
+   },
+   {
+    "title": "29 CFR 1910.265, Sawmills, OSHA",
+    "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.265"
+   }
+  ]
+ },
+ {
+  "id": "gang-saw",
+  "name": "frame gang saw",
+  "also": [
+   "Vollgatter",
+   "Gattersäge",
+   "log frame",
+   "scie à cadre"
+  ],
+  "gloss": "many blades cut one log",
+  "group": "mills",
+  "use": "Cuts a whole log or squared timber into boards in one pass.",
+  "parts": [
+   "heavy frame",
+   "set of blades",
+   "spacers",
+   "crank and flywheels",
+   "feed rollers",
+   "log carriage"
+  ],
+  "how": "Many blades are stretched side by side in one frame that moves up and down. The log is fed through and all the boards come out together. The spacing is usually set before the log goes in, so it cannot be changed to avoid a fault in the wood.",
+  "variants": "A frame with one blade lying flat, called a Horizontalgatter, was used mainly for sawing veneer.",
+  "size": "One source gives up to 30 blades in a frame.",
+  "safety": "The saw can take a limb and the log can roll or be thrown, so guard all of the blade outside the cut and keep people out of line with it.",
+  "sources": [
+   {
+    "title": "Vollgatter / Vertikalgatter, Holzwurm-page",
+    "url": "http://www.holzwurm-page.de/technik/gatter/vollgatter.htm"
+   },
+   {
+    "title": "Säge und Sägemaschinen, Meyers (1905)",
+    "url": "http://www.zeno.org/Meyers-1905/B/Sage+und+S%C3%A4gemaschinen"
+   },
+   {
+    "title": "Head saw, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Head_saw"
+   },
+   {
+    "title": "29 CFR 1910.265, Sawmills, OSHA",
+    "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.265"
+   }
+  ]
+ },
+ {
+  "id": "circular-sawmill",
+  "name": "circular sawmill",
+  "also": [
+   "circular head saw",
+   "circular headrig"
+  ],
+  "gloss": "large round blade cuts logs",
+  "group": "mills",
+  "use": "Saws logs into boards and squared timber on farms and in small mills.",
+  "parts": [
+   "large circular saw",
+   "arbor",
+   "saw guides",
+   "log carriage",
+   "headblocks",
+   "dogs",
+   "track",
+   "belt drive"
+  ],
+  "how": "The log is held by dogs on a carriage that runs on rails. The carriage takes it past the saw and back. The sawyer moves the log over by the board thickness and cuts again. The log is turned to get the best faces.",
+  "variants": "A double mill has a second saw above the first for very large logs.",
+  "size": "The cut wastes about 6 to 8 mm (1/4 to 5/16 in) of wood.",
+  "safety": "The saw can take a limb and the log can roll or be thrown, so guard all of the blade outside the cut and keep people out of line with it.",
+  "origin": "Common in American mills from about 1860.",
+  "sources": [
+   {
+    "title": "Small Sawmill Operator's Manual, USDA Handbook 27",
+    "url": "https://www.govinfo.gov/content/pkg/GOVPUB-A-PURL-gpo17291/pdf/GOVPUB-A-PURL-gpo17291.pdf"
+   },
+   {
+    "title": "Head saw, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Head_saw"
+   },
+   {
+    "title": "The Evolution of Modern Band Saw Mills, D. Clint Prescott",
+    "url": "https://www.gutenberg.org/files/55863/55863-h/55863-h.htm"
+   },
+   {
+    "title": "29 CFR 1910.265, Sawmills, OSHA",
+    "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.265"
+   }
+  ]
+ },
+ {
+  "id": "band-headrig",
+  "name": "band headrig",
+  "also": [
+   "band mill",
+   "bandsaw headrig"
+  ],
+  "gloss": "tall band saw for big logs",
+  "group": "mills",
+  "use": "Makes the first cuts on large logs in a big mill and wastes less wood than a circular saw.",
+  "parts": [
+   "two large wheels",
+   "wide band saw",
+   "guides",
+   "log carriage",
+   "dogs",
+   "wheel covers"
+  ],
+  "how": "A wide steel band runs over two large wheels. The log goes past it on a powered carriage. The sawyer looks at each new face and chooses the next cut.",
+  "size": "The cut wastes about 3 to 5 mm (1/8 to 3/16 in).",
+  "safety": "A broken band can fly out, so the wheels must be enclosed and checked each month, and workers warned before it starts.",
+  "origin": "It spread in American mills in the 1880s and 1890s.",
+  "sources": [
+   {
+    "title": "The Evolution of Modern Band Saw Mills, D. Clint Prescott",
+    "url": "https://www.gutenberg.org/files/55863/55863-h/55863-h.htm"
+   },
+   {
+    "title": "Head saw, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Head_saw"
+   },
+   {
+    "title": "Whipsaw to up-and-down saw, The Wisconsin Logging Book",
+    "url": "https://www.rootsandrecall.com/york-county-sc/files/2015/12/Saw-Mill-History.pdf"
+   },
+   {
+    "title": "Sawmills eTool: Band Saws, OSHA",
+    "url": "https://www.osha.gov/etools/sawmills/log-breakdown-machinery-facilities/saws/band"
+   },
+   {
+    "title": "29 CFR 1910.265, Sawmills, OSHA",
+    "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.265"
+   }
+  ]
+ },
+ {
+  "id": "portable-bandsaw-mill",
+  "name": "portable bandsaw mill",
+  "also": [
+   "band sawmill",
+   "Blockbandsäge"
+  ],
+  "gloss": "small mill, saw moves along log",
+  "group": "mills",
+  "use": "Saws logs into boards where the tree fell or on a farm. One person can run it.",
+  "parts": [
+   "track bed",
+   "log clamps",
+   "saw head",
+   "narrow band",
+   "two wheels",
+   "blade guide",
+   "engine or motor"
+  ],
+  "how": "The log lies still on a low bed. The saw head carries a band that lies flat, and moves along the log. After each board the head is lowered. The thin band wastes little wood.",
+  "safety": "The band can break and fly out, so keep the covers shut, set the blade guide close to the log and stay out of line with the band.",
+  "origin": "Wood-Mizer began in the United States in 1982 with a mill of this kind.",
+  "sources": [
+   {
+    "title": "Blockbandsäge, German Wikipedia",
+    "url": "https://de.wikipedia.org/wiki/Blockbands%C3%A4ge"
+   },
+   {
+    "title": "Portable sawmill, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Portable_sawmill"
+   },
+   {
+    "title": "Wood-Mizer history, VintageMachinery",
+    "url": "http://vintagemachinery.org/mfgindex/detail.aspx?id=12739"
+   },
+   {
+    "title": "Sawmills eTool: Band Saws, OSHA",
+    "url": "https://www.osha.gov/etools/sawmills/log-breakdown-machinery-facilities/saws/band"
+   }
+  ]
+ },
+ {
+  "id": "chainsaw-mill",
+  "name": "chainsaw mill",
+  "also": [
+   "Alaskan mill",
+   "slabbing mill"
+  ],
+  "gloss": "frame turns chainsaw into a mill",
+  "group": "mills",
+  "use": "Saws slabs from a log where it lies.",
+  "parts": [
+   "chainsaw",
+   "clamp frame",
+   "two guide rails",
+   "height posts",
+   "handle",
+   "starting rail or ladder"
+  ],
+  "how": "A frame is clamped on the bar and holds it level at a set distance below two rails. A ladder or straight boards fixed on the log guide the first cut. After that the frame slides on the flat face just cut.",
+  "safety": "The saw runs at full power for a long time close to your face, so wear ear, eye and leg protection and a mask, and keep clear of the bar ends.",
+  "sources": [
+   {
+    "title": "How To Use An Alaskan Saw Mill, Madsen's",
+    "url": "https://www.madsens1.com/how-to-use-an-alaskan-saw-mill"
+   },
+   {
+    "title": "Milling Lumber with a Chainsaw Mill, Popular Woodworking",
+    "url": "https://www.popularwoodworking.com/techniques/milling-lumber-with-a-chainsaw-mill/"
+   },
+   {
+    "title": "Working with chainsaws, HSE",
+    "url": "https://www.hse.gov.uk/treework/safety-topics/chainsaw-operator.htm"
+   },
+   {
+    "title": "29 CFR 1910.243, Guarding of portable powered tools, OSHA",
+    "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.243"
+   }
+  ]
+ },
+ {
+  "id": "swingblade-mill",
+  "name": "swingblade sawmill",
+  "also": [
+   "swing-blade mill",
+   "Lucas mill"
+  ],
+  "gloss": "one blade cuts flat and upright",
+  "group": "mills",
+  "use": "Saws squared boards straight from the log without turning it. The mill can be carried to the log.",
+  "parts": [
+   "frame rails",
+   "carriage",
+   "circular blade",
+   "swing gearbox",
+   "engine",
+   "height winches"
+  ],
+  "how": "One circular blade makes a flat cut. Then it swings through 90 degrees and makes an upright cut. The two cuts meet and a finished board comes free.",
+  "safety": "The saw can take a limb and the log can roll or be thrown, so guard all of the blade outside the cut and keep people out of line with it.",
+  "sources": [
+   {
+    "title": "Swingblade sawmill, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Swingblade_sawmill"
+   },
+   {
+    "title": "Circular Swing-Blade Mills, Lucas Mill",
+    "url": "https://www.lucasmill.com/Portable-Timber-Sawmills/Circular-Swing-Blade-Mills"
+   },
+   {
+    "title": "29 CFR 1910.265, Sawmills, OSHA",
+    "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.265"
+   }
+  ]
+ },
+ {
+  "id": "chipping-canter",
+  "name": "chipping canter",
+  "also": [
+   "chipper canter",
+   "chip-n-saw",
+   "Profilzerspaner"
+  ],
+  "gloss": "turns small logs into squared blocks",
+  "group": "mills",
+  "use": "Squares small logs in one fast pass in large mills.",
+  "parts": [
+   "infeed",
+   "chipping heads",
+   "knives",
+   "centring rollers",
+   "saw section",
+   "chip conveyor"
+  ],
+  "how": "The log goes between chipping heads that cut away the round sides as clean chips. What is left is a squared block called a cant. Saws after the heads can cut it into boards.",
+  "size": "One source gives logs up to 500 mm across.",
+  "safety": "Fast heads and feed rollers can kill, so the line runs behind guards and must be locked off before anyone clears a jam.",
+  "sources": [
+   {
+    "title": "US20060144471A1, Small log chipper canter",
+    "url": "https://patents.google.com/patent/US20060144471A1/en"
+   },
+   {
+    "title": "Zerspaneranlage, Wood Tec Pedia",
+    "url": "https://wtp.hoechsmann.com/en/lexikon/36692/zerspaneranlage"
+   },
+   {
+    "title": "29 CFR 1910.265, Sawmills, OSHA",
+    "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.265"
+   }
+  ]
+ },
+ {
+  "id": "shingle-mill",
+  "name": "shingle mill",
+  "also": [
+   "shingle saw",
+   "shingle machine"
+  ],
+  "gloss": "saws tapered roof shingles",
+  "group": "mills",
+  "use": "Saws thin tapered shingles from short blocks of wood.",
+  "parts": [
+   "upright circular saw",
+   "block carriage",
+   "clamp dogs",
+   "tilting feed",
+   "belt pulley"
+  ],
+  "how": "A short block is clamped in a carriage beside a large saw. The carriage passes the saw and comes back. It rocks the block on each cut, so one end of the shingle is thick and the other thin.",
+  "safety": "The operator's hands pass close to an open saw, so guard the saw outside the cut and never reach across the teeth.",
+  "origin": "Many designs date from the 1850s and 1860s. The Lane mill was patented in 1878.",
+  "sources": [
+   {
+    "title": "Lane shingle mill, Ledyard Up-Down Sawmill",
+    "url": "https://www.ledyardsawmill.org/exhibits/lane-shingle-mill"
+   },
+   {
+    "title": "Vintage shingle sawmill powered by a Case steam engine, The Fence Post",
+    "url": "https://www.thefencepost.com/news/vintage-shingle-sawmill-powered-by-a-case-steam-engine/"
+   },
+   {
+    "title": "The Shingle Sawing Machine in British Columbia 1901 to 1925",
+    "url": "https://journals.lib.unb.ca/index.php/MCR/article/download/17070/22909?inline=1"
+   },
+   {
+    "title": "29 CFR 1910.265, Sawmills, OSHA",
+    "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.265"
+   }
+  ]
+ },
+ {
+  "id": "clapboard-mill",
+  "name": "clapboard mill",
+  "also": [
+   "radial clapboard saw"
+  ],
+  "gloss": "saws wedges round the log",
+  "group": "mills",
+  "use": "Saws wedge-shaped siding boards from a log so that every board has upright grain.",
+  "parts": [
+   "log centres",
+   "index wheel",
+   "circular saw",
+   "carriage",
+   "rails"
+  ],
+  "how": "A short log is held between centres and first made round. A saw runs along it and cuts in toward the middle. The log is turned a little and the next cut is made, like cutting a cake.",
+  "safety": "The saw can take a limb and the log can roll or be thrown, so guard all of the blade outside the cut and keep people out of line with it.",
+  "uncertain": "The details come from forum posts by people who own or built such mills.",
+  "sources": [
+   {
+    "title": "Clapboard mill (radially sawn), Forestry Forum",
+    "url": "https://forestryforum.com/board/index.php?topic=111914.0"
+   },
+   {
+    "title": "Clapboards, Fine Homebuilding forum",
+    "url": "https://www.finehomebuilding.com/forum/clapboards-2"
+   },
+   {
+    "title": "29 CFR 1910.265, Sawmills, OSHA",
+    "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.265"
+   }
+  ]
+ },
+ {
+  "id": "board-edger",
+  "name": "board edger",
+  "also": [
+   "lumber edger"
+  ],
+  "gloss": "trims the rough edges off boards",
+  "group": "mill-other",
+  "use": "Cuts both rough edges off a sawn board and makes the sides parallel. It can also split wide pieces.",
+  "parts": [
+   "feed rollers",
+   "arbor",
+   "two or more circular saws",
+   "shifting guides",
+   "table",
+   "kickback fingers"
+  ],
+  "how": "Rollers pull the board through two or more circular saws. The saws are set closer or farther apart to get the widest clear board.",
+  "variants": "In a gang edger the saws are fixed. In a shifting edger each saw can move.",
+  "safety": "Boards and slivers can be thrown back with great force, so it needs kickback fingers and no one may stand in line with the feed.",
+  "sources": [
+   {
+    "title": "Lumber edger, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Lumber_edger"
+   },
+   {
+    "title": "Sawmill Process Begins with Bucking, Debarking, TimberLine",
+    "url": "https://timberlinemag.com/2004/10/01/sawmill-process-begins-with-bucking-debarking/"
+   },
+   {
+    "title": "Sawmills eTool: Edgers, OSHA",
+    "url": "https://www.osha.gov/etools/sawmills/log-breakdown-machinery-facilities/saws/edgers"
+   },
+   {
+    "title": "29 CFR 1910.265, Sawmills, OSHA",
+    "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.265"
+   }
+  ]
+ },
+ {
+  "id": "trim-saw",
+  "name": "trim saw",
+  "also": [
+   "trimmer",
+   "board trimmer"
+  ],
+  "gloss": "cuts board ends to length",
+  "group": "mill-other",
+  "use": "Cuts boards to standard lengths and removes bad ends.",
+  "parts": [
+   "row of circular saws",
+   "chain conveyor",
+   "lugs",
+   "saw lift arms",
+   "guards"
+  ],
+  "how": "Boards ride sideways on chains past a row of saws. The operator uses only the saws that are needed for the length.",
+  "safety": "Cut ends fly, so it needs baffles in front, a guard across the full width behind and covers on the end saws.",
+  "sources": [
+   {
+    "title": "Sawmills eTool: Trimmer Saws, OSHA",
+    "url": "https://www.osha.gov/etools/sawmills/log-breakdown-machinery-facilities/saws/trimmer-saws"
+   },
+   {
+    "title": "Sawmill Process Begins with Bucking, Debarking, TimberLine",
+    "url": "https://timberlinemag.com/2004/10/01/sawmill-process-begins-with-bucking-debarking/"
+   },
+   {
+    "title": "29 CFR 1910.265, Sawmills, OSHA",
+    "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.265"
+   }
+  ]
+ },
+ {
+  "id": "ring-debarker",
+  "name": "ring debarker",
+  "gloss": "turning ring scrapes off bark",
+  "group": "mill-other",
+  "use": "Takes the bark off logs before sawing in fast mills, mostly for softwood.",
+  "parts": [
+   "rotor ring",
+   "tool arms",
+   "tool tips",
+   "air bags",
+   "feed rollers"
+  ],
+  "how": "The log moves straight through the middle of a turning ring. Arms on the ring press tool tips on the log by air pressure. They pull the bark off at the soft layer between bark and wood.",
+  "safety": "Bark and wood pieces fly out, so guards must stay in place whenever it runs.",
+  "sources": [
+   {
+    "title": "Sawmill Process Begins with Bucking, Debarking, TimberLine",
+    "url": "https://timberlinemag.com/2004/10/01/sawmill-process-begins-with-bucking-debarking/"
+   },
+   {
+    "title": "Sawmill Process Begins with Bucking, Debarking, Pallet Enterprise",
+    "url": "https://palletenterprise.com/sawmill-process-begins-with-bucking-debarking/"
+   },
+   {
+    "title": "29 CFR 1910.266, Logging operations, OSHA",
+    "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.266"
+   }
+  ]
+ },
+ {
+  "id": "rosser-debarker",
+  "name": "rosser head debarker",
+  "also": [
+   "rosser head"
+  ],
+  "gloss": "spinning cutter cleans a turning log",
+  "group": "mill-other",
+  "use": "Takes the bark off large, crooked or hardwood logs one at a time.",
+  "parts": [
+   "cradle rollers",
+   "cutter head",
+   "swing arm",
+   "rail",
+   "operator station"
+  ],
+  "how": "The log lies in a cradle and is turned by rollers. A spinning cutter head moves along it and cuts the bark away. The operator chooses when to move the head.",
+  "variants": "A drum debarker tumbles many small logs together in a turning drum.",
+  "safety": "The cutter throws bark and chips and the log can jump, so keep guards in place and stay behind them.",
+  "sources": [
+   {
+    "title": "Sawmill Process Begins with Bucking, Debarking, TimberLine",
+    "url": "https://timberlinemag.com/2004/10/01/sawmill-process-begins-with-bucking-debarking/"
+   },
+   {
+    "title": "Sawmill Process Begins with Bucking, Debarking, Pallet Enterprise",
+    "url": "https://palletenterprise.com/sawmill-process-begins-with-bucking-debarking/"
+   },
+   {
+    "title": "29 CFR 1910.266, Logging operations, OSHA",
+    "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.266"
+   }
+  ]
+ },
+ {
+  "id": "wood-chipper",
+  "name": "mill chipper",
+  "also": [
+   "chipper"
+  ],
+  "gloss": "makes chips from offcuts",
+  "group": "mill-other",
+  "use": "Turns slabs, edgings and offcuts into chips, for example for fuel.",
+  "parts": [
+   "feed chute",
+   "knife disc or drum",
+   "anvil",
+   "housing",
+   "conveyor"
+  ],
+  "how": "Waste wood slides into a turning disc or drum with knives. The knives cut it into chips, which are carried to a bin.",
+  "safety": "It can pull a person in, so stay to the side of the chute, never push wood in by hand and keep the guards on.",
+  "sources": [
+   {
+    "title": "Sawmill Essential Machines, Boom & Bucket",
+    "url": "https://www.boomandbucket.com/blog/sawmill-essential-machines-types-and-uses-in-wood-processing"
+   },
+   {
+    "title": "Primary wood processing machines, Woodpartners",
+    "url": "https://woodpartners.io/products/primary-wood-processing-machines"
+   },
+   {
+    "title": "29 CFR 1910.266, Logging operations, OSHA",
+    "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.266"
+   }
+  ]
+ },
+ {
+  "id": "drying-kiln",
+  "name": "lumber drying kiln",
+  "also": [
+   "dry kiln",
+   "timber kiln"
+  ],
+  "gloss": "heated room that dries boards",
+  "group": "mill-other",
+  "use": "Dries sawn boards much faster than the open air.",
+  "parts": [
+   "insulated chamber",
+   "fans",
+   "heating coils",
+   "vents",
+   "spray line",
+   "baffles",
+   "stickers",
+   "control sensors"
+  ],
+  "how": "Boards are stacked with thin strips, called stickers, between the layers. Fans push warm air through the gaps, and baffles stop it from going round the stack. Heat and dampness are controlled so that the boards do not dry too fast.",
+  "variants": "A steam kiln is the most common. A dehumidification kiln takes the water out as liquid and uses the heat again. A solar kiln is cheap and small. A vacuum kiln is much faster but costs far more.",
+  "safety": "The air inside can be very hot and damp, so do not go in while it runs, and check that no one is inside before closing the doors.",
+  "sources": [
+   {
+    "title": "Dry Kiln Operator's Manual, USDA Forest Products Laboratory (1991)",
+    "url": "https://research.fs.usda.gov/download/treesearch/7164.pdf"
+   },
+   {
+    "title": "Fundamental Aspects of Kiln Drying Lumber, Oklahoma State University",
+    "url": "https://extension.okstate.edu/fact-sheets/fundamental-aspects-of-kiln-drying-lumber"
+   },
+   {
+    "title": "A Decade of Improved Lumber Drying Technology",
+    "url": "https://link.springer.com/article/10.1007/s40725-016-0034-z"
+   },
+   {
+    "title": "US6865821, Vacuum lumber drying kiln",
+    "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/6865821"
+   }
+  ]
+ },
+ {
+  "id": "log-splitter",
+  "name": "log splitter",
+  "also": [
+   "wood splitter"
+  ],
+  "gloss": "ram splits a log",
+  "group": "mill-other",
+  "use": "Splits short round logs, mostly for firewood.",
+  "parts": [
+   "steel beam",
+   "hydraulic cylinder",
+   "ram",
+   "wedge",
+   "end plate",
+   "pump",
+   "tank",
+   "control lever"
+  ],
+  "how": "Oil under pressure moves a ram. It pushes the log against a wedge, or the wedge into the log, and the wood splits along the grain. The lever brings the ram back.",
+  "variants": "Some models also stand upright for logs that are too heavy to lift. A kinetic splitter uses a flywheel and is faster.",
+  "size": "About 10 tons of force for home use and 30 tons or more for trade use.",
+  "safety": "The wedge can crush a hand, so only one person should load and work the lever, and others must stand clear.",
+  "sources": [
+   {
+    "title": "Log splitter, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Log_splitter"
+   },
+   {
+    "title": "Choosing a Log Splitter, Barreto",
+    "url": "https://blog.barretomfg.com/choosing-a-log-splitter-understanding-how-log-splitters-work"
+   },
+   {
+    "title": "29 CFR 1910.212, General requirements for all machines, OSHA",
+    "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.212"
+   }
+  ]
+ },
+ {
+  "id": "dust-collector",
+  "name": "dust collector",
+  "also": [
+   "chip extractor",
+   "single-stage dust collector"
+  ],
+  "gloss": "fan and bag for chips",
+  "group": "dust",
+  "use": "Sucks chips and dust from planers, saws and other machines through wide hoses.",
+  "parts": [
+   "motor",
+   "fan",
+   "housing",
+   "filter bag",
+   "collection bag",
+   "hose",
+   "blast gate"
+  ],
+  "how": "A fan pulls air and chips through the hose. They pass through the fan and into the bags. The heavy chips fall into the lower bag and the upper bag or cartridge filters the air.",
+  "safety": "Wood dust harms the lungs, so catch it at the machine; HSE sets limits of 3 mg/m3 for hardwood and 5 mg/m3 for softwood dust and asks for a full check of extraction at least every 14 months.",
+  "sources": [
+   {
+    "title": "Small Shop Dust Collection, The Art of Lutherie",
+    "url": "https://theartoflutherie.com/dust-collection/"
+   },
+   {
+    "title": "Single stage vs cyclone, Sawmill Creek forum",
+    "url": "https://sawmillcreek.org/threads/dust-collection-single-stage-vs-cyclone.289186/"
+   },
+   {
+    "title": "Dust Collection, Woodcraft",
+    "url": "https://www.woodcraft.com/blogs/dust-collection"
+   },
+   {
+    "title": "Wood dust, HSE",
+    "url": "https://www.hse.gov.uk/woodworking/wooddust.htm"
+   }
+  ]
+ },
+ {
+  "id": "cyclone-separator",
+  "name": "cyclone dust collector",
+  "also": [
+   "two-stage dust collector",
+   "cyclone"
+  ],
+  "gloss": "spins the chips out first",
+  "group": "dust",
+  "use": "Takes most chips out of the air before it reaches the fan and the filter, so the filter stays clean longer.",
+  "parts": [
+   "cone",
+   "inlet",
+   "outlet tube",
+   "dust drum",
+   "fan",
+   "filter"
+  ],
+  "how": "Air comes in at the side of a tall cone and spins round. The chips are thrown to the wall and slide down into a drum. The cleaner air goes up through the middle to the fan and filter.",
+  "variants": "It loses some air flow compared with a single-stage machine of the same power.",
+  "safety": "Wood dust harms the lungs, so catch it at the machine; HSE sets limits of 3 mg/m3 for hardwood and 5 mg/m3 for softwood dust and asks for a full check of extraction at least every 14 months.",
+  "sources": [
+   {
+    "title": "Small Shop Dust Collection, The Art of Lutherie",
+    "url": "https://theartoflutherie.com/dust-collection/"
+   },
+   {
+    "title": "Single stage vs cyclone, Sawmill Creek forum",
+    "url": "https://sawmillcreek.org/threads/dust-collection-single-stage-vs-cyclone.289186/"
+   },
+   {
+    "title": "Dust Collection, Woodcraft",
+    "url": "https://www.woodcraft.com/blogs/dust-collection"
+   },
+   {
+    "title": "Wood dust, HSE",
+    "url": "https://www.hse.gov.uk/woodworking/wooddust.htm"
+   }
+  ]
+ },
+ {
+  "id": "dust-extractor",
+  "name": "M-class dust extractor",
+  "also": [
+   "shop vacuum",
+   "portable extractor"
+  ],
+  "gloss": "fine-dust vacuum for power tools",
+  "group": "dust",
+  "use": "Takes fine dust straight from sanders, saws and routers, and cleans the shop floor.",
+  "parts": [
+   "motor",
+   "fine filter",
+   "tank",
+   "antistatic hose",
+   "tool socket"
+  ],
+  "how": "A narrow hose joins the tool to the machine. High suction pulls the dust off as it is made. Check that the joints of the hose are tight.",
+  "variants": "Class M is for medium-risk dust such as wood. Class H is a higher class and is also accepted.",
+  "safety": "A home vacuum lets fine dust back into the air, so HSE asks for at least class M for wood dust.",
+  "sources": [
+   {
+    "title": "Wood dust, HSE",
+    "url": "https://www.hse.gov.uk/woodworking/wooddust.htm"
+   },
+   {
+    "title": "Woodworking FAQs, HSE",
+    "url": "https://www.hse.gov.uk/woodworking/faqs.htm"
+   },
+   {
+    "title": "Construction dust: Cutting and sanding wood, HSE",
+    "url": "https://www.hse.gov.uk/construction/healthrisks/hazardous-substances/cutting-and-sanding-wood.htm"
+   }
+  ]
+ },
+ {
+  "id": "air-cleaner",
+  "name": "ambient air cleaner",
+  "also": [
+   "air filtration unit"
+  ],
+  "gloss": "filters the air in the room",
+  "group": "dust",
+  "use": "Takes out fine dust that has escaped into the room.",
+  "parts": [
+   "box",
+   "fan",
+   "outer filter",
+   "inner filter",
+   "hanging hooks"
+  ],
+  "how": "It hangs from the ceiling and moves the room air through its filters again and again. It does not replace catching dust at the tool.",
+  "safety": "It does not protect the person who makes the dust, so also use extraction at the tool and a mask.",
+  "sources": [
+   {
+    "title": "Ambient Air Cleaners, Canadian Woodworking",
+    "url": "https://canadianwoodworking.com/tools/ambient-air-cleaners/"
+   },
+   {
+    "title": "Shop Air Filtration, WOODWEB",
+    "url": "https://www.woodweb.com/knowledge_base/Shop_Air_Filtration.html"
+   },
+   {
+    "title": "Wood dust, HSE",
+    "url": "https://www.hse.gov.uk/woodworking/wooddust.htm"
+   }
+  ]
+ },
+ {
+  "id": "downdraft-table",
+  "name": "downdraft table",
+  "also": [
+   "downdraught bench",
+   "sanding table"
+  ],
+  "gloss": "bench that sucks dust down",
+  "group": "dust",
+  "use": "Catches dust while sanding by hand or with a small sander.",
+  "parts": [
+   "box",
+   "top with holes",
+   "filter",
+   "fan or hose port",
+   "legs"
+  ],
+  "how": "Air is pulled down through holes in the top and takes the dust with it. The work lies on the table. A large panel covers the holes and stops the air, so it suits small parts best.",
+  "safety": "Wood dust harms the lungs, so catch it at the machine; HSE sets limits of 3 mg/m3 for hardwood and 5 mg/m3 for softwood dust and asks for a full check of extraction at least every 14 months.",
+  "uncertain": "Users disagree about how well it works.",
+  "sources": [
+   {
+    "title": "Build a Downdraft Sanding Table, 1c3d",
+    "url": "https://1c3d.com/projects/build-a-downdraft-sanding-table"
+   },
+   {
+    "title": "Down draft tables are they worth it?, Sawmill Creek forum",
+    "url": "https://sawmillcreek.org/threads/down-draft-tables-are-they-worth-it.264341/"
+   },
+   {
+    "title": "Wood dust, HSE",
+    "url": "https://www.hse.gov.uk/woodworking/wooddust.htm"
+   }
+  ]
+ },
+ {
+  "id": "bench-grinder",
+  "name": "bench grinder",
+  "also": [
+   "dry grinder"
+  ],
+  "gloss": "two dry wheels on a motor",
+  "group": "m-sharpening",
+  "use": "Gives chipped or worn tool edges a new bevel.",
+  "parts": [
+   "motor",
+   "two wheels",
+   "wheel guards",
+   "tool rests",
+   "eye shields",
+   "tongue guards"
+  ],
+  "how": "A dry wheel spins at each end of a motor. Rest the tool on the support and move it lightly across the wheel. Dip it in water often, because a blue edge has lost its hardness.",
+  "variants": "A slow-speed model runs at half speed and heats the steel less. Wheels faced with CBN also run cool.",
+  "safety": "A wheel can burst and sparks can hurt the eyes, so stand to the side at start, wear eye protection and keep the tool rest within 1/8 inch (3 mm) of the wheel and the tongue guard within 1/4 inch (6 mm).",
+  "sources": [
+   {
+    "title": "Power Sharpeners, Woodcraft",
+    "url": "https://www.woodcraft.com/blogs/magazine/power-sharpeners"
+   },
+   {
+    "title": "Sharpening, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Sharpening"
+   },
+   {
+    "title": "Grinder vs Tormek, LumberJocks",
+    "url": "https://www.lumberjocks.com/threads/grinder-vs-tormek.157994/"
+   },
+   {
+    "title": "Checklist for Abrasive Wheel Equipment Grinders, OSHA",
+    "url": "https://www.osha.gov/machine-guarding/new-grinder-checklist"
+   }
+  ]
+ },
+ {
+  "id": "wet-grinder",
+  "name": "slow-speed wet grinder",
+  "also": [
+   "wet sharpener",
+   "Tormek"
+  ],
+  "gloss": "large wheel turns in water",
+  "group": "m-sharpening",
+  "use": "Sharpens chisels, plane irons, knives and turning tools without harming the steel by heat.",
+  "parts": [
+   "large stone wheel",
+   "water trough",
+   "tool jig",
+   "support bar",
+   "leather honing wheel",
+   "motor"
+  ],
+  "how": "A wide wheel turns slowly through a trough of water. A jig holds the tool at one angle on a bar. The water keeps the edge cool. A leather wheel then finishes the edge.",
+  "variants": "It is much slower than a dry grinder at taking off metal.",
+  "size": "One user gives a speed of about 110 turns a minute.",
+  "safety": "The slow wheel is safer than a dry one but the edge is very sharp, so hold the tool in its jig and keep the cable away from the water.",
+  "sources": [
+   {
+    "title": "How to Sharpen Woodturning Tools, Tormek",
+    "url": "https://tormek.com/en/knowledge/how-to-sharpen-your-tools/woodturning-tools"
+   },
+   {
+    "title": "Grinder vs Tormek, LumberJocks",
+    "url": "https://www.lumberjocks.com/threads/grinder-vs-tormek.157994/"
+   },
+   {
+    "title": "Power Sharpeners, Woodcraft",
+    "url": "https://www.woodcraft.com/blogs/magazine/power-sharpeners"
+   },
+   {
+    "title": "Sharpening, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Sharpening"
+   },
+   {
+    "title": "Checklist for Abrasive Wheel Equipment Grinders, OSHA",
+    "url": "https://www.osha.gov/machine-guarding/new-grinder-checklist"
+   }
+  ]
+ },
+ {
+  "id": "belt-grinder",
+  "name": "belt grinder",
+  "also": [
+   "belt sharpener"
+  ],
+  "gloss": "narrow belt for edges",
+  "group": "m-sharpening",
+  "use": "Shapes and sharpens edge tools on a fast-cutting belt.",
+  "parts": [
+   "abrasive belt",
+   "drive wheel",
+   "idler wheel",
+   "platen",
+   "tool rest",
+   "motor"
+  ],
+  "how": "A narrow belt runs over two or more wheels. Hold the bevel lightly on the belt over the plate or a wheel. Finish on stones or a strop, because the belt can make a plane iron lose its straight edge.",
+  "safety": "Sparks can set fire to wood dust, so clean out sawdust and wear eye protection.",
+  "sources": [
+   {
+    "title": "Belt Grinder for sharpening, Sawmill Creek forum",
+    "url": "https://sawmillcreek.org/threads/belt-grinder-for-sharpening.183692/"
+   },
+   {
+    "title": "Machine Sharpening Hand Tools, Woodcraft",
+    "url": "https://www.woodcraft.com/blogs/shop-knowledge-guides/machine-sharpening-hand-tools"
+   },
+   {
+    "title": "Sorting Through Sharpening Systems, Rockler",
+    "url": "https://www.rockler.com/learn/sorting-sharpening-systems"
+   },
+   {
+    "title": "Checklist for Abrasive Wheel Equipment Grinders, OSHA",
+    "url": "https://www.osha.gov/machine-guarding/new-grinder-checklist"
+   }
+  ]
+ },
+ {
+  "id": "disc-sharpener",
+  "name": "horizontal disc sharpener",
+  "also": [
+   "Work Sharp"
+  ],
+  "gloss": "flat disc with angle port",
+  "group": "m-sharpening",
+  "use": "Sharpens chisels and plane irons at a set angle without water.",
+  "parts": [
+   "flat glass disc",
+   "sticky abrasive sheets",
+   "angle port",
+   "motor"
+  ],
+  "how": "A flat glass disc with abrasive sheet lies level and turns. The chisel is pushed into a port that holds it at the bevel angle. Change to finer discs until the edge is clean.",
+  "safety": "The edge comes up close to the fingers, so push from behind the edge and let the disc stop before changing it.",
+  "sources": [
+   {
+    "title": "Machine Sharpening Hand Tools, Woodcraft",
+    "url": "https://www.woodcraft.com/blogs/shop-knowledge-guides/machine-sharpening-hand-tools"
+   },
+   {
+    "title": "Sorting Through Sharpening Systems, Rockler",
+    "url": "https://www.rockler.com/learn/sorting-sharpening-systems"
+   },
+   {
+    "title": "Hand and Power Tools (OSHA 3080)",
+    "url": "https://www.osha.gov/sites/default/files/publications/OSHA3080.pdf"
+   }
+  ]
+ },
+ {
+  "id": "planer-knife-grinder",
+  "name": "planer knife grinder",
+  "also": [
+   "knife grinder"
+  ],
+  "gloss": "grinds long knives straight",
+  "group": "m-sharpening",
+  "use": "Sharpens the long knives of jointers and planers so that the edge is straight from end to end.",
+  "parts": [
+   "cup wheel",
+   "motor",
+   "slide",
+   "knife bar",
+   "angle scale"
+  ],
+  "how": "The knife is clamped on a bar at the bevel angle. A cup-shaped wheel and the knife slide past each other along the whole length. Take a very thin cut each time.",
+  "size": "Small machines take knives up to about 500 mm (20 in) long, larger ones 610 mm (24 in).",
+  "safety": "A wheel can burst and sparks can hurt the eyes, so stand to the side at start, wear eye protection and keep the tool rest within 1/8 inch (3 mm) of the wheel and the tongue guard within 1/4 inch (6 mm).",
+  "sources": [
+   {
+    "title": "G2790 Universal Knife Grinder, Grizzly",
+    "url": "https://www.grizzly.com/products/grizzly-universal-knife-grinder/g2790"
+   },
+   {
+    "title": "Planer Knife Grinding Fixture, Thorvie",
+    "url": "https://www.thorvie.com/product/planer-knife-grinding-fixture/"
+   },
+   {
+    "title": "AV-54 Automatic Jointer Planer Knife Grinder, Thorvie",
+    "url": "https://www.thorvie.com/product/av-54-automatic-jointer-planer-knife-grinder/"
+   },
+   {
+    "title": "Checklist for Abrasive Wheel Equipment Grinders, OSHA",
+    "url": "https://www.osha.gov/machine-guarding/new-grinder-checklist"
+   }
+  ]
+ },
+ {
+  "id": "saw-blade-sharpener",
+  "name": "saw blade sharpener",
+  "also": [
+   "saw sharpening machine",
+   "band saw sharpener"
+  ],
+  "gloss": "grinds one tooth after another",
+  "group": "m-sharpening",
+  "use": "Sharpens the teeth of band saws. Other models do circular saws.",
+  "parts": [
+   "grinding wheel",
+   "pivoting head",
+   "blade clamp",
+   "feed finger",
+   "blade supports",
+   "stop"
+  ],
+  "how": "A finger moves the blade forward by one tooth. A thin wheel on a pivoting head comes down, grinds the tooth and lifts. Then the next tooth is moved in. The side bend of the teeth, called set, is put back with another tool.",
+  "variants": "An automatic model goes round the whole band and stops by itself.",
+  "size": "One low-cost automatic model does about 8 teeth a minute.",
+  "safety": "A wheel can burst and sparks can hurt the eyes, so stand to the side at start, wear eye protection and keep the tool rest within 1/8 inch (3 mm) of the wheel and the tongue guard within 1/4 inch (6 mm).",
+  "sources": [
+   {
+    "title": "Bandsaw Blade Sharpener Comparison, Woodland Mills",
+    "url": "https://woodlandmills.ca/bandsaw-blade-sharpener-comparison"
+   },
+   {
+    "title": "Bandsaw Blade Sharpening for Portable Sawmills, Old Talgai",
+    "url": "https://www.oldtalgai.com.au/blog/comprehensive-guide-bandsaw-blade-sharpening-for-hardwood-cutting-on-portable-sawmills-in-australia/"
+   },
+   {
+    "title": "Planer Knife Grinding Fixture, Thorvie",
+    "url": "https://www.thorvie.com/product/planer-knife-grinding-fixture/"
+   },
+   {
+    "title": "Checklist for Abrasive Wheel Equipment Grinders, OSHA",
+    "url": "https://www.osha.gov/machine-guarding/new-grinder-checklist"
+   }
+  ]
+ },
+ {
+  "id": "combination-machine",
+  "name": "combination machine",
+  "also": [
+   "universal woodworking machine",
+   "Kombimaschine",
+   "European combination machine"
+  ],
+  "gloss": "five machines in one frame",
+  "group": "combined",
+  "use": "Gives a small shop a saw, jointer, thickness planer, spindle moulder and mortiser in the space of one machine.",
+  "parts": [
+   "cast-iron tables",
+   "circular saw",
+   "planer cutter block",
+   "thickness table",
+   "spindle moulder",
+   "slot mortiser",
+   "sliding table",
+   "motors"
+  ],
+  "how": "The tools share one frame and often one sliding table. Changing from one job to another takes some setting up. Plan the work so that you do not change too often.",
+  "variants": "Smaller sets join a saw with a spindle moulder, or a jointer with a thickness planer.",
+  "safety": "OSHA asks for the same guard on each tool as on a separate machine, so fit the right guard after each change and run one tool at a time.",
+  "sources": [
+   {
+    "title": "Combination machine, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Combination_machine"
+   },
+   {
+    "title": "The Case for Combo Machines, Popular Woodworking",
+    "url": "https://www.popularwoodworking.com/article/the_case_for_combo_machines1/2/"
+   },
+   {
+    "title": "5-fach Kombinationsmaschinen, Holzmann",
+    "url": "https://www.holzmannshop24.de/c/holzbearbeitung/kombinationsmaschinen"
+   },
+   {
+    "title": "29 CFR 1910.213, Woodworking machinery requirements, OSHA",
+    "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.213"
+   }
+  ]
+ },
+ {
+  "id": "shopsmith",
+  "name": "Shopsmith",
+  "also": [
+   "Mark V"
+  ],
+  "gloss": "one motor head, five tools",
+  "group": "combined",
+  "use": "Works as a table saw, lathe, drill press, disc sander and horizontal boring machine for a home shop.",
+  "parts": [
+   "headstock with motor",
+   "quill",
+   "two steel tubes",
+   "carriage",
+   "table",
+   "base",
+   "legs"
+  ],
+  "how": "One motor head is carried on two long tubes. It is a lathe or a boring machine when the tubes lie flat. When the tubes are stood on end it is a drill press. A saw blade or a sanding disc fits on the same spindle.",
+  "variants": "It has no jointer or planer built in.",
+  "safety": "OSHA asks for the same guard on each tool as on a separate machine, so fit the saw guard for sawing and lock the head and table before starting.",
+  "origin": "Hans Goldschmidt designed it in the 1940s and it went on sale in 1947. The Mark V came in 1954.",
+  "sources": [
+   {
+    "title": "Shopsmith Multi-function Woodworker, lathes.co.uk",
+    "url": "https://www.lathes.co.uk/shopsmith/"
+   },
+   {
+    "title": "Shopsmith, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Shopsmith"
+   },
+   {
+    "title": "The Case for Combo Machines, Popular Woodworking",
+    "url": "https://www.popularwoodworking.com/article/the_case_for_combo_machines1/2/"
+   },
+   {
+    "title": "29 CFR 1910.213, Woodworking machinery requirements, OSHA",
+    "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.213"
+   }
+  ]
+ },
+ {
+  "id": "line-shaft-shop",
+  "name": "line-shaft drive",
+  "also": [
+   "line shaft",
+   "millworks"
+  ],
+  "gloss": "one engine drives all machines",
+  "group": "combined",
+  "use": "Drove all the machines in an old workshop from one water wheel or engine.",
+  "parts": [
+   "engine or water wheel",
+   "ceiling shaft",
+   "hangers",
+   "pulleys",
+   "flat belts",
+   "countershaft",
+   "loose and fixed pulleys",
+   "belt shifter"
+  ],
+  "how": "A long shaft turns under the ceiling. A flat leather belt goes from it to each machine. To stop one machine, its belt is pushed from the fixed pulley to a loose one that turns freely.",
+  "safety": "Open belts and pulleys catch hair and clothing, so belts and shafts within reach must be guarded.",
+  "origin": "Early forms are of the 18th century. They were common in the late 19th century, until small electric motors replaced them after about 1900.",
+  "sources": [
+   {
+    "title": "Line shaft, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Line_shaft"
+   },
+   {
+    "title": "Bob Berghorst's Vintage Line-Shaft Woodshop, Fine Woodworking",
+    "url": "https://www.finewoodworking.com/2017/01/27/motc-bob-berghorsts-vintage-line-shaft-woodshop"
+   },
+   {
+    "title": "Caverhill Woodworking Shop, Fanshawe Pioneer Village",
+    "url": "https://www.fanshawepioneervillage.ca/caverhill-woodworking-shop"
+   },
+   {
+    "title": "29 CFR 1910.212, General requirements for all machines, OSHA",
+    "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.212"
+   }
+  ]
+ },
+ {
+  "id": "general-joiner",
+  "name": "general joiner",
+  "also": [
+   "Patent General Joiner"
+  ],
+  "gloss": "Victorian all-in-one machine",
+  "group": "combined",
+  "use": "Sawed, tenoned, mortised, bored, moulded and grooved in one machine for a joinery shop.",
+  "parts": [
+   "iron frame",
+   "circular saw",
+   "cutter spindles",
+   "boring spindle",
+   "tables",
+   "belt pulleys"
+  ],
+  "how": "Several tools stood round one frame. The set-up for one job did not have to be taken apart for the next. Up to three people could work on it at once.",
+  "safety": "Several people worked close to open cutters and belts; today each cutting point must be guarded as on a separate machine.",
+  "origin": "Samuel Worssam & Co. in Britain, middle of the 19th century.",
+  "uncertain": "Only one source was found.",
+  "sources": [
+   {
+    "title": "The Case for Combo Machines, Popular Woodworking",
+    "url": "https://www.popularwoodworking.com/article/the_case_for_combo_machines1/2/"
+   },
+   {
+    "title": "29 CFR 1910.213, Woodworking machinery requirements, OSHA",
+    "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.213"
+   }
+  ]
+ }
+]

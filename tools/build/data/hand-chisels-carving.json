@@ -1,0 +1,3566 @@
+[
+ {
+  "id": "wooden-spokeshave",
+  "name": "wooden spokeshave",
+  "gloss": "low-angle shave in a wooden body",
+  "group": "spokeshaves",
+  "use": "It shapes and smooths curved and narrow parts such as spokes, chair legs, paddles and bows.",
+  "parts": [
+   "wooden body with two handles",
+   "blade with two bent tangs",
+   "narrow sole in front of the blade",
+   "throat"
+  ],
+  "how": "The blade lies almost flat in the body, bevel up, and its two tangs pass up through the wood. You hold both handles and push or pull the shave along the grain. In the simple type you tap the tangs to change the cut. The low angle works well on end grain.",
+  "variants": "Older ones hold the tangs by friction alone. Some later ones use screws.",
+  "size": "Blades of spokeshaves run from about 25 to 70 mm (1 to 2 3/4 in) wide.",
+  "origin": "The name goes back at least to the 16th century. Two boxwood shaves in the Seaton chest of 1796 are among the oldest that survive.",
+  "sources": [
+   {
+    "title": "Spokeshave, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Spokeshave"
+   },
+   {
+    "title": "Sharpening a wooden bodied spokeshave, Vintage Tool Patch",
+    "url": "https://blog.vintagetoolpatch.com/2023/07/30/woodenshave.html"
+   },
+   {
+    "title": "Spokeshave Techniques, Woodcraft",
+    "url": "https://www.woodcraft.com/blogs/shop-knowledge-guides/spokeshaves"
+   },
+   {
+    "title": "How to Use Spokeshaves, Popular Woodworking",
+    "url": "https://www.popularwoodworking.com/techniques/spokeshaves/"
+   },
+   {
+    "title": "Tracing the History and Use of the Spokeshave Tool, Woodworkers Institute",
+    "url": "https://woodworkersinstitute.com/all-about-spokeshaves/"
+   }
+  ]
+ },
+ {
+  "id": "flat-spokeshave",
+  "name": "flat-bottom metal spokeshave",
+  "also": [
+   "flat spokeshave",
+   "Schweifhobel",
+   "wastringue"
+  ],
+  "gloss": "small two-handled plane for curves",
+  "group": "spokeshaves",
+  "use": "It smooths outside curves, edges, bevels and tapers after a drawknife or saw has done the rough work.",
+  "parts": [
+   "cast metal body with two handles",
+   "short flat sole",
+   "blade",
+   "lever cap",
+   "cap screw",
+   "adjusting screws"
+  ],
+  "how": "The blade is bedded bevel down like the iron of a bench plane. Two handles let you roll the short sole along a curve. Skewing the tool a little and working down the grain gives a clean cut.",
+  "variants": "Some have two screws to set the depth, and simple ones have only a clamp screw. The Stanley no. 67 could be changed between flat and round soles.",
+  "size": "Bed angle about 40 degrees. Blades are about 25 to 70 mm (1 to 2 3/4 in) wide.",
+  "sources": [
+   {
+    "title": "Spokeshave, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Spokeshave"
+   },
+   {
+    "title": "Spokeshaves, Canadian Woodworking",
+    "url": "https://canadianwoodworking.com/tools/spokeshaves/"
+   },
+   {
+    "title": "How to Use Spokeshaves, Popular Woodworking",
+    "url": "https://www.popularwoodworking.com/techniques/spokeshaves/"
+   },
+   {
+    "title": "Schweifhobel, German Wikipedia",
+    "url": "https://de.wikipedia.org/wiki/Ziehhobel"
+   }
+  ]
+ },
+ {
+  "id": "round-spokeshave",
+  "name": "round-bottom spokeshave",
+  "also": [
+   "convex-sole spokeshave"
+  ],
+  "gloss": "shave for inside curves",
+  "group": "spokeshaves",
+  "use": "It smooths inside curves, where a flat sole would touch only at its ends.",
+  "parts": [
+   "metal body with two handles",
+   "sole curved from front to back",
+   "blade",
+   "lever cap",
+   "adjusting screws"
+  ],
+  "how": "The sole is rounded in the direction of travel, so it can follow a hollow edge. You roll the handles until the blade begins to cut and then hold that angle. It takes more practice than a flat sole because there is less to rest on.",
+  "sources": [
+   {
+    "title": "Spokeshave, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Spokeshave"
+   },
+   {
+    "title": "Spokeshaves, Canadian Woodworking",
+    "url": "https://canadianwoodworking.com/tools/spokeshaves/"
+   },
+   {
+    "title": "Spokeshave categories and uses, Sawmill Creek",
+    "url": "https://sawmillcreek.org/threads/spokeshave-categories-and-uses.198884/"
+   }
+  ]
+ },
+ {
+  "id": "concave-spokeshave",
+  "name": "concave spokeshave",
+  "also": [
+   "hollow spokeshave",
+   "half-round spokeshave"
+  ],
+  "gloss": "hollow shave for round parts",
+  "group": "spokeshaves",
+  "use": "It rounds spindles, legs, rungs and tool handles.",
+  "parts": [
+   "body with two handles",
+   "sole hollowed across its width",
+   "blade ground to the same hollow",
+   "cap"
+  ],
+  "how": "The sole and blade are hollow from side to side and wrap part of the way around the work. You cut a strip, turn the work a little and cut again. It follows the flat shave when a square part is made round.",
+  "sources": [
+   {
+    "title": "Spokeshave, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Spokeshave"
+   },
+   {
+    "title": "Spokeshaves, Canadian Woodworking",
+    "url": "https://canadianwoodworking.com/tools/spokeshaves/"
+   },
+   {
+    "title": "Spokeshave categories and uses, Sawmill Creek",
+    "url": "https://sawmillcreek.org/threads/spokeshave-categories-and-uses.198884/"
+   }
+  ]
+ },
+ {
+  "id": "travisher",
+  "name": "travisher",
+  "gloss": "curved shave for chair seats",
+  "group": "spokeshaves",
+  "use": "It smooths and refines the hollow of a wooden chair seat.",
+  "parts": [
+   "curved wooden body",
+   "two handles swept back or up",
+   "blade curved along its width",
+   "convex sole or brass nose in front of the blade"
+  ],
+  "how": "The blade and the sole are both curved from side to side, so the tool fits a hollow without digging in at its corners. You keep the nose in front of the blade pressed on the wood and tip the tool to cut deeper or finer. Work goes mostly across the grain and downhill towards the bottom of the seat.",
+  "variants": "In soft wood it can do most of the hollowing. In hard wood an adze and a scorp usually go first.",
+  "sources": [
+   {
+    "title": "Spokeshave, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Spokeshave"
+   },
+   {
+    "title": "Travishers, travisher.com",
+    "url": "https://travisher.com/travishers-3/"
+   },
+   {
+    "title": "Saddling a Seat, Lost Art Press",
+    "url": "https://blog.lostartpress.com/2017/01/29/saddling-a-seat/"
+   },
+   {
+    "title": "Continuous Arm Windsor Chair, Canadian Woodworking",
+    "url": "https://canadianwoodworking.com/project/continuous-arm-windsor-chair-part-1/"
+   }
+  ]
+ },
+ {
+  "id": "chamfer-spokeshave",
+  "name": "chamfer spokeshave",
+  "gloss": "shave with two fences for bevels",
+  "group": "spokeshaves",
+  "use": "It cuts even chamfers, either along the whole edge or stopped short of the ends.",
+  "parts": [
+   "metal body with two handles",
+   "blade",
+   "lever cap",
+   "two sliding fences under the sole",
+   "fence screws"
+  ],
+  "how": "Two fences slope under the sole and form a V that sits on the corner of the board. Their distance apart sets the width of the chamfer. When the full width is reached the fences stop the cut.",
+  "size": "Stanley no. 65: about 250 mm (10 in) long with a 38 mm (1 1/2 in) blade.",
+  "origin": "Stanley sold its no. 65 from 1884 to 1941, by one collector's list.",
+  "sources": [
+   {
+    "title": "Stanley No. 65 review, findmytool.co.uk",
+    "url": "https://www.findmytool.co.uk/stanley-spokeshave-65-review.php"
+   },
+   {
+    "title": "Stanley Spokeshaves, oldwoodworkingtools.com",
+    "url": "https://www.oldwoodworkingtools.com/stanley-spokeshaves/"
+   }
+  ]
+ },
+ {
+  "id": "nankin-ganna",
+  "name": "nankin ganna",
+  "native": {
+   "text": "南京鉋",
+   "lang": "ja",
+   "say": "nankin ganna"
+  },
+  "gloss": "Japanese shave for tight curves",
+  "group": "spokeshaves",
+  "use": "It finishes curved parts such as chair legs and arms, where the curve is too tight for a curved plane.",
+  "parts": [
+   "slim wooden body with a handle at each side",
+   "short plane blade",
+   "small mouth, often faced with brass"
+  ],
+  "how": "You hold the bar that sticks out on both sides and pull or push the short body along the curve. The grain of the body runs across the direction of the cut, which is unusual for a Japanese plane. The body wears quickly at the mouth, so a brass plate is often fitted there.",
+  "sources": [
+   {
+    "title": "南京鉋, kanesou.com",
+    "url": "http://kanesou.com/kougu-zigu/nannkinngannna.html"
+   },
+   {
+    "title": "鉋, Weblio",
+    "url": "https://www.weblio.jp/content/%E9%89%8B"
+   }
+  ]
+ },
+ {
+  "id": "niao-bao",
+  "name": "niaobao",
+  "native": {
+   "text": "鸟刨",
+   "lang": "zh",
+   "say": "niǎobào"
+  },
+  "also": [
+   "bird plane",
+   "zhoubao",
+   "轴刨"
+  ],
+  "gloss": "Chinese two-handled shave",
+  "group": "spokeshaves",
+  "use": "It shaves arcs, curved parts and chamfers.",
+  "parts": [
+   "short body",
+   "handle at each end",
+   "small blade",
+   "cap or wedge that holds the blade"
+  ],
+  "how": "You grip both ends with level hands and work the wrists while the tool moves back and forth. The sole is very short, so the hands must keep it from rocking to one side. A flat sole suits outside curves and a round sole suits inside curves.",
+  "variants": "Wooden and iron bodies exist. One older source calls the iron type zhoubao and lists flat, round and double-curved soles.",
+  "sources": [
+   {
+    "title": "手工制作鸟刨, mujiangquan.com",
+    "url": "http://www.mujiangquan.com/thread-8705-1-1.html"
+   },
+   {
+    "title": "手工工具木刨介绍及种类, Sina blog",
+    "url": "https://blog.sina.com.cn/s/blog_bffcc3560101abbp.html"
+   }
+  ]
+ },
+ {
+  "id": "heel-shave",
+  "name": "heel shave",
+  "gloss": "small curved shave from shoemaking",
+  "group": "spokeshaves",
+  "use": "Shoemakers used it to trim heels. Chair makers also use it to smooth hollow seats.",
+  "parts": [
+   "small cast iron body with two handles",
+   "curved sole",
+   "curved steel cutter",
+   "clamp screw"
+  ],
+  "how": "The short curved cutter takes a narrow shaving from a curved surface. You hold it by both handles like a spokeshave. On a chair seat it does nearly the same work as a travisher.",
+  "origin": "Snell & Atherton patented heel shaves in 1858 and 1880.",
+  "uncertain": "Its main trade was shoemaking. Its use on wood is reported by chair makers and collectors.",
+  "sources": [
+   {
+    "title": "Rejuvenating an old cobbler's heel shave, Woodwork Forums",
+    "url": "https://www.woodworkforums.com/f152/rejuvenating-cobblers-heel-shave-249883"
+   },
+   {
+    "title": "Spokeshaves and Similar Tools, Crafts of New Jersey",
+    "url": "https://craftsofnj.org/tool-shed?catid=9%3Atool-shed&id=63%3Aspokeshaves-and-similar-tools&view=article"
+   },
+   {
+    "title": "Snell & Atherton Heel Shaves, gtcreations.com.au",
+    "url": "https://gtcreations.com.au/snell-atherton-heel-shaves/"
+   }
+  ]
+ },
+ {
+  "id": "downright-shave",
+  "name": "downright",
+  "also": [
+   "cooper's plucker",
+   "downright cooper's shave"
+  ],
+  "gloss": "cooper's large shave for cask outsides",
+  "group": "spokeshaves",
+  "use": "Coopers used it to smooth the outside of a finished cask before the final scraping.",
+  "parts": [
+   "heavy wooden body with two large handles",
+   "wide blade",
+   "sole hollowed to suit a cask"
+  ],
+  "how": "The cooper pushes or pulls it along the staves with both hands. It levels the joints between the staves. A buzz then removes the marks it leaves.",
+  "sources": [
+   {
+    "title": "Downright, Royal Museums Greenwich",
+    "url": "https://www.rmg.co.uk/collections/objects/rmgc-object-69991"
+   },
+   {
+    "title": "Cooper's Plucker or Downright Cooper's Shave, Aberdeen",
+    "url": "https://emuseum.aberdeencity.gov.uk/objects/16903/coopers-plucker--or-downright-coopers-shave"
+   },
+   {
+    "title": "Coopers' tools, Victorian Collections",
+    "url": "https://victoriancollections.net.au/collections?q=coopers+tools"
+   }
+  ]
+ },
+ {
+  "id": "drawknife",
+  "name": "drawknife",
+  "also": [
+   "drawing-knife",
+   "drawshave",
+   "Ziehmesser",
+   "plane"
+  ],
+  "gloss": "two-handled knife pulled toward you",
+  "group": "drawknives",
+  "use": "It removes a lot of wood quickly, for example to turn split wood into chair legs or to round a pole.",
+  "parts": [
+   "long blade with one bevel",
+   "two tangs",
+   "two handles at right angles to the blade"
+  ],
+  "how": "The work is held in a shaving horse or a vise, and you pull the blade toward you with both hands. There is no sole, so the angle of your hands sets the depth. The knife can follow the grain and split off thick shavings. Many people use it bevel up for flat work and bevel down in hollows.",
+  "variants": "Blades can be straight or slightly bowed, and flat or knife-shaped in section.",
+  "size": "Cutting edge about 150 to 250 mm (6 to 10 in). The bevel is usually about 25 to 30 degrees.",
+  "sources": [
+   {
+    "title": "Drawknife, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Drawknife"
+   },
+   {
+    "title": "Handwork in Wood, William Noyes (1910)",
+    "url": "https://www.gutenberg.org/files/20846/20846-h/20846-h.htm"
+   },
+   {
+    "title": "Zugmesser, German Wikipedia",
+    "url": "https://de.wikipedia.org/wiki/Zugmesser"
+   },
+   {
+    "title": "Using Drawknives, Australian Wood Review",
+    "url": "https://www.woodreview.com.au/news/using-drawknives"
+   }
+  ]
+ },
+ {
+  "id": "folding-drawknife",
+  "name": "folding drawknife",
+  "gloss": "drawknife whose handles cover the blade",
+  "group": "drawknives",
+  "use": "It does the work of a small drawknife and can be carried without a guard.",
+  "parts": [
+   "blade",
+   "two pivoting handles",
+   "pivots with a fixing"
+  ],
+  "how": "The handles swing in over the edge for storage and swing out for use. They are fixed in place before you pull the knife. Folded, the handles protect the edge and make the tool shorter.",
+  "origin": "A. J. Wilkinson & Co., in business from 1842 to 1993, was known for them.",
+  "sources": [
+   {
+    "title": "Drawknives, Matheson History Museum",
+    "url": "https://mathesontools.weebly.com/blog/drawknives"
+   },
+   {
+    "title": "Vintage Drawknives, oldwoodworkingtools.com",
+    "url": "https://www.oldwoodworkingtools.com/draw-knives/"
+   }
+  ]
+ },
+ {
+  "id": "mast-drawknife",
+  "name": "shipbuilder's drawknife",
+  "also": [
+   "mast drawknife"
+  ],
+  "gloss": "long drawknife for masts and spars",
+  "group": "drawknives",
+  "use": "Shipwrights used it to round masts, spars and oars.",
+  "parts": [
+   "long heavy straight blade",
+   "two tangs",
+   "two handles"
+  ],
+  "how": "The long blade bridges the wide flats of a big round timber. The worker stands over the timber and pulls the knife along the grain. Flat after flat is taken off until the timber is round.",
+  "size": "One example by James Swan has a 356 mm (14 in) blade.",
+  "uncertain": "Sources confirm the use on masts and spars but say little about how its shape differs from a common drawknife.",
+  "sources": [
+   {
+    "title": "14-inch shipbuilder's drawknife by James Swan, workingtools.biz",
+    "url": "https://workingtools.biz/product/14-shipbuilders-drawknife-made-by-james-swan/"
+   },
+   {
+    "title": "Tools of the Trade, Florida Maritime Museum, Clio",
+    "url": "https://theclio.com/entry/103576"
+   }
+  ]
+ },
+ {
+  "id": "push-knife",
+  "name": "push knife",
+  "also": [
+   "pushknife"
+  ],
+  "gloss": "straight knife with in-line handles",
+  "group": "drawknives",
+  "use": "It shaves curves and edges in either direction, so the work need not be turned around.",
+  "parts": [
+   "straight blade",
+   "two handles in line with the blade"
+  ],
+  "how": "The handles stick straight out from the ends of the blade instead of bending back. You can therefore push it away from you as well as pull it. It is good for short controlled cuts when the grain changes direction.",
+  "origin": "One source calls it a Scandinavian tool.",
+  "sources": [
+   {
+    "title": "Drawknife, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Drawknife"
+   },
+   {
+    "title": "How To Use Drawknives, BLADE Magazine",
+    "url": "https://blademag.com/knife-collecting/draw-knives-the-wonderful-world-of-wood-eaters"
+   }
+  ]
+ },
+ {
+  "id": "inshave",
+  "name": "inshave",
+  "also": [
+   "scorp",
+   "round shave"
+  ],
+  "gloss": "curved drawknife for hollows",
+  "group": "drawknives",
+  "use": "It hollows chair seats, bowls and the inside of staves.",
+  "parts": [
+   "blade bent into a deep curve",
+   "two tangs",
+   "two handles"
+  ],
+  "how": "You pull it with both hands and the curved middle of the blade scoops out a hollow. Chair makers cut across the grain in rows after the adze. The flatter parts of the blade level the ridges. A travisher then smooths the surface.",
+  "variants": "A shallow curve suits chair seats and a tight curve suits bowls. The names scorp and inshave overlap in the sources.",
+  "sources": [
+   {
+    "title": "Drawknife, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Drawknife"
+   },
+   {
+    "title": "Glossary of woodworking, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Glossary_of_woodworking"
+   },
+   {
+    "title": "Continuous Arm Windsor Chair, Canadian Woodworking",
+    "url": "https://canadianwoodworking.com/project/continuous-arm-windsor-chair-part-1/"
+   },
+   {
+    "title": "Inshave Draw Knife, or Cooper's Scraper, Cobb Tool Collection",
+    "url": "https://scholarsjunction.msstate.edu/msugm-cobb-priestertoolcoll/54/"
+   }
+  ]
+ },
+ {
+  "id": "loop-scorp",
+  "name": "loop scorp",
+  "also": [
+   "one-handed scorp"
+  ],
+  "gloss": "ring-shaped blade on one handle",
+  "group": "drawknives",
+  "use": "It hollows spoons, cups and small bowls.",
+  "parts": [
+   "closed or nearly closed loop blade",
+   "one handle"
+  ],
+  "how": "The blade is bent into a ring, so shavings pass through the middle. You pull it toward you with one hand while the other holds the work. The cut can be deep, because the curve lifts out a scoop of wood.",
+  "size": "One modern spoon scorp has a loop 25 mm across inside.",
+  "sources": [
+   {
+    "title": "Spoon Scorp, Lee Stoffer",
+    "url": "https://stoffercraft.com/products/spoon-scorp"
+   },
+   {
+    "title": "Scorp Knives, Sharky Forged Steel Tools",
+    "url": "https://forgedsteeltools.com/collections/scorp-knives"
+   },
+   {
+    "title": "Glossary of woodworking, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Glossary_of_woodworking"
+   }
+  ]
+ },
+ {
+  "id": "hollowing-knife",
+  "name": "cooper's hollowing knife",
+  "also": [
+   "crumming knife"
+  ],
+  "gloss": "curved drawknife for inside of staves",
+  "group": "drawknives",
+  "use": "Coopers use it to hollow the inner face of a barrel stave.",
+  "parts": [
+   "blade with a convex curve",
+   "two tangs",
+   "two handles"
+  ],
+  "how": "The stave is held at the block or shaving horse. The cooper pulls the knife along the inside face, and the curved edge leaves a shallow hollow. The hollow matches the curve of the cask.",
+  "uncertain": "Some sources treat the crumming knife as the same tool, and others may mean a separate one.",
+  "sources": [
+   {
+    "title": "Coopers hollowing knife, Trowbridge Museum",
+    "url": "https://trowbridgemuseum.co.uk/closer-look-coopers-hollowing-knife/"
+   },
+   {
+    "title": "Cooperage: Gizmos and Gadgets, Wine History Project",
+    "url": "https://winehistoryproject.org/cooperage-gizmos-and-gadgets-needed-to-create-the-perfect-barrel/"
+   },
+   {
+    "title": "Inshave Draw Knife, or Cooper's Scraper, Cobb Tool Collection",
+    "url": "https://scholarsjunction.msstate.edu/msugm-cobb-priestertoolcoll/54/"
+   }
+  ]
+ },
+ {
+  "id": "backing-knife",
+  "name": "cooper's backing knife",
+  "gloss": "drawknife for outside of staves",
+  "group": "drawknives",
+  "use": "Coopers use it to round the outer face of a barrel stave.",
+  "parts": [
+   "nearly flat blade",
+   "two tangs",
+   "two handles"
+  ],
+  "how": "The stave is held firmly and the cooper pulls the knife along its back. Each pass takes off part of the corner until the back is curved. The hollowing knife then does the inside.",
+  "sources": [
+   {
+    "title": "Coopers hollowing knife, Trowbridge Museum",
+    "url": "https://trowbridgemuseum.co.uk/closer-look-coopers-hollowing-knife/"
+   },
+   {
+    "title": "Cooperage: Gizmos and Gadgets, Wine History Project",
+    "url": "https://winehistoryproject.org/cooperage-gizmos-and-gadgets-needed-to-create-the-perfect-barrel/"
+   }
+  ]
+ },
+ {
+  "id": "heading-knife",
+  "name": "cooper's heading knife",
+  "gloss": "drawknife for barrel heads",
+  "group": "drawknives",
+  "use": "Coopers use it to cut the bevel around the edge of a barrel head.",
+  "parts": [
+   "blade",
+   "two tangs",
+   "two handles"
+  ],
+  "how": "The round head is held on edge and the cooper pulls the knife around the rim. The thin edge this leaves fits the groove inside the cask.",
+  "uncertain": "Sources say that it is for heads but give few details of its shape.",
+  "sources": [
+   {
+    "title": "Meet the Cooper, Colonial Williamsburg",
+    "url": "https://podcast.history.org/2012/01/02/meet-the-cooper/"
+   },
+   {
+    "title": "Cooperage: Gizmos and Gadgets, Wine History Project",
+    "url": "https://winehistoryproject.org/cooperage-gizmos-and-gadgets-needed-to-create-the-perfect-barrel/"
+   }
+  ]
+ },
+ {
+  "id": "sen",
+  "name": "sen",
+  "native": {
+   "text": "銑",
+   "lang": "ja",
+   "say": "sen"
+  },
+  "also": [
+   "鏟"
+  ],
+  "gloss": "Japanese drawknife",
+  "group": "drawknives",
+  "use": "It shaves wood for tubs, barrels and poles, and peels bark from logs.",
+  "parts": [
+   "straight or curved blade",
+   "tang at each end",
+   "two wooden handles"
+  ],
+  "how": "You hold a wooden handle in each hand and pull the blade toward you. Curved blades hollow the inside of large tubs and barrels. Straight blades do flat and outside work.",
+  "sources": [
+   {
+    "title": "木工用鏟, 文化遺産オンライン",
+    "url": "https://online.bunka.go.jp/heritages/detail/282500"
+   },
+   {
+    "title": "銑(鏟)[セン], Iwakura City",
+    "url": "https://www.city.iwakura.aichi.jp/bunkazai_db/0000000592.html"
+   }
+  ]
+ },
+ {
+  "id": "stock-knife",
+  "name": "stock knife",
+  "also": [
+   "clogger's knife",
+   "paroir"
+  ],
+  "gloss": "long lever knife hooked to a bench",
+  "group": "drawknives",
+  "use": "Clog makers use it to rough out wooden soles and whole clogs.",
+  "parts": [
+   "long blade",
+   "hook at the front end",
+   "ring or eye fixed in the bench",
+   "long handle"
+  ],
+  "how": "The hook at the tip sits in a ring on the bench. One hand moves the long handle up and down like a lever, and the other hand holds the clog under the blade. The lever gives great force with good control. The work turns between cuts.",
+  "variants": "French clog makers also have a short blade with a rounded edge for the heel, called talonnière.",
+  "size": "One French source gives blades up to 800 mm long.",
+  "sources": [
+   {
+    "title": "Stock knife, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Stock_knife"
+   },
+   {
+    "title": "The Tools, Clogmaking, Carsphairn Archive",
+    "url": "https://www.carsphairn.org/CarsphairnArchive/exhibits/show/clogmaking/the-tools"
+   },
+   {
+    "title": "Paroir, Patrimoines Hauts-de-France",
+    "url": "https://webmuseo.com/ws/patrimoines-hauts-de-france/app/collection/record/140671"
+   },
+   {
+    "title": "Sabotier: hache, paroir, tille, Arcoma",
+    "url": "https://www.arcoma.fr/fr/outils-d-antan/127-par-metiers/metiers-du-bois/sabotier/172-sabotier-1-hache-paroir-tille"
+   },
+   {
+    "title": "Le sabotier et les sabots, Aouste à coeur",
+    "url": "https://aouste-a-coeur.fr/le-sabotier-et-les-sabots/"
+   }
+  ]
+ },
+ {
+  "id": "clogger-hollower",
+  "name": "clogger's hollower",
+  "gloss": "hooked lever knife for hollow soles",
+  "group": "drawknives",
+  "use": "It shapes the hollow upper face of a wooden clog sole, where the foot rests.",
+  "parts": [
+   "convex blade",
+   "hook",
+   "bench ring",
+   "long handle"
+  ],
+  "how": "It hooks to the bench and works like the stock knife. The blade is curved downwards, so each stroke cuts a shallow hollow. It comes after the stock knife.",
+  "size": "Blade about 125 mm (5 in) wide.",
+  "sources": [
+   {
+    "title": "Clog (British), Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Clog_(British)"
+   },
+   {
+    "title": "The Tools, Clogmaking, Carsphairn Archive",
+    "url": "https://www.carsphairn.org/CarsphairnArchive/exhibits/show/clogmaking/the-tools"
+   }
+  ]
+ },
+ {
+  "id": "clogger-gripper",
+  "name": "clogger's gripper",
+  "gloss": "hooked lever knife that cuts a groove",
+  "group": "drawknives",
+  "use": "It cuts the step around a clog sole where the leather upper is fixed.",
+  "parts": [
+   "small V-shaped blade",
+   "hook",
+   "bench ring",
+   "long handle"
+  ],
+  "how": "The hook sits in the bench ring and the handle is moved like a lever. The narrow blade cuts a groove around the edge of the sole. The leather is then nailed into this groove.",
+  "sources": [
+   {
+    "title": "Clog (British), Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Clog_(British)"
+   },
+   {
+    "title": "The Tools, Clogmaking, Carsphairn Archive",
+    "url": "https://www.carsphairn.org/CarsphairnArchive/exhibits/show/clogmaking/the-tools"
+   }
+  ]
+ },
+ {
+  "id": "rouanne",
+  "name": "sabot maker's rouanne",
+  "native": {
+   "text": "rouanne",
+   "lang": "fr"
+  },
+  "gloss": "short bent blade for clog insides",
+  "group": "drawknives",
+  "use": "It scrapes the inside of a one-piece wooden clog after it has been bored out.",
+  "parts": [
+   "short curved blade",
+   "shaft",
+   "wooden handle"
+  ],
+  "how": "The bent blade reaches into the toe of the clog. The maker pulls it along the wall to remove the ridges left by the spoon-shaped borers.",
+  "uncertain": "Only one source describes this tool in woodworking. The word rouanne is also used for marking tools.",
+  "sources": [
+   {
+    "title": "Le sabotier et les sabots, Aouste à coeur",
+    "url": "https://aouste-a-coeur.fr/le-sabotier-et-les-sabots/"
+   }
+  ]
+ },
+ {
+  "id": "boutoir",
+  "name": "sabot maker's boutoir",
+  "native": {
+   "text": "boutoir",
+   "lang": "fr"
+  },
+  "gloss": "pushed blade for clog insides",
+  "group": "drawknives",
+  "use": "It finishes the inside of a one-piece wooden clog.",
+  "parts": [
+   "flat U-shaped blade",
+   "shaft",
+   "handle"
+  ],
+  "how": "The maker pushes the blade along the inside of the clog. Its turned-up sides keep the corners from digging in. A scraper and a rasp follow.",
+  "sources": [
+   {
+    "title": "Gilles Chauvel, un sabotier breton, Escapades Photo",
+    "url": "https://escapadesphoto.fr/gilles-chauvel-un-sabotier-breton-a-coat-loch"
+   },
+   {
+    "title": "Paroir de sabotier, Patrimoine du Morvan",
+    "url": "https://patrimoinedumorvan.org/objets-du-patrimoine/paroir-de-sabotier-3"
+   }
+  ]
+ },
+ {
+  "id": "card-scraper",
+  "name": "card scraper",
+  "also": [
+   "hand scraper",
+   "cabinet scraper",
+   "Ziehklinge",
+   "racloir"
+  ],
+  "gloss": "thin steel plate with a hook",
+  "group": "scrapers",
+  "use": "It smooths hard or figured wood where a plane would tear the grain.",
+  "parts": [
+   "thin rectangular steel plate",
+   "four long edges with turned hooks"
+  ],
+  "how": "The edge is filed square, honed and then pressed with a burnisher, which turns a tiny hook. You hold the plate with both hands, bend it slightly with the thumbs, tilt it and push. A sharp card makes fine shavings, and dust means it is dull. It gets hot in use.",
+  "variants": "Thin cards bend easily and take fine cuts. Thick cards are stiffer and take heavier cuts.",
+  "sources": [
+   {
+    "title": "Card scraper, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Card_scraper"
+   },
+   {
+    "title": "Elements of Woodwork, Charles A. King",
+    "url": "https://www.gutenberg.org/files/69019/old/69019-h/69019-h.htm"
+   },
+   {
+    "title": "Ziehklinge, German Wikipedia",
+    "url": "https://de.wikipedia.org/wiki/Ziehklinge"
+   },
+   {
+    "title": "Scrapers 101, The Renaissance Woodworker",
+    "url": "https://www.renaissancewoodworker.com/scrapers-101-sharpening-and-usage/"
+   }
+  ]
+ },
+ {
+  "id": "gooseneck-scraper",
+  "name": "gooseneck scraper",
+  "also": [
+   "swan-neck scraper",
+   "curved scraper"
+  ],
+  "gloss": "curved scraper for mouldings",
+  "group": "scrapers",
+  "use": "It smooths hollows, mouldings and other curved surfaces.",
+  "parts": [
+   "thin steel plate with a changing curve",
+   "turned or square edge"
+  ],
+  "how": "One edge is a curve that changes from tight to wide, so some part of it will fit the hollow. You hold it upright, lean it a little and push or pull. A hook is harder to turn on a curve, so some people use the filed edge alone.",
+  "sources": [
+   {
+    "title": "Scrapers 101, The Renaissance Woodworker",
+    "url": "https://www.renaissancewoodworker.com/scrapers-101-sharpening-and-usage/"
+   },
+   {
+    "title": "Card scraper, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Card_scraper"
+   },
+   {
+    "title": "Ziehklinge, German Wikipedia",
+    "url": "https://de.wikipedia.org/wiki/Ziehklinge"
+   }
+  ]
+ },
+ {
+  "id": "cabinet-scraper",
+  "name": "cabinet scraper (no. 80)",
+  "also": [
+   "handled scraper"
+  ],
+  "gloss": "scraper in a two-handled body",
+  "group": "scrapers",
+  "use": "It smooths and levels flat surfaces and leaves fewer hollows than a card scraper.",
+  "parts": [
+   "cast iron body with two handles",
+   "flat sole",
+   "blade with 45 degree bevel",
+   "clamping bar with two screws",
+   "thumbscrew that bows the blade"
+  ],
+  "how": "The blade leans forward in a fixed position. The sole keeps the cut flat. A thumbscrew behind the blade bends its middle out, which sets the depth of cut. You push it with both hands.",
+  "size": "The blade has a 45 degree bevel on each edge.",
+  "sources": [
+   {
+    "title": "Cheap Thrills: The No. 80 Cabinet Scraper, Popular Woodworking",
+    "url": "https://www.popularwoodworking.com/techniques/cheap-thrills-the-no-80-cabinet-scraper/"
+   },
+   {
+    "title": "Stanley Hand Scraper 80 review, findmytool.co.uk",
+    "url": "https://www.findmytool.co.uk/stanley-scraper-80-review.php"
+   },
+   {
+    "title": "Card scraper, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Card_scraper"
+   }
+  ]
+ },
+ {
+  "id": "scraper-plane",
+  "name": "scraper plane (no. 112)",
+  "gloss": "scraper held in a plane body",
+  "group": "scrapers",
+  "use": "It smooths large flat areas of difficult wood.",
+  "parts": [
+   "plane body with a flat sole",
+   "front knob and rear handle",
+   "hinged frog",
+   "thick scraper blade",
+   "brass adjusting nut",
+   "lever cap"
+  ],
+  "how": "The blade stands almost upright and leans forward. The frog that holds it is hinged, and a nut sets the angle. You push it like a bench plane. Leaning the blade further forward gives a thicker shaving.",
+  "variants": "The no. 12 has the same mechanism with one long handle across the body.",
+  "origin": "Stanley made the no. 112 from about 1898 to 1934, by one collector's list.",
+  "sources": [
+   {
+    "title": "Card scraper, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Card_scraper"
+   },
+   {
+    "title": "Stanley Scraper Plane 112 review, findmytool.co.uk",
+    "url": "https://www.findmytool.co.uk/stanley-scraper-112-review.php"
+   },
+   {
+    "title": "Using a Stanley #112 Scraper Plane, Sawmill Creek",
+    "url": "https://sawmillcreek.org/threads/using-a-stanley-112-scraper-plane.118091/"
+   }
+  ]
+ },
+ {
+  "id": "scratch-stock",
+  "name": "scratch stock",
+  "gloss": "shaped scraper blade in a block",
+  "group": "scrapers",
+  "use": "It scrapes small beads, grooves and mouldings along an edge, including curved edges.",
+  "parts": [
+   "wooden block with a step that acts as a fence",
+   "slot",
+   "small steel cutter filed to shape",
+   "screws"
+  ],
+  "how": "You file the reverse of the shape you want into a scrap of steel and clamp it in the block. The fence runs against the edge while you push and pull the tool with light strokes. The shape forms bit by bit, so hard grain does not tear badly.",
+  "variants": "Many are made by the user in the workshop.",
+  "sources": [
+   {
+    "title": "How To Choose A Scratch Stock, Hand Beader And Hand Router, Wood and Shop",
+    "url": "https://woodandshop.com/choose-antique-scratch-stock-hand-beaders-hand-routers/"
+   },
+   {
+    "title": "Scratch stock, The Valley Woodworker",
+    "url": "https://thevalleywoodworker.blogspot.com/2017/02/scratch-stock.html"
+   }
+  ]
+ },
+ {
+  "id": "hand-beader",
+  "name": "hand beader (no. 66)",
+  "also": [
+   "beading tool",
+   "universal hand beader"
+  ],
+  "gloss": "metal scratch tool with fences",
+  "group": "scrapers",
+  "use": "It scrapes beads, flutes and small mouldings along straight or curved edges.",
+  "parts": [
+   "cast metal body with two handles",
+   "yoke that clamps the cutter",
+   "shaped cutters",
+   "straight fence",
+   "curved fence"
+  ],
+  "how": "The cutter is held in the middle of the body and one of two fences guides it along the edge. You hold it like a spokeshave and take many light scraping passes. The curved fence follows curved edges.",
+  "variants": "The smaller Stanley no. 69 has no fence and is only pushed.",
+  "size": "Cutters for one modern copy are 16 mm (5/8 in) wide and 1.5 mm (0.060 in) thick.",
+  "origin": "Stanley made the no. 66 from 1886 to 1941.",
+  "sources": [
+   {
+    "title": "Bronze Beading Tool, Lie-Nielsen Toolworks",
+    "url": "https://www.lie-nielsen.com/products/bronze-beading-tool-and-blade-set"
+   },
+   {
+    "title": "The Lie-Nielsen No. 66 beading tool, fagerjord.org",
+    "url": "https://fagerjord.org/product-review/4300/"
+   },
+   {
+    "title": "How To Choose A Scratch Stock, Hand Beader And Hand Router, Wood and Shop",
+    "url": "https://woodandshop.com/choose-antique-scratch-stock-hand-beaders-hand-routers/"
+   }
+  ]
+ },
+ {
+  "id": "chair-devil",
+  "name": "chair devil",
+  "gloss": "hollow scraper for spindles",
+  "group": "scrapers",
+  "use": "It smooths round chair parts such as spindles, rungs and legs after the spokeshave.",
+  "parts": [
+   "wooden or metal body with two handles",
+   "sole with a round hollow",
+   "scraper blade with the same hollow",
+   "thumbscrews"
+  ],
+  "how": "The hollow blade wraps part of the spindle and scrapes off the flats left by the shave. You push or pull it with the grain and turn the spindle often. The hollow must suit the diameter.",
+  "size": "Hollows from 13 mm (1/2 in) for spindles to 32 mm (1 1/4 in) for legs. The blade stands out about 0.4 mm (1/64 in).",
+  "sources": [
+   {
+    "title": "Veritas Chair Devils, Lee Valley Tools",
+    "url": "https://www.leevalley.com/en-us/shop/tools/hand-tools/scrapers/54884-veritas-chair-devils"
+   },
+   {
+    "title": "Using chair devils, Woodworking Masterclasses",
+    "url": "https://woodworkingmasterclasses.com/videos/using-chair-devils/"
+   },
+   {
+    "title": "Chair Devils instructions, Veritas",
+    "url": "https://www.classichandtools.com/files/pdf/pdf3362.pdf"
+   }
+  ]
+ },
+ {
+  "id": "buzz-shave",
+  "name": "cooper's buzz",
+  "also": [
+   "buzz shave"
+  ],
+  "gloss": "scraper for the outside of casks",
+  "group": "scrapers",
+  "use": "Coopers use it to give the outside of a cask its last smoothing.",
+  "parts": [
+   "body with two handles",
+   "scraper blade"
+  ],
+  "how": "It follows the downright. The blade scrapes across the joints of the staves and removes the marks of the shave. It works around the curve of the cask.",
+  "sources": [
+   {
+    "title": "Coopers' tools, Victorian Collections",
+    "url": "https://victoriancollections.net.au/collections?q=coopers+tools"
+   },
+   {
+    "title": "Downright, Royal Museums Greenwich",
+    "url": "https://www.rmg.co.uk/collections/objects/rmgc-object-69991"
+   }
+  ]
+ },
+ {
+  "id": "box-scraper",
+  "name": "box scraper (no. 70)",
+  "gloss": "pull scraper for crates",
+  "group": "scrapers",
+  "use": "Warehouses used it to remove old addresses and stencils from wooden boxes so they could be used again.",
+  "parts": [
+   "long handle",
+   "swivelling metal head",
+   "slightly curved sole",
+   "blade"
+  ],
+  "how": "You press down on the head and pull or push the handle. The head swings on a pin, so it sits flat in both directions. The sole and edge are curved, so the surface is left slightly wavy.",
+  "variants": "Some woodworkers now use it for shallow hollows such as chair seats.",
+  "origin": "Stanley made the no. 70 from 1877 to 1958.",
+  "sources": [
+   {
+    "title": "Stanley No. 70 Box Scraper, Handplane Central",
+    "url": "https://www.handplane.com/219/stanley-no-70-box-scraper-plane/"
+   },
+   {
+    "title": "Box Scraper, UKworkshop",
+    "url": "https://www.ukworkshop.co.uk/threads/box-scraper.114589/"
+   }
+  ]
+ },
+ {
+  "id": "hook-scraper",
+  "name": "hook scraper",
+  "also": [
+   "Skarsten scraper"
+  ],
+  "gloss": "handled scraper pulled over paint",
+  "group": "scrapers",
+  "use": "It strips old paint and varnish from wood, and cleans up boats and furniture.",
+  "parts": [
+   "handle",
+   "blade holder",
+   "hooked blade that can be replaced"
+  ],
+  "how": "The blade hangs across the end of the handle with its edge turned toward you. You press down and pull. When the edge is dull you sharpen it or slide in a new blade.",
+  "uncertain": "The sources found are a tool shop and a sales listing.",
+  "sources": [
+   {
+    "title": "Skarsten Compatible scraper, The Wood Works",
+    "url": "https://www.thewoodworks.com.au/blog/item/253-skarsten-compatible-scraper"
+   },
+   {
+    "title": "Early Skarsten Scraper No. 62, Etsy listing",
+    "url": "https://www.etsy.com/il-en/listing/4527780166/early-skarsten-scraper-no62-woodworking"
+   }
+  ]
+ },
+ {
+  "id": "bevel-edge-chisel",
+  "name": "bevel-edge chisel",
+  "also": [
+   "bench chisel",
+   "bevelled-edge chisel",
+   "Stechbeitel"
+  ],
+  "gloss": "general chisel with sloped sides",
+  "group": "bench-chisels",
+  "use": "It pares and chops joints, and its thin sides reach into corners such as those between dovetails.",
+  "parts": [
+   "steel blade",
+   "sloped side edges",
+   "cutting bevel",
+   "flat back",
+   "tang or socket",
+   "bolster",
+   "handle",
+   "ferrule"
+  ],
+  "how": "The flat back guides the cut and the bevel wedges off the waste. You push it by hand for paring or strike it with a mallet for chopping. The sloped sides keep it from bruising the slanted walls of a dovetail.",
+  "size": "A 25 mm chisel has a blade about 140 mm long and is about 260 to 330 mm long overall.",
+  "joint": "dovetail",
+  "sources": [
+   {
+    "title": "Chisel, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Chisel"
+   },
+   {
+    "title": "Chisels, Carpentry Compendium",
+    "url": "https://www.carpentrycompendium.com/chisels"
+   },
+   {
+    "title": "Faithfull Bevel Edge Chisel 25mm, Totem Timber",
+    "url": "https://www.totemtimber.co.uk/product/tools-clothing-and-equipment/hand-tools/chisels/faithfull-blue-bevel-edge-chisel-25mm-1in/"
+   },
+   {
+    "title": "What is a Chisel?, Tameson",
+    "url": "https://tameson.com/pages/chisel"
+   },
+   {
+    "title": "Roughneck Bevel Edge Chisel 25mm, Screwfix",
+    "url": "https://www.screwfix.com/p/roughneck-pro-series-bevel-edge-chisel-25mm-1-/145gc"
+   }
+  ]
+ },
+ {
+  "id": "firmer-chisel",
+  "name": "firmer chisel",
+  "gloss": "strong chisel with square sides",
+  "group": "bench-chisels",
+  "use": "It does general chopping and light mortising where strength matters more than reach into corners.",
+  "parts": [
+   "steel blade of rectangular section",
+   "cutting bevel",
+   "flat back",
+   "tang or socket",
+   "handle"
+  ],
+  "how": "The blade is the same thickness right across, so it stands up to a mallet. The square sides also help to keep it straight in a groove or slot. They do not fit well into the corner of a dovetail.",
+  "sources": [
+   {
+    "title": "Handwork in Wood, William Noyes (1910)",
+    "url": "https://www.gutenberg.org/files/20846/20846-h/20846-h.htm"
+   },
+   {
+    "title": "Chisel, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Chisel"
+   },
+   {
+    "title": "What is a Chisel?, Tameson",
+    "url": "https://tameson.com/pages/chisel"
+   }
+  ]
+ },
+ {
+  "id": "registered-chisel",
+  "name": "registered chisel",
+  "also": [
+   "registered firmer chisel",
+   "registered mortise chisel"
+  ],
+  "gloss": "heavy chisel with hooped handle",
+  "group": "bench-chisels",
+  "use": "It does heavy chopping and mortising in large work.",
+  "parts": [
+   "thick blade with square sides",
+   "bolster",
+   "leather washer",
+   "handle",
+   "metal ferrule",
+   "metal hoop at the striking end"
+  ],
+  "how": "The sides are square to the back, so the chisel holds its line in the cut. The hoop stops the handle from splitting under the hammer. The leather washer takes some of the shock.",
+  "uncertain": "Sources agree on the square sides and hooped handle. They disagree about where the name comes from.",
+  "sources": [
+   {
+    "title": "What Is A Mortice Chisel?, findmytool.co.uk",
+    "url": "https://www.findmytool.co.uk/encyclopedia/what-is-a-mortice-chisel.php"
+   },
+   {
+    "title": "Registered firmer chisels, UKworkshop",
+    "url": "https://www.ukworkshop.co.uk/threads/registered-firmer-chisels.101703/"
+   },
+   {
+    "title": "Mortise Chisels, Sawmill Creek",
+    "url": "https://sawmillcreek.org/threads/mortise-chisels.18662/"
+   }
+  ]
+ },
+ {
+  "id": "paring-chisel",
+  "name": "paring chisel",
+  "gloss": "long thin chisel pushed by hand",
+  "group": "bench-chisels",
+  "use": "It takes thin slices to fit joints and to level the bottom of long grooves.",
+  "parts": [
+   "long thin blade, often with bevelled sides",
+   "low cutting bevel",
+   "tang",
+   "long handle"
+  ],
+  "how": "You push it with one hand and guide the blade with the other. The long flat back rests on the work and keeps the cut level. It is not struck. The low angle makes it cut easily but the edge is weak.",
+  "size": "Makers and users give cutting angles from about 15 to 25 degrees.",
+  "sources": [
+   {
+    "title": "Chisel, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Chisel"
+   },
+   {
+    "title": "English Patternmaker's Paring Chisels, Tools for Working Wood",
+    "url": "https://toolsforworkingwood.com/store/blog/880"
+   },
+   {
+    "title": "What is a Chisel?, Tameson",
+    "url": "https://tameson.com/pages/chisel"
+   }
+  ]
+ },
+ {
+  "id": "butt-chisel",
+  "name": "butt chisel",
+  "gloss": "short chisel for hinges",
+  "group": "bench-chisels",
+  "use": "It cuts shallow recesses for hinges and locks, and works in places where a long chisel does not fit.",
+  "parts": [
+   "short blade, usually with bevelled sides",
+   "tang or socket",
+   "short handle"
+  ],
+  "how": "The short length keeps your hand near the edge and gives good control. You outline the recess with light mallet blows and then pare it flat.",
+  "uncertain": "Most sources give it bevelled sides, but one calls it a short firmer chisel.",
+  "sources": [
+   {
+    "title": "Chisel, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Chisel"
+   },
+   {
+    "title": "What is a Chisel?, Tameson",
+    "url": "https://tameson.com/pages/chisel"
+   }
+  ]
+ },
+ {
+  "id": "dovetail-chisel",
+  "name": "dovetail chisel",
+  "gloss": "thin chisel with fine side edges",
+  "group": "bench-chisels",
+  "use": "It cleans the waste from between dovetails.",
+  "parts": [
+   "thin blade",
+   "steep side bevels that come almost to an edge",
+   "flat back",
+   "tang",
+   "handle"
+  ],
+  "how": "It works like a bevel-edge chisel, but the sides are thinner. The sides can touch the slanted wall of a tail without bruising it. It is used mostly for light chopping and paring.",
+  "uncertain": "Woodworkers disagree about how much it differs from a fine paring chisel.",
+  "joint": "dovetail",
+  "sources": [
+   {
+    "title": "Chisel, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Chisel"
+   },
+   {
+    "title": "Wood Chisel Survey for Beginners, Sawmill Creek",
+    "url": "https://sawmillcreek.org/threads/wood-chisel-survey-for-beginners-revised-for-the-record.13734/"
+   }
+  ]
+ },
+ {
+  "id": "mortise-chisel",
+  "name": "English mortise chisel",
+  "also": [
+   "pigsticker",
+   "joiner's mortise chisel",
+   "mortice chisel",
+   "Lochbeitel",
+   "bédane"
+  ],
+  "gloss": "thick chisel with oval handle",
+  "group": "mortise-chisels",
+  "use": "It chops mortises by hand.",
+  "parts": [
+   "thick deep blade with slightly tapered sides",
+   "cutting bevel",
+   "oval bolster",
+   "oval handle"
+  ],
+  "how": "The chisel is as wide as the mortise. You strike it with a mallet, move along a little, strike again and lever out the chips. The deep blade does not bend, and its back keeps it straight in the slot. The oval handle shows your hand which way the blade points.",
+  "origin": "One reference calls the type with the oval bolster the oldest kind of mortise chisel.",
+  "joint": "mortise and tenon",
+  "sources": [
+   {
+    "title": "Handwork in Wood, William Noyes (1910)",
+    "url": "https://www.gutenberg.org/files/20846/20846-h/20846-h.htm"
+   },
+   {
+    "title": "Chisel, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Chisel"
+   },
+   {
+    "title": "Mortise Chisels, Sawmill Creek",
+    "url": "https://sawmillcreek.org/threads/mortise-chisels.18662/"
+   },
+   {
+    "title": "What Is A Mortice Chisel?, findmytool.co.uk",
+    "url": "https://www.findmytool.co.uk/encyclopedia/what-is-a-mortice-chisel.php"
+   }
+  ]
+ },
+ {
+  "id": "sash-mortise-chisel",
+  "name": "sash mortise chisel",
+  "gloss": "lighter mortise chisel",
+  "group": "mortise-chisels",
+  "use": "It cuts shallow and narrow mortises, such as those in window sashes.",
+  "parts": [
+   "blade stiffer than a bench chisel",
+   "bolster",
+   "handle, usually without a hoop"
+  ],
+  "how": "It is used like other mortise chisels but with lighter blows. For deeper holes, some people drill out most of the waste first.",
+  "uncertain": "The name is used loosely. Some makers use it for longer or heavier chisels too.",
+  "sources": [
+   {
+    "title": "Chisel, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Chisel"
+   },
+   {
+    "title": "Wood Chisel Survey for Beginners, Sawmill Creek",
+    "url": "https://sawmillcreek.org/threads/wood-chisel-survey-for-beginners-revised-for-the-record.13734/"
+   },
+   {
+    "title": "Everything You've Ever Wanted to Know About Chisels, Popular Woodworking",
+    "url": "https://www.popularwoodworking.com/tools/chisels/"
+   }
+  ]
+ },
+ {
+  "id": "framing-chisel",
+  "name": "framing chisel",
+  "gloss": "long heavy chisel for timber frames",
+  "group": "mortise-chisels",
+  "use": "It cuts and trims large mortises and tenons in house timbers.",
+  "parts": [
+   "long thick blade",
+   "socket",
+   "wooden handle",
+   "hoop at the striking end"
+  ],
+  "how": "The handle sits in a steel socket, which stands up to hard blows. Most of the mortise is bored out first. The chisel then squares the walls, driven with a heavy mallet.",
+  "size": "About 350 to 400 mm (14 to 16 in) long, with a blade of about 200 mm (8 in) that is at least 6 mm (1/4 in) thick.",
+  "joint": "mortise and tenon",
+  "sources": [
+   {
+    "title": "Handwork in Wood, William Noyes (1910)",
+    "url": "https://www.gutenberg.org/files/20846/20846-h/20846-h.htm"
+   },
+   {
+    "title": "Chisel, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Chisel"
+   },
+   {
+    "title": "Timber Framing Tools, Timber Frame HQ",
+    "url": "https://timberframehq.com/timber-framing-tools-the-basic-hand-tools/"
+   },
+   {
+    "title": "Timber Framing Tools, The Year of Mud",
+    "url": "https://theyearofmud.com/2015/04/27/essential-timber-framing-tools/"
+   }
+  ]
+ },
+ {
+  "id": "slick",
+  "name": "slick",
+  "gloss": "very large chisel pushed by hand",
+  "group": "mortise-chisels",
+  "use": "Shipwrights and timber framers use it to pare wide surfaces such as the sides of tenons.",
+  "parts": [
+   "wide heavy blade",
+   "cutting bevel",
+   "socket",
+   "long handle with a knob or swelling at the end"
+  ],
+  "how": "You push the handle with your hand, hip or shoulder and guide the blade with the other hand. Its weight and wide flat back keep the cut level. It is never struck.",
+  "size": "Blade 50 to 100 mm (2 to 4 in) wide.",
+  "sources": [
+   {
+    "title": "Slick (tool), Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Slick_(tool)"
+   },
+   {
+    "title": "Chisel, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Chisel"
+   },
+   {
+    "title": "Timber Framing Tools, Timber Frame HQ",
+    "url": "https://timberframehq.com/timber-framing-tools-the-basic-hand-tools/"
+   }
+  ]
+ },
+ {
+  "id": "corner-chisel",
+  "name": "corner chisel",
+  "also": [
+   "bruzz",
+   "bruzz chisel",
+   "buzz"
+  ],
+  "gloss": "L-shaped edge for square corners",
+  "group": "mortise-chisels",
+  "use": "It squares the corners of a mortise in one cut after the waste has been bored out.",
+  "parts": [
+   "blade with two wings at 90 degrees",
+   "bevel inside the angle",
+   "socket or all-steel shank",
+   "handle"
+  ],
+  "how": "You set the angle into the corner and drive the chisel down with a mallet. Both walls are cut at the same time. The inside bevels are hard to sharpen.",
+  "variants": "Wheelwrights call it a bruzz. Some are all steel and some have a wooden handle.",
+  "joint": "mortise and tenon",
+  "sources": [
+   {
+    "title": "Corner chisel, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Corner_chisel"
+   },
+   {
+    "title": "Bruzz, Museum of English Rural Life, Reading",
+    "url": "https://www.reading.ac.uk/adlib/Details/collect/214"
+   },
+   {
+    "title": "Timber Framing Tools, The Year of Mud",
+    "url": "https://theyearofmud.com/2015/04/27/essential-timber-framing-tools/"
+   }
+  ]
+ },
+ {
+  "id": "spring-corner-chisel",
+  "name": "spring-loaded corner chisel",
+  "gloss": "punch that squares router corners",
+  "group": "mortise-chisels",
+  "use": "It squares the round corners that a router leaves in hinge and lock recesses.",
+  "parts": [
+   "metal block with two guide edges",
+   "L-shaped steel cutter",
+   "spring",
+   "striking head"
+  ],
+  "how": "The block sits in the corner of the recess and lines itself up with the two edges. You tap the head with a hammer and the cutter drops straight down. The spring lifts it again. The loose chip is then cleaned out.",
+  "size": "A common cutter is 10 mm (3/8 in) on each side.",
+  "sources": [
+   {
+    "title": "Trend Corner Chisel, Core77",
+    "url": "https://www.core77.com/posts/138696/Specialty-Tool-The-Trend-Corner-Chisel-Quickly-Squares-Hinge-Mortises"
+   },
+   {
+    "title": "Spring Loaded Corner Chisel, Busy Bee Tools",
+    "url": "https://www.busybeetools.com/products/spring-loaded-corner-chisel"
+   },
+   {
+    "title": "Corner chisel, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Corner_chisel"
+   }
+  ]
+ },
+ {
+  "id": "kantbeitel",
+  "name": "Kantbeitel",
+  "native": {
+   "text": "Kantbeitel",
+   "lang": "de"
+  },
+  "gloss": "German chisel with a ribbed back",
+  "group": "mortise-chisels",
+  "use": "Wheelwrights used it to chop deep narrow holes.",
+  "parts": [
+   "long strong blade",
+   "raised rib along the bevelled side",
+   "tang",
+   "handle"
+  ],
+  "how": "The rib makes the blade stiff without making it heavy all across. This helps when you lever chips out of a deep hole. It is struck with a mallet.",
+  "sources": [
+   {
+    "title": "Stemm- und Stechzeug, Lueger 1904, Zeno.org",
+    "url": "http://www.zeno.org/Lueger-1904/A/Stemm-+und+Stechzeug"
+   },
+   {
+    "title": "Stemm- und Stechzeug, Meyers 1888, Wikisource",
+    "url": "https://de.wikisource.org/wiki/MKL1888:Stemm-_und_Stechzeug"
+   }
+  ]
+ },
+ {
+  "id": "swan-neck-chisel",
+  "name": "swan-neck chisel",
+  "also": [
+   "lock mortise chisel",
+   "goose-neck mortise chisel"
+  ],
+  "gloss": "curved chisel that levels mortise bottoms",
+  "group": "mortise-chisels",
+  "use": "It cleans the bottom of a deep blind mortise, such as one for a lock.",
+  "parts": [
+   "blade that ends in a hooked curve",
+   "flat edge at the tip",
+   "shank",
+   "handle"
+  ],
+  "how": "You first chop the mortise with an ordinary chisel. Then you lower the curve into the hole, rest its back on the end of the mortise and lever the handle. The edge sweeps along the bottom and lifts the chips. It is levered, not struck.",
+  "uncertain": "Some people use the name lock mortise chisel for a different, heavier chisel.",
+  "joint": "mortise and tenon",
+  "sources": [
+   {
+    "title": "Swan-Neck Chisels, Lee Valley Tools",
+    "url": "https://www.leevalley.com/en-us/shop/tools/hand-tools/chisels/mortise/30266-swan-neck-chisels"
+   },
+   {
+    "title": "Lock Mortise Chisel, Lee Valley antique tool collection",
+    "url": "https://www.leevalley.com/en-us/discover/revisiting-the-past-the-lee-valley-antique-tool-collection/from-the-collection-lock-mortise-chisel"
+   },
+   {
+    "title": "Wood Chisel Survey for Beginners, Sawmill Creek",
+    "url": "https://sawmillcreek.org/threads/wood-chisel-survey-for-beginners-revised-for-the-record.13734/"
+   }
+  ]
+ },
+ {
+  "id": "fitschenbeitel",
+  "name": "Fitschenbeitel",
+  "native": {
+   "text": "Fitschenbeitel",
+   "lang": "de"
+  },
+  "also": [
+   "Fitscheneisen",
+   "Fischbandeisen"
+  ],
+  "gloss": "thin chisel for leaf hinges",
+  "group": "special-chisels",
+  "use": "It cuts the very thin slots for hinges that are let into the edge of doors and windows.",
+  "parts": [
+   "thin flat steel blade, sometimes with teeth at the edge",
+   "strong shank",
+   "handle or striking head"
+  ],
+  "how": "You drive the thin blade in, tilt it and move along a few millimetres at a time. Some people drill a row of small holes first. The slot is only as wide as the hinge leaf is thick.",
+  "size": "One example is about 2.2 mm thick.",
+  "sources": [
+   {
+    "title": "Fitschenband, German Wikipedia",
+    "url": "https://de.wikipedia.org/wiki/Fitschenband"
+   },
+   {
+    "title": "Fitschenbeitel, Kleines Werkzeugmuseum, HolzWerken",
+    "url": "https://www.holzwerken.de/museum/patent/astoe_beitel.phtml"
+   },
+   {
+    "title": "Arbeiten mit dem Fitschenbeitel, woodworking.de",
+    "url": "https://www.woodworking.de/viewtopic.php?t=15070"
+   },
+   {
+    "title": "Fitschenbeitel, heart-holz.com",
+    "url": "https://heart-holz.com/produkt/fitschenbeitel-fitscheneisen-fitschenstemmer-fitschenband-stemmeisen/"
+   }
+  ]
+ },
+ {
+  "id": "drawer-lock-chisel",
+  "name": "drawer lock chisel",
+  "gloss": "cranked steel bar for tight spaces",
+  "group": "special-chisels",
+  "use": "It cuts the recess for a lock inside a drawer or cabinet, where there is no room to swing a mallet.",
+  "parts": [
+   "square steel bar",
+   "two ends bent at right angles",
+   "one edge along the bar",
+   "one edge across the bar"
+  ],
+  "how": "You hold the bar flat on the work and strike the bent end with the side of a hammer. One end cuts along the grain and the other cuts across it. You turn the tool around to change from one to the other.",
+  "variants": "Some are sold as pairs of different widths.",
+  "size": "One modern pair has 13 and 6 mm (1/2 and 1/4 in) edges.",
+  "sources": [
+   {
+    "title": "Double-ended drawer lock chisel, Science Museum Group",
+    "url": "https://collection.sciencemuseumgroup.org.uk/objects/co437239/double-ended-drawer-lock-chisel"
+   },
+   {
+    "title": "Drawer Lock Chisel Pair, Lie-Nielsen Toolworks",
+    "url": "https://www.lie-nielsen.com/products/dlc"
+   },
+   {
+    "title": "Chisel, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Chisel"
+   }
+  ]
+ },
+ {
+  "id": "skew-chisel-bench",
+  "name": "skew bench chisel",
+  "also": [
+   "skew paring chisel"
+  ],
+  "gloss": "chisel with a slanted edge",
+  "group": "special-chisels",
+  "use": "It cleans sharp inside corners, such as the back corners of half-blind dovetails.",
+  "parts": [
+   "flat blade",
+   "edge ground at a slant",
+   "cutting bevel",
+   "handle"
+  ],
+  "how": "The slanted edge has a sharp leading point that reaches into the corner. It also slices as it moves, which helps in end grain. You need a left and a right one to reach both corners.",
+  "joint": "half-blind dovetail",
+  "sources": [
+   {
+    "title": "Woodworking Tools, 1600-1900, Peter C. Welsh",
+    "url": "https://www.gutenberg.org/files/27238/27238-h/27238-h.htm"
+   },
+   {
+    "title": "What is a Chisel?, Tameson",
+    "url": "https://tameson.com/pages/chisel"
+   },
+   {
+    "title": "Cosmanized Half-Blind Chisels, Rob Cosman",
+    "url": "https://robcosman.com/products/cosmanized-half-blind-chisels-woodriver"
+   }
+  ]
+ },
+ {
+  "id": "fishtail-chisel",
+  "name": "fishtail chisel",
+  "gloss": "narrow chisel with a flared end",
+  "group": "special-chisels",
+  "use": "It clears the back corners of half-blind dovetail sockets.",
+  "parts": [
+   "narrow shank",
+   "end that flares to a wide thin edge",
+   "cutting bevel",
+   "handle"
+  ],
+  "how": "Only the wide tip touches the walls of the socket, because the shank behind it is narrow. You push it by hand into one corner and then the other. It is not for levering.",
+  "size": "Common widths for dovetails are about 10 and 13 mm (3/8 and 1/2 in).",
+  "joint": "half-blind dovetail",
+  "sources": [
+   {
+    "title": "Specialty Chisels for Your Shop, Popular Woodworking",
+    "url": "https://www.popularwoodworking.com/tools/specialty-chisels-for-your-shop/"
+   },
+   {
+    "title": "MHG Messerschmidt fishtail chisel set, Canadian Woodworking",
+    "url": "https://canadianwoodworking.com/tools/messerschmidt-fishtail-chisel-set/"
+   },
+   {
+    "title": "Fishtail (tool), Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Fishtail_(tool)"
+   },
+   {
+    "title": "Fishtail Chisels, Blue Spruce Toolworks",
+    "url": "https://bluesprucetoolworks.com/products/fishtail-chisels"
+   }
+  ]
+ },
+ {
+  "id": "cranked-chisel",
+  "name": "cranked chisel",
+  "also": [
+   "crank-neck chisel",
+   "dogleg chisel",
+   "patternmaker's chisel"
+  ],
+  "gloss": "paring chisel with an offset handle",
+  "group": "special-chisels",
+  "use": "It pares flat surfaces far from an edge and removes dried glue from inside corners.",
+  "parts": [
+   "long thin blade",
+   "double bend in the shank",
+   "tang",
+   "handle above the line of the blade"
+  ],
+  "how": "The bend lifts the handle above the work, so the whole back of the blade can lie flat. You push it by hand only. Patternmakers used long ones to level details in the middle of a pattern.",
+  "size": "Patternmakers used cutting angles of about 20 degrees.",
+  "sources": [
+   {
+    "title": "What is a Paring Chisel?, aboutmechanics.com",
+    "url": "https://www.aboutmechanics.com/what-is-a-paring-chisel.htm"
+   },
+   {
+    "title": "English Patternmaker's Paring Chisels, Tools for Working Wood",
+    "url": "https://toolsforworkingwood.com/store/blog/880"
+   }
+  ]
+ },
+ {
+  "id": "flooring-chisel",
+  "name": "flooring chisel",
+  "also": [
+   "electrician's chisel",
+   "floorboard chisel",
+   "electrician's bolster"
+  ],
+  "gloss": "wide steel chisel for floorboards",
+  "group": "special-chisels",
+  "use": "It cuts the tongue between two floorboards and then lifts the board.",
+  "parts": [
+   "wide thin steel blade",
+   "long steel shank, sometimes bent",
+   "striking end, sometimes with a guard"
+  ],
+  "how": "You drive the blade down the joint between two boards to break the tongue. Then you push the blade under the edge and lean on the shank as a lever. A thin blade does less harm to the next board.",
+  "size": "Sold in lengths of about 230 and 450 mm (9 and 18 in).",
+  "sources": [
+   {
+    "title": "What is a flooring chisel?, Wonkee Donkee Tools",
+    "url": "https://www.wonkeedonkeetools.co.uk/chisels/what-is-a-flooring-chisel"
+   },
+   {
+    "title": "Electricians Chisel, Footprint Tools",
+    "url": "https://footprint-tools.com/product/electricians-bolster-chasing-chisel/"
+   },
+   {
+    "title": "Electricians Flooring Chisels, Buy Brand Tools",
+    "url": "https://www.buybrandtools.com/acatalog/electricians-flooring-chisels.html"
+   }
+  ]
+ },
+ {
+  "id": "firmer-gouge",
+  "name": "firmer gouge",
+  "also": [
+   "out-cannel gouge",
+   "outside-bevel gouge"
+  ],
+  "gloss": "gouge with the bevel outside",
+  "group": "gouges",
+  "use": "It cuts grooves and hollows and removes waste from curved recesses.",
+  "parts": [
+   "blade curved in section",
+   "bevel on the outside",
+   "tang or socket",
+   "handle"
+  ],
+  "how": "The outside bevel lifts the edge out of the wood when you lower the handle, so it can cut a hollow with closed ends. You push it by hand or strike it with a mallet.",
+  "sources": [
+   {
+    "title": "Handwork in Wood, William Noyes (1910)",
+    "url": "https://www.gutenberg.org/files/20846/20846-h/20846-h.htm"
+   },
+   {
+    "title": "Essentials of Woodworking, Ira S. Griffith (1908)",
+    "url": "https://www.gutenberg.org/files/71855/71855-h/71855-h.htm"
+   },
+   {
+    "title": "Carving v. joiners gouges, UKworkshop",
+    "url": "https://www.ukworkshop.co.uk/threads/carving-v-joiners-gouges.67790/"
+   }
+  ]
+ },
+ {
+  "id": "paring-gouge",
+  "name": "paring gouge",
+  "also": [
+   "in-cannel gouge",
+   "scribing gouge",
+   "inside-bevel gouge"
+  ],
+  "gloss": "gouge with the bevel inside",
+  "group": "gouges",
+  "use": "It pares straight curved walls and scribes one moulding to fit against another.",
+  "parts": [
+   "blade curved in section",
+   "bevel on the inside",
+   "tang",
+   "handle"
+  ],
+  "how": "The outside of the blade is straight, so the gouge cuts a wall square to the surface when you push it straight down. Joiners use it to shape the end of a moulding at an inside corner. It tends to dive if you use it to dig a hollow. The inside bevel needs a shaped stone.",
+  "sources": [
+   {
+    "title": "Handwork in Wood, William Noyes (1910)",
+    "url": "https://www.gutenberg.org/files/20846/20846-h/20846-h.htm"
+   },
+   {
+    "title": "Gouges for joinery? Inside vs Outside Canneled, Sawmill Creek",
+    "url": "https://sawmillcreek.org/threads/gouges-for-joinery-inside-vs-outside-canneled.179942/"
+   },
+   {
+    "title": "Carving v. joiners gouges, UKworkshop",
+    "url": "https://www.ukworkshop.co.uk/threads/carving-v-joiners-gouges.67790/"
+   }
+  ]
+ },
+ {
+  "id": "patternmaker-gouge",
+  "name": "patternmaker's gouge",
+  "also": [
+   "cranked paring gouge"
+  ],
+  "gloss": "long gouge with a cranked neck",
+  "group": "gouges",
+  "use": "Patternmakers used it to pare long hollows in wooden patterns for casting.",
+  "parts": [
+   "long thin blade curved in section",
+   "bevel on the inside",
+   "bent neck",
+   "handle above the blade"
+  ],
+  "how": "The bent neck keeps the handle clear of the work, so the long blade can lie in the hollow. You push it by hand. Its length keeps the hollow straight.",
+  "variants": "Some have a straight neck.",
+  "sources": [
+   {
+    "title": "Carving v. joiners gouges, UKworkshop",
+    "url": "https://www.ukworkshop.co.uk/threads/carving-v-joiners-gouges.67790/"
+   },
+   {
+    "title": "Ward pattern maker's cranked gouge, Tooltique",
+    "url": "https://www.tooltique.co.uk/shop/vintage-ward-pattern-makers-1-cranked-firmer-gouge-paring-chisel-fully-refurbished/"
+   },
+   {
+    "title": "English Patternmaker's Paring Chisels, Tools for Working Wood",
+    "url": "https://toolsforworkingwood.com/store/blog/880"
+   }
+  ]
+ },
+ {
+  "id": "oire-nomi",
+  "name": "oire nomi",
+  "native": {
+   "text": "追入鑿",
+   "lang": "ja",
+   "say": "oire nomi"
+  },
+  "also": [
+   "大入鑿",
+   "追入れ鑿"
+  ],
+  "gloss": "Japanese bench chisel",
+  "group": "japanese-chisels",
+  "use": "It does general joinery and small work, and it is the standard set for a Japanese woodworker.",
+  "parts": [
+   "blade of hard steel welded to soft iron",
+   "hollowed back",
+   "neck",
+   "tang",
+   "ferrule",
+   "wooden handle",
+   "steel hoop"
+  ],
+  "how": "You strike the hooped handle with a steel hammer. The hollow in the back leaves only a flat rim, which is easy to keep flat on the stone. The blade and neck are short, so the chisel is easy to control.",
+  "variants": "A type with a triangular section reaches into the corners of mortises.",
+  "sources": [
+   {
+    "title": "鑿, 竹中大工道具館 (Takenaka Carpentry Tools Museum)",
+    "url": "https://www.dougukan.jp/tools/22"
+   },
+   {
+    "title": "鑿, Japanese Wikipedia",
+    "url": "https://ja.wikipedia.org/wiki/%E9%91%BF"
+   },
+   {
+    "title": "鑿, 平出刃mono",
+    "url": "https://www.hamono.gr.jp/nomi.html"
+   },
+   {
+    "title": "Japanese Carpentry Tools, Japan House Los Angeles",
+    "url": "https://www.japanhousela.com/exhibitions/masters-carpentry-melding-forest-skill-spirit-woodworking-daiku-takenaka-dougukan/tools/"
+   },
+   {
+    "title": "叩鑿, 竹中大工道具館 (Takenaka Carpentry Tools Museum)",
+    "url": "https://www.dougukan.jp/tools/20"
+   }
+  ]
+ },
+ {
+  "id": "tataki-nomi",
+  "name": "tataki nomi",
+  "native": {
+   "text": "叩鑿",
+   "lang": "ja",
+   "say": "tataki nomi"
+  },
+  "also": [
+   "atsu nomi",
+   "厚鑿",
+   "本叩き鑿",
+   "hon tataki nomi"
+  ],
+  "gloss": "heavy Japanese struck chisel",
+  "group": "japanese-chisels",
+  "use": "It cuts deep holes and joints in structural timber.",
+  "parts": [
+   "thick blade",
+   "long strong neck",
+   "tang",
+   "ferrule",
+   "wooden handle",
+   "steel hoop"
+  ],
+  "how": "You strike it with a heavy steel hammer and lever out the chips. The blade and neck are longer and thicker than those of a bench chisel. The hoop keeps the handle from splitting.",
+  "size": "Blade width usually 3 to 30 mm (1 bu to 1 sun). Neck about 60 to 75 mm long.",
+  "uncertain": "The word tataki nomi is used both for this heavy chisel and for all chisels that are struck.",
+  "sources": [
+   {
+    "title": "叩鑿, 竹中大工道具館 (Takenaka Carpentry Tools Museum)",
+    "url": "https://www.dougukan.jp/tools/20"
+   },
+   {
+    "title": "鑿, Japanese Wikipedia",
+    "url": "https://ja.wikipedia.org/wiki/%E9%91%BF"
+   }
+  ]
+ },
+ {
+  "id": "mukomachi-nomi",
+  "name": "mukomachi nomi",
+  "native": {
+   "text": "向待鑿",
+   "lang": "ja",
+   "say": "mukōmachi nomi"
+  },
+  "also": [
+   "向う区鑿",
+   "tateguya nomi"
+  ],
+  "gloss": "Japanese mortise chisel",
+  "group": "japanese-chisels",
+  "use": "It cuts narrow mortises in doors, screens and furniture.",
+  "parts": [
+   "narrow thick blade with square sides",
+   "neck",
+   "tang",
+   "ferrule",
+   "wooden handle",
+   "steel hoop"
+  ],
+  "how": "The blade has a rectangular section that fits the mortise and keeps the hole straight. You strike it with a hammer and lift out the chips as you go.",
+  "variants": "The two-pronged type, nihon mukomachi (二本向待鑿), cuts two mortises side by side at once.",
+  "size": "Blade width usually 1.5 to 18 mm (5 rin to 6 bu).",
+  "joint": "mortise and tenon",
+  "sources": [
+   {
+    "title": "叩鑿, 竹中大工道具館 (Takenaka Carpentry Tools Museum)",
+    "url": "https://www.dougukan.jp/tools/20"
+   },
+   {
+    "title": "鑿, 平出刃mono",
+    "url": "https://www.hamono.gr.jp/nomi.html"
+   },
+   {
+    "title": "鑿, Japanese Wikipedia",
+    "url": "https://ja.wikipedia.org/wiki/%E9%91%BF"
+   },
+   {
+    "title": "Japanese Carpentry Tools, Japan House Los Angeles",
+    "url": "https://www.japanhousela.com/exhibitions/masters-carpentry-melding-forest-skill-spirit-woodworking-daiku-takenaka-dougukan/tools/"
+   }
+  ]
+ },
+ {
+  "id": "tsuki-nomi",
+  "name": "tsuki nomi",
+  "native": {
+   "text": "突鑿",
+   "lang": "ja",
+   "say": "tsuki nomi"
+  },
+  "gloss": "Japanese paring chisel",
+  "group": "japanese-chisels",
+  "use": "It pares and finishes the faces of joints and mortises in large timber.",
+  "parts": [
+   "long blade",
+   "neck",
+   "tang",
+   "ferrule",
+   "long wooden handle without a hoop"
+  ],
+  "how": "You push it with both hands. The long handle gives reach and lets you put your body weight behind it. It has no hoop because it is never struck.",
+  "size": "Handle about 300 mm. Blades are mostly 15 to 24 mm wide.",
+  "sources": [
+   {
+    "title": "仕上鑿, 竹中大工道具館 (Takenaka Carpentry Tools Museum)",
+    "url": "https://www.dougukan.jp/tools/21"
+   },
+   {
+    "title": "鑿, Japanese Wikipedia",
+    "url": "https://ja.wikipedia.org/wiki/%E9%91%BF"
+   },
+   {
+    "title": "Japanese Carpentry Tools, Japan House Los Angeles",
+    "url": "https://www.japanhousela.com/exhibitions/masters-carpentry-melding-forest-skill-spirit-woodworking-daiku-takenaka-dougukan/tools/"
+   }
+  ]
+ },
+ {
+  "id": "usu-nomi",
+  "name": "usu nomi",
+  "native": {
+   "text": "薄鑿",
+   "lang": "ja",
+   "say": "usu nomi"
+  },
+  "also": [
+   "格子鑿",
+   "kōshi nomi"
+  ],
+  "gloss": "thin Japanese finishing chisel",
+  "group": "japanese-chisels",
+  "use": "It finishes fine joinery, such as the small joints of lattice work.",
+  "parts": [
+   "long thin blade",
+   "slim neck",
+   "tang",
+   "ferrule",
+   "wooden handle"
+  ],
+  "how": "You push it by hand to take very thin shavings. The thin blade slips into narrow gaps that a thicker chisel cannot enter.",
+  "uncertain": "Only one source with a clear description was found.",
+  "sources": [
+   {
+    "title": "鑿, Japanese Wikipedia",
+    "url": "https://ja.wikipedia.org/wiki/%E9%91%BF"
+   }
+  ]
+ },
+ {
+  "id": "shinogi-nomi",
+  "name": "shinogi nomi",
+  "native": {
+   "text": "鎬鑿",
+   "lang": "ja",
+   "say": "shinogi nomi"
+  },
+  "also": [
+   "ari nomi",
+   "蟻鑿"
+  ],
+  "gloss": "Japanese chisel with a ridged back",
+  "group": "japanese-chisels",
+  "use": "It cleans acute inside corners, such as those of a sliding dovetail.",
+  "parts": [
+   "blade with a triangular section and sharp sides",
+   "neck",
+   "tang",
+   "ferrule",
+   "long handle"
+  ],
+  "how": "The top of the blade slopes down from a ridge to two thin sides. The sides fit into a corner that is less than 90 degrees. You push it by hand.",
+  "joint": "sliding dovetail",
+  "sources": [
+   {
+    "title": "仕上鑿, 竹中大工道具館 (Takenaka Carpentry Tools Museum)",
+    "url": "https://www.dougukan.jp/tools/21"
+   },
+   {
+    "title": "鑿, Japanese Wikipedia",
+    "url": "https://ja.wikipedia.org/wiki/%E9%91%BF"
+   },
+   {
+    "title": "Japanese Carpentry Tools, Japan House Los Angeles",
+    "url": "https://www.japanhousela.com/exhibitions/masters-carpentry-melding-forest-skill-spirit-woodworking-daiku-takenaka-dougukan/tools/"
+   }
+  ]
+ },
+ {
+  "id": "kote-nomi",
+  "name": "kote nomi",
+  "native": {
+   "text": "鏝鑿",
+   "lang": "ja",
+   "say": "kote nomi"
+  },
+  "gloss": "trowel-shaped Japanese chisel",
+  "group": "japanese-chisels",
+  "use": "It smooths the bottom of grooves and dovetailed housings.",
+  "parts": [
+   "flat blade shaped like a plasterer's trowel",
+   "cranked neck",
+   "tang",
+   "ferrule",
+   "handle above the blade"
+  ],
+  "how": "The bent neck lifts the handle, so the blade lies flat on the bottom of a long groove. You push it by hand, far from the edge if needed.",
+  "joint": "sliding dovetail",
+  "sources": [
+   {
+    "title": "仕上鑿, 竹中大工道具館 (Takenaka Carpentry Tools Museum)",
+    "url": "https://www.dougukan.jp/tools/21"
+   },
+   {
+    "title": "Japanese Carpentry Tools, Japan House Los Angeles",
+    "url": "https://www.japanhousela.com/exhibitions/masters-carpentry-melding-forest-skill-spirit-woodworking-daiku-takenaka-dougukan/tools/"
+   },
+   {
+    "title": "鑿, Japanese Wikipedia",
+    "url": "https://ja.wikipedia.org/wiki/%E9%91%BF"
+   },
+   {
+    "title": "鑿の種類と使い方, kurashi-no.jp",
+    "url": "https://kurashi-no.jp/I0015624"
+   }
+  ]
+ },
+ {
+  "id": "maru-nomi",
+  "name": "maru nomi",
+  "native": {
+   "text": "丸鑿",
+   "lang": "ja",
+   "say": "maru nomi"
+  },
+  "gloss": "Japanese gouge",
+  "group": "japanese-chisels",
+  "use": "It cuts hollows and concave joints, for example where a round timber meets another.",
+  "parts": [
+   "blade curved in section",
+   "neck",
+   "tang",
+   "ferrule",
+   "wooden handle",
+   "steel hoop on the struck type"
+  ],
+  "how": "The struck type is driven with a hammer and the paring type is pushed. The place of the bevel decides the work: one kind is ground inside the curve and the other outside.",
+  "variants": "Uchi maru and soto maru (ura maru) name the two bevels. The pushed type is called maru tsuki nomi.",
+  "sources": [
+   {
+    "title": "鑿, Japanese Wikipedia",
+    "url": "https://ja.wikipedia.org/wiki/%E9%91%BF"
+   },
+   {
+    "title": "鑿, 平出刃mono",
+    "url": "https://www.hamono.gr.jp/nomi.html"
+   },
+   {
+    "title": "鑿バリエーション, kopenguin.com",
+    "url": "https://kopenguin.com/post-82984/"
+   }
+  ]
+ },
+ {
+  "id": "tsuba-nomi",
+  "name": "tsuba nomi",
+  "native": {
+   "text": "鐔鑿",
+   "lang": "ja",
+   "say": "tsuba nomi"
+  },
+  "gloss": "Japanese chisel that opens nail holes",
+  "group": "japanese-chisels",
+  "use": "It makes the hole for a large nail.",
+  "parts": [
+   "long narrow blade",
+   "guard-like knob near the handle",
+   "tang",
+   "handle",
+   "hoop"
+  ],
+  "how": "You drive the narrow blade into the wood with a hammer. When the hole is deep enough, you strike the underside of the guard to knock the chisel back out.",
+  "variants": "Some have one bevel and some have two.",
+  "sources": [
+   {
+    "title": "鑿, 竹中大工道具館 (Takenaka Carpentry Tools Museum)",
+    "url": "https://www.dougukan.jp/tools/22"
+   },
+   {
+    "title": "仕上鑿, 竹中大工道具館 (Takenaka Carpentry Tools Museum)",
+    "url": "https://www.dougukan.jp/tools/21"
+   }
+  ]
+ },
+ {
+  "id": "mori-nomi",
+  "name": "mori nomi",
+  "native": {
+   "text": "銛鑿",
+   "lang": "ja",
+   "say": "mori nomi"
+  },
+  "gloss": "hooked chisel for mortise bottoms",
+  "group": "japanese-chisels",
+  "use": "It breaks up the waste left at the bottom of a blind mortise.",
+  "parts": [
+   "straight neck",
+   "tip bent into a small hook like a harpoon",
+   "tang",
+   "ferrule",
+   "handle"
+  ],
+  "how": "Chopping leaves a ridge of wood at the bottom of the hole. You drive the hooked tip into this ridge, break it up and pull out the pieces. A soko-sarai nomi then cleans the bottom.",
+  "joint": "mortise and tenon",
+  "sources": [
+   {
+    "title": "銛鑿と底さらい, maruhann blog",
+    "url": "http://blogmaruhann.maruhann.shop-pro.jp/?eid=2796"
+   },
+   {
+    "title": "鑿, 平出刃mono",
+    "url": "https://www.hamono.gr.jp/nomi.html"
+   },
+   {
+    "title": "鑿バリエーション, kopenguin.com",
+    "url": "https://kopenguin.com/post-82984/"
+   }
+  ]
+ },
+ {
+  "id": "soko-sarai-nomi",
+  "name": "soko-sarai nomi",
+  "native": {
+   "text": "底さらい鑿",
+   "lang": "ja",
+   "say": "soko-sarai nomi"
+  },
+  "also": [
+   "kaki-dashi nomi",
+   "かき出し鑿",
+   "屑出し"
+  ],
+  "gloss": "bent chisel that scrapes mortise bottoms",
+  "group": "japanese-chisels",
+  "use": "It scrapes the bottom of a blind mortise clean and flat.",
+  "parts": [
+   "slim neck bent near the end",
+   "short foot with a cutting edge",
+   "tang",
+   "ferrule",
+   "handle"
+  ],
+  "how": "You reach into the hole and pull or lever the short foot along the bottom. It cuts the corners that a straight chisel cannot reach and lifts out the chips.",
+  "joint": "mortise and tenon",
+  "sources": [
+   {
+    "title": "底さらいのみ, daiku-dougu.jp",
+    "url": "https://daiku-dougu.jp/sokosarai.htm"
+   },
+   {
+    "title": "銛鑿と底さらい, maruhann blog",
+    "url": "http://blogmaruhann.maruhann.shop-pro.jp/?eid=2796"
+   },
+   {
+    "title": "鑿, 平出刃mono",
+    "url": "https://www.hamono.gr.jp/nomi.html"
+   },
+   {
+    "title": "底渫鑿, kanesou.com",
+    "url": "http://kanesou.com/kougu-zigu/sokosarainomi.html"
+   }
+  ]
+ },
+ {
+  "id": "kama-nomi",
+  "name": "kama nomi",
+  "native": {
+   "text": "鎌鑿",
+   "lang": "ja",
+   "say": "kama nomi"
+  },
+  "gloss": "knife-edged chisel for corners",
+  "group": "japanese-chisels",
+  "use": "It trims the inside corners of mortises and other joints to an exact angle.",
+  "parts": [
+   "slim blade with a slanted knife edge",
+   "neck",
+   "tang",
+   "ferrule",
+   "handle"
+  ],
+  "how": "You draw or push the point down along the corner where two walls meet. The blade cuts like a small knife, so it cleans fibres that a square chisel leaves.",
+  "variants": "The edge may be like a two-bevel knife or like a small harpoon.",
+  "size": "One example is about 235 mm long.",
+  "sources": [
+   {
+    "title": "鑿, 竹中大工道具館 (Takenaka Carpentry Tools Museum)",
+    "url": "https://www.dougukan.jp/tools/22"
+   },
+   {
+    "title": "鑿, 平出刃mono",
+    "url": "https://www.hamono.gr.jp/nomi.html"
+   },
+   {
+    "title": "鎌鑿, noborihamono.shop",
+    "url": "https://noborihamono.shop/shopdetail/000000000099/"
+   }
+  ]
+ },
+ {
+  "id": "uchinuki-nomi",
+  "name": "uchinuki nomi",
+  "native": {
+   "text": "打抜鑿",
+   "lang": "ja",
+   "say": "uchinuki nomi"
+  },
+  "also": [
+   "打ち抜き"
+  ],
+  "gloss": "blunt punch for through mortises",
+  "group": "japanese-chisels",
+  "use": "It knocks the packed chips out of a through mortise.",
+  "parts": [
+   "rectangular steel bar with a blunt end",
+   "neck",
+   "tang",
+   "ferrule",
+   "handle",
+   "steel hoop"
+  ],
+  "how": "You chop the mortise from both sides until the holes nearly meet. Then you put this tool in one side and strike it with a hammer. It pushes the waste out of the other side. It has no cutting edge.",
+  "joint": "mortise and tenon",
+  "sources": [
+   {
+    "title": "打抜鑿, kanesou.com",
+    "url": "http://kanesou.com/kougu-zigu/utinukinomi.html"
+   },
+   {
+    "title": "鑿, Japanese Wikipedia",
+    "url": "https://ja.wikipedia.org/wiki/%E9%91%BF"
+   },
+   {
+    "title": "鑿バリエーション, kopenguin.com",
+    "url": "https://kopenguin.com/post-82984/"
+   }
+  ]
+ },
+ {
+  "id": "carving-gouge",
+  "name": "straight carving gouge",
+  "also": [
+   "Hohleisen",
+   "carver's gouge"
+  ],
+  "gloss": "main tool of the carver",
+  "group": "carving-gouges",
+  "use": "It removes waste, cuts hollows and shapes curved surfaces in carving.",
+  "parts": [
+   "blade curved in section",
+   "bevel",
+   "straight shank",
+   "bolster and tang",
+   "handle"
+  ],
+  "how": "You push it with both hands or strike it with a round mallet. The curve of the edge is called the sweep and has a number: low numbers are nearly flat and high numbers are deep. The corners stay above the surface, so the cut is clean.",
+  "variants": "Numbers 3 to 11 cover most sweeps, but makers do not agree exactly. Short palm tools are pushed with one hand and must not be struck.",
+  "sources": [
+   {
+    "title": "Wood carving, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Wood_carving"
+   },
+   {
+    "title": "Wood-carving, George Jack",
+    "url": "https://www.gutenberg.org/files/22107/22107-h/22107-h.htm"
+   },
+   {
+    "title": "All About Chisels, Gouges, and V-Tools, Woodcarving Illustrated",
+    "url": "https://woodcarvingillustrated.com/all-about-chisels-gouges-and-v-tools-part-1/"
+   },
+   {
+    "title": "Understanding Woodcarving Tools, ChippingAway",
+    "url": "https://www.chippingaway.com/basics/understanding-woodcarving-tools/"
+   }
+  ]
+ },
+ {
+  "id": "carving-chisel",
+  "name": "carving chisel",
+  "also": [
+   "carver's firmer",
+   "Balleisen"
+  ],
+  "gloss": "flat carving tool, often two bevels",
+  "group": "carving-gouges",
+  "use": "It cuts straight lines, sets in outlines and smooths rounded forms.",
+  "parts": [
+   "flat blade",
+   "bevel on one or both sides",
+   "shank",
+   "tang",
+   "handle"
+  ],
+  "how": "With a bevel on each side the edge cuts the same way whichever face is up. You push it or strike it. The square corners dig in on flat ground, so carvers often use a shallow gouge there.",
+  "size": "Usually sweep no. 1.",
+  "sources": [
+   {
+    "title": "A Manual of Wood-carving, Charles G. Leland",
+    "url": "https://www.gutenberg.org/files/42949/42949-h/42949-h.htm"
+   },
+   {
+    "title": "Nuts and Bolts of Wood Carving, Bill Sharp",
+    "url": "http://carverscompanion.com/Ezine/Vol1Issue2/NutsAndBolts/NutsAndBolts.html"
+   },
+   {
+    "title": "Welche Schnitzeisen gibt es?, holzschnitzen.eu",
+    "url": "https://holzschnitzen.eu/welche-schnitzeisen-gibt-es/"
+   }
+  ]
+ },
+ {
+  "id": "carving-skew",
+  "name": "skew carving chisel",
+  "also": [
+   "corner-firmer"
+  ],
+  "gloss": "carving chisel with a slanted edge",
+  "group": "carving-gouges",
+  "use": "It cleans sharp corners and cuts fine lines and details.",
+  "parts": [
+   "flat blade",
+   "edge ground at a slant",
+   "bevel on both sides",
+   "shank",
+   "handle"
+  ],
+  "how": "The point goes first into corners that a square chisel cannot reach. You can also pull the point along a line like a knife. With two bevels it works to the left and to the right.",
+  "size": "Usually sweep no. 2.",
+  "sources": [
+   {
+    "title": "A Manual of Wood-carving, Charles G. Leland",
+    "url": "https://www.gutenberg.org/files/42949/42949-h/42949-h.htm"
+   },
+   {
+    "title": "All About Chisels, Gouges, and V-Tools, Woodcarving Illustrated",
+    "url": "https://woodcarvingillustrated.com/all-about-chisels-gouges-and-v-tools-part-1/"
+   }
+  ]
+ },
+ {
+  "id": "long-bent-gouge",
+  "name": "long-bent gouge",
+  "also": [
+   "bent gouge"
+  ],
+  "gloss": "gouge curved along its length",
+  "group": "carving-gouges",
+  "use": "It works in wide hollows such as bowls and deep relief.",
+  "parts": [
+   "blade curved in section",
+   "shank with a long even bend",
+   "tang",
+   "handle"
+  ],
+  "how": "The bend lifts the handle, so your hand clears the rim of the hollow. The edge can meet the wood at a low angle where a straight tool would be too steep.",
+  "sources": [
+   {
+    "title": "All About Chisels, Gouges, and V-Tools, Woodcarving Illustrated",
+    "url": "https://woodcarvingillustrated.com/all-about-chisels-gouges-and-v-tools-part-1/"
+   },
+   {
+    "title": "Wood-carving, George Jack",
+    "url": "https://www.gutenberg.org/files/22107/22107-h/22107-h.htm"
+   },
+   {
+    "title": "Wood Carving Gouges and Chisels Explained, woodcarving-tools.com",
+    "url": "https://woodcarving-tools.com/blogs/news/wood-carving-gouges-and-chisels-explained-sweeps-profiles-and-sizes"
+   }
+  ]
+ },
+ {
+  "id": "spoon-bent-gouge",
+  "name": "spoon-bent gouge",
+  "also": [
+   "spoon gouge",
+   "short-bent gouge",
+   "front-bent gouge"
+  ],
+  "gloss": "gouge with a short deep bend",
+  "group": "carving-gouges",
+  "use": "It cuts in small deep hollows that a straight or long-bent gouge cannot enter.",
+  "parts": [
+   "straight shank",
+   "short tight bend near the edge",
+   "blade curved in section",
+   "handle"
+  ],
+  "how": "Only the last part of the tool is bent, like the bowl of a spoon. You lower the handle and the edge scoops up out of the hollow. It bends under load, so cuts are light.",
+  "size": "The bend takes up about the last 38 mm (1 1/2 in) of the shaft.",
+  "sources": [
+   {
+    "title": "Wood-carving, George Jack",
+    "url": "https://www.gutenberg.org/files/22107/22107-h/22107-h.htm"
+   },
+   {
+    "title": "Wood carving, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Wood_carving"
+   },
+   {
+    "title": "Nuts and Bolts of Wood Carving, Bill Sharp",
+    "url": "http://carverscompanion.com/Ezine/Vol1Issue2/NutsAndBolts/NutsAndBolts.html"
+   },
+   {
+    "title": "All About Chisels, Gouges, and V-Tools, Woodcarving Illustrated",
+    "url": "https://woodcarvingillustrated.com/all-about-chisels-gouges-and-v-tools-part-1/"
+   }
+  ]
+ },
+ {
+  "id": "back-bent-gouge",
+  "name": "back-bent gouge",
+  "also": [
+   "reverse-bent gouge"
+  ],
+  "gloss": "spoon gouge bent the other way",
+  "group": "carving-gouges",
+  "use": "It rounds beads and other raised forms, and undercuts leaves.",
+  "parts": [
+   "straight shank",
+   "short bend backwards near the edge",
+   "blade curved in section",
+   "handle"
+  ],
+  "how": "The curve is the reverse of a spoon gouge, so the hollow of the blade faces the wood. It fits over a raised rib where space is tight. In open places an ordinary gouge turned upside down can do the same.",
+  "size": "Often numbered 33 to 38.",
+  "sources": [
+   {
+    "title": "Wood-carving, George Jack",
+    "url": "https://www.gutenberg.org/files/22107/22107-h/22107-h.htm"
+   },
+   {
+    "title": "Nuts and Bolts of Wood Carving, Bill Sharp",
+    "url": "http://carverscompanion.com/Ezine/Vol1Issue2/NutsAndBolts/NutsAndBolts.html"
+   },
+   {
+    "title": "All About Chisels, Gouges, and V-Tools, Woodcarving Illustrated",
+    "url": "https://woodcarvingillustrated.com/all-about-chisels-gouges-and-v-tools-part-1/"
+   }
+  ]
+ },
+ {
+  "id": "fishtail-gouge",
+  "name": "fishtail gouge",
+  "gloss": "light gouge with a flared end",
+  "group": "carving-gouges",
+  "use": "It does light finishing cuts, letters and work in tight corners.",
+  "parts": [
+   "slim shank",
+   "short end that flares out",
+   "thin edge",
+   "tang",
+   "handle"
+  ],
+  "how": "The narrow shank lets you see the cut and turn the tool in a small space. The wide corners reach places that a straight blade cannot. The thin end is for light cuts.",
+  "variants": "In the allongée type the blade narrows evenly all the way back to the handle. Flat chisels are made in the same shape.",
+  "sources": [
+   {
+    "title": "Fishtail (tool), Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Fishtail_(tool)"
+   },
+   {
+    "title": "All About Chisels, Gouges, and V-Tools, Woodcarving Illustrated",
+    "url": "https://woodcarvingillustrated.com/all-about-chisels-gouges-and-v-tools-part-1/"
+   },
+   {
+    "title": "Wood Carving Gouges and Chisels Explained, woodcarving-tools.com",
+    "url": "https://woodcarving-tools.com/blogs/news/wood-carving-gouges-and-chisels-explained-sweeps-profiles-and-sizes"
+   }
+  ]
+ },
+ {
+  "id": "v-tool",
+  "name": "V-tool",
+  "also": [
+   "parting tool",
+   "Geißfuß"
+  ],
+  "gloss": "V-shaped carving tool",
+  "group": "carving-gouges",
+  "use": "It outlines shapes, cuts letters, and carves hair, veins and other lines.",
+  "parts": [
+   "two flat wings that meet in a V",
+   "bevel on the outside of each wing",
+   "shank",
+   "handle"
+  ],
+  "how": "Both sides cut at once and leave a groove with straight walls. A deeper cut makes a wider line. The wings must have equal bevels, and the point where they meet is hard to sharpen.",
+  "variants": "Angles differ. A narrow V makes fine lines and a wide V makes shallow ones. Bent shafts exist too.",
+  "size": "In the Sheffield list V-tools start at no. 39.",
+  "sources": [
+   {
+    "title": "Wood-carving, George Jack",
+    "url": "https://www.gutenberg.org/files/22107/22107-h/22107-h.htm"
+   },
+   {
+    "title": "Wood carving, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Wood_carving"
+   },
+   {
+    "title": "Nuts and Bolts of Wood Carving, Bill Sharp",
+    "url": "http://carverscompanion.com/Ezine/Vol1Issue2/NutsAndBolts/NutsAndBolts.html"
+   },
+   {
+    "title": "Welche Schnitzeisen gibt es?, holzschnitzen.eu",
+    "url": "https://holzschnitzen.eu/welche-schnitzeisen-gibt-es/"
+   },
+   {
+    "title": "All About Chisels, Gouges, and V-Tools, Woodcarving Illustrated",
+    "url": "https://woodcarvingillustrated.com/all-about-chisels-gouges-and-v-tools-part-1/"
+   }
+  ]
+ },
+ {
+  "id": "veiner",
+  "name": "veiner",
+  "gloss": "tiny deep U-shaped gouge",
+  "group": "carving-gouges",
+  "use": "It cuts narrow round-bottomed lines such as leaf veins and hair.",
+  "parts": [
+   "narrow U-shaped blade",
+   "bevel",
+   "shank",
+   "handle"
+  ],
+  "how": "The sides of the U are high, so the tool cuts a deep narrow groove without burying its corners. You push it along the line in one steady stroke.",
+  "variants": "A slightly larger U is called a fluter.",
+  "size": "About 2 mm wide. A fluter is about 3 mm or more.",
+  "uncertain": "Makers do not agree on where a veiner ends and a fluter begins.",
+  "sources": [
+   {
+    "title": "Wood carving, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Wood_carving"
+   },
+   {
+    "title": "Glossary of woodworking, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Glossary_of_woodworking"
+   },
+   {
+    "title": "Nuts and Bolts of Wood Carving, Bill Sharp",
+    "url": "http://carverscompanion.com/Ezine/Vol1Issue2/NutsAndBolts/NutsAndBolts.html"
+   }
+  ]
+ },
+ {
+  "id": "macaroni-tool",
+  "name": "macaroni tool",
+  "gloss": "square channel-shaped carving tool",
+  "group": "carving-gouges",
+  "use": "It cuts flat-bottomed channels and clears both sides of a vein or leaf.",
+  "parts": [
+   "flat bottom edge",
+   "two upright side edges",
+   "bevels",
+   "shank",
+   "handle"
+  ],
+  "how": "Three edges cut at the same time: the bottom and two walls. It works like a chisel and a V-tool in one.",
+  "variants": "The fluteroni has rounded corners between the bottom and the sides.",
+  "size": "Usually numbered in the upper 40s and low 50s.",
+  "sources": [
+   {
+    "title": "A Manual of Wood-carving, Charles G. Leland",
+    "url": "https://www.gutenberg.org/files/42949/42949-h/42949-h.htm"
+   },
+   {
+    "title": "Nuts and Bolts of Wood Carving, Bill Sharp",
+    "url": "http://carverscompanion.com/Ezine/Vol1Issue2/NutsAndBolts/NutsAndBolts.html"
+   },
+   {
+    "title": "Carving tools and their classification, kniland.com",
+    "url": "https://www.kniland.com/blog/types-of-woodcarving-chisels-and-gouges/"
+   }
+  ]
+ },
+ {
+  "id": "dogleg-carving-chisel",
+  "name": "dogleg carving chisel",
+  "also": [
+   "dog-leg chisel"
+  ],
+  "gloss": "flat tool with a stepped shank",
+  "group": "carving-gouges",
+  "use": "It levels the ground of a deep recess.",
+  "parts": [
+   "flat or shallow blade",
+   "two sharp bends in the shank",
+   "tang",
+   "handle"
+  ],
+  "how": "The step in the shank lifts the handle above the surface. The blade can lie flat on the bottom of the recess while your hand stays clear of the rim. You push it by hand.",
+  "uncertain": "Only one source describes its shape clearly.",
+  "sources": [
+   {
+    "title": "Carving tools and their classification, kniland.com",
+    "url": "https://www.kniland.com/blog/types-of-woodcarving-chisels-and-gouges/"
+   }
+  ]
+ },
+ {
+  "id": "chokokuto",
+  "name": "chokokuto",
+  "native": {
+   "text": "彫刻刀",
+   "lang": "ja",
+   "say": "chōkokutō"
+  },
+  "gloss": "Japanese carving tools for one hand",
+  "group": "carving-gouges",
+  "use": "They cut woodblocks for printing, reliefs and small carvings.",
+  "parts": [
+   "short blade",
+   "tang",
+   "slim wooden handle",
+   "ferrule on some"
+  ],
+  "how": "You hold the handle like a pen or in the fist and guide the blade with the other hand. The work is pushed, not struck. Each shape does its own job, so they are used as a set.",
+  "variants": "Hira-to is flat and maru-to is a U-shaped gouge. Sankaku-to is a V-tool and kiridashi-to has a slanted edge. Aisuki has a slightly rounded flat edge and komasuki is a very narrow gouge.",
+  "sources": [
+   {
+    "title": "彫刻刀, Japanese Wikipedia",
+    "url": "https://ja.wikipedia.org/wiki/%E5%BD%AB%E5%88%BB%E5%88%80"
+   },
+   {
+    "title": "彫刻刀, 造形ファイル, Musashino Art University",
+    "url": "https://zokeifile.musabi.ac.jp/%E5%BD%AB%E5%88%BB%E5%88%80/"
+   }
+  ]
+ },
+ {
+  "id": "sloyd-knife",
+  "name": "sloyd knife",
+  "also": [
+   "slöjd knife",
+   "slojd knife"
+  ],
+  "gloss": "straight all-round carving knife",
+  "group": "carving-knives",
+  "use": "It carves spoons, handles and other outside shapes, often in green wood.",
+  "parts": [
+   "straight single-edged blade",
+   "tang through the handle",
+   "wooden handle"
+  ],
+  "how": "The blade has wide flat bevels that rest on the wood and guide the cut. You push with the thumb, or lock the wrist and use the arm. Cuts follow the grain from high to low.",
+  "size": "Blade about 50 to 75 mm (2 to 3 in) long.",
+  "sources": [
+   {
+    "title": "Wood Carving Knives, Deepwoods Ventures",
+    "url": "https://deepwoodsventures.com/pages/wood-carving-knives-practical-guide"
+   },
+   {
+    "title": "The 5 Knives Explained, woodcarvingknife.com",
+    "url": "https://woodcarvingknife.com/wood-carving-tools/"
+   },
+   {
+    "title": "7 Types of Wood Carving Knives, prowoodcarving.com",
+    "url": "https://prowoodcarving.com/types-of-wood-carving-knives/"
+   }
+  ]
+ },
+ {
+  "id": "bench-knife",
+  "name": "bench knife",
+  "also": [
+   "whittling knife",
+   "carving knife"
+  ],
+  "gloss": "short knife for whittling",
+  "group": "carving-knives",
+  "use": "It shapes small figures and does general whittling in dry wood.",
+  "parts": [
+   "short straight blade",
+   "comfortable thick handle"
+  ],
+  "how": "You hold the work in one hand and cut with the other, with the thumb of the knife hand resting on the wood. A short blade gives control and a longer one removes more wood.",
+  "variants": "A detail knife has a shorter, finer point. A roughing knife has a longer, stronger blade.",
+  "size": "Sources give blades from about 25 to 75 mm (1 to 3 in).",
+  "sources": [
+   {
+    "title": "Selecting a Carving Knife, Woodcarving Illustrated",
+    "url": "https://woodcarvingillustrated.com/selecting-a-carving-knife/"
+   },
+   {
+    "title": "7 Types of Wood Carving Knives, prowoodcarving.com",
+    "url": "https://prowoodcarving.com/types-of-wood-carving-knives/"
+   }
+  ]
+ },
+ {
+  "id": "hook-knife",
+  "name": "hook knife",
+  "also": [
+   "spoon knife"
+  ],
+  "gloss": "curved blade for bowls and spoons",
+  "group": "carving-knives",
+  "use": "It hollows spoons, cups and small bowls.",
+  "parts": [
+   "blade bent into a hook",
+   "bevel on one side",
+   "tang",
+   "handle"
+  ],
+  "how": "You pull or push the curved edge across the grain of the hollow. The tight end of the curve cuts deep and the open part smooths. Left-handed and right-handed blades exist.",
+  "variants": "An open curve suits shallow bowls and a tight curve suits small deep ones.",
+  "sources": [
+   {
+    "title": "What Is a Hook Knife, Sharky Forged Steel Tools",
+    "url": "https://forgedsteeltools.com/blogs/blog/what-is-a-hook-knife-and-how-do-you-use-it"
+   },
+   {
+    "title": "The 5 Knives Explained, woodcarvingknife.com",
+    "url": "https://woodcarvingknife.com/wood-carving-tools/"
+   },
+   {
+    "title": "Wood Carving Knives, Deepwoods Ventures",
+    "url": "https://deepwoodsventures.com/pages/wood-carving-knives-practical-guide"
+   }
+  ]
+ },
+ {
+  "id": "twca-cam",
+  "name": "twca cam",
+  "native": {
+   "text": "twca cam",
+   "lang": "cy"
+  },
+  "gloss": "Welsh long-handled hollowing knife",
+  "group": "carving-knives",
+  "use": "It hollows bowls and large spoons.",
+  "parts": [
+   "wide curved blade",
+   "long handle"
+  ],
+  "how": "The long handle works as a lever and gives more force than a short hook knife. The blade has one even curve and sweeps across the hollow.",
+  "variants": "In Welsh the name can mean any bent knife. Today it usually means the large long-handled type.",
+  "sources": [
+   {
+    "title": "Twca Cam, Woodworkers Institute",
+    "url": "https://woodworkersinstitute.com/twca-cams-carving-a-spoon-knife/"
+   },
+   {
+    "title": "How to Carve Your Own Wooden Spoon, MOFGA",
+    "url": "https://www.mofga.org/resources/uncategorized/how-to-carve-a-wooden-spoon/"
+   }
+  ]
+ },
+ {
+  "id": "crooked-knife",
+  "name": "crooked knife",
+  "also": [
+   "mocotaugan",
+   "couteau croche"
+  ],
+  "gloss": "one-handed drawknife",
+  "group": "carving-knives",
+  "use": "Native peoples of northern North America used it to make canoe parts, paddles, snowshoes and baskets.",
+  "parts": [
+   "narrow blade, straight or curved at the tip",
+   "handle set at an angle to the blade",
+   "binding"
+  ],
+  "how": "You hold the handle with the palm up and pull the blade toward you. The other hand holds the work, so no vise is needed. The angled handle gives the thumb a place to press.",
+  "origin": "Early ones had beaver teeth for blades. Steel came after contact with Europeans.",
+  "sources": [
+   {
+    "title": "Crooked knife, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Crooked_knife"
+   },
+   {
+    "title": "Beaver Crooked Knife, Museum of Fine Arts, Boston",
+    "url": "https://collections.mfa.org/objects/693629/beaver-crooked-knife;jsessionid=34C2DE7A830CDECD98B501E3D9B48369"
+   }
+  ]
+ },
+ {
+  "id": "chip-carving-knife",
+  "name": "chip carving knife",
+  "also": [
+   "cutting knife"
+  ],
+  "gloss": "short knife that cuts small chips",
+  "group": "carving-knives",
+  "use": "It cuts patterns of small triangular and curved chips from a flat surface.",
+  "parts": [
+   "short thin blade",
+   "handle"
+  ],
+  "how": "You hold the blade at a fixed angle, about 65 degrees to the wood, with thumb and knuckle resting on the surface. Two or three cuts meet under the surface and the chip comes out whole.",
+  "variants": "Swiss sets pair it with a stab knife.",
+  "size": "Blade about 25 to 40 mm (1 to 1 1/2 in) long.",
+  "sources": [
+   {
+    "title": "Start Chip Carving, Fine Woodworking",
+    "url": "https://www.finewoodworking.com/2019/10/02/start-chip-carving"
+   },
+   {
+    "title": "Chip Carving for Beginners, woodcarving-tools.com",
+    "url": "https://woodcarving-tools.com/blogs/news/chip-carving-for-beginners"
+   },
+   {
+    "title": "Chip Carving: A Beginner's Guide, prowoodcarving.com",
+    "url": "https://prowoodcarving.com/chip-carving-for-beginners/"
+   },
+   {
+    "title": "Chip carving, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Chip_carving"
+   },
+   {
+    "title": "Selecting a Carving Knife, Woodcarving Illustrated",
+    "url": "https://woodcarvingillustrated.com/selecting-a-carving-knife/"
+   }
+  ]
+ },
+ {
+  "id": "stab-knife",
+  "name": "stab knife",
+  "also": [
+   "skew knife"
+  ],
+  "gloss": "wedge knife pressed into the wood",
+  "group": "carving-knives",
+  "use": "It makes short tapered slits that decorate chip carving.",
+  "parts": [
+   "thick wedge-shaped blade with a slanted edge",
+   "handle"
+  ],
+  "how": "You stand the blade upright and press the point straight into the wood. It removes nothing and only spreads the fibres. A deeper push makes a longer mark.",
+  "sources": [
+   {
+    "title": "Chip Carving for Beginners, woodcarving-tools.com",
+    "url": "https://woodcarving-tools.com/blogs/news/chip-carving-for-beginners"
+   },
+   {
+    "title": "Chip Carving: A Beginner's Guide, prowoodcarving.com",
+    "url": "https://prowoodcarving.com/chip-carving-for-beginners/"
+   },
+   {
+    "title": "Chip Carving Supplies, L. S. Irish",
+    "url": "https://lsirish.com/2014/01/15/chip-carving-supplies/"
+   }
+  ]
+ },
+ {
+  "id": "kiridashi",
+  "name": "kiridashi kogatana",
+  "native": {
+   "text": "切出小刀",
+   "lang": "ja",
+   "say": "kiridashi kogatana"
+  },
+  "also": [
+   "kiridashi knife"
+  ],
+  "gloss": "Japanese knife with a slanted edge",
+  "group": "carving-knives",
+  "use": "It carves, whittles and trims wood, and it also marks out joints.",
+  "parts": [
+   "flat steel bar with a slanted edge",
+   "bevel on one side",
+   "hollowed or flat back",
+   "plain or wrapped end that is the handle"
+  ],
+  "how": "The back is flat, so it can run along a rule or the wall of a joint. The bevel is on one side only, and there are left-handed and right-handed knives. For carving, the thumb of the other hand pushes the back of the blade.",
+  "size": "Common widths are 12, 15, 18, 21 and 24 mm.",
+  "sources": [
+   {
+    "title": "Kiridashi Knives, Kakuri",
+    "url": "https://kakuritools.com/collections/japanese-knives"
+   },
+   {
+    "title": "Marking knife, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Marking_knife"
+   },
+   {
+    "title": "彫刻刀, Japanese Wikipedia",
+    "url": "https://ja.wikipedia.org/wiki/%E5%BD%AB%E5%88%BB%E5%88%80"
+   }
+  ]
+ },
+ {
+  "id": "carving-punch",
+  "name": "background punch",
+  "also": [
+   "froster",
+   "frosting tool",
+   "matting punch",
+   "stamp"
+  ],
+  "gloss": "steel stamp for carved grounds",
+  "group": "carving-other",
+  "use": "It gives a rough pattern to the background of a carving, so the smooth parts stand out.",
+  "parts": [
+   "steel rod",
+   "face filed into teeth, dots or another pattern",
+   "flat striking end"
+  ],
+  "how": "You hold the rod upright and tap it with a hammer or mallet, moving a little each time. The marks overlap and hide small uneven places in the ground. You can make one from a bolt and a file.",
+  "variants": "A froster has a grid of small pyramids, often 16. Others print dots, stars or crosses.",
+  "origin": "It is common on 17th-century carved furniture.",
+  "sources": [
+   {
+    "title": "All About Punches, Woodcarving Illustrated",
+    "url": "https://woodcarvingillustrated.com/all-about-punches/"
+   },
+   {
+    "title": "Seventeenth-Century Carving Techniques, Peter Follansbee, Antiques & Fine Art",
+    "url": "http://www.antiquesandfineart.com/articles/article.cfm?request=439"
+   }
+  ]
+ },
+ {
+  "id": "spindle-roughing-gouge",
+  "name": "spindle roughing gouge",
+  "also": [
+   "roughing gouge"
+  ],
+  "gloss": "wide gouge that makes square stock round",
+  "group": "turning-gouges",
+  "use": "It turns a square piece held between centres into a cylinder.",
+  "parts": [
+   "wide deep U-shaped flute",
+   "edge ground straight across",
+   "thin tang",
+   "long handle"
+  ],
+  "how": "The handle starts low with the bevel rubbing on the wood. You raise it until the edge cuts and then move along the rest. It must not be used on bowls, because the thin tang can break.",
+  "size": "Usually 19 to 32 mm (3/4 to 1 1/4 in) wide.",
+  "sources": [
+   {
+    "title": "Woodturning, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Woodturning"
+   },
+   {
+    "title": "Basic Guide to Woodturning Lathe Tools, Woodcraft",
+    "url": "https://www.woodcraft.com/blogs/woodturning/basic-introduction-to-turning-tools"
+   },
+   {
+    "title": "Essential Woodturning Tools, Woodworkers Institute",
+    "url": "https://woodworkersinstitute.com/what-you-need-to-know-to-start-turning/"
+   },
+   {
+    "title": "Woodturning Tool Selection Guide, woodturnerscatalog.com",
+    "url": "https://woodturnerscatalog.com/blogs/blog/woodturning-tool-selection-guide"
+   }
+  ]
+ },
+ {
+  "id": "spindle-gouge",
+  "name": "spindle gouge",
+  "also": [
+   "detail gouge"
+  ],
+  "gloss": "shallow gouge for beads and coves",
+  "group": "turning-gouges",
+  "use": "It cuts coves, beads and other details on work held between centres.",
+  "parts": [
+   "round bar with a shallow flute",
+   "rounded fingernail edge",
+   "tang",
+   "long handle"
+  ],
+  "how": "The bevel rubs on the wood behind the edge. You roll the tool as you swing it, always from the large diameter down to the small one. The swept-back sides keep the corners out of the wood.",
+  "size": "A 10 mm (3/8 in) gouge is the usual first one. The bevel is about 30 to 40 degrees.",
+  "sources": [
+   {
+    "title": "Woodturning, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Woodturning"
+   },
+   {
+    "title": "A Course in Wood Turning, Archie S. Milton",
+    "url": "https://www.gutenberg.org/files/15460/15460-h/15460-h.htm"
+   },
+   {
+    "title": "Basic Guide to Woodturning Lathe Tools, Woodcraft",
+    "url": "https://www.woodcraft.com/blogs/woodturning/basic-introduction-to-turning-tools"
+   },
+   {
+    "title": "Essential Woodturning Tools, Woodworkers Institute",
+    "url": "https://woodworkersinstitute.com/what-you-need-to-know-to-start-turning/"
+   }
+  ]
+ },
+ {
+  "id": "bowl-gouge",
+  "name": "bowl gouge",
+  "gloss": "deep strong gouge for bowls",
+  "group": "turning-gouges",
+  "use": "It shapes the outside and hollows the inside of bowls and other work with cross grain.",
+  "parts": [
+   "thick round bar with a deep flute",
+   "ground edge, often swept back at the sides",
+   "long strong handle"
+  ],
+  "how": "The thick bar stays stiff when it reaches past the rest. The bevel rubs and guides the edge through the curve. Swept-back wings can also take light shearing cuts.",
+  "variants": "Swept-back wings are often called an Irish or fingernail grind.",
+  "size": "A 10 or 13 mm (3/8 or 1/2 in) gouge is the common first choice.",
+  "sources": [
+   {
+    "title": "Woodturning, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Woodturning"
+   },
+   {
+    "title": "Basic Guide to Woodturning Lathe Tools, Woodcraft",
+    "url": "https://www.woodcraft.com/blogs/woodturning/basic-introduction-to-turning-tools"
+   },
+   {
+    "title": "Woodturning Tool Selection Guide, woodturnerscatalog.com",
+    "url": "https://woodturnerscatalog.com/blogs/blog/woodturning-tool-selection-guide"
+   }
+  ]
+ },
+ {
+  "id": "turning-skew",
+  "name": "turning skew chisel",
+  "also": [
+   "skew chisel"
+  ],
+  "gloss": "slanted chisel for smooth spindles",
+  "group": "turning-chisels",
+  "use": "It planes cylinders smooth, rolls beads and cuts V grooves on work between centres.",
+  "parts": [
+   "flat or oval bar",
+   "slanted edge",
+   "bevel on both sides",
+   "tang",
+   "long handle"
+  ],
+  "how": "The bevel rests on the wood and the middle of the edge cuts. If the upper point touches the turning wood, the tool catches and digs in. It is not used on bowls.",
+  "size": "19 or 25 mm (3/4 or 1 in) wide is a good size to start with.",
+  "sources": [
+   {
+    "title": "A Course in Wood Turning, Archie S. Milton",
+    "url": "https://www.gutenberg.org/files/15460/15460-h/15460-h.htm"
+   },
+   {
+    "title": "Woodturning, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Woodturning"
+   },
+   {
+    "title": "Essential Woodturning Tools, Woodworkers Institute",
+    "url": "https://woodworkersinstitute.com/what-you-need-to-know-to-start-turning/"
+   }
+  ]
+ },
+ {
+  "id": "turning-parting-tool",
+  "name": "turning parting tool",
+  "also": [
+   "parting tool"
+  ],
+  "gloss": "narrow tool that cuts off work",
+  "group": "turning-chisels",
+  "use": "It cuts narrow grooves to a set diameter and separates finished work from the waste.",
+  "parts": [
+   "narrow deep blade",
+   "two bevels that meet at the centre",
+   "tang",
+   "long handle"
+  ],
+  "how": "You hold it on edge and push it into the wood while raising the handle. The blade is widest at the edge or middle, so the sides do not rub. Calipers in the groove tell you when the diameter is right.",
+  "variants": "A thin tool wastes less wood and a thick tool bends less.",
+  "size": "About 3 to 6 mm (1/8 to 1/4 in) wide. One old manual gives 16 to 19 mm (5/8 to 3/4 in) deep and a 50 degree angle.",
+  "sources": [
+   {
+    "title": "A Course in Wood Turning, Archie S. Milton",
+    "url": "https://www.gutenberg.org/files/15460/15460-h/15460-h.htm"
+   },
+   {
+    "title": "Woodturning, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Woodturning"
+   },
+   {
+    "title": "Basic Guide to Woodturning Lathe Tools, Woodcraft",
+    "url": "https://www.woodcraft.com/blogs/woodturning/basic-introduction-to-turning-tools"
+   }
+  ]
+ },
+ {
+  "id": "beading-parting-tool",
+  "name": "beading and parting tool",
+  "also": [
+   "beading tool"
+  ],
+  "gloss": "thick square parting tool",
+  "group": "turning-chisels",
+  "use": "It rolls small beads, cuts tenons and squares shoulders.",
+  "parts": [
+   "square or rectangular bar",
+   "edge straight across",
+   "bevel on both sides",
+   "tang",
+   "long handle"
+  ],
+  "how": "For a bead you start with the edge flat and roll it over to one side. For a tenon you push it straight in. It is wider and steadier than a parting tool.",
+  "size": "A common size is 10 mm (3/8 in).",
+  "sources": [
+   {
+    "title": "Basic Guide to Woodturning Lathe Tools, Woodcraft",
+    "url": "https://www.woodcraft.com/blogs/woodturning/basic-introduction-to-turning-tools"
+   },
+   {
+    "title": "Essential Woodturning Tools, Woodworkers Institute",
+    "url": "https://woodworkersinstitute.com/what-you-need-to-know-to-start-turning/"
+   },
+   {
+    "title": "Spindle Sizing Tool, Packard Woodworks",
+    "url": "https://www.packardwoodworks.com/tools-srby-spsztl.html"
+   }
+  ]
+ },
+ {
+  "id": "bedan",
+  "name": "bedan",
+  "also": [
+   "bédane"
+  ],
+  "gloss": "thick chisel with one bevel",
+  "group": "turning-chisels",
+  "use": "It cuts tenons to size, rolls beads and smooths small spindles.",
+  "parts": [
+   "thick bar of square or trapezoid section",
+   "one bevel",
+   "tang",
+   "long handle"
+  ],
+  "how": "It works between a skew and a parting tool. Many turners hold it with the bevel up, and others hold it with the bevel down. Where the sides slope inward they do not rub in the groove.",
+  "variants": "French ones are usually square in section and English ones are trapezoid.",
+  "size": "A common size is 10 mm (3/8 in).",
+  "origin": "It is common in France. The name comes from the French for a duck's beak.",
+  "sources": [
+   {
+    "title": "Bedan, La Vie en Bois",
+    "url": "http://www.lavieenbois.com/html/bedane_eng.htm"
+   },
+   {
+    "title": "Sorby 3/8 Bedan Tool, Packard Woodworks",
+    "url": "https://www.packardwoodworks.com/108735.html"
+   },
+   {
+    "title": "Woodturning, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Woodturning"
+   }
+  ]
+ },
+ {
+  "id": "point-tool",
+  "name": "three-point tool",
+  "also": [
+   "pyramid tool",
+   "point tool"
+  ],
+  "gloss": "round bar ground to a pyramid",
+  "group": "turning-chisels",
+  "use": "It cuts small beads, V grooves and fine details.",
+  "parts": [
+   "round steel bar",
+   "three flat faces ground to a point",
+   "tang",
+   "handle"
+  ],
+  "how": "The three faces meet in a point and give three straight edges. You push the point in to form one side of a bead and swing the handle to roll the curve.",
+  "uncertain": "Sources disagree on whether it cuts or scrapes.",
+  "sources": [
+   {
+    "title": "Making the Pyramid Tool, aroundthewoods.com",
+    "url": "http://aroundthewoods.com/three.shtml"
+   },
+   {
+    "title": "The 3 Point Tool by Ashley Iles, Tools for Working Wood",
+    "url": "https://toolsforworkingwood.com/store/item/IT-3PT.XX"
+   },
+   {
+    "title": "Henry Taylor Pyramid Point Tool, woodturnerscatalog.com",
+    "url": "https://woodturnerscatalog.com/products/henry-taylor-m2-hss-pyramid-point-tool"
+   }
+  ]
+ },
+ {
+  "id": "turning-scraper",
+  "name": "turning scraper",
+  "gloss": "flat bar that scrapes",
+  "group": "turning-scrapers",
+  "use": "It smooths and refines the curves of bowls and other faceplate work.",
+  "parts": [
+   "thick flat bar",
+   "edge ground on one side at a steep angle",
+   "tang",
+   "long handle"
+  ],
+  "how": "The tool lies flat on the rest with the handle a little high, so the edge points slightly down. A small burr does the cutting. Light passes remove the ridges left by a gouge.",
+  "variants": "Round-nose scrapers suit hollows. Square-nose, spear-point and skew scrapers suit flat faces, corners and grooves.",
+  "sources": [
+   {
+    "title": "A Course in Wood Turning, Archie S. Milton",
+    "url": "https://www.gutenberg.org/files/15460/15460-h/15460-h.htm"
+   },
+   {
+    "title": "Woodturning, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Woodturning"
+   },
+   {
+    "title": "Basic Guide to Woodturning Lathe Tools, Woodcraft",
+    "url": "https://www.woodcraft.com/blogs/woodturning/basic-introduction-to-turning-tools"
+   }
+  ]
+ },
+ {
+  "id": "carbide-turning-tool",
+  "name": "carbide insert tool",
+  "gloss": "bar with a replaceable cutter",
+  "group": "turning-scrapers",
+  "use": "It roughs, shapes and hollows turned work with cutters that need little sharpening.",
+  "parts": [
+   "square steel bar",
+   "small tungsten carbide cutter",
+   "screw",
+   "handle"
+  ],
+  "how": "You keep the bar level on the rest and push the cutter straight in. Most cutters work as scrapers. When one part of the edge is dull you loosen the screw and turn the cutter.",
+  "variants": "A round cutter suits the inside of a bowl and a square one the outside. Diamond shapes do details, and negative-rake cutters are gentler.",
+  "sources": [
+   {
+    "title": "Woodturning, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Woodturning"
+   },
+   {
+    "title": "Choose your weapons, Part 2, BPM Toolcraft",
+    "url": "https://www.toolcraft.co.za/blogs/tips-and-techniques/wood-turning-choose-your-weapons-part-2"
+   }
+  ]
+ },
+ {
+  "id": "hollowing-tool",
+  "name": "hollowing tool",
+  "gloss": "long bar for deep vessels",
+  "group": "turning-scrapers",
+  "use": "It hollows vases and other vessels through a small opening.",
+  "parts": [
+   "long heavy bar, straight or bent like a swan neck",
+   "small cutter at the tip",
+   "long handle or arm brace"
+  ],
+  "how": "A straight bar opens the middle and a bent one reaches under the shoulder. The bent shape brings the cutting edge back in line with the bar, which lowers the twisting force. The bar hangs far over the rest, so a catch is strong.",
+  "variants": "In a captured or articulated rig, a frame on the lathe holds the bar and takes the twist.",
+  "sources": [
+   {
+    "title": "Woodturning, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Woodturning"
+   },
+   {
+    "title": "Swan neck tools, AAW Forum",
+    "url": "https://www.aawforum.org/community/threads/swan-neck-tools.20602/"
+   },
+   {
+    "title": "Hollowing, hypersurf.com",
+    "url": "http://www.hypersurf.com/~charlie2/Turning/HollowingSystems/Hollowing.html"
+   }
+  ]
+ },
+ {
+  "id": "hook-tool",
+  "name": "hook tool",
+  "gloss": "forged hook for end grain and bowls",
+  "group": "turning-scrapers",
+  "use": "It hollows end grain and is the main tool for turning bowls on a pole lathe.",
+  "parts": [
+   "long steel shank",
+   "tip forged into a small curved hook",
+   "long handle"
+  ],
+  "how": "The cutting edge and bevel stand across the line of the shank, so the bevel can rub inside a hollow. The hook slices the fibres and gives long shavings. It catches easily if the bevel leaves the wood. Many turners forge their own.",
+  "variants": "Pole-lathe turners keep many hooks with different curves.",
+  "sources": [
+   {
+    "title": "Tips for Hollowing End Grain, Fine Woodworking",
+    "url": "https://www.finewoodworking.com/2005/05/01/tips-for-hollowing-end-grain"
+   },
+   {
+    "title": "Lathe and tools, Robin Wood",
+    "url": "https://www.robin-wood.co.uk/the-craft/lathe-tools/"
+   },
+   {
+    "title": "Q&A with Robin Wood, Merchant & Makers",
+    "url": "https://www.merchantandmakers.com/pole-lathe-wood-turner-robin-wood/"
+   }
+  ]
+ },
+ {
+  "id": "ring-tool",
+  "name": "ring tool",
+  "gloss": "sharp ring for end grain",
+  "group": "turning-scrapers",
+  "use": "It hollows end grain in boxes, cups and small vessels.",
+  "parts": [
+   "long bar",
+   "small ring-shaped cutter at the tip",
+   "handle"
+  ],
+  "how": "The ring is sharpened all around, so any part of it can cut. Like a hook tool, it cuts with the bevel rubbing across the end grain. It is seen as easier to control than a hook but reaches fewer shapes.",
+  "sources": [
+   {
+    "title": "Tips for Hollowing End Grain, Fine Woodworking",
+    "url": "https://www.finewoodworking.com/2005/05/01/tips-for-hollowing-end-grain"
+   },
+   {
+    "title": "New Ring Tool, Carl Ford",
+    "url": "https://carlford.us/blog/2018/12/new-ring-tool/"
+   },
+   {
+    "title": "Termite Multi-Tip Ring Tool, Packard Woodworks",
+    "url": "https://www.packardwoodworks.com/tools-term-multi.html"
+   }
+  ]
+ },
+ {
+  "id": "bowl-coring-tool",
+  "name": "bowl coring tool",
+  "gloss": "curved knife that saves the centre",
+  "group": "turning-scrapers",
+  "use": "It cuts a smaller bowl out of the inside of a larger one, so less wood is wasted.",
+  "parts": [
+   "curved knife with a small cutting tip",
+   "support finger or gate",
+   "post or platform on the lathe bed",
+   "handle"
+  ],
+  "how": "The curved knife enters the face of the blank and follows an arc toward the axis. A support on the lathe holds it steady. When the core is nearly free it is broken off and turned into its own bowl.",
+  "variants": "One type swings the knife on a fixed pivot, which is easier but fixes the curve. The other guides free knives through a gate, which allows more shapes but needs more skill.",
+  "sources": [
+   {
+    "title": "Oneway Easy-Core guide, turnawoodbowl.com",
+    "url": "https://turnawoodbowl.com/oneway-coring-system-easy-core-bowl-how-to-guide-illustrated/"
+   },
+   {
+    "title": "Oneway Easy Core vs. McNaughton, Canadian Woodworking forum",
+    "url": "https://forum.canadianwoodworking.com/forum/woodworking/turning/46580-bowl-coring-oneway-easy-core-vs-mcnaughton-center-saver"
+   }
+  ]
+ },
+ {
+  "id": "chatter-tool",
+  "name": "chatter tool",
+  "gloss": "springy blade that makes patterns",
+  "group": "turning-scrapers",
+  "use": "It makes a decorative pattern on the end grain of hard wood, such as the top of a box.",
+  "parts": [
+   "thin flexible blade",
+   "holder that sets the free length",
+   "handle"
+  ],
+  "how": "You press the thin blade lightly on the turning end grain and it vibrates. Each vibration leaves a small mark. The free length of the blade, the speed and the angle change the pattern.",
+  "sources": [
+   {
+    "title": "Wood-turning chatter tool, US patent 5137065",
+    "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/5137065"
+   },
+   {
+    "title": "Chatter tool vs. texturing wheel, Sawmill Creek",
+    "url": "https://sawmillcreek.org/threads/chatter-tool-vs-texturing-wheel.48963/"
+   },
+   {
+    "title": "Woodturning, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Woodturning"
+   }
+  ]
+ },
+ {
+  "id": "texturing-tool",
+  "name": "texturing tool",
+  "also": [
+   "spiralling tool"
+  ],
+  "gloss": "toothed wheel that marks turned work",
+  "group": "turning-scrapers",
+  "use": "It presses or cuts texture and spiral lines into turned work.",
+  "parts": [
+   "toothed wheel that spins freely",
+   "holder that sets the angle",
+   "bar",
+   "handle"
+  ],
+  "how": "You hold the wheel against the turning wood and it is driven round by the work. The angle of the wheel sets the pattern. One angle gives a pitted texture and another gives spirals.",
+  "size": "One set has spiral wheels of 2, 4 and 6 mm pitch.",
+  "uncertain": "The sources found are a sales listing and a forum thread.",
+  "sources": [
+   {
+    "title": "Texturing and Spiralling System, Amazon listing",
+    "url": "https://www.amazon.com/Woodworking-Texturing-Spiraling-Woodturning-Spiralling/dp/B0DNPTWSWH"
+   },
+   {
+    "title": "Chatter tool vs. texturing wheel, Sawmill Creek",
+    "url": "https://sawmillcreek.org/threads/chatter-tool-vs-texturing-wheel.48963/"
+   }
+  ]
+ },
+ {
+  "id": "thread-chaser",
+  "name": "thread chaser",
+  "also": [
+   "screw chaser"
+  ],
+  "gloss": "toothed scraper that cuts screw threads",
+  "group": "turning-scrapers",
+  "use": "It cuts matching threads by hand, for example on a box and its lid.",
+  "parts": [
+   "pair of flat bars",
+   "one with teeth on the end for outside threads",
+   "one with teeth on the side for inside threads",
+   "handles"
+  ],
+  "how": "The lathe turns slowly and you move the teeth along at the pace of the thread. After the first passes, the teeth follow the groove they have already cut. The wood must be hard and dense. The inside chaser is often held against an arm rest.",
+  "size": "Usually 10 to 20 threads per inch. 16 is a good size to learn on. Speeds are about 200 to 400 rpm.",
+  "sources": [
+   {
+    "title": "Hand-Chasing Threads in Wood, Woodworker's Journal",
+    "url": "https://www.woodworkersjournal.com/hand-chasing-threads-in-wood/"
+   },
+   {
+    "title": "Thread Chasing, Carter & Son Toolworks",
+    "url": "https://carterandsontoolworks.com/pages/threadchasingbasics"
+   },
+   {
+    "title": "Screw Chasing In Wood, Amateur Work",
+    "url": "https://chestofbooks.com/crafts/popular-mechanics/Amateur-Work-4/Screw-Chasing-In-Wood.html"
+   }
+  ]
+ },
+ {
+  "id": "captive-ring-tool",
+  "name": "captive ring tool",
+  "also": [
+   "captured ring tool"
+  ],
+  "gloss": "tool that undercuts loose rings",
+  "group": "turning-scrapers",
+  "use": "It frees a ring that stays loose on a turned stem, for example on a goblet or a rattle.",
+  "parts": [
+   "bar with a small hooked or curved tip on one or both sides",
+   "tang",
+   "handle"
+  ],
+  "how": "First you turn a bead with grooves on both sides and sand it. Then you push the tool under the bead from one side and from the other until the cuts meet. The ring drops free but cannot come off the stem.",
+  "sources": [
+   {
+    "title": "How to Use a Captive Ring Tool, Turning for Profit",
+    "url": "https://www.turningforprofit.com/captive-ring-tool/"
+   },
+   {
+    "title": "Turning Captured Rings, Woodworker's Journal",
+    "url": "https://www.woodworkersjournal.com/turning-captured-rings/"
+   },
+   {
+    "title": "Captive ring turning, CoMakingSpace Wiki",
+    "url": "https://wiki.comakingspace.de/Project:Captive_Ring_Turning"
+   }
+  ]
+ },
+ {
+  "id": "rokuro-ganna",
+  "name": "rokuro ganna",
+  "native": {
+   "text": "轆轤鉋",
+   "lang": "ja",
+   "say": "rokuro ganna"
+  },
+  "also": [
+   "ろくろ鉋",
+   "kanna"
+  ],
+  "gloss": "forged hook tool of Japanese turners",
+  "group": "turning-scrapers",
+  "use": "Turners of bowls and trays use it to shape and finish wood on the lathe.",
+  "parts": [
+   "long steel shank",
+   "forged and bent cutting tip",
+   "long handle or bare bar"
+  ],
+  "how": "The turner sits at the lathe and holds the tool at a small angle to the work. One type opens the hollow and others smooth it. Turners forge the tools themselves to suit each shape.",
+  "variants": "One workshop area reports about 30 to 50 shapes.",
+  "size": "In Shogawa the usual angle to the work is about 20 degrees.",
+  "sources": [
+   {
+    "title": "庄川木地の製作工程, 庄川木工挽物会",
+    "url": "https://www.shokoren-toyama.or.jp/~shogawa-wood/flow"
+   },
+   {
+    "title": "山中の木地師の仕事, 浅田漆器工芸",
+    "url": "https://asada-shikki.com/kijishi/"
+   },
+   {
+    "title": "轆轤, Kokeshi Wiki",
+    "url": "https://kokeshiwiki.com/?p=6956"
+   }
+  ]
+ }
+]

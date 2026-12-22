@@ -1,0 +1,2822 @@
+[
+ {
+  "id": "cabinet-table-saw",
+  "name": "cabinet table saw",
+  "also": [
+   "cabinet saw",
+   "circular saw bench",
+   "stationary table saw"
+  ],
+  "gloss": "heavy shop table saw",
+  "group": "table-saws",
+  "use": "For ripping boards to width, cutting to length and cutting angles in a furniture or cabinet shop. It is the heavy, powerful form of the table saw.",
+  "parts": [
+   "cast iron table",
+   "enclosed cabinet",
+   "trunnions",
+   "arbor",
+   "blade",
+   "motor",
+   "rip fence",
+   "mitre gauge",
+   "height wheel",
+   "tilt wheel",
+   "guard and riving knife"
+  ],
+  "how": "A circular blade on an arbor sticks up through a slot in the table. Heavy trunnions, bolted to the cabinet and not to the table, let the blade rise and tilt. The user sets the height and angle, then pushes the wood past the blade along the rip fence, or across it with the mitre gauge.",
+  "variants": "Some saws tilt the blade to the left and some to the right. The lighter forms are the contractor, hybrid and jobsite saws.",
+  "size": "Blade 254 mm (10 in). One common model has a table 1067 x 775 mm (42 x 30 1/2 in) with extensions, 876 mm (34 1/2 in) above the floor, and ships at about 243 kg (535 lb).",
+  "safety": "The blade can seize the wood and throw it back, or cut the hands. Use a blade guard, a riving knife close behind the blade, and a push stick.",
+  "origin": "Delta's Unisaw of 1938 or 1939 is often called the first 10-inch cabinet saw with a tilting arbor.",
+  "uncertain": "Sources give both 1938 and 1939 for the first Unisaw.",
+  "sources": [
+   {
+    "title": "Table saw, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Table_saw"
+   },
+   {
+    "title": "How To Choose The Right Table Saw, Rockler",
+    "url": "https://www.rockler.com/learn/the-right-table-saw-for-your-shop"
+   },
+   {
+    "title": "Powermatic PM2000 cabinet saw manual",
+    "url": "https://makerspace.tulane.edu/images/d/d3/Powermatic_10_inch_Table_Saw_PM2000.pdf"
+   },
+   {
+    "title": "An Inside Look at Delta's Tennessee Unisaw Plant, Popular Woodworking",
+    "url": "https://www.popularwoodworking.com/article/an-inside-look-at-deltas-tennessee-unisaw-plant/"
+   },
+   {
+    "title": "OSHA Woodworking eTool: Table Saws",
+    "url": "https://www.osha.gov/etools/woodworking/production/machines-tools/table-saws"
+   },
+   {
+    "title": "Circular saw bench (rip saw), HSE",
+    "url": "https://www.hse.gov.uk/woodworking/ripsaw.htm"
+   }
+  ]
+ },
+ {
+  "id": "contractor-saw",
+  "name": "contractor saw",
+  "also": [
+   "contractor's saw"
+  ],
+  "gloss": "open-stand table saw",
+  "group": "table-saws",
+  "use": "For general ripping and crosscutting in a small shop, or on a site where the saw stays for some time.",
+  "parts": [
+   "table",
+   "open leg stand",
+   "blade",
+   "arbor",
+   "table-mounted trunnions",
+   "hinged motor",
+   "V-belt",
+   "rip fence",
+   "mitre gauge",
+   "guard"
+  ],
+  "how": "The motor hangs on a hinged bracket behind the saw. Its weight keeps the V-belt tight, and the belt turns the blade. The wood is fed by hand along the fence or with the mitre gauge.",
+  "variants": "A hybrid saw is the step between this and a cabinet saw.",
+  "size": "Usual blade 254 mm (10 in), motor about 1 to 1 3/4 hp.",
+  "safety": "The blade can seize the wood and throw it back, or cut the hands. Use a blade guard, a riving knife close behind the blade, and a push stick.",
+  "sources": [
+   {
+    "title": "Table saw, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Table_saw"
+   },
+   {
+    "title": "How To Choose The Right Table Saw, Rockler",
+    "url": "https://www.rockler.com/learn/the-right-table-saw-for-your-shop"
+   },
+   {
+    "title": "OSHA Woodworking eTool: Table Saws",
+    "url": "https://www.osha.gov/etools/woodworking/production/machines-tools/table-saws"
+   }
+  ]
+ },
+ {
+  "id": "hybrid-table-saw",
+  "name": "hybrid table saw",
+  "gloss": "between contractor and cabinet saw",
+  "group": "table-saws",
+  "use": "For a home shop that wants an enclosed saw but has only normal house current.",
+  "parts": [
+   "table",
+   "enclosed base",
+   "trunnions",
+   "blade",
+   "arbor",
+   "motor",
+   "rip fence",
+   "mitre gauge",
+   "guard"
+  ],
+  "how": "The motor and the blade carriage sit inside a closed base, which helps catch the dust. Some models hang the trunnions from the table, others bolt them to the cabinet. It is used like any other table saw.",
+  "variants": "Cabinet-mounted trunnions follow the cabinet saw. Table-mounted trunnions follow the contractor saw.",
+  "size": "Usual blade 254 mm (10 in), motor about 1.5 to 2 hp.",
+  "safety": "The blade can seize the wood and throw it back, or cut the hands. Use a blade guard, a riving knife close behind the blade, and a push stick.",
+  "sources": [
+   {
+    "title": "Table saw, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Table_saw"
+   },
+   {
+    "title": "Your Guide to Hybrid Table Saws, powertoolguide.net",
+    "url": "https://powertoolguide.net/what-is-a-hybrid-table-saw/"
+   },
+   {
+    "title": "OSHA Woodworking eTool: Table Saws",
+    "url": "https://www.osha.gov/etools/woodworking/production/machines-tools/table-saws"
+   }
+  ]
+ },
+ {
+  "id": "jobsite-table-saw",
+  "name": "jobsite table saw",
+  "also": [
+   "portable table saw",
+   "benchtop table saw"
+  ],
+  "gloss": "small portable table saw",
+  "group": "table-saws",
+  "use": "For cutting boards and sheet parts on a building site or in a small room. One person can carry it or roll it.",
+  "parts": [
+   "light table",
+   "sliding extension",
+   "folding stand with wheels",
+   "blade",
+   "direct-drive motor",
+   "rip fence",
+   "mitre gauge",
+   "guard and riving knife"
+  ],
+  "how": "A small, loud universal motor drives the blade. The table is light, so many models have a sliding extension to hold wider work. The user feeds the wood by hand, as on a larger saw.",
+  "variants": "A benchtop saw is the lightest and cheapest form and stands on a bench. A jobsite saw is built stronger and often has a wheeled stand, a better fence and standard mitre slots.",
+  "size": "Usual blade 254 mm (10 in).",
+  "safety": "The blade can seize the wood and throw it back, or cut the hands. Use a blade guard, a riving knife close behind the blade, and a push stick.",
+  "sources": [
+   {
+    "title": "Table saw, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Table_saw"
+   },
+   {
+    "title": "How To Choose The Right Table Saw, Rockler",
+    "url": "https://www.rockler.com/learn/the-right-table-saw-for-your-shop"
+   },
+   {
+    "title": "OSHA Woodworking eTool: Table Saws",
+    "url": "https://www.osha.gov/etools/woodworking/production/machines-tools/table-saws"
+   },
+   {
+    "title": "Circular saw bench (rip saw), HSE",
+    "url": "https://www.hse.gov.uk/woodworking/ripsaw.htm"
+   }
+  ]
+ },
+ {
+  "id": "sliding-table-saw",
+  "name": "sliding table saw",
+  "also": [
+   "panel saw",
+   "format saw",
+   "European cabinet saw",
+   "Formatkreissäge",
+   "scie à format"
+  ],
+  "gloss": "saw with moving carriage",
+  "group": "table-saws",
+  "use": "For cutting sheet goods and solid wood exactly square and to size. It is the main saw of many European joinery shops.",
+  "parts": [
+   "fixed table",
+   "sliding table",
+   "outrigger",
+   "crosscut fence with stops",
+   "rip fence",
+   "main blade",
+   "scoring blade",
+   "tilting arbor",
+   "machine frame",
+   "overhead guard"
+  ],
+  "how": "The wood lies on a sliding table and is carried past the blade, which stays in place. A small scoring blade in front of the main blade can cut the lower face first, so coated boards do not chip. The user pushes the carriage and stands beside the line of the blade.",
+  "size": "On one common model the sliding table is 3000 mm (118 in) long, the largest blade 450 mm, and the working height 910 mm.",
+  "safety": "The blade can seize the wood and throw it back, or cut the hands. Use a blade guard, a riving knife close behind the blade, and a push stick.",
+  "origin": "Wilhelm Altendorf built the first one in Berlin in 1906.",
+  "sources": [
+   {
+    "title": "Formatkreissäge, Wikipedia (German)",
+    "url": "https://de.wikipedia.org/wiki/Formatkreiss%C3%A4ge"
+   },
+   {
+    "title": "Altendorf F 45, maker's page",
+    "url": "https://www.altendorf.com/en/machines/altendorf-f-45/"
+   },
+   {
+    "title": "100 Jahre Altendorf, moebelkultur.de",
+    "url": "https://www.moebelkultur.de/news/formatkreissaege-feiert-jubilaeum/"
+   },
+   {
+    "title": "Table saw, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Table_saw"
+   },
+   {
+    "title": "Circular saw bench (rip saw), HSE",
+    "url": "https://www.hse.gov.uk/woodworking/ripsaw.htm"
+   }
+  ]
+ },
+ {
+  "id": "tilting-table-saw",
+  "name": "tilting-table saw",
+  "also": [
+   "テーブル傾斜盤"
+  ],
+  "gloss": "table tilts, blade stays upright",
+  "group": "table-saws",
+  "use": "For bevel cuts on older saw benches. The table tilts, so the angle is made without moving the blade.",
+  "parts": [
+   "tilting table",
+   "quadrant",
+   "upright blade",
+   "fixed arbor",
+   "frame",
+   "rip fence",
+   "mitre gauge"
+  ],
+  "how": "The blade always stands upright. To cut a bevel the user tilts the whole table and locks it. The wood then rests on a slope as it is pushed past the blade.",
+  "variants": "On a tilting-arbor saw the blade tilts and the table stays level. That form has replaced this one in most shops.",
+  "safety": "The work can slide on the sloped table into the blade, and kickback is possible. Clamp or fence the work on the low side and use the guard.",
+  "origin": "It is the older form. Delta sold one before its tilting-arbor Unisaw.",
+  "sources": [
+   {
+    "title": "Delta Four-Footed Unisaw Model 1450",
+    "url": "https://www.old-woodworking-machines.com/delta-four-footed-unisaw-model-1450/"
+   },
+   {
+    "title": "Delta assigned patents, VintageMachinery.org",
+    "url": "http://vintagemachinery.org/mfgindex/detail.aspx?id=1141&tab=7"
+   },
+   {
+    "title": "JIS B 0114:1997, woodworking machinery terms",
+    "url": "https://kikakurui.com/b0/B0114-1997-01.html"
+   },
+   {
+    "title": "OSHA Woodworking eTool: Table Saws",
+    "url": "https://www.osha.gov/etools/woodworking/production/machines-tools/table-saws"
+   }
+  ]
+ },
+ {
+  "id": "vertical-panel-saw",
+  "name": "vertical panel saw",
+  "also": [
+   "wall saw"
+  ],
+  "gloss": "sheet stands against upright frame",
+  "group": "table-saws",
+  "use": "For cutting full plywood and other sheets into parts where floor space is short.",
+  "parts": [
+   "upright frame",
+   "lower support rollers",
+   "vertical beam",
+   "saw carriage",
+   "blade",
+   "counterweight",
+   "scoring unit",
+   "measuring stops"
+  ],
+  "how": "The sheet stands on edge and leans on a frame. A circular saw runs down a beam to cut across the sheet. For cuts along the sheet, the saw head is turned by 90 degrees and moved sideways, or on simple saws the sheet is pushed past it.",
+  "safety": "Hands can meet the moving blade, and a cut piece can fall. Keep the blade guard on and support the off-cut.",
+  "sources": [
+   {
+    "title": "Panel saw, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Panel_saw"
+   },
+   {
+    "title": "FAQ, Vertical Panel Saws",
+    "url": "https://www.verticalpanelsaw.co.uk/faq/"
+   },
+   {
+    "title": "Vertical panel saws, WoodWeb",
+    "url": "https://woodweb.com/knowledge_base/Vertical_panel_saws.html"
+   },
+   {
+    "title": "OSHA 1910.213, Woodworking machinery requirements",
+    "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.213"
+   }
+  ]
+ },
+ {
+  "id": "beam-saw",
+  "name": "beam saw",
+  "also": [
+   "horizontal panel saw",
+   "panel dividing saw",
+   "Plattenaufteilsäge",
+   "Druckbalkensäge"
+  ],
+  "gloss": "automatic saw for stacked panels",
+  "group": "table-saws",
+  "use": "For cutting many sheets into parts in a factory. It can cut a stack of panels at once.",
+  "parts": [
+   "support table",
+   "pressure beam",
+   "saw carriage",
+   "main blade",
+   "scoring blade",
+   "pushers with clamps",
+   "fence",
+   "control unit"
+  ],
+  "how": "The panels lie flat on a table. A pressure beam comes down and holds them. Then a saw carriage under the table runs along the cut, with a scoring blade ahead of the main blade.",
+  "size": "The scoring cut is usually about 1.5 to 2 mm deep.",
+  "safety": "The beam can crush and the blade can cut. Fixed guards and interlocks should keep people out until all parts have stopped.",
+  "sources": [
+   {
+    "title": "Druckbalken für Plattenaufteilsägen, patent DE4331283C1",
+    "url": "https://patents.google.com/patent/DE4331283C1/de"
+   },
+   {
+    "title": "Druckbalkensäge HOLZ-HER 6015 LINEA, Krüger",
+    "url": "https://www.krueger-maschinen.de/neumaschine/Druckbalkensaegen/515/5070500/Druckbalkensaege_HOLZ-HER_6015_LINEA.html"
+   },
+   {
+    "title": "Vorritzaggregat, Wood Tec Pedia (German)",
+    "url": "https://wtp.hoechsmann.com/de/lexikon/310/vorritzaggregat.html"
+   },
+   {
+    "title": "Safe use of woodworking machinery (L114), HSE",
+    "url": "https://books.hse.gov.uk/gempdf/L114.pdf"
+   }
+  ]
+ },
+ {
+  "id": "treadle-circular-saw",
+  "name": "foot-powered circular saw",
+  "also": [
+   "treadle table saw",
+   "foot-power rip saw"
+  ],
+  "gloss": "small rip saw driven by feet",
+  "group": "table-saws",
+  "use": "For ripping boards in small shops that had no steam or water power.",
+  "parts": [
+   "wooden or iron frame",
+   "tilting table",
+   "circular blade",
+   "flywheel",
+   "belt and gears",
+   "treadle or pedals",
+   "rip fence",
+   "optional hand crank"
+  ],
+  "how": "The worker pumps a treadle or pedals. This turns a heavy flywheel, and a belt and gears drive the small blade at a higher speed. The worker feeds the board by hand at the same time.",
+  "variants": "Some machines could also be turned with a hand crank.",
+  "safety": "The blade is mostly open on old machines, so hands are at risk. A saw in use today needs a guard over the blade.",
+  "origin": "W. F. & John Barnes of Rockford, Illinois, made them. Museum examples are dated from about 1874 to 1890.",
+  "uncertain": "Museums give different first dates, between 1874 and about 1880.",
+  "sources": [
+   {
+    "title": "Tilting Saw Bench, W F & John Barnes, Victorian Collections",
+    "url": "https://victoriancollections.net.au/items/5216093219403a17c4ba1da0"
+   },
+   {
+    "title": "Treadle table saw, History San José, Calisphere",
+    "url": "https://calisphere.org/item/90bc22d7e0e4ff2503f390fe24a31fec/"
+   },
+   {
+    "title": "Barnes hand/foot-powered table saw, A Museum Called Manitoba",
+    "url": "https://www.museumsmanitoba.com/150/details.php?oid=1997105-01"
+   },
+   {
+    "title": "OSHA 1910.213, Woodworking machinery requirements",
+    "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.213"
+   }
+  ]
+ },
+ {
+  "id": "straight-line-rip-saw",
+  "name": "straight-line rip saw",
+  "also": [
+   "glue-line rip saw",
+   "SLR"
+  ],
+  "gloss": "chain-fed saw for glue edges",
+  "group": "table-saws",
+  "use": "For cutting one straight edge on a rough board, clean enough to glue in good conditions.",
+  "parts": [
+   "table",
+   "feed chain",
+   "chain race",
+   "hold-down rollers",
+   "arbor",
+   "single blade",
+   "anti-kickback fingers",
+   "fence",
+   "motor"
+  ],
+  "how": "A powered chain with small points grips the board and carries it past one blade. The chain runs in a machined track. The cut follows the track, so the edge comes out straight even if the board was crooked.",
+  "safety": "It can throw splinters and boards back with great force. Anti-kickback fingers and a covered blade are used, and nobody should stand in line with the feed.",
+  "sources": [
+   {
+    "title": "Straight Line Rip Saw vs. Gang Rip Saw, Mereen-Johnson",
+    "url": "https://www.mereen-johnson.com/straight-line-rip-saw-vs-gang-rip-saw/"
+   },
+   {
+    "title": "Straight Line Rip Saws: The Complete Guide, Mereen-Johnson",
+    "url": "https://www.mereen-johnson.com/straight-line-rip-saws-guide/"
+   },
+   {
+    "title": "Rip Saws, WoodWeb",
+    "url": "https://woodweb.com/knowledge_base/Rip_Saws.html"
+   },
+   {
+    "title": "OSHA Woodworking eTool: Kickbacks",
+    "url": "https://www.osha.gov/etools/woodworking/machine-hazards/kickbacks"
+   },
+   {
+    "title": "OSHA 1910.213, Woodworking machinery requirements",
+    "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.213"
+   }
+  ]
+ },
+ {
+  "id": "gang-rip-saw",
+  "name": "gang rip saw",
+  "also": [
+   "multi-rip saw",
+   "multi-blade rip saw"
+  ],
+  "gloss": "many rip cuts at once",
+  "group": "table-saws",
+  "use": "For cutting wide boards into many strips in one pass, for flooring, frames and mouldings.",
+  "parts": [
+   "feed chain or rollers",
+   "arbor",
+   "several blades",
+   "spacers",
+   "hold-down rollers",
+   "anti-kickback fingers",
+   "guards"
+  ],
+  "how": "Several blades sit on one arbor with spacers between them. A chain or rollers feed the board, and all the cuts are made together. To change the widths, the arbor is set up again.",
+  "variants": "On some machines the blades can be moved by a computer while the arbor stays in the machine.",
+  "safety": "Strips and splinters can be thrown back. Anti-kickback fingers and full guards are needed, and nobody should stand in line with the feed.",
+  "sources": [
+   {
+    "title": "Straight Line Rip Saw vs. Gang Rip Saw, Mereen-Johnson",
+    "url": "https://www.mereen-johnson.com/straight-line-rip-saw-vs-gang-rip-saw/"
+   },
+   {
+    "title": "Rip Saws, WoodWeb",
+    "url": "https://woodweb.com/knowledge_base/Rip_Saws.html"
+   },
+   {
+    "title": "OSHA Woodworking eTool: Kickbacks",
+    "url": "https://www.osha.gov/etools/woodworking/machine-hazards/kickbacks"
+   },
+   {
+    "title": "OSHA 1910.213, Woodworking machinery requirements",
+    "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.213"
+   }
+  ]
+ },
+ {
+  "id": "dado-set",
+  "name": "dado set",
+  "also": [
+   "dado head",
+   "dado blade",
+   "stacked dado set"
+  ],
+  "gloss": "saw blades for wide grooves",
+  "group": "table-saws",
+  "use": "For cutting grooves, housings and rebates on a table saw in one pass.",
+  "parts": [
+   "two outside blades",
+   "chippers",
+   "spacers",
+   "shims"
+  ],
+  "how": "Two outer blades cut the sides of the groove. Chippers between them clear the middle. The user adds or removes chippers, spacers and thin shims to get the right width.",
+  "variants": "A wobble dado is one blade set at a slant, so it sweeps a wide path. It leaves a slightly curved bottom and vibrates more.",
+  "size": "Often 203 mm (8 in) across, for grooves of about 6 to 21 mm (1/4 to 13/16 in).",
+  "safety": "A wide cut can kick back, and the normal guard often has to come off. Use combs or hold-downs and only a saw that is made to take the set.",
+  "joint": "housing (dado) joint",
+  "sources": [
+   {
+    "title": "Dado set, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Dado_set"
+   },
+   {
+    "title": "How to Install a Dado Stack on a Table Saw, Rockler",
+    "url": "https://www.rockler.com/learn/how-to-install-a-dado-stack-on-a-table-saw-video-by-cfc"
+   },
+   {
+    "title": "Stacked Dado vs. Wobble Blade",
+    "url": "https://blog.woodworkingforamateurs.com/dado-joints-on-a-table-saw-stacked-dado-vs-wobble-blade-what-actually-works/"
+   },
+   {
+    "title": "29 CFR 1910.213, Cornell Legal Information Institute",
+    "url": "https://www.law.cornell.edu/cfr/text/29/1910.213"
+   }
+  ]
+ },
+ {
+  "id": "compound-mitre-saw",
+  "name": "compound mitre saw",
+  "also": [
+   "mitre saw",
+   "miter saw",
+   "chop saw",
+   "Kappsäge"
+  ],
+  "gloss": "drop saw for angled ends",
+  "group": "arm-saws",
+  "use": "For cutting mouldings, frame parts and boards to length, square or at an angle.",
+  "parts": [
+   "base",
+   "turntable",
+   "fence",
+   "pivoting saw head",
+   "blade",
+   "motor",
+   "handle and switch",
+   "lower blade guard",
+   "mitre scale",
+   "bevel lock"
+  ],
+  "how": "The wood lies still against a fence. The user turns the table for a mitre and leans the head for a bevel, then pulls the spinning blade down through the wood. A spring lifts the head again.",
+  "variants": "A plain mitre saw only turns left and right. A compound saw also leans, so it can cut a mitre and a bevel together.",
+  "safety": "The main danger is contact with the blade. Keep the lower guard working, hold or clamp the wood against the fence, and wait until the blade stops before reaching in.",
+  "origin": "Rockwell is credited with a power mitre saw in 1966.",
+  "uncertain": "One source says 1966 for the first power mitre saw, another says the 1970s.",
+  "joint": "mitre joint",
+  "sources": [
+   {
+    "title": "Miter saw, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Miter_saw"
+   },
+   {
+    "title": "Rockwell International, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Rockwell_International"
+   },
+   {
+    "title": "Kappsäge und Gehrungssäge, TTOOLS (German)",
+    "url": "https://www.ttools.at/2019/08/30/kappsaege-und-gehrungssaege-funktion-und-unterschiede/"
+   },
+   {
+    "title": "Mitre Saws, CCOHS",
+    "url": "https://www.ccohs.ca/oshanswers/safety_haz/woodwork/mitre_saw.html"
+   }
+  ]
+ },
+ {
+  "id": "sliding-compound-mitre-saw",
+  "name": "sliding compound mitre saw",
+  "also": [
+   "slide saw",
+   "sliding miter saw"
+  ],
+  "gloss": "mitre saw for wide boards",
+  "group": "arm-saws",
+  "use": "For crosscutting wide boards, shelves and stair parts, with mitres and bevels.",
+  "parts": [
+   "base",
+   "turntable",
+   "fence",
+   "slide tubes",
+   "pivoting saw head",
+   "blade",
+   "lower blade guard",
+   "mitre scale",
+   "bevel lock"
+  ],
+  "how": "The saw head can drop like a mitre saw and also slide on tubes. For a wide board the user pulls the head forward, lowers it, and pushes it back through the wood. For narrow wood it is used as a simple drop saw.",
+  "safety": "The main danger is contact with the blade. Keep hands out of its path, clamp short pieces, and push the blade away from the body.",
+  "origin": "It came to market around 1982.",
+  "uncertain": "Only one source gives the date.",
+  "sources": [
+   {
+    "title": "Miter saw, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Miter_saw"
+   },
+   {
+    "title": "Kappsäge und Gehrungssäge, TTOOLS (German)",
+    "url": "https://www.ttools.at/2019/08/30/kappsaege-und-gehrungssaege-funktion-und-unterschiede/"
+   },
+   {
+    "title": "Mitre Saws, CCOHS",
+    "url": "https://www.ccohs.ca/oshanswers/safety_haz/woodwork/mitre_saw.html"
+   }
+  ]
+ },
+ {
+  "id": "radial-arm-saw",
+  "name": "radial-arm saw",
+  "also": [
+   "Radialsäge",
+   "Auslegerkreissäge"
+  ],
+  "gloss": "saw that slides under an arm",
+  "group": "arm-saws",
+  "use": "For cutting long boards to length. It can also be set to cut mitres, bevels, grooves and rip cuts.",
+  "parts": [
+   "base and table",
+   "column",
+   "arm",
+   "yoke",
+   "motor",
+   "blade",
+   "upper hood",
+   "lower guard",
+   "back fence",
+   "elevation crank",
+   "anti-kickback fingers"
+  ],
+  "how": "The motor and blade hang in a yoke that slides along an arm above the table. The wood lies still against the fence and the user pulls the saw across it. Turning the arm gives a mitre, and tilting the motor gives a bevel.",
+  "size": "A 305 mm (12 in) saw crosscuts about 400 to 550 mm (16 to 21 3/4 in). Table height is about 810 to 930 mm.",
+  "safety": "The blade can climb and run towards the user. It needs an upper hood, a self-adjusting lower guard, a stop, and a device that returns the head to the back.",
+  "origin": "Raymond DeWalt invented it in 1922. His US patent was granted in 1925.",
+  "sources": [
+   {
+    "title": "Radial arm saw, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Radial_arm_saw"
+   },
+   {
+    "title": "Raymond DeWalt, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Raymond_DeWalt"
+   },
+   {
+    "title": "12 in Contractor Duty Radial Arm Saw, Original Saw Company",
+    "url": "https://originalsaw.com/product/12-contractor-duty-radial-arm-saw/"
+   },
+   {
+    "title": "Stallion 12 in Radial Arm Saw, CWI Machinery",
+    "url": "https://www.cwimachinery.com/stallion-sawing-machinery/radial-arm-saws-2/stallion-12-inch-radial-arm-saw"
+   },
+   {
+    "title": "OSHA Woodworking eTool: Radial Arm Saws",
+    "url": "https://www.osha.gov/etools/woodworking/rough-mill/equipment/radial-arm-saws"
+   },
+   {
+    "title": "OSHA 3157, A Guide for Protecting Workers from Woodworking Hazards",
+    "url": "https://www.osha.gov/sites/default/files/publications/OSHA3157.pdf"
+   }
+  ]
+ },
+ {
+  "id": "swing-saw",
+  "name": "swing saw",
+  "also": [
+   "pendulum saw",
+   "swing cut-off saw",
+   "Pendelsäge"
+  ],
+  "gloss": "blade on a hanging arm",
+  "group": "arm-saws",
+  "use": "For rough cutting of boards to length in mills and large shops.",
+  "parts": [
+   "overhead pivot",
+   "swinging arm",
+   "blade",
+   "belt or motor",
+   "handle",
+   "hood",
+   "counterweight or spring",
+   "limit chain",
+   "table"
+  ],
+  "how": "The blade hangs at the end of an arm that pivots above the table. The user pulls it through the wood by a handle, and it swings in an arc. A weight or spring takes it back.",
+  "variants": "Old saws were driven by a leather belt from a line shaft. Later ones have a motor on the arm.",
+  "safety": "The arm can swing out at the operator. It needs a hood, an automatic return, and a chain that stops the blade at the table edge.",
+  "sources": [
+   {
+    "title": "Pendulum saw, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Pendulum_saw"
+   },
+   {
+    "title": "The Swing Saw, JLC",
+    "url": "https://www.jlconline.com/tools/fastening-tools/power-tools/the-swing-saw_o/"
+   },
+   {
+    "title": "Pendelsäge, Fachgebärdenlexikon (German)",
+    "url": "https://fachgebaerdenlexikon.de/de/berufsfelder/tischler/p/pendelsaege/"
+   },
+   {
+    "title": "OSHA Machine Guarding eTool: Overhead Swing Cut-Off Saws",
+    "url": "https://www.osha.gov/etools/machine-guarding/saws/overhead-swing-cut-off"
+   }
+  ]
+ },
+ {
+  "id": "jump-saw",
+  "name": "jump saw",
+  "also": [
+   "up-cut saw",
+   "undercut saw"
+  ],
+  "gloss": "blade rises through the table",
+  "group": "arm-saws",
+  "use": "For fast, repeated crosscuts of boards and mouldings.",
+  "parts": [
+   "table",
+   "blade under the table",
+   "rising arm",
+   "air cylinder",
+   "hold-down",
+   "guard",
+   "fence with stops",
+   "pedal or two-hand buttons"
+  ],
+  "how": "The wood lies on the table against a fence. When the user starts the cut, a hold-down presses the wood and the blade comes up from below. After the cut the blade drops back under the table.",
+  "size": "One 24-inch saw type has a 605 mm blade and cuts wood up to 200 x 200 mm.",
+  "safety": "The blade rises very fast, so hands must be out of the way. A guard that drops over the cut and two-hand buttons are used.",
+  "sources": [
+   {
+    "title": "What is a Jump Saw?, Sawmill Creek",
+    "url": "https://sawmillcreek.org/threads/what-is-a-jump-saw.116234/"
+   },
+   {
+    "title": "24 in Jump Saw G0549, Grizzly",
+    "url": "https://www.grizzly.com/products/grizzly-24-jump-saw/g0549"
+   },
+   {
+    "title": "FH-24 Pneumatic Jump Saw, NB Machinery",
+    "url": "https://www.nbmachinery.com.my/product/woodworking-machine/saw-series/formahero-fh-24-pneumatic-jump-saw/"
+   },
+   {
+    "title": "OSHA 1910.213, Woodworking machinery requirements",
+    "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.213"
+   }
+  ]
+ },
+ {
+  "id": "optimising-crosscut-saw",
+  "name": "optimising crosscut saw",
+  "also": [
+   "optimizing chop saw"
+  ],
+  "gloss": "computer saw that cuts out defects",
+  "group": "arm-saws",
+  "use": "For cutting boards into clear parts of set lengths while leaving out knots and splits.",
+  "parts": [
+   "infeed conveyor",
+   "scanner",
+   "computer",
+   "pusher or feed rollers",
+   "crosscut saw",
+   "outfeed and sorting"
+  ],
+  "how": "A person marks both sides of each defect with a crayon that the scanner can read. The scanner reads the marks and the length of the board. A computer works out the best cuts, moves the board and fires the saw.",
+  "variants": "A stop system is simpler: it only cuts set lengths. Newer systems can find defects by camera without crayon marks.",
+  "safety": "The blade and the feed move without warning. Covers and closed-off feed zones keep people away from them.",
+  "sources": [
+   {
+    "title": "GTR-NE-329, rough mill guide, USDA Forest Service",
+    "url": "https://www.fs.usda.gov/ne/newtown_square/publications/technical_reports/pdfs/2005/ne_gtr329.pdf"
+   },
+   {
+    "title": "Optimizing Crosscut & Shop Saw Operations, Woodworking Network",
+    "url": "https://www.woodworkingnetwork.com/magazine/wood-working-equipment-optimizing-crosscut-shop-saw-operations"
+   },
+   {
+    "title": "OSHA 1910.213, Woodworking machinery requirements",
+    "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.213"
+   }
+  ]
+ },
+ {
+  "id": "double-mitre-saw",
+  "name": "double mitre saw",
+  "also": [
+   "twin-blade mitre saw"
+  ],
+  "gloss": "two blades cut both mitres",
+  "group": "arm-saws",
+  "use": "For cutting picture frame and trim parts, with a clean 45 degree angle at each cut.",
+  "parts": [
+   "table",
+   "fence",
+   "two saw heads at 45 degrees",
+   "two blades",
+   "clamps",
+   "air cylinder",
+   "length stop"
+  ],
+  "how": "Two blades stand at opposite 45 degree angles. The moulding is clamped against the fence and the blades move through it in one stroke. This finishes one end of a part and the start of the next.",
+  "safety": "Two blades meet close to the hands. Clamps hold the moulding, and guards cover both blades.",
+  "uncertain": "The sources are makers and dealers only.",
+  "joint": "mitre joint",
+  "sources": [
+   {
+    "title": "Picture frame cutting, LINC Systems",
+    "url": "https://www.lincsystems.com/picture-framing-tools-equipment/picture-frame-cutting"
+   },
+   {
+    "title": "Alfamacchine T400 Double Mitre Saw, Fletcher-Terry",
+    "url": "https://www.fletcher-terry.com/frame-joining-cutting-hanging-automation-1/alfamacchine-t400-double-mitre-saw"
+   },
+   {
+    "title": "OSHA 1910.213, Woodworking machinery requirements",
+    "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.213"
+   }
+  ]
+ },
+ {
+  "id": "bandsaw",
+  "name": "bandsaw",
+  "also": [
+   "band saw"
+  ],
+  "gloss": "endless blade on two wheels",
+  "group": "band-scroll",
+  "use": "For cutting curves, ripping rough wood, cutting joints and sawing thick wood into thin boards.",
+  "parts": [
+   "frame",
+   "upper wheel",
+   "lower wheel",
+   "blade",
+   "tyres",
+   "upper and lower guides",
+   "table",
+   "fence",
+   "tension screw",
+   "tracking knob",
+   "guide post and guard",
+   "motor"
+  ],
+  "how": "A thin steel blade runs as a loop over two wheels, one above the table and one below. Guides hold it straight at the cut. The user sets the upper guide just above the wood and pushes the wood into the blade, which always pulls down onto the table.",
+  "variants": "Size is given by the wheel diameter. A narrow blade cuts tight curves, and a wide blade cuts straight.",
+  "size": "A common size has 356 mm (14 in) wheels, a table about 356 x 356 mm (14 x 14 in) and 152 mm (6 in) under the guide.",
+  "safety": "The part of the blade at the cut is open. Cover the rest of the blade, set the guide close to the wood, keep fingers out of line with the blade and use a push stick.",
+  "origin": "William Newberry had a British patent in 1808. It became practical by the 1860s, after Anne Paulin Crepin's blade-welding method was used by the firm of Perin in Paris.",
+  "sources": [
+   {
+    "title": "Bandsaw, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Bandsaw"
+   },
+   {
+    "title": "14 in Bandsaw G0555, Grizzly",
+    "url": "https://www.grizzly.com/products/grizzly-14-1-hp-bandsaw/g0555"
+   },
+   {
+    "title": "OSHA Woodworking eTool: Band Saws",
+    "url": "https://www.osha.gov/etools/woodworking/production/machines-tools/band-saws"
+   },
+   {
+    "title": "Narrow band saw, HSE",
+    "url": "https://www.hse.gov.uk/woodworking/bandsaw.Htm"
+   }
+  ]
+ },
+ {
+  "id": "band-resaw",
+  "name": "band resaw",
+  "also": [
+   "resaw"
+  ],
+  "gloss": "wide bandsaw for thin boards",
+  "group": "band-scroll",
+  "use": "For sawing thick boards into thinner ones or into veneer, with little waste.",
+  "parts": [
+   "frame",
+   "two wheels",
+   "wide blade",
+   "guides",
+   "tall fence or feed belt",
+   "feed rollers",
+   "table",
+   "motor"
+  ],
+  "how": "It is a bandsaw with a wide, stiff blade. On an upright machine the board stands on edge and moves along a fence or feed rollers. On a flat machine the board lies on a belt that carries it under or through a level blade.",
+  "variants": "An upright machine can also do other work. A horizontal one is for steady production.",
+  "size": "Blades for veneer are commonly 51 to 76 mm (2 to 3 in) wide.",
+  "safety": "The blade is long and strong, and fingers near the cut are at risk. Cover the blade and wheels, guard the feed rolls and use a push block.",
+  "sources": [
+   {
+    "title": "Resaw, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Resaw"
+   },
+   {
+    "title": "Resawing with a bandsaw, Sawmill Creek",
+    "url": "https://sawmillcreek.org/threads/can-someone-tell-me-about-resawing-with-a-bandsaw.140817/"
+   },
+   {
+    "title": "OSHA Woodworking eTool: Band Saws",
+    "url": "https://www.osha.gov/etools/woodworking/production/machines-tools/band-saws"
+   },
+   {
+    "title": "OSHA 1910.213, Woodworking machinery requirements",
+    "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.213"
+   }
+  ]
+ },
+ {
+  "id": "scroll-saw",
+  "name": "scroll saw",
+  "also": [
+   "power fretsaw"
+  ],
+  "gloss": "fine saw for fretwork",
+  "group": "band-scroll",
+  "use": "For small, tight curves and cut-out patterns in thin wood, such as fretwork, puzzles and inlay.",
+  "parts": [
+   "base",
+   "table",
+   "upper arm",
+   "lower arm",
+   "thin blade",
+   "blade clamps",
+   "tension lever",
+   "hold-down foot",
+   "dust blower",
+   "motor"
+  ],
+  "how": "A short, thin blade is held between two arms and moves up and down. The user turns the wood slowly against it. For an inside cut the blade is taken loose, put through a drilled hole and clamped again.",
+  "variants": "Parallel-arm saws keep the blade nearly upright. C-arm saws rock it forward and back.",
+  "size": "The throat, from blade to rear, sets the size. One common model has a throat of 457 mm (18 in).",
+  "safety": "The blade can lift the wood and catch the fingers. Set the hold-down on the work and keep fingers to the side of the blade.",
+  "sources": [
+   {
+    "title": "Scroll saw, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Scroll_saw"
+   },
+   {
+    "title": "JET 18 in Scroll Saw manual",
+    "url": "https://assets.jpwindustries.com/asset/e7fb3754-fe5f-428e-b16e-a8f74cec52cd/JWSS-18B-Scroll-Saw-Manual.pdf"
+   },
+   {
+    "title": "The Early History of the Scroll Saw",
+    "url": "https://scrollsawer.com/the-early-history-of-the-scroll-saw/"
+   }
+  ]
+ },
+ {
+  "id": "treadle-scroll-saw",
+  "name": "treadle scroll saw",
+  "also": [
+   "foot-power scroll saw",
+   "treadle fretsaw",
+   "velocipede scroll saw"
+  ],
+  "gloss": "scroll saw driven by foot",
+  "group": "band-scroll",
+  "use": "For fretwork and curved trim before small electric motors were common.",
+  "parts": [
+   "iron or wooden frame",
+   "treadle or pedals",
+   "flywheel",
+   "belt",
+   "crank",
+   "upper and lower arms",
+   "thin blade",
+   "table",
+   "seat on some models"
+  ],
+  "how": "The worker sits or stands and pumps a treadle or turns pedals. A flywheel keeps the motion even, and a crank moves the blade up and down. Both hands stay free to guide the wood.",
+  "variants": "A velocipede saw has a seat and two pedals like a bicycle. Simple treadle saws are worked with one foot.",
+  "size": "The Millers Falls saw of 1875 weighed about 30 kg (66 lb) and could make 1,000 strokes per minute.",
+  "safety": "Fingers work close to the open blade, and moving wheels can pinch. Keep hands beside the cut and clear of the flywheel.",
+  "origin": "Foot-powered scroll saws appeared in the United States by the 1860s. The Barnes brothers patented theirs in 1876.",
+  "sources": [
+   {
+    "title": "Velocipede jig saw, Powerhouse Collection",
+    "url": "https://collection.powerhouse.com.au/object/145870"
+   },
+   {
+    "title": "Millers Falls treadle tools, oldtoolheaven.com",
+    "url": "https://oldtoolheaven.com/millers-falls/treadle-tools/treadle-tools.htm"
+   },
+   {
+    "title": "The Early History of the Scroll Saw",
+    "url": "https://scrollsawer.com/the-early-history-of-the-scroll-saw/"
+   }
+  ]
+ },
+ {
+  "id": "jointer",
+  "name": "jointer",
+  "also": [
+   "surface planer",
+   "overhand planer",
+   "surfacer",
+   "Abrichthobelmaschine",
+   "dégauchisseuse",
+   "手押しかんな盤"
+  ],
+  "gloss": "flattens a face or edge",
+  "group": "planers",
+  "use": "For making one face flat and one edge straight and square to it. This is done before the board goes to the thicknesser.",
+  "parts": [
+   "infeed table",
+   "outfeed table",
+   "cutterhead",
+   "fence",
+   "swing or bridge guard",
+   "base",
+   "motor",
+   "table height wheels or levers"
+  ],
+  "how": "A turning cutterhead sits between two tables. The infeed table is set a little lower, and the difference is the depth of cut. The user pushes the wood over the cutters and then presses it on the outfeed table, with one face against the fence.",
+  "variants": "American machines have a swinging guard that springs back to the fence. European ones have a bridge guard across the cutters.",
+  "size": "Home machines cut about 100 to 200 mm (4 to 8 in) wide. An 8 in floor machine is about 1.7 to 2.1 m (67 to 83 in) long.",
+  "safety": "The cutterhead can take fingers. Keep the guard over the open part of the cutters, use push blocks, and never plane very short or thin pieces.",
+  "origin": "Climer and Riley's US patent of 1866 for a universal planing machine is seen as the start of the modern jointer.",
+  "sources": [
+   {
+    "title": "Jointer, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Jointer"
+   },
+   {
+    "title": "Abrichthobelmaschine, Wikipedia (German)",
+    "url": "https://de.wikipedia.org/wiki/Abrichthobelmaschine"
+   },
+   {
+    "title": "US patent 59,966, Improvement in planing machines, DATAMP",
+    "url": "https://datamp.org/patents/displayPatent.php?id=2166"
+   },
+   {
+    "title": "Powermatic PJ882 jointer",
+    "url": "https://www.woodworkingshop.com/product/ds1610079/"
+   },
+   {
+    "title": "8 x 83 in Jointer G0495X, Grizzly",
+    "url": "https://www.grizzly.com/products/grizzly-8-x-83-helical-cutterhead-jointer-w-digital-height-readout/g0495x"
+   },
+   {
+    "title": "OSHA Woodworking eTool: Jointers",
+    "url": "https://www.osha.gov/etools/woodworking/rough-mill/equipment/jointers"
+   },
+   {
+    "title": "Surface planer (surfacer), HSE",
+    "url": "https://www.hse.gov.uk/woodworking/planer.htm"
+   }
+  ]
+ },
+ {
+  "id": "thicknesser",
+  "name": "thicknesser",
+  "also": [
+   "thickness planer",
+   "planer",
+   "Dickenhobelmaschine",
+   "raboteuse",
+   "自動かんな盤"
+  ],
+  "gloss": "planes boards to even thickness",
+  "group": "planers",
+  "use": "For making a board the same thickness all over, with its two faces parallel. One face should be flat first.",
+  "parts": [
+   "cutterhead",
+   "infeed roller",
+   "outfeed roller",
+   "pressure bar and chip breaker",
+   "bed",
+   "height wheel",
+   "columns",
+   "anti-kickback fingers",
+   "motor"
+  ],
+  "how": "Rollers pull the board under a turning cutterhead, flat face down. The gap between the bed and the cutters sets the thickness. The user takes a thin cut, closes the gap a little, and feeds again.",
+  "variants": "Straight knives are common. Spiral cutterheads with many small blades leave a better surface.",
+  "size": "Stationary machines are usually 380 or 508 mm (15 or 20 in) wide. One 15 in model is about 1.1 m (44 in) high and 218 kg (480 lb).",
+  "safety": "Boards or pieces can be thrown back. Anti-kickback fingers must move freely, the user stands to one side, and hands stay away from the feed rollers.",
+  "sources": [
+   {
+    "title": "Thickness planer, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Thickness_planer"
+   },
+   {
+    "title": "Dickenhobelmaschine, Wikipedia (German)",
+    "url": "https://de.wikipedia.org/wiki/Dickenhobelmaschine"
+   },
+   {
+    "title": "Thickness Planer, Woodworking Machinery, BCcampus",
+    "url": "https://pressbooks.bccampus.ca/woodworkingmachinery/part/planer/"
+   },
+   {
+    "title": "15 in and 20 in planers, Castaly/Lobo",
+    "url": "https://www.lobomachine.com/CommercialPlaner/20%22Planer.html"
+   },
+   {
+    "title": "Thicknesser, HSE",
+    "url": "https://www.hse.gov.uk/woodworking/thicknesser.htm"
+   },
+   {
+    "title": "OSHA Woodworking eTool: Planers/Moulders",
+    "url": "https://www.osha.gov/etools/woodworking/rough-mill/equipment/planers-moulders"
+   }
+  ]
+ },
+ {
+  "id": "benchtop-planer",
+  "name": "benchtop planer",
+  "also": [
+   "lunchbox planer",
+   "portable thicknesser"
+  ],
+  "gloss": "small portable thicknesser",
+  "group": "planers",
+  "use": "For planing boards to thickness in a small shop or on site.",
+  "parts": [
+   "cutterhead",
+   "two or three knives",
+   "feed rollers",
+   "bed",
+   "folding tables",
+   "height crank",
+   "four posts",
+   "universal motor"
+  ],
+  "how": "It works like a larger thicknesser, but the motor, rollers and cutterhead ride up and down together on posts over a fixed bed. The motor is small and loud, so each cut must be thin.",
+  "variants": "It often leaves a slightly deeper cut at the board ends, called snipe. A head lock or longer tables reduce it.",
+  "size": "About 305 to 330 mm (12 to 13 in) wide and up to about 150 mm (6 in) thick.",
+  "safety": "Wood can be thrown back and the motor is very loud. Stand to one side, keep hands from the rollers and wear ear protection.",
+  "sources": [
+   {
+    "title": "13 in benchtop planers, Canadian Woodworking",
+    "url": "https://canadianwoodworking.com/tools/13-benchtop-planers/"
+   },
+   {
+    "title": "Thickness planer, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Thickness_planer"
+   },
+   {
+    "title": "Thicknesser, HSE",
+    "url": "https://www.hse.gov.uk/woodworking/thicknesser.htm"
+   },
+   {
+    "title": "Jointers and Planers, CCOHS",
+    "url": "https://www.ccohs.ca/oshanswers/safety_haz/woodwork/planer.html"
+   }
+  ]
+ },
+ {
+  "id": "planer-thicknesser",
+  "name": "planer-thicknesser",
+  "also": [
+   "jointer-planer",
+   "combination planer",
+   "over-and-under planer",
+   "raboteuse-dégauchisseuse"
+  ],
+  "gloss": "jointer and thicknesser in one",
+  "group": "planers",
+  "use": "For flattening and thicknessing boards with one machine, where space or money is short.",
+  "parts": [
+   "shared cutterhead",
+   "upper tables",
+   "fence",
+   "bridge guard",
+   "lower thicknessing table",
+   "feed rollers",
+   "height wheel",
+   "dust hood that swings over"
+  ],
+  "how": "The same cutterhead does both jobs. First the wood goes over the top, as on a jointer. Then the user lifts the tables, turns the dust hood, and feeds the wood back below the cutters in the opposite direction.",
+  "variants": "Compared with two machines it takes less room, but each change takes a minute or so and the top tables are often shorter.",
+  "safety": "The cutterhead can take fingers and the lower side can throw wood back. Use the bridge guard above and keep the anti-kickback fingers working below.",
+  "sources": [
+   {
+    "title": "Jointer, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Jointer"
+   },
+   {
+    "title": "Straight Talk on Jointer/Planer Combo Machines, Popular Woodworking",
+    "url": "https://www.popularwoodworking.com/tools/straight-talk-on-jointer-planer-combo-machines/"
+   },
+   {
+    "title": "Jointer/planer combination vs separate, Fine Woodworking forum",
+    "url": "https://www.finewoodworking.com/forum/jointer-planer-combination-vs-separate"
+   },
+   {
+    "title": "Surface planer (surfacer), HSE",
+    "url": "https://www.hse.gov.uk/woodworking/planer.htm"
+   },
+   {
+    "title": "Thicknesser, HSE",
+    "url": "https://www.hse.gov.uk/woodworking/thicknesser.htm"
+   }
+  ]
+ },
+ {
+  "id": "four-sided-planer",
+  "name": "four-sided planer and moulder",
+  "also": [
+   "moulder",
+   "four-sider",
+   "sticker",
+   "S4S machine",
+   "Vierseitenhobelmaschine"
+  ],
+  "gloss": "planes all sides in one pass",
+  "group": "planers",
+  "use": "For planing all four sides of a board in one pass and cutting mouldings, flooring and window parts.",
+  "parts": [
+   "infeed table",
+   "feed rollers",
+   "bottom head",
+   "right side head",
+   "left side head",
+   "top head",
+   "pressure shoes",
+   "dust hoods",
+   "enclosure"
+  ],
+  "how": "Rollers push the wood past a row of cutterheads. The first head flattens the bottom, the side heads make the edges, and the top head sets the thickness. With shaped knives the same machine makes mouldings.",
+  "variants": "Four heads are the least. Machines with five to seven heads can plane and shape more in one pass.",
+  "safety": "Cutters and rollers can catch hands, and wood can be thrown back. The heads and rollers are closed in and anti-kickback fingers guard the infeed.",
+  "origin": "One machinery encyclopedia credits the French firm Guilliet with the first multi-sided moulder in 1898.",
+  "uncertain": "Only one source gives the date of the first machine, and the order of the side heads differs between makers.",
+  "sources": [
+   {
+    "title": "Mehrseitenhobelmaschine, Wikipedia (German)",
+    "url": "https://de.wikipedia.org/wiki/Mehrseitenhobelmaschine"
+   },
+   {
+    "title": "Moulder, Wood Tec Pedia",
+    "url": "https://wtp.hoechsmann.com/en/lexikon/112/moulder"
+   },
+   {
+    "title": "Moulders, WoodWeb",
+    "url": "https://woodweb.com/knowledge_base/Moulders.html"
+   },
+   {
+    "title": "OSHA Woodworking eTool: Planers/Moulders",
+    "url": "https://www.osha.gov/etools/woodworking/rough-mill/equipment/planers-moulders"
+   },
+   {
+    "title": "OSHA 1910.213, Woodworking machinery requirements",
+    "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.213"
+   }
+  ]
+ },
+ {
+  "id": "super-surfacer",
+  "name": "super surfacer",
+  "native": {
+   "text": "超仕上かんな盤",
+   "lang": "ja",
+   "say": "chōshiage kannaban"
+  },
+  "also": [
+   "supersurfacer",
+   "finish planer"
+  ],
+  "gloss": "fixed knife takes one shaving",
+  "group": "planers",
+  "use": "For a last, very smooth surface on flat wood that has already been planed. It is used a lot in Japan for building timber and joinery parts.",
+  "parts": [
+   "table",
+   "fixed knife with chip breaker",
+   "knife holder on a turntable",
+   "feed belt",
+   "height screw",
+   "motor"
+  ],
+  "how": "The knife does not turn. A strong rubber belt pushes the wood over a sharp fixed blade in the table, like a hand plane held upside down. One long, thin shaving comes off, and the wood needs no sanding.",
+  "variants": "On many machines the knife can be turned to a skew angle, which helps on difficult grain.",
+  "safety": "Hands can be drawn in under the feed belt, and the knife is very sharp. Keep hands off the moving belt and check the wood for nails and grit.",
+  "sources": [
+   {
+    "title": "Super surfacer, Wood Tec Pedia",
+    "url": "https://wtp.hoechsmann.com/en/lexikon/36677/super_surfacer"
+   },
+   {
+    "title": "Super Surfacing, Marunaka",
+    "url": "https://marunaka-supersurfacer.com/super-surfacing/"
+   },
+   {
+    "title": "超仕上カンナ盤, Kinari workshop (Japanese)",
+    "url": "http://sakamoto-kagu.seesaa.net/article/279969885.html"
+   },
+   {
+    "title": "OSHA 1910.213, Woodworking machinery requirements",
+    "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.213"
+   }
+  ]
+ },
+ {
+  "id": "woodworth-planer",
+  "name": "Woodworth planer",
+  "also": [
+   "Woodworth planing machine"
+  ],
+  "gloss": "early planer with feed rollers",
+  "group": "planers",
+  "use": "For planing floor boards and other lumber quickly in 19th-century mills. It could also cut tongues and grooves.",
+  "parts": [
+   "wooden or iron frame",
+   "feed rollers",
+   "rotary cutter cylinder",
+   "edge cutters",
+   "bed",
+   "belt pulleys"
+  ],
+  "how": "Rollers pressed the board down and pushed it under a turning cylinder with knives. Side cutters could work the edges in the same pass. Bent boards were pressed flat and then sprang back, so a true flat face had to be made another way first.",
+  "safety": "Old machines have open knives, belts and rollers. One that runs today needs guards over all of these.",
+  "origin": "William Woodworth patented it in the United States in 1828. The patent was extended and ran out in 1856.",
+  "sources": [
+   {
+    "title": "William Woodworth (inventor), Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/William_Woodworth_(inventor)"
+   },
+   {
+    "title": "Pre History of Jointers, VintageMachinery.org",
+    "url": "http://wiki.vintagemachinery.org/Pre%20History%20of%20Jointers.ashx"
+   },
+   {
+    "title": "Thomas E. Daniels, VintageMachinery.org",
+    "url": "http://vintagemachinery.org/mfgindex/detail.aspx?ID=238"
+   },
+   {
+    "title": "OSHA 1910.213, Woodworking machinery requirements",
+    "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.213"
+   }
+  ]
+ },
+ {
+  "id": "daniels-planer",
+  "name": "Daniels planer",
+  "also": [
+   "traverse planer"
+  ],
+  "gloss": "old planer with spinning arm",
+  "group": "planers",
+  "use": "For making one face of a heavy timber truly flat. It was used for beams, spars and masts.",
+  "parts": [
+   "long frame",
+   "sliding carriage",
+   "upright shaft",
+   "horizontal arm",
+   "cutters at both ends of the arm",
+   "belt drive",
+   "wedges"
+  ],
+  "how": "The timber was wedged on a carriage so that it could not rock. The carriage moved it under a spinning arm with a cutter at each end. The arm turned level above the wood and swept the face flat.",
+  "variants": "It was often used together with a Woodworth planer, which then made the second face parallel.",
+  "safety": "The arm turns openly above the work. Anyone near the machine must stay well clear of its circle.",
+  "origin": "Thomas E. Daniels patented it in the United States in December 1834.",
+  "sources": [
+   {
+    "title": "Thomas E. Daniels, VintageMachinery.org",
+    "url": "http://vintagemachinery.org/mfgindex/detail.aspx?ID=238"
+   },
+   {
+    "title": "Pre History of Jointers, VintageMachinery.org",
+    "url": "http://wiki.vintagemachinery.org/Pre%20History%20of%20Jointers.ashx"
+   },
+   {
+    "title": "US patent X8,548, Daniels planer, DATAMP",
+    "url": "https://www.datamp.org/patents/displayPatent.php?pn=X8548&id=5507"
+   },
+   {
+    "title": "OSHA 1910.213, Woodworking machinery requirements",
+    "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.213"
+   }
+  ]
+ },
+ {
+  "id": "drill-press",
+  "name": "drill press",
+  "also": [
+   "pillar drill",
+   "ボール盤"
+  ],
+  "gloss": "upright drill on a column",
+  "group": "drill-machines",
+  "use": "For drilling holes that are straight, clean and all the same depth. With other cutters it also bores large flat-bottomed holes and plugs.",
+  "parts": [
+   "base",
+   "column",
+   "table",
+   "head",
+   "motor",
+   "belt and pulleys",
+   "quill",
+   "chuck",
+   "feed handle",
+   "depth stop"
+  ],
+  "how": "The motor turns the spindle through belts on stepped pulleys. The user pulls a handle and the quill comes down with the bit. A stop sets the depth, and the table can be raised or tilted.",
+  "variants": "A bench model stands on a workbench and suits small parts. A floor model has more room under the chuck and usually more power.",
+  "size": "A 17 in floor model has a column 80 mm thick, a table about 356 x 356 mm (14 x 14 in) and stands about 1635 mm (64 3/8 in) high.",
+  "safety": "The bit can catch hair or clothing, or spin the wood. Clamp the wood to the table, tie back hair and wear no gloves.",
+  "sources": [
+   {
+    "title": "Drill press, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Drill_press"
+   },
+   {
+    "title": "Model 30-230 17 in Floor Drill Press, Rikon",
+    "url": "https://rikontools.com/product/model-30-230-17-floor-drill-press/"
+   },
+   {
+    "title": "Drill Press 101, finemetalworking.com",
+    "url": "https://finemetalworking.com/drill-press"
+   },
+   {
+    "title": "Drill Press Trainer Script, OSHA",
+    "url": "https://www.osha.gov/sites/default/files/2021-04/Drill%20Press%20-%20Trainer%20Script.pdf"
+   },
+   {
+    "title": "Drill Presses, CCOHS",
+    "url": "https://www.ccohs.ca/oshanswers/safety_haz/metalworking/CCOHS_drillpresses.pdf"
+   }
+  ]
+ },
+ {
+  "id": "radial-drill-press",
+  "name": "radial drill press",
+  "also": [
+   "radial-arm drill press"
+  ],
+  "gloss": "drill head on a movable arm",
+  "group": "drill-machines",
+  "use": "For drilling far from the edge of a wide or awkward piece.",
+  "parts": [
+   "base",
+   "column",
+   "horizontal arm",
+   "sliding head",
+   "motor",
+   "spindle",
+   "chuck",
+   "feed handle",
+   "table"
+  ],
+  "how": "The drill head sits on an arm. The arm swings round the column and moves up and down, and the head moves along the arm. So the user brings the drill to the work and does not have to move the work.",
+  "variants": "Large ones are metalworking machines.",
+  "safety": "The bit can catch hair or clothing, or spin the wood. Clamp the wood to the table, tie back hair and wear no gloves.",
+  "sources": [
+   {
+    "title": "Drill press, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Drill_press"
+   },
+   {
+    "title": "Drill Presses and Their Types, makinaegitimi.com",
+    "url": "https://www.makinaegitimi.com/en/drill-presses-and-their-types/"
+   },
+   {
+    "title": "Drill Press 101, finemetalworking.com",
+    "url": "https://finemetalworking.com/drill-press"
+   },
+   {
+    "title": "Drill Press Trainer Script, OSHA",
+    "url": "https://www.osha.gov/sites/default/files/2021-04/Drill%20Press%20-%20Trainer%20Script.pdf"
+   }
+  ]
+ },
+ {
+  "id": "horizontal-boring-machine",
+  "name": "horizontal boring machine",
+  "also": [
+   "horizontal borer"
+  ],
+  "gloss": "bores into edges and ends",
+  "group": "drill-machines",
+  "use": "For boring dowel holes in the edges and ends of frame parts, which are hard to reach on a drill press.",
+  "parts": [
+   "table",
+   "fence and stops",
+   "clamp",
+   "one or more level spindles",
+   "bits",
+   "motor",
+   "sliding carriage",
+   "pedal or air valve"
+  ],
+  "how": "The part lies flat on the table and is clamped against a stop. Level spindles then move forward and bore the holes. With two or three spindles, all the holes of one joint are made at once.",
+  "safety": "Clothing or hands can meet the turning bits. Use chucks without projecting screws, cover the bits and clamp the work.",
+  "uncertain": "Most details come from one maker.",
+  "joint": "dowel joint",
+  "sources": [
+   {
+    "title": "Horizontal Boring Machines, Ritter Machinery",
+    "url": "https://www.rittermachinery.com/horizontal-boring-machines"
+   },
+   {
+    "title": "OSHA Woodworking eTool: Boring/Mortising Machines",
+    "url": "https://www.osha.gov/etools/woodworking/production/machines-tools/boring"
+   },
+   {
+    "title": "OSHA 1910.213, Woodworking machinery requirements",
+    "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.213"
+   }
+  ]
+ },
+ {
+  "id": "line-boring-machine",
+  "name": "line boring machine",
+  "also": [
+   "multi-spindle boring machine",
+   "system hole boring machine"
+  ],
+  "gloss": "bores a row of holes",
+  "group": "drill-machines",
+  "use": "For boring rows of shelf-pin, hinge and dowel holes in cabinet sides.",
+  "parts": [
+   "table",
+   "fence",
+   "row of spindles in one gear head",
+   "bits",
+   "motor",
+   "hold-down clamps",
+   "stops",
+   "tilting head"
+  ],
+  "how": "Many spindles sit in one line, 32 mm apart, and one motor drives them through gears. The panel is clamped against stops and the whole head moves in. On many machines the head tilts, so it can also bore panel edges.",
+  "size": "The spindles are 32 mm apart and shelf holes are usually 5 mm. Common heads have 21, 27 or 35 spindles.",
+  "safety": "The clamps can pinch and the bits can catch clothing. Keep hands off the panel when the clamps close and cover the bits.",
+  "origin": "The 32 mm spacing was the closest that the gears of early machines allowed.",
+  "joint": "dowel joint",
+  "sources": [
+   {
+    "title": "32 mm cabinetmaking system, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/32_mm_cabinetmaking_system"
+   },
+   {
+    "title": "Gannomat construction boring machines",
+    "url": "http://www.gannomat-akins.com/construction-boring.html"
+   },
+   {
+    "title": "Gannomat DB 21, Wood Tec Pedia",
+    "url": "https://wtp.hoechsmann.com/en/lexikon/5063/db_21"
+   },
+   {
+    "title": "OSHA Woodworking eTool: Boring/Mortising Machines",
+    "url": "https://www.osha.gov/etools/woodworking/production/machines-tools/boring"
+   }
+  ]
+ },
+ {
+  "id": "dowel-inserting-machine",
+  "name": "dowel boring and inserting machine",
+  "also": [
+   "drill and dowel machine",
+   "Dübelbohrmaschine"
+  ],
+  "gloss": "bores, glues and drives dowels",
+  "group": "drill-machines",
+  "use": "For making dowel joints in windows, doors and cabinets in a factory.",
+  "parts": [
+   "table or conveyor",
+   "clamps",
+   "boring spindles",
+   "glue nozzle",
+   "dowel hopper",
+   "dowel driver",
+   "control unit"
+  ],
+  "how": "The part is clamped and the spindles bore the holes. The machine then puts glue in and pushes a dowel into each hole. A hopper that shakes brings the dowels to the driver.",
+  "safety": "Clamps, bits and the dowel driver can injure hands. Enclosures and interlocks keep people out while it works.",
+  "joint": "dowel joint",
+  "sources": [
+   {
+    "title": "Dowel drilling machine for frames, Wood Tec Pedia",
+    "url": "https://wtp.hoechsmann.com/en/lexikon/24534/dowel_drilling_machine_for_frames"
+   },
+   {
+    "title": "HOMAG DRILLTEQ D-500, Wood Tec Pedia",
+    "url": "https://wtp.hoechsmann.com/en/lexikon/36538/homag_drillteq_d-500"
+   },
+   {
+    "title": "Safe use of woodworking machinery (L114), HSE",
+    "url": "https://books.hse.gov.uk/gempdf/L114.pdf"
+   },
+   {
+    "title": "OSHA 1910.213, Woodworking machinery requirements",
+    "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.213"
+   }
+  ]
+ },
+ {
+  "id": "hinge-boring-machine",
+  "name": "hinge boring machine",
+  "also": [
+   "hinge drilling and insertion machine"
+  ],
+  "gloss": "bores cup hinge holes",
+  "group": "drill-machines",
+  "use": "For boring the holes for hidden cup hinges in cabinet doors and pressing the hinge in.",
+  "parts": [
+   "column",
+   "three-spindle head",
+   "35 mm bit",
+   "two small bits",
+   "table",
+   "fence with stops",
+   "feed lever",
+   "insertion arm"
+  ],
+  "how": "The door lies face down against the fence. One pull of the lever bores the large cup hole and the two small holes beside it. An arm then swings down and presses the hinge into place.",
+  "variants": "Small ones have a hand lever. Production models use air.",
+  "size": "The cup hole is 35 mm wide.",
+  "safety": "Hands can meet the bits or be pinched by the insertion arm. Hold the door at its edges and keep the guard on the head.",
+  "uncertain": "The sources are makers and dealers only.",
+  "sources": [
+   {
+    "title": "Blum MINIPRESS P, Wurth Machinery",
+    "url": "https://www.wurthmachinery.com/blog/blum-minipress-p/"
+   },
+   {
+    "title": "Hinge drilling machine BBM 35 M, Bernardo",
+    "url": "https://www.bernardo-shop.com/en/hinge-drilling-machine-bernardo-bbm-35-m-blum.html"
+   },
+   {
+    "title": "OSHA Woodworking eTool: Boring/Mortising Machines",
+    "url": "https://www.osha.gov/etools/woodworking/production/machines-tools/boring"
+   }
+  ]
+ },
+ {
+  "id": "pocket-hole-machine",
+  "name": "pocket-hole machine",
+  "also": [
+   "pocket screw machine",
+   "face frame machine"
+  ],
+  "gloss": "bores slanted screw pockets",
+  "group": "drill-machines",
+  "use": "For making many pocket-screw joints, mostly in cabinet face frames.",
+  "parts": [
+   "table",
+   "fence",
+   "clamp",
+   "drill motor under or behind the table",
+   "stepped bit",
+   "pedal or handle",
+   "stop collar"
+  ],
+  "how": "The part is laid on the table and the clamp comes down. A stepped bit then bores a slanted hole. It makes the wide pocket for the screw head and the thin hole for the shank in one go.",
+  "variants": "Machines with several spindles bore two or three pockets at once. Some production machines rout the pocket.",
+  "safety": "The bit comes up into the work area, and the clamp can pinch. Hold the part away from the hole line and unplug the machine before changing the bit.",
+  "joint": "pocket-screw joint",
+  "sources": [
+   {
+    "title": "Pocket Hole Machines, Ritter Machinery",
+    "url": "https://www.rittermachinery.com/pocket-hole-machines"
+   },
+   {
+    "title": "Kreg multi-spindle pocket-hole machine",
+    "url": "https://www.toolnut.com/products/kreg-dk3100-multi-spindle-pocket-hole-machine"
+   },
+   {
+    "title": "Fast, Easy Face Frames with Pocket Screws, Woodworker's Journal",
+    "url": "https://www.woodworkersjournal.com/fast-easy-face-frames-with-pocket-screws/"
+   },
+   {
+    "title": "OSHA Woodworking eTool: Boring/Mortising Machines",
+    "url": "https://www.osha.gov/etools/woodworking/production/machines-tools/boring"
+   }
+  ]
+ },
+ {
+  "id": "hollow-chisel-mortiser",
+  "name": "hollow-chisel mortiser",
+  "also": [
+   "square chisel mortiser",
+   "hollow chisel morticer",
+   "角のみ盤",
+   "mortaiseuse à bédane"
+  ],
+  "gloss": "drills a square hole",
+  "group": "mortisers",
+  "use": "For cutting mortises with straight sides and square corners.",
+  "parts": [
+   "base",
+   "column",
+   "head",
+   "motor",
+   "hollow square chisel",
+   "auger bit",
+   "chuck",
+   "feed lever",
+   "fence",
+   "hold-down fork",
+   "clamp or sliding table"
+  ],
+  "how": "An auger turns inside a square, hollow chisel. The auger bores out most of the wood while a long lever pushes the chisel down to cut the corners square. The user makes a row of these square holes to form the mortise.",
+  "variants": "Smaller models take chisels up to about 16 or 19 mm. Larger ones take 25 mm and often have a table moved by hand wheels. A chisel set can also be fitted to a drill press.",
+  "size": "A floor model takes chisels of 6 to 25 mm (1/4 to 1 in), with a stroke of about 150 mm (6 in). A very small gap is left between the auger and the chisel.",
+  "safety": "The auger can catch clothing, and the chisel presses down with great force. Use the hold-down and cover the bit above the work.",
+  "origin": "A US patent of 1826 to Harden Branch already shows bits inside chisels.",
+  "uncertain": "Sources disagree about who made the first useful one. The Greenlee brothers are often named, with dates of 1874 and 1876.",
+  "joint": "mortise and tenon",
+  "sources": [
+   {
+    "title": "Mortiser, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Mortiser"
+   },
+   {
+    "title": "Mortising Machine Setup Tips, Woodsmith",
+    "url": "https://www.woodsmith.com/newsletter/2019/01/10/how-to-set-up-a-mortising-machine/"
+   },
+   {
+    "title": "Hollow Chisel Mortiser SL-2500, OAV",
+    "url": "https://www.oavequipment.com/en/product-175048/Hollow-Chisel-Mortiser-SL-2500.html"
+   },
+   {
+    "title": "角のみ盤, Murakami Machinery glossary (Japanese)",
+    "url": "https://murakamimachinery.jp/glossary/glossary-400/"
+   },
+   {
+    "title": "US patent X4,509, Mortising machine, DATAMP",
+    "url": "https://www.datamp.org/patents/displayPatent.php?id=5444&pn=X4509"
+   },
+   {
+    "title": "OSHA Woodworking eTool: Boring/Mortising Machines",
+    "url": "https://www.osha.gov/etools/woodworking/production/machines-tools/boring"
+   }
+  ]
+ },
+ {
+  "id": "chain-mortiser",
+  "name": "chain mortiser",
+  "also": [
+   "chain morticer",
+   "Kettenstemmer",
+   "Kettenfräse",
+   "チェーンのみ盤"
+  ],
+  "gloss": "cuts mortises with toothed chain",
+  "group": "mortisers",
+  "use": "For cutting deep, wide mortises fast in timber frames, doors and gates.",
+  "parts": [
+   "frame with clamp",
+   "plunging slide",
+   "motor",
+   "cutting chain",
+   "guide bar",
+   "end wheel",
+   "lever",
+   "depth stop",
+   "chip breaker"
+  ],
+  "how": "A chain with teeth runs round a short bar, like a small chainsaw. The user clamps the machine to the timber, or the timber to the machine, and pushes the chain down with a lever. The mortise has straight sides and a rounded bottom.",
+  "variants": "Large ones stood on the shop floor. Today most are portable machines that are clamped on a beam.",
+  "safety": "The chain can catch hands and clothing. The top of the chain and its drive must be enclosed, and the machine or the work must be clamped.",
+  "origin": "A chain cutter for mortising machines was patented in the United States in 1887. The New Britain Machine Company's first product was a chain mortiser.",
+  "joint": "mortise and tenon",
+  "sources": [
+   {
+    "title": "Mortiser, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Mortiser"
+   },
+   {
+    "title": "Kettenstemmer, das-baulexikon.de (German)",
+    "url": "http://www.das-baulexikon.de/lexikon/Kettenstemmer.htm"
+   },
+   {
+    "title": "New Britain Machine Co. patents, VintageMachinery.org",
+    "url": "http://vintagemachinery.org/mfgindex/detail.aspx?id=584&tab=7"
+   },
+   {
+    "title": "New Britain Machine Company Records, UConn",
+    "url": "https://archivessearch.lib.uconn.edu/repositories/2/resources/797"
+   },
+   {
+    "title": "OSHA Woodworking eTool: Boring/Mortising Machines",
+    "url": "https://www.osha.gov/etools/woodworking/production/machines-tools/boring"
+   }
+  ]
+ },
+ {
+  "id": "slot-mortiser",
+  "name": "slot mortiser",
+  "also": [
+   "horizontal mortiser",
+   "long-hole borer",
+   "Langlochbohrmaschine",
+   "mortaiseuse à mèche"
+  ],
+  "gloss": "bores a long, round-ended slot",
+  "group": "mortisers",
+  "use": "For cutting mortises with round ends, and for loose tenons, dowel holes and lock pockets.",
+  "parts": [
+   "level spindle",
+   "chuck",
+   "slot bit",
+   "sliding table",
+   "clamp",
+   "two levers",
+   "depth stop",
+   "side stops",
+   "height wheel"
+  ],
+  "how": "A slot bit cuts with its end and with its sides. The wood is clamped on a table that moves two ways. The user pushes it onto the turning bit and moves it from side to side, a little deeper each time.",
+  "variants": "Some combined machines carry one as an extra. Small shop versions use a router lying on its side.",
+  "size": "One small stand-alone model has a table 508 x 203 mm (20 x 8 in).",
+  "safety": "The open bit can catch sleeves or hands. Clamp the work, keep both hands on the levers and cover the bit when it is not cutting.",
+  "joint": "loose-tenon joint",
+  "sources": [
+   {
+    "title": "Langlochbohrmaschine, Wikipedia (German)",
+    "url": "https://de.wikipedia.org/wiki/Langlochbohrmaschine"
+   },
+   {
+    "title": "Horizontal Slot Mortiser G0846, Grizzly",
+    "url": "https://www.grizzly.com/products/grizzly-horizontal-slot-mortiser/g0846"
+   },
+   {
+    "title": "Mortiser, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Mortiser"
+   },
+   {
+    "title": "OSHA Woodworking eTool: Boring/Mortising Machines",
+    "url": "https://www.osha.gov/etools/woodworking/production/machines-tools/boring"
+   }
+  ]
+ },
+ {
+  "id": "swing-chisel-mortiser",
+  "name": "swing-chisel mortiser",
+  "also": [
+   "oscillating chisel mortiser",
+   "Maka mortiser",
+   "Schwingmeißelstemmmaschine"
+  ],
+  "gloss": "rocking chisel cuts flat-bottomed mortises",
+  "group": "mortisers",
+  "use": "For cutting clean, square mortises fast in window, door and furniture parts.",
+  "parts": [
+   "head",
+   "motor",
+   "crank and rocking arm",
+   "footed chisel",
+   "sliding ways",
+   "table",
+   "clamp",
+   "stops",
+   "air jet for chips"
+  ],
+  "how": "A chisel with a small foot swings back and forth in a narrow oval while it moves down into the wood. It chops the chips out and leaves a rectangular hole. The size of the swing and of the chisel set the size of the mortise.",
+  "safety": "The chisel moves too fast to see clearly. Clamp the work, keep the guard closed and keep hands well away from the head.",
+  "uncertain": "Most of what is written about its motion comes from users of one make, Maka.",
+  "joint": "mortise and tenon",
+  "sources": [
+   {
+    "title": "Maka SM6-PII Resto-Mod, Brian Holcombe",
+    "url": "https://brianholcombewoodworker.com/maka-sm6-pii-resto-mod/"
+   },
+   {
+    "title": "Schwingmeißelstemmmaschine Maka SM7-P, woodworker.de (German)",
+    "url": "https://www.woodworker.de/forum/threads/vorstellung-schwingmei%C3%9Felstemmmaschine-maka-sm7-p.131527/"
+   },
+   {
+    "title": "Mortiser, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Mortiser"
+   },
+   {
+    "title": "OSHA Woodworking eTool: Boring/Mortising Machines",
+    "url": "https://www.osha.gov/etools/woodworking/production/machines-tools/boring"
+   }
+  ]
+ },
+ {
+  "id": "foot-mortiser",
+  "name": "foot mortiser",
+  "also": [
+   "foot-power mortising machine",
+   "treadle mortiser"
+  ],
+  "gloss": "chisel pushed down by treadle",
+  "group": "mortisers",
+  "use": "For chopping mortises in doors, sashes and furniture before powered machines were common.",
+  "parts": [
+   "wooden or iron frame",
+   "upright ram",
+   "chisel",
+   "chisel holder that turns",
+   "treadle",
+   "return spring",
+   "bed",
+   "work clamp"
+  ],
+  "how": "The worker presses a treadle and the chisel is driven down into the wood. A spring lifts it again. After one end of the mortise is cut, the chisel is turned round by half a turn to cut the other end square.",
+  "variants": "The treadle on some machines has two positions, for more force or more speed.",
+  "safety": "The chisel comes down with the full force of the leg. Clamp the wood and keep both hands away from the chisel line.",
+  "origin": "The Shaker Museum has one from about 1842. Fergus Purden of Baltimore patented one in 1853.",
+  "joint": "mortise and tenon",
+  "sources": [
+   {
+    "title": "Foot powered mortising machine, Purden's 1853 patent",
+    "url": "http://www.americanartifacts.com/smma/advert/ay102.htm"
+   },
+   {
+    "title": "Foot-Operated Mortising Machine, Shaker Museum",
+    "url": "https://www.shakermuseum.us/5911-2?nocache=1"
+   },
+   {
+    "title": "Antique Woodworking Tools, Blue Ox Millworks",
+    "url": "https://www.blueoxmill.com/antique-woodworking-tools.htm"
+   }
+  ]
+ },
+ {
+  "id": "spindle-moulder",
+  "name": "spindle moulder",
+  "also": [
+   "shaper",
+   "wood shaper",
+   "spindle shaper",
+   "toupie",
+   "Tischfräsmaschine",
+   "面取り盤"
+  ],
+  "gloss": "upright cutter through a table",
+  "group": "shapers",
+  "use": "For shaping straight and curved edges, and for making mouldings, grooves, rebates and tenons.",
+  "parts": [
+   "cast iron table",
+   "upright spindle",
+   "cutter block",
+   "spacing rings",
+   "two-part fence",
+   "guard and hood",
+   "pressure pads",
+   "height wheel",
+   "belt and pulleys",
+   "motor"
+  ],
+  "how": "A spindle stands up through the table and carries a block with shaped knives. The user sets its height and the fence, then feeds the wood against the turn of the cutter. Curved parts follow a ring or bearing on the spindle and a template.",
+  "variants": "Some spindles tilt. A double-spindle shaper has two spindles turning in opposite ways, so curved work can always be cut with the grain.",
+  "size": "A 3 hp machine has a table of about 813 x 673 mm (32 x 26 1/2 in), 864 mm (34 in) high, and runs at 4,000 to 10,000 rpm. Spindles are 19 or 32 mm (3/4 or 1 1/4 in) in America and 30 mm in Europe.",
+  "safety": "It is a machine with serious hand injuries and thrown wood. Use a cage or tunnel guard, pressure pads or a power feed, and jigs for small parts.",
+  "origin": "Andrew Gear of Ohio patented a machine of this kind in 1853.",
+  "sources": [
+   {
+    "title": "Wood shaper, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Wood_shaper"
+   },
+   {
+    "title": "The Shaper, Canadian Woodworking",
+    "url": "https://canadianwoodworking.com/tools/the-shaper-a-small-shop-workhorse/"
+   },
+   {
+    "title": "Laguna 3 HP Compact Shaper, Acme Tools",
+    "url": "https://www.acmetools.com/laguna-tools-3hp-4-speed-compact-shaper-mshap4spd-3-0130/195444076466.html"
+   },
+   {
+    "title": "Riddle of the Shinx (II), The Carpentry Way",
+    "url": "https://thecarpentryway.blog/2014/04/riddle-of-the-shinx-ii/"
+   },
+   {
+    "title": "Short History of Woodworking Machinery, VintageMachinery.org",
+    "url": "http://wiki.vintagemachinery.org/Short%20History%20of%20Woodworking%20Machinery.ashx"
+   },
+   {
+    "title": "Woodworking case studies, HSE",
+    "url": "https://www.hse.gov.uk/woodworking/casestudies.htm"
+   },
+   {
+    "title": "Shapers, CCOHS",
+    "url": "https://www.ccohs.ca/oshanswers/safety_haz/woodwork/shaper.html"
+   }
+  ]
+ },
+ {
+  "id": "foot-power-former",
+  "name": "foot-power former",
+  "also": [
+   "Barnes former",
+   "foot-power shaper"
+  ],
+  "gloss": "pedal-driven shaper",
+  "group": "shapers",
+  "use": "For cutting mouldings on straight and curved edges in shops without engine power.",
+  "parts": [
+   "iron frame",
+   "table",
+   "seat",
+   "pedals",
+   "flywheel",
+   "belt",
+   "upright spindle",
+   "shaped cutter"
+  ],
+  "how": "The worker sits and turns pedals as on a bicycle. Wheels and a belt spin an upright cutter that stands above the table. The worker guides the edge of the wood past the cutter.",
+  "safety": "The cutter is open on old machines. Keep hands far from it and use a holder for small pieces.",
+  "origin": "W. F. & John Barnes brought it out around 1877 and made it into the 1930s.",
+  "uncertain": "The sources describe the machine of only one maker.",
+  "sources": [
+   {
+    "title": "Barnes Foot Power Former, Lumber Museum",
+    "url": "https://lumbermuseum.org/barnes-foot-power-former/"
+   },
+   {
+    "title": "Former/Shaper, Foot Powered Machinery",
+    "url": "https://www.footpoweredmachinery.com/manufacturers/a-c/barnes-wfj/formershaper/"
+   },
+   {
+    "title": "Shapers, CCOHS",
+    "url": "https://www.ccohs.ca/oshanswers/safety_haz/woodwork/shaper.html"
+   }
+  ]
+ },
+ {
+  "id": "router-table",
+  "name": "router table",
+  "gloss": "router hung under a table",
+  "group": "shapers",
+  "use": "For cutting mouldings, grooves, rebates and joints when it is easier to move the wood than the router.",
+  "parts": [
+   "table top",
+   "insert plate",
+   "router",
+   "bit",
+   "fence with split faces",
+   "dust port",
+   "starting pin",
+   "mitre slot",
+   "featherboards",
+   "stand"
+  ],
+  "how": "The router hangs upside down and the bit stands up through the table. The user slides the wood along the fence from right to left, against the turn of the bit. For curved parts the fence is removed and a bit with a bearing follows a template.",
+  "variants": "With a lock mitre bit both parts of a strong corner joint are cut with one setting: one part flat on the table, the other upright on the fence.",
+  "safety": "Feeding the wrong way can snatch the wood and pull hands to the bit. Feed from right to left, use featherboards, and never run wood between the bit and the fence.",
+  "joint": "lock mitre joint",
+  "sources": [
+   {
+    "title": "Router table (woodworking), Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Router_table_(woodworking)"
+   },
+   {
+    "title": "How to Use a Router Table, sanderscore.com",
+    "url": "https://www.sanderscore.com/how-to-use-a-router-table/"
+   },
+   {
+    "title": "How to Set Up a Lock Miter Router Bit, Woodsmith",
+    "url": "https://www.woodsmith.com/article/how-to-set-up-a-lock-miter-router-bit/"
+   },
+   {
+    "title": "Mastering The Lock Miter, Woodcraft",
+    "url": "https://www.woodcraft.com/blogs/shop-knowledge-guides/mastering-the-lock-miter"
+   }
+  ]
+ },
+ {
+  "id": "pin-router",
+  "name": "pin router",
+  "also": [
+   "overhead router",
+   "overarm router",
+   "Oberfräsmaschine",
+   "ルーターマシン"
+  ],
+  "gloss": "router that follows a pin",
+  "group": "shapers",
+  "use": "For making many copies of a shape, such as instrument bodies, chair parts and recesses for hardware.",
+  "parts": [
+   "heavy frame",
+   "overhead arm",
+   "router head",
+   "bit",
+   "table",
+   "guide pin",
+   "foot pedal",
+   "template"
+  ],
+  "how": "The bit hangs over the table, exactly in line with a small pin in the table. The wood is fixed on a template with a groove or edge below. The user moves the template against the pin, and the bit cuts the same shape in the wood.",
+  "variants": "In the inverted router, made by Onsrud, the motor is under the table and the pin is above, so the user can see the pin follow the template.",
+  "safety": "Hands move close to a fast bit. Use templates with handles, keep the ring guard down, and lift the bit before moving the work away.",
+  "sources": [
+   {
+    "title": "Router table (woodworking), Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Router_table_(woodworking)"
+   },
+   {
+    "title": "Fräsmaschine, Wikipedia (German)",
+    "url": "https://de.wikipedia.org/wiki/Fr%C3%A4smaschine"
+   },
+   {
+    "title": "Inverted Routers, C.R. Onsrud",
+    "url": "https://cronsrud.com/inverted-routers/"
+   },
+   {
+    "title": "Inverted Routers, Router Bit Guide",
+    "url": "http://router-bit-world.com/inverted-router.asp"
+   },
+   {
+    "title": "OSHA 1910.213, Woodworking machinery requirements",
+    "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.213"
+   }
+  ]
+ },
+ {
+  "id": "panel-router",
+  "name": "panel router",
+  "also": [
+   "vertical dado machine"
+  ],
+  "gloss": "cuts grooves across standing panels",
+  "group": "shapers",
+  "use": "For cutting housings and grooves across cabinet sides and bookcase parts.",
+  "parts": [
+   "upright steel frame",
+   "support rollers",
+   "clamps",
+   "guide rails",
+   "router carriage",
+   "router",
+   "bit",
+   "stops for blind grooves",
+   "dust pipe"
+  ],
+  "how": "The panel stands upright on the frame and is clamped. A router on a carriage slides on rails across its face. The carriage rides on the surface, so the groove keeps the same depth even if the panel is not flat.",
+  "variants": "Some frames carry both a saw and a router.",
+  "safety": "The bit is open where it meets the panel. Keep hands off the panel near the track and use the pressure guard.",
+  "joint": "housing (dado) joint",
+  "sources": [
+   {
+    "title": "Safety Speed Cut 3400 Panel Routers",
+    "url": "https://www.southern-tool.com/store/3400_panel_saw.php"
+   },
+   {
+    "title": "Options for Machining Dadoes, WoodWeb",
+    "url": "https://woodweb.com/knowledge_base/Options_for_Machining_Dadoes.html"
+   },
+   {
+    "title": "Panel saw and router catalogue, Safety Speed",
+    "url": "https://safetyspeed.com/wp-content/uploads/2020/11/SafetySpeedCatalog_2020_Web.pdf"
+   },
+   {
+    "title": "OSHA 1910.213, Woodworking machinery requirements",
+    "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.213"
+   }
+  ]
+ },
+ {
+  "id": "waving-engine",
+  "name": "waving engine",
+  "also": [
+   "ripple moulding machine",
+   "wave moulding machine"
+  ],
+  "gloss": "makes rippled mouldings",
+  "group": "shapers",
+  "use": "For making wavy mouldings for picture frames and cabinets, often in ebony or dark wood.",
+  "parts": [
+   "long bench or frame",
+   "sliding board",
+   "wavy template",
+   "scraper cutter",
+   "spring or screw",
+   "crank or handle"
+  ],
+  "how": "The strip of wood is fixed on a long sliding board, beside a wooden strip with a wavy edge. As the board moves, the template makes the cutter rise and fall, or move from side to side. Many light passes scrape the waves into the wood.",
+  "variants": "Waves that go up and down are called ripples. Waves that go from side to side are called flames.",
+  "safety": "Old ones are slow and driven by hand. Keep fingers away from the cutter and from the sliding board.",
+  "origin": "It is said to come from southern Germany around 1600. Moxon described one in English in 1678.",
+  "uncertain": "The inventor is usually given as Johann Schwanhardt, but sources mark this as uncertain.",
+  "sources": [
+   {
+    "title": "Joseph Moxon's Waving Engine (1678), ripplemolding.com",
+    "url": "https://ripplemolding.com/blogs/building-on-a-rich-history-standing-on-the-shoulders-of-giants/cunning-of-hand-joseph-moxon-s-waving-engine-1678"
+   },
+   {
+    "title": "Reproducing and Using Moxon's Waving Engine, Lost Art Press",
+    "url": "https://blog.lostartpress.com/2025/04/17/reproducing-and-using-moxons-waving-engine/"
+   },
+   {
+    "title": "Dutch Ripple, Caversham Picture Framer",
+    "url": "https://cavershampictureframer.co.uk/dutch-ripple/"
+   }
+  ]
+ },
+ {
+  "id": "dowel-making-machine",
+  "name": "dowel-making machine",
+  "also": [
+   "dowel machine",
+   "dowelling machine",
+   "rod machine",
+   "round-stick machine"
+  ],
+  "gloss": "turns square strips round",
+  "group": "shapers",
+  "use": "For making dowels, rods and round handles from square strips.",
+  "parts": [
+   "infeed guide",
+   "feed rollers",
+   "turning hollow cutterhead",
+   "knives",
+   "outfeed guide",
+   "motor or hand crank"
+  ],
+  "how": "The strip goes through the middle of a hollow head with knives inside. The head spins round the wood, and the wood does not turn. Rollers push the strip in at a steady speed, and it comes out round.",
+  "variants": "The Stanley No. 77 is a small bench machine turned by a hand crank, with one cutterhead for each dowel size.",
+  "size": "For the Stanley No. 77 the square strip is cut about 3 mm (1/8 in) thicker than the dowel.",
+  "safety": "The turning knives and the feed rollers can take a hand, so OSHA requires a hood that covers the blades except where they touch the wood. Push short pieces with another strip.",
+  "sources": [
+   {
+    "title": "US patent 5,127,452, Dowel making machine",
+    "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/5127452"
+   },
+   {
+    "title": "Dowelling Machine guide, Round Stick Machine",
+    "url": "https://www.roundstickmachine.com/dowelling-machine-the-complete-guide-to-dowel-making-equipment/"
+   },
+   {
+    "title": "Stanley #77 Dowel Machine, WoodNet",
+    "url": "https://forums.woodnet.net/showthread.php?tid=7322643"
+   },
+   {
+    "title": "OSHA 1910.213, Woodworking machinery requirements",
+    "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.213"
+   }
+  ]
+ },
+ {
+  "id": "single-end-tenoner",
+  "name": "single-end tenoner",
+  "also": [
+   "tenoning machine",
+   "Zapfenschneidmaschine",
+   "tenonneuse",
+   "ほぞ取り盤"
+  ],
+  "gloss": "cuts tenon on one end",
+  "group": "joint-machines",
+  "use": "For cutting tenons and shaped shoulders on the ends of rails for doors and windows.",
+  "parts": [
+   "sliding table",
+   "fence",
+   "clamp",
+   "cut-off saw",
+   "upper and lower tenon heads",
+   "cope heads",
+   "motors",
+   "dust hoods",
+   "guards"
+  ],
+  "how": "The rail is clamped on a sliding table. The user pushes the table past a saw and then past cutterheads above and below the wood. They cut the length, the cheeks and the shoulders in one pass, and the rail is turned for the other end.",
+  "variants": "A spindle moulder with a sliding carriage can do the same job in small shops.",
+  "safety": "The cutters are large and can throw chips and wood. All heads and saws must have metal guards, and the work must be clamped.",
+  "joint": "mortise and tenon",
+  "sources": [
+   {
+    "title": "Single End Tenoner vs. Double End Tenoner, Mereen-Johnson",
+    "url": "https://www.mereen-johnson.com/single-end-vs-double-end-tenoner/"
+   },
+   {
+    "title": "JIS B 0114:1997, woodworking machinery terms",
+    "url": "https://kikakurui.com/b0/B0114-1997-01.html"
+   },
+   {
+    "title": "OSHA Woodworking eTool: Tenoning Machines",
+    "url": "https://www.osha.gov/etools/woodworking/production/machines-tools/tenoning"
+   },
+   {
+    "title": "OSHA 1910.213, Woodworking machinery requirements",
+    "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.213"
+   }
+  ]
+ },
+ {
+  "id": "double-end-tenoner",
+  "name": "double-end tenoner",
+  "also": [
+   "DET"
+  ],
+  "gloss": "works both ends in one pass",
+  "group": "joint-machines",
+  "use": "For cutting many parts to exact length and shaping both ends, for doors, flooring and furniture.",
+  "parts": [
+   "two columns",
+   "feed chains",
+   "hold-down belts",
+   "saws",
+   "tenon and profile heads",
+   "width adjustment",
+   "guards"
+  ],
+  "how": "Two sets of saws and cutters stand opposite each other. Chains carry the part between them, and both ends are cut in one pass. The distance between the two sides sets the length.",
+  "safety": "Chains and cutters can pull in hands. The feed chains must be enclosed and the cutterheads covered with metal guards.",
+  "origin": "One history of woodworking machines says H. B. Smith built the first in 1866.",
+  "uncertain": "Only one source gives the date of the first machine.",
+  "joint": "mortise and tenon",
+  "sources": [
+   {
+    "title": "Single End Tenoner vs. Double End Tenoner, Mereen-Johnson",
+    "url": "https://www.mereen-johnson.com/single-end-vs-double-end-tenoner/"
+   },
+   {
+    "title": "Double End Tenoner, Mereen-Johnson",
+    "url": "https://www.mereen-johnson.com/machine/double-end-tenoner/"
+   },
+   {
+    "title": "Double end tenoner, Wood Tec Pedia",
+    "url": "https://wtp.hoechsmann.com/en/lexikon/51/WoodTecPedia.html"
+   },
+   {
+    "title": "A company's research into the history of woodworking machines, Höchsmann (2006)",
+    "url": "https://wtp.hoechsmann.com/de/lexikon/pdf/hoeh_history_of_woodworking_2006_en.pdf"
+   },
+   {
+    "title": "OSHA Woodworking eTool: Tenoning Machines",
+    "url": "https://www.osha.gov/etools/woodworking/production/machines-tools/tenoning"
+   },
+   {
+    "title": "29 CFR 1910 Subpart O, eCFR",
+    "url": "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1910/subpart-O"
+   }
+  ]
+ },
+ {
+  "id": "dovetailing-machine",
+  "name": "dovetailing machine",
+  "also": [
+   "dovetailer",
+   "Zinkenfräsmaschine"
+  ],
+  "gloss": "cuts drawer dovetails in rows",
+  "group": "joint-machines",
+  "use": "For cutting the dovetails of drawers in furniture factories.",
+  "parts": [
+   "frame",
+   "row of spindles",
+   "dovetail cutters",
+   "clamps for both boards",
+   "moving table",
+   "template or cam",
+   "motor"
+  ],
+  "how": "The drawer side and front are clamped at right angles to each other. A row of dovetail cutters, or one cutter that follows a guide, moves in and cuts tails and sockets together. All the joints of one corner are cut in one cycle.",
+  "variants": "A single-spindle machine is slower and cheaper. Later factory machines cut all the dovetails at once.",
+  "safety": "Many cutters turn at once and the clamps can crush. Keep hands out of the clamps and keep the cutter guard closed.",
+  "origin": "Between 1833 and 1900 there were 106 US patent applications for dovetailing machines. The Dodds machine from Michigan is one well-known make.",
+  "joint": "half-blind dovetail",
+  "sources": [
+   {
+    "title": "Pull Out the Drawer: The Dovetail Joint, Brewminate",
+    "url": "https://brewminate.com/pull-out-the-drawer-the-dovetail-joint-from-ancient-egypt-to-the-machine-age/"
+   },
+   {
+    "title": "All About Dovetailing, Extreme How-To",
+    "url": "https://extremehowto.com/about-dovetailing/"
+   },
+   {
+    "title": "US patent 4,875,510, Dovetail machine",
+    "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/4875510"
+   },
+   {
+    "title": "OSHA 1910.213, Woodworking machinery requirements",
+    "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.213"
+   }
+  ]
+ },
+ {
+  "id": "knapp-dovetailer",
+  "name": "Knapp joint machine",
+  "also": [
+   "Knapp dovetailing machine",
+   "cove-and-pin machine",
+   "pin-and-scallop machine"
+  ],
+  "gloss": "cuts round pin-and-cove drawer joints",
+  "group": "joint-machines",
+  "use": "For joining drawer sides and fronts by machine in 19th-century American factories. The joint shows half-circles with a round peg in each.",
+  "parts": [
+   "frame",
+   "boring and scoring cutters",
+   "clamps",
+   "moving table",
+   "belt drive"
+  ],
+  "how": "One set of cutters shaped the drawer side into round scallops and bored a hole in each. Another cut matching coves and pins in the drawer front. The two parts then fitted together like dovetails.",
+  "safety": "Old machines have open cutters and belts. One that runs today needs guards over both.",
+  "origin": "Knapp's first patent is from 1867. The Knapp Dovetailing Company of Northampton, Massachusetts, put the machine to work in a factory in 1871.",
+  "joint": "cove-and-pin joint",
+  "sources": [
+   {
+    "title": "The history of the cove-and-pin joint, Fine Woodworking",
+    "url": "https://www.finewoodworking.com/2018/09/26/history-cove-pin-joint"
+   },
+   {
+    "title": "Check the Joinery, WorthPoint",
+    "url": "https://www.worthpoint.com/articles/collectibles/dating-antiques-check-joinery"
+   },
+   {
+    "title": "Pull Out the Drawer: The Dovetail Joint, Brewminate",
+    "url": "https://brewminate.com/pull-out-the-drawer-the-dovetail-joint-from-ancient-egypt-to-the-machine-age/"
+   },
+   {
+    "title": "OSHA 1910.213, Woodworking machinery requirements",
+    "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.213"
+   }
+  ],
+  "uncertain": "Sources do not fully agree on the year of the first patent."
+ },
+ {
+  "id": "corner-locking-machine",
+  "name": "corner-locking machine",
+  "also": [
+   "lock-corner machine",
+   "box jointing machine",
+   "comb jointer"
+  ],
+  "gloss": "cuts box joint fingers",
+  "group": "joint-machines",
+  "use": "For cutting straight interlocking fingers in the corners of boxes, crates, beehives and drawers.",
+  "parts": [
+   "arbor",
+   "row of spaced cutters",
+   "spacers",
+   "moving table",
+   "clamp",
+   "stop",
+   "guard"
+  ],
+  "how": "Many cutters sit on one shaft with even spaces between them. A stack of boards is clamped on end and moved across the cutters. All the fingers are cut at once, and the matching side is cut with a small offset.",
+  "size": "One machine of 1960 has 1/4 in (6 mm) spacers between its cutters.",
+  "safety": "The long cutter block can take fingers and throw wood. Clamp the stack and cover the block.",
+  "origin": "A US patent for a machine that cuts box corners dates from the early 1900s.",
+  "uncertain": "The sources are a patent, a sales listing and forum posts.",
+  "joint": "box joint (finger joint)",
+  "sources": [
+   {
+    "title": "US patent 738,483, Machine for cutting box-corners",
+    "url": "https://patents.google.com/patent/US738483"
+   },
+   {
+    "title": "Box Corner Notcher Finger Joint Cutter, Machinery Associates",
+    "url": "https://www.machineryassociates.com/listing/662"
+   },
+   {
+    "title": "Finger/box Joints, UKworkshop",
+    "url": "https://www.ukworkshop.co.uk/threads/finger-box-joints.153224/"
+   },
+   {
+    "title": "OSHA 1910.213, Woodworking machinery requirements",
+    "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.213"
+   }
+  ]
+ },
+ {
+  "id": "finger-jointer",
+  "name": "finger-jointing machine",
+  "also": [
+   "finger-jointing line"
+  ],
+  "gloss": "joins short boards end to end",
+  "group": "joint-machines",
+  "use": "For joining short pieces of wood into long ones, for studs, mouldings, beams and glued panels.",
+  "parts": [
+   "infeed clamp and carriage",
+   "trim saw",
+   "finger cutterhead",
+   "glue applicator",
+   "assembly conveyor",
+   "end press",
+   "cut-off saw"
+  ],
+  "how": "A cutterhead mills pointed fingers into the ends of the boards. Glue is put on the fingers. A press then pushes the boards together end to end, and the long piece is cut to length.",
+  "variants": "A small shaper with a separate press is loaded by hand. A full line runs from one end to the other without stopping.",
+  "safety": "Cutters, clamps and the press all move with great force. Enclosures and interlocks must keep people out of them.",
+  "joint": "structural finger joint",
+  "sources": [
+   {
+    "title": "US patent 6,082,421, Finger jointer",
+    "url": "https://patents.google.com/patent/US6082421A/en"
+   },
+   {
+    "title": "What Is Finger Jointed Wood?, ScienceInsights",
+    "url": "https://scienceinsights.org/what-is-finger-jointed-wood-how-it-works-and-holds-up/"
+   },
+   {
+    "title": "Finger Joint Machines, Online Expos",
+    "url": "https://www.onlineexpos.com/mass-timber/finger-joint/"
+   },
+   {
+    "title": "Safe use of woodworking machinery (L114), HSE",
+    "url": "https://books.hse.gov.uk/gempdf/L114.pdf"
+   }
+  ]
+ },
+ {
+  "id": "router-dovetail-jig",
+  "name": "router dovetail jig",
+  "also": [
+   "dovetail jig"
+  ],
+  "gloss": "guides a router for dovetails",
+  "group": "joint-machines",
+  "use": "For cutting dovetails in drawers and boxes with a hand-held router.",
+  "parts": [
+   "jig body",
+   "clamp bars",
+   "finger template",
+   "stops",
+   "guide bushing",
+   "dovetail bit"
+  ],
+  "how": "The boards are clamped in the jig under a template with fingers. A bushing on the router follows the fingers, so the bit cuts even sockets. For half-blind dovetails the two boards are cut together.",
+  "variants": "A fixed template gives even spacing. A variable jig, such as the Leigh, has fingers that move. Through dovetails need two templates and two bits.",
+  "size": "Half-blind dovetails are often cut with a 1/2 in (12.7 mm) bit with 14 degree sides and a 7/16 in (11 mm) bushing.",
+  "safety": "The bit can catch the template or splinter the wood. Clamp the boards well, keep both hands on the router and let the bit stop before lifting it.",
+  "joint": "half-blind dovetail",
+  "sources": [
+   {
+    "title": "How to Use a Router Dovetail Jig, Popular Woodworking",
+    "url": "https://www.popularwoodworking.com/techniques/power-tool-joinery-half-blind-dovetails-by-jig/"
+   },
+   {
+    "title": "Dovetail Jigs: Handy Options to Handwork, Woodworker's Journal",
+    "url": "https://www.woodworkersjournal.com/dovetail-jigs-handy-options-to-handwork/"
+   },
+   {
+    "title": "Rockler Complete Dovetail Jig instructions",
+    "url": "https://go.rockler.com/tech/Rockler-Complete-Dovetail-Jig-Instructions.pdf"
+   }
+  ]
+ },
+ {
+  "id": "tenoning-jig",
+  "name": "tenoning jig",
+  "also": [
+   "tenon jig"
+  ],
+  "gloss": "holds wood upright at the saw",
+  "group": "joint-machines",
+  "use": "For cutting the cheeks of tenons on a table saw.",
+  "parts": [
+   "base",
+   "bar for the mitre slot",
+   "upright face",
+   "back stop",
+   "clamp",
+   "sliding adjustment",
+   "lock levers",
+   "handle"
+  ],
+  "how": "The jig slides in the mitre slot of the saw table. The rail is clamped upright in it and pushed past the blade to cut one cheek. The shoulders are often cut first, with the board flat.",
+  "size": "The bar usually fits a slot 19 mm wide and 9.5 mm deep (3/4 x 3/8 in).",
+  "safety": "If the jig touches the blade it can cause serious injury. Set its stop so it cannot reach the blade, lock all levers and never hold tall work by hand.",
+  "joint": "mortise and tenon",
+  "sources": [
+   {
+    "title": "Tenoning jig T30491 manual, Grizzly",
+    "url": "https://cdn0.grizzly.com/manuals/t30491_m.pdf"
+   },
+   {
+    "title": "Tenoning jig H7583 manual, Grizzly",
+    "url": "https://cdn0.grizzly.com/manuals/h7583_m.pdf"
+   }
+  ]
+ },
+ {
+  "id": "template-joinery-machine",
+  "name": "template joinery machine",
+  "also": [
+   "Multi-Router",
+   "PantoRouter",
+   "pantograph router"
+  ],
+  "gloss": "stylus guides a level router",
+  "group": "joint-machines",
+  "use": "For cutting matching mortises, tenons, dovetails and box joints in a small shop.",
+  "parts": [
+   "level router",
+   "arm or slides",
+   "stylus with bearing",
+   "template",
+   "clamping table",
+   "stops",
+   "handles"
+  ],
+  "how": "A router is mounted level on arms or slides. The user moves a stylus round a template, and the router makes the same movement in the end of the wood. The fit is changed with another bearing or bushing.",
+  "variants": "The Multi-Router uses metal templates and bushings of different sizes. The PantoRouter uses tapered templates, and moving the bearing along the taper changes the fit.",
+  "safety": "The bit is open in front of the work. Clamp the wood, keep both hands on the handles and let the bit stop before changing parts.",
+  "uncertain": "The sources describe only two makes.",
+  "joint": "mortise and tenon",
+  "sources": [
+   {
+    "title": "Joinery Machines in the Shop, Popular Woodworking",
+    "url": "https://www.popularwoodworking.com/tools/joinery-machines-in-the-shop/"
+   },
+   {
+    "title": "Pantorouter, Yes or No?, Sawmill Creek",
+    "url": "https://sawmillcreek.org/threads/pantorouter-yes-or-no.311453/"
+   },
+   {
+    "title": "Mortise and Tenon Templates, Woodpeckers",
+    "url": "https://www.woodpeck.com/mt-templates.html"
+   }
+  ]
+ },
+ {
+  "id": "cnc-router",
+  "name": "CNC router",
+  "also": [
+   "flat-table CNC",
+   "nesting router"
+  ],
+  "gloss": "computer moves the router",
+  "group": "cnc",
+  "use": "For cutting parts, grooves, holes and carved shapes from sheets or boards, following a drawing in a computer.",
+  "parts": [
+   "flat table",
+   "vacuum zones or clamps",
+   "gantry",
+   "spindle",
+   "bit",
+   "tool changer",
+   "rails and motors",
+   "dust hood",
+   "controller"
+  ],
+  "how": "The sheet is held on a flat table, often by vacuum. A beam called a gantry carries the spindle over it in three directions. The computer moves the spindle along the drawn lines and cuts out the parts.",
+  "variants": "In nesting, a computer fits all the parts of a job on full sheets and one machine cuts and bores them in one go. A flat table cannot bore into panel edges.",
+  "safety": "The machine moves by itself and can throw parts or broken bits. Fences, curtains or interlocked guards keep people away while it runs.",
+  "sources": [
+   {
+    "title": "CNC wood router, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/CNC_wood_router"
+   },
+   {
+    "title": "Pod and Rail Versus Flat-Table CNC Routers, WoodWeb",
+    "url": "https://woodweb.com/knowledge_base/Pod_and_Rail_Versus_FlatTable_CNC_Routers.html"
+   },
+   {
+    "title": "Pros and cons of nested-based manufacturing, Woodworking Network",
+    "url": "https://www.woodworkingnetwork.com/magazine/fdmc-magazine/pros-and-cons-nested-based-manufacturing"
+   },
+   {
+    "title": "Routers and machining centres (WIS22), HSE",
+    "url": "https://www.hse.gov.uk/pubns/wis22.htm"
+   },
+   {
+    "title": "Safe use of woodworking machinery (L114), HSE",
+    "url": "https://books.hse.gov.uk/gempdf/L114.pdf"
+   }
+  ]
+ },
+ {
+  "id": "cnc-machining-centre",
+  "name": "CNC machining centre",
+  "also": [
+   "pod-and-rail machine",
+   "point-to-point machine"
+  ],
+  "gloss": "works faces and edges by computer",
+  "group": "cnc",
+  "use": "For boring, routing and shaping pre-cut panels and solid wood parts on faces and edges.",
+  "parts": [
+   "machine frame",
+   "moving arm",
+   "rails",
+   "vacuum pods",
+   "main spindle",
+   "boring head",
+   "level spindles",
+   "tool changer",
+   "safety mats or fence",
+   "controller"
+  ],
+  "how": "The part sits on small vacuum pods that slide on rails, so its edges are free. The head can then work the top and the sides, with bits that also stand level. The operator moves the pods to suit each part.",
+  "variants": "It handles edges and angles better than a flat table. It needs parts that are already cut to size.",
+  "safety": "The machine moves by itself and can crush or throw parts. Interlocked fences, bumpers or mats stop it when someone comes near.",
+  "sources": [
+   {
+    "title": "Pod and Rail Versus Flat-Table CNC Routers, WoodWeb",
+    "url": "https://woodweb.com/knowledge_base/Pod_and_Rail_Versus_FlatTable_CNC_Routers.html"
+   },
+   {
+    "title": "Pros and cons of nested-based manufacturing, Woodworking Network",
+    "url": "https://www.woodworkingnetwork.com/magazine/fdmc-magazine/pros-and-cons-nested-based-manufacturing"
+   },
+   {
+    "title": "Routers and machining centres (WIS22), HSE",
+    "url": "https://www.hse.gov.uk/pubns/wis22.htm"
+   },
+   {
+    "title": "Safe use of woodworking machinery (L114), HSE",
+    "url": "https://books.hse.gov.uk/gempdf/L114.pdf"
+   }
+  ]
+ },
+ {
+  "id": "timber-joinery-machine",
+  "name": "timber joinery machine",
+  "also": [
+   "beam processing machine"
+  ],
+  "gloss": "cuts framing joints by computer",
+  "group": "cnc",
+  "use": "For cutting beams and rafters to length with all their mortises, tenons and notches.",
+  "parts": [
+   "roller conveyor",
+   "gripping carriage",
+   "saw unit",
+   "boring units",
+   "milling spindle",
+   "slot cutter",
+   "enclosure",
+   "controller"
+  ],
+  "how": "The frame is drawn on a computer first. The machine grips each timber, measures it and moves it past saws, drills and milling cutters. They cut the joints at any angle, and carpenters finish the fit by hand.",
+  "variants": "Older types have a separate tool for each job. Newer ones have one robot arm that changes its tools.",
+  "safety": "Heavy timbers and large cutters move by themselves. Closed or fenced areas keep people out while it runs.",
+  "joint": "mortise and tenon",
+  "sources": [
+   {
+    "title": "Hundegger K2i",
+    "url": "https://www.hundegger.cz/english.php"
+   },
+   {
+    "title": "ROBOT-Drive, Hundegger",
+    "url": "https://www.hundegger.com/en/machines/joinery-machines/robot-drive"
+   },
+   {
+    "title": "21st-Century Timber Framing, Fine Homebuilding",
+    "url": "https://www.finehomebuilding.com/project-guides/framing/21st-century-timber-framing"
+   },
+   {
+    "title": "Safe use of woodworking machinery (L114), HSE",
+    "url": "https://books.hse.gov.uk/gempdf/L114.pdf"
+   }
+  ]
+ },
+ {
+  "id": "carving-duplicator",
+  "name": "carving duplicator",
+  "also": [
+   "copy carver",
+   "carving machine",
+   "duplicating carver"
+  ],
+  "gloss": "copies a carving with a stylus",
+  "group": "cnc",
+  "use": "For copying a carved piece, such as a chair part, a sign or a figure.",
+  "parts": [
+   "frame",
+   "slides",
+   "pivoting bar",
+   "router or cutters",
+   "stylus",
+   "holders for model and blank",
+   "counterweight"
+  ],
+  "how": "The model sits under a stylus and a blank sits under a router. Both are fixed to one bar, so they move together. The user runs the stylus lightly over the whole model, and the router cuts the same shape in the blank.",
+  "variants": "Factory machines have many cutters side by side and make many copies from one model.",
+  "safety": "The cutter moves freely in open space close to the user. Fix the blank firmly, use both handles and wear eye protection.",
+  "sources": [
+   {
+    "title": "Three-dimensional duplicating carving machine, US5993123A",
+    "url": "https://patents.google.com/patent/US5993123A/en"
+   },
+   {
+    "title": "Carving Duplicator, Woodsmith Plans",
+    "url": "https://www.woodsmithplans.com/plan/carving-duplicator/?epik=dj0yJnU9N1ZaSnQ0QS1zZk9zN2xEc1R2YVZNQU9xdVhTVTBMTFMmcD0wJm49Y0xoRDNoc1oyQUJQMk80YUlqNDdodyZ0PUFBQUFBR0FYT2VZ"
+   },
+   {
+    "title": "US patent 4,364,695, Carving machine with auxiliary frame",
+    "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/4364695"
+   }
+  ]
+ },
+ {
+  "id": "laser-cutter",
+  "name": "laser cutter",
+  "also": [
+   "CO2 laser cutter"
+  ],
+  "gloss": "cuts thin wood with light",
+  "group": "cnc",
+  "use": "For cutting thin wood, plywood and veneer into fine shapes, for inlay, models and signs, and for engraving.",
+  "parts": [
+   "closed cabinet",
+   "laser tube",
+   "mirrors",
+   "lens and head",
+   "moving rails",
+   "honeycomb table",
+   "air nozzle",
+   "fume extraction",
+   "controller"
+  ],
+  "how": "Mirrors or rails guide a laser beam to a lens, which makes a very small hot spot. A computer moves the head and the beam burns through the wood. A jet of air blows the smoke and flames out of the cut.",
+  "variants": "Plywood edges come out darker than solid wood, because the glue lines char.",
+  "size": "The cut is often less than 1 mm wide.",
+  "safety": "The wood can catch fire and the beam harms eyes. Use the closed cabinet, air jet and fume extraction, and never leave it alone while it cuts.",
+  "uncertain": "The sources are laser makers and sellers.",
+  "sources": [
+   {
+    "title": "How to Laser Cut Wood (CO2), GWK Laser",
+    "url": "https://www.gwklaser.com/how-to-laser-cut-wood.html"
+   },
+   {
+    "title": "Laser Cutting for Woodworking Shops, Thunder Laser",
+    "url": "https://www.thunderlaserusa.com/laser-engraving-woodworking/"
+   },
+   {
+    "title": "Can Laser Cutting Cause Fires?, AccTek",
+    "url": "https://www.acctekgroup.com/can-laser-cutting-cause-fires/"
+   }
+  ]
+ }
+]

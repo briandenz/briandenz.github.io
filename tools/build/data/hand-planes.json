@@ -1,0 +1,2985 @@
+[
+ {
+  "id": "scrub-plane",
+  "name": "scrub plane",
+  "also": [
+   "Schrupphobel",
+   "roughing plane"
+  ],
+  "gloss": "fast removal of rough wood",
+  "group": "bench-planes",
+  "use": "It takes a lot of wood off a board quickly, for example to remove cup or twist from rough stock. It is the first plane in the row.",
+  "parts": [
+   "body",
+   "handle",
+   "thick narrow iron",
+   "wide mouth",
+   "short sole"
+  ],
+  "how": "The iron is narrow and thick, and its edge is ground to a deep curve. The mouth is very wide, so thick shavings can pass. The curved edge leaves shallow furrows. The jack plane, the jointer and the smoothing plane then remove them.",
+  "variants": "The iron scrub plane (Stanley No. 40) has no cap iron. The German wooden one has a horn in front.",
+  "size": "The Stanley No. 40 is 240 mm (9 1/2 in) long and 32 mm (1 1/4 in) wide. The No. 40 1/2 is 265 mm (10 1/2 in) long.",
+  "origin": "Stanley made the No. 40 from 1896 to 1962.",
+  "sources": [
+   {
+    "title": "Wikipedia, Scrub plane",
+    "url": "https://en.wikipedia.org/wiki/Scrub_plane"
+   },
+   {
+    "title": "Patrick's Blood and Gore, Stanley planes 39 to 44",
+    "url": "https://supertool.com/StanleyBG/stan5.htm"
+   },
+   {
+    "title": "Wikipedia (German), Schrupphobel",
+    "url": "https://de.wikipedia.org/wiki/Schrupphobel"
+   }
+  ]
+ },
+ {
+  "id": "jack-plane",
+  "name": "jack plane",
+  "also": [
+   "no. 5 plane"
+  ],
+  "gloss": "general plane for first flattening",
+  "group": "bench-planes",
+  "use": "It is the general bench plane. It takes rough stock down close to size before the longer and finer planes.",
+  "parts": [
+   "body",
+   "sole",
+   "iron",
+   "cap iron",
+   "lever cap or wedge",
+   "handle",
+   "front knob"
+  ],
+  "how": "The edge of the iron is ground to a slight curve, so it can take a thick shaving without digging in at the corners. You push it along the board in overlapping strokes. The jointer then makes the surface straight.",
+  "variants": "The wooden plane has a beech body, and a wedge holds the iron. The iron plane has a screw to set the depth. A long jack plane for coarse work is called riflard in French.",
+  "size": "300 to 460 mm (12 to 18 in) long. Noyes gives 14 to 15 in for the iron plane.",
+  "sources": [
+   {
+    "title": "Wikipedia, Jack plane",
+    "url": "https://en.wikipedia.org/wiki/Jack_plane"
+   },
+   {
+    "title": "Handwork in Wood, William Noyes (1910)",
+    "url": "https://www.gutenberg.org/files/20846/20846-h/20846-h.htm"
+   },
+   {
+    "title": "Popular Woodworking, Bench Planes: The System of Three",
+    "url": "https://www.popularwoodworking.com/article/bench-planes-the-system-of-three/"
+   }
+  ]
+ },
+ {
+  "id": "fore-plane",
+  "name": "fore plane",
+  "also": [
+   "no. 6 plane"
+  ],
+  "gloss": "between jack plane and jointer",
+  "group": "bench-planes",
+  "use": "It levels larger pieces after or in place of the jack plane.",
+  "parts": [
+   "body",
+   "long sole",
+   "iron",
+   "cap iron",
+   "lever cap or wedge",
+   "handle",
+   "front knob"
+  ],
+  "how": "Its sole is longer than that of a jack plane, so it rides over the low places and cuts the high ones. The iron has a straight edge for straightening and smoothing long pieces.",
+  "size": "Noyes gives 560 to 660 mm (22 to 26 in).",
+  "uncertain": "Some writers use fore plane as another name for the jack plane.",
+  "sources": [
+   {
+    "title": "Wikipedia, Fore plane",
+    "url": "https://en.wikipedia.org/wiki/Fore_plane"
+   },
+   {
+    "title": "Handwork in Wood, William Noyes (1910)",
+    "url": "https://www.gutenberg.org/files/20846/20846-h/20846-h.htm"
+   },
+   {
+    "title": "Woodworking Tools 1600-1900, Peter C. Welsh",
+    "url": "https://www.gutenberg.org/files/27238/27238-h/27238-h.htm"
+   }
+  ]
+ },
+ {
+  "id": "jointer-plane",
+  "name": "jointer plane",
+  "also": [
+   "jointer",
+   "try plane",
+   "trying plane",
+   "no. 7 plane",
+   "no. 8 plane",
+   "Raubank",
+   "varlope"
+  ],
+  "gloss": "long plane for straight edges",
+  "group": "bench-planes",
+  "use": "It makes edges straight for gluing boards side by side, and it makes large faces flat.",
+  "parts": [
+   "long body",
+   "sole",
+   "iron",
+   "cap iron",
+   "lever cap or wedge",
+   "handle",
+   "front knob"
+  ],
+  "how": "The sole is the longest of the bench planes. It bridges the hollows, so the iron first cuts only the high places. When a shaving comes off the full length, the edge is straight.",
+  "variants": "Old wooden sets had more steps. One list gives a trying plane of 22 in, a long plane of 26 in and a jointer of 30 in. The German Raubank is usually 60 to 65 cm long, and the French varlope is 70 to 80 cm.",
+  "size": "Usually 510 to 610 mm (20 to 24 in). Noyes gives 28 to 30 in.",
+  "joint": "edge joint",
+  "sources": [
+   {
+    "title": "Wikipedia, Jointer plane",
+    "url": "https://en.wikipedia.org/wiki/Jointer_plane"
+   },
+   {
+    "title": "Handwork in Wood, William Noyes (1910)",
+    "url": "https://www.gutenberg.org/files/20846/20846-h/20846-h.htm"
+   },
+   {
+    "title": "Wikipedia (German), Raubank",
+    "url": "https://de.wikipedia.org/wiki/Raubank"
+   },
+   {
+    "title": "Wikipedia (French), Varlope",
+    "url": "https://fr.wikipedia.org/wiki/Varlope"
+   },
+   {
+    "title": "Sawmill Creek, Musings on historical plane lengths",
+    "url": "https://sawmillcreek.org/threads/musings-on-historical-plane-lenghts.305861/"
+   }
+  ]
+ },
+ {
+  "id": "smoothing-plane",
+  "name": "smoothing plane",
+  "also": [
+   "smoother",
+   "smooth plane",
+   "no. 4 plane"
+  ],
+  "gloss": "last plane on a surface",
+  "group": "bench-planes",
+  "use": "It gives a surface its last fine shaving after the jack plane and the jointer.",
+  "parts": [
+   "body",
+   "short sole",
+   "iron",
+   "cap iron",
+   "lever cap",
+   "depth screw",
+   "handle",
+   "front knob"
+  ],
+  "how": "The sole is short, so the plane can follow a surface that is already nearly flat. The iron is set to take a very thin shaving. The cap iron sits close behind the edge and breaks the shaving.",
+  "variants": "Stanley No. 1 to No. 4 are smoothing planes. The No. 4 is the most common.",
+  "size": "140 to 255 mm (5 1/2 to 10 in) long. The No. 4 is about 230 mm (9 in).",
+  "sources": [
+   {
+    "title": "Wikipedia, Smoothing plane",
+    "url": "https://en.wikipedia.org/wiki/Smoothing_plane"
+   },
+   {
+    "title": "Handwork in Wood, William Noyes (1910)",
+    "url": "https://www.gutenberg.org/files/20846/20846-h/20846-h.htm"
+   },
+   {
+    "title": "Popular Woodworking, Bench Planes: The System of Three",
+    "url": "https://www.popularwoodworking.com/article/bench-planes-the-system-of-three/"
+   }
+  ]
+ },
+ {
+  "id": "coffin-smoother",
+  "name": "coffin smoother",
+  "also": [
+   "coffin-shaped smoothing plane"
+  ],
+  "gloss": "wooden smoothing plane with wedge",
+  "group": "bench-planes",
+  "use": "It is the traditional wooden smoothing plane of Britain and America.",
+  "parts": [
+   "wooden body",
+   "bed",
+   "iron",
+   "cap iron",
+   "wedge",
+   "mouth"
+  ],
+  "how": "The body is widest at the middle and narrows in a curve to both ends, so it is easy to hold and turn. The iron lies on a sloping bed. A wooden wedge presses it down under two shoulders cut in the sides of the opening. Hammer taps set the iron.",
+  "size": "One historical set lists a smoother of 190 mm (7 1/2 in).",
+  "origin": "This shape has been the usual one for wooden smoothing planes since the 18th century.",
+  "sources": [
+   {
+    "title": "Wikipedia, Smoothing plane",
+    "url": "https://en.wikipedia.org/wiki/Smoothing_plane"
+   },
+   {
+    "title": "Find My Tool, What Is a Smoothing Plane?",
+    "url": "https://www.findmytool.co.uk/encyclopedia/what-is-a-smoothing-plane.php"
+   },
+   {
+    "title": "Woodworking in a Tiny Shop, Coffin Smoothing Plane Build",
+    "url": "http://tinyshopww.blogspot.com/2018/07/coffin-smoothing-plane-build-part-1.html"
+   },
+   {
+    "title": "Sawmill Creek, Musings on historical plane lengths",
+    "url": "https://sawmillcreek.org/threads/musings-on-historical-plane-lenghts.305861/"
+   }
+  ]
+ },
+ {
+  "id": "horned-plane",
+  "name": "horned plane",
+  "also": [
+   "German smoothing plane",
+   "Bismarck plane"
+  ],
+  "gloss": "German wooden plane with front horn",
+  "group": "bench-planes",
+  "use": "It is the bench plane of Germany and its neighbours. The same form is made for roughing, smoothing and finishing.",
+  "parts": [
+   "wooden body",
+   "separate hard sole",
+   "front horn",
+   "iron",
+   "cap iron",
+   "wedge",
+   "hand rest at the back"
+  ],
+  "how": "One hand holds the horn at the front and guides the plane. The other hand pushes behind the iron. A wooden wedge clamps the iron in the body. The body is usually beech, and the sole is hornbeam or lignum vitae.",
+  "variants": "Schrupphobel: narrow iron with a round edge, for roughing. Schlichthobel: single iron at 45 degrees, for the next pass. Doppelhobel: with a cap iron, for a cleaner surface. Putzhobel: iron at 48 to 50 degrees, for the last fine shavings. The Reform-Putzhobel has a mouth that you can open and close. In Britain, Bismarck first meant the roughing plane and later any plane with a horn.",
+  "size": "The Schlichthobel is 240 mm long by the German standard.",
+  "sources": [
+   {
+    "title": "Wikipedia (German), Hobel",
+    "url": "https://de.wikipedia.org/wiki/Hobel"
+   },
+   {
+    "title": "Wikipedia (German), Schlichthobel",
+    "url": "https://de.wikipedia.org/wiki/Schlichthobel"
+   },
+   {
+    "title": "Wikipedia (German), Doppelhobel",
+    "url": "https://de.wikipedia.org/wiki/Doppelhobel"
+   },
+   {
+    "title": "Kopp und Klüpfel, Hobel: Was, wieso, warum?",
+    "url": "https://koppundkluepfel.de/hobel/"
+   },
+   {
+    "title": "UKworkshop, A 'Bismarck' plane?",
+    "url": "https://www.ukworkshop.co.uk/threads/a-bismarck-plane.19573/"
+   },
+   {
+    "title": "Tischler-Bedarf, ECE Primus Reform-Putzhobel",
+    "url": "https://www.tischler-bedarf.com/ece-primus-reform-putzhobel/177"
+   }
+  ]
+ },
+ {
+  "id": "transitional-plane",
+  "name": "transitional plane",
+  "also": [
+   "wood-bottom plane"
+  ],
+  "gloss": "wooden sole with iron frame",
+  "group": "bench-planes",
+  "use": "It does the work of the other bench planes. It joins a wooden body with the screw adjustment of an iron plane.",
+  "parts": [
+   "wooden body",
+   "iron frame",
+   "iron",
+   "cap iron",
+   "lever cap",
+   "depth screw",
+   "handle",
+   "front knob"
+  ],
+  "how": "A shallow cast-iron frame is screwed on top of a wooden stock. It carries the iron and the adjusting screw. The wood slides on the work as in an old plane, but you set the iron with a wheel and not with a hammer.",
+  "variants": "Stanley made them in the sizes of the other bench planes and numbered them 21 and up.",
+  "origin": "Leonard Bailey patented the form in 1867. Stanley sold it from 1870.",
+  "sources": [
+   {
+    "title": "Handplane Central, A Brief History of the Woodworking Plane",
+    "url": "https://www.handplane.com/879/a-brief-history-of-the-woodworking-plane/"
+   },
+   {
+    "title": "The Kester House and Garden, planes",
+    "url": "http://kesterhouse.com/specs/planes.html"
+   },
+   {
+    "title": "Wikipedia, Smoothing plane",
+    "url": "https://en.wikipedia.org/wiki/Smoothing_plane"
+   }
+  ]
+ },
+ {
+  "id": "infill-plane",
+  "name": "infill plane",
+  "gloss": "metal shell filled with hardwood",
+  "group": "bench-planes",
+  "use": "It is a heavy and exact plane for fine finishing work on hard or difficult wood.",
+  "parts": [
+   "metal shell",
+   "steel sole",
+   "wooden infill",
+   "thick iron",
+   "cap iron",
+   "lever cap"
+  ],
+  "how": "The shell is steel, iron or gunmetal. In the best planes the sides are dovetailed to the sole. Close-fitting blocks of rosewood or beech fill the shell and form the bed and the handles. A lever cap with a screw presses the iron down.",
+  "variants": "The same construction is used for smoothing planes, long panel planes and mitre planes. Norris planes have a screw adjuster, patented in 1913. Cheaper planes have a cast body.",
+  "origin": "Stewart Spiers of Ayr made them in the 1850s. Norris of London made them from the 19th century to the 1940s.",
+  "sources": [
+   {
+    "title": "The Best Things, Antique British Metal and Infill Planes",
+    "url": "https://www.thebestthings.com/infill.htm"
+   },
+   {
+    "title": "Fine Woodworking, The art and craft of infill planes",
+    "url": "https://www.finewoodworking.com/2024/12/20/the-art-and-craft-of-infill-planes"
+   },
+   {
+    "title": "Wikipedia, T. Norris & Son",
+    "url": "https://en.wikipedia.org/wiki/T._Norris_%26_Son"
+   },
+   {
+    "title": "Wikipedia, Stewart Spiers",
+    "url": "https://en.wikipedia.org/wiki/Stewart_Spiers"
+   },
+   {
+    "title": "Wikipedia, Smoothing plane",
+    "url": "https://en.wikipedia.org/wiki/Smoothing_plane"
+   }
+  ]
+ },
+ {
+  "id": "krenov-plane",
+  "name": "Krenov-style plane",
+  "also": [
+   "laminated plane"
+  ],
+  "gloss": "laminated wooden plane with cross pin",
+  "group": "bench-planes",
+  "use": "It is a wooden bench plane that a woodworker can make for his own use, mostly for smoothing and jointing.",
+  "parts": [
+   "two cheeks",
+   "front block",
+   "rear block with bed",
+   "cross pin",
+   "wedge",
+   "iron",
+   "chipbreaker"
+  ],
+  "how": "A block is sawn into a front part, a bed and two thin cheeks, and these are glued together again with a gap for the iron. A wooden or brass pin crosses the gap. The wedge goes between the pin and the iron. The pin can turn a little, so it fits itself to the wedge.",
+  "uncertain": "One source says that it can be pushed or pulled. Others do not mention this.",
+  "sources": [
+   {
+    "title": "Canadian Woodworking, Krenov Style Hand Plane",
+    "url": "https://canadianwoodworking.com/project/krenov-style-hand-plane/"
+   },
+   {
+    "title": "Australian Wood Review, How to make a Krenov style plane",
+    "url": "https://www.woodreview.com.au/news/making-a-krenov-style-plane"
+   }
+  ]
+ },
+ {
+  "id": "block-plane",
+  "name": "block plane",
+  "gloss": "small plane for end grain",
+  "group": "bench-planes",
+  "use": "It trims end grain, small pieces and edges. It is small enough for one hand.",
+  "parts": [
+   "body",
+   "sole",
+   "iron with bevel up",
+   "lever cap",
+   "depth screw",
+   "movable front of sole"
+  ],
+  "how": "The iron lies at a low angle with its bevel up. It has no cap iron, because end grain does not need one to break the shaving. You hold the plane in one palm and can hold the work with the other hand.",
+  "variants": "In a standard block plane the bed is about 20 degrees. In a low-angle plane it is about 12 degrees. With the usual bevel of 25 degrees this cuts at 45 and 37 degrees. The low angle is better for end grain, and a high angle causes less tearing on long grain. A sharp edge matters more than either.",
+  "sources": [
+   {
+    "title": "Wikipedia, Block plane",
+    "url": "https://en.wikipedia.org/wiki/Block_plane"
+   },
+   {
+    "title": "Handwork in Wood, William Noyes (1910)",
+    "url": "https://www.gutenberg.org/files/20846/20846-h/20846-h.htm"
+   },
+   {
+    "title": "Popular Woodworking, The Real Truth About Block Planes",
+    "url": "https://www.popularwoodworking.com/techniques/the-real-truth-about-block-planes/"
+   },
+   {
+    "title": "Rockler, Standard and low angle block planes",
+    "url": "https://www.rockler.com/learn/difference-between-standard-low-angle-block-planes"
+   }
+  ]
+ },
+ {
+  "id": "low-angle-jack-plane",
+  "name": "low-angle jack plane",
+  "also": [
+   "bevel-up jack plane",
+   "no. 62 plane"
+  ],
+  "gloss": "long plane with bevel up",
+  "group": "bench-planes",
+  "use": "It planes end grain on wide pieces and on a shooting board. It can also joint short edges and smooth.",
+  "parts": [
+   "body",
+   "sole",
+   "iron with bevel up",
+   "lever cap",
+   "depth screw",
+   "movable front of sole",
+   "handle",
+   "front knob"
+  ],
+  "how": "The iron lies bevel up on a bed of 12 degrees, as in a large block plane, and it has no cap iron. The bevel sets the cutting angle, so a steeper bevel changes the plane for difficult grain. The front part of the sole slides to close the mouth.",
+  "size": "About 355 mm (14 in) long, with an iron 50 mm (2 in) wide.",
+  "sources": [
+   {
+    "title": "Woodcraft, Stanley No. 62 Low Angle Jack Plane",
+    "url": "https://www.woodcraft.com/products/stanley-sw-no-62-low-angle-jack-plane"
+   },
+   {
+    "title": "Shelter Institute, Stanley No. 62 Low Angle Jack Plane",
+    "url": "https://www.sheltertools.com/products/stanley-no-62-low-angle-jack-plane"
+   },
+   {
+    "title": "Find My Tool, Stanley Low Angled Jack Plane 62",
+    "url": "https://www.findmytool.co.uk/stanley-other-plane-62-review.php"
+   }
+  ]
+ },
+ {
+  "id": "mitre-plane",
+  "name": "mitre plane",
+  "also": [
+   "miter plane"
+  ],
+  "gloss": "low-angle box plane for mitres",
+  "group": "bench-planes",
+  "use": "It trims mitres and end grain, often on a shooting board. Its older relatives were used for marquetry.",
+  "parts": [
+   "metal box body",
+   "steel sole",
+   "wooden infill",
+   "iron with bevel up",
+   "wedge",
+   "bridge"
+  ],
+  "how": "The body is a plain narrow box with straight sides, so it can also work lying on its side. The iron lies at a low angle with its bevel up. In the English form, wrought-iron sides are dovetailed to a sole made in two pieces. A wedge under a bridge holds the iron.",
+  "variants": "The strike block is an older wooden plane for the same trimming. Moxon shows it among the joiner’s tools.",
+  "origin": "Metal planes of this kind were made in continental Europe from the 16th century. The English form is from the late 18th century.",
+  "sources": [
+   {
+    "title": "Tools for Working Wood, Details of the Gabriel Mitre Plane",
+    "url": "https://toolsforworkingwood.com/store/blog/195"
+   },
+   {
+    "title": "Martin Shepherd, Early English Mitre Planes",
+    "url": "https://mshepherdpiano.com/antique-piano-tools/early-english-mitre-planes/"
+   },
+   {
+    "title": "Martin Shepherd, Early European Planes",
+    "url": "https://mshepherdpiano.com/early-european-planes/"
+   },
+   {
+    "title": "Woodworking Tools 1600-1900, Peter C. Welsh",
+    "url": "https://www.gutenberg.org/files/27238/27238-h/27238-h.htm"
+   }
+  ]
+ },
+ {
+  "id": "shooting-plane",
+  "name": "shooting plane",
+  "also": [
+   "chute board plane",
+   "no. 51 plane"
+  ],
+  "gloss": "plane that runs on a track",
+  "group": "bench-planes",
+  "use": "It trims the ends of pieces square or to an exact angle on a shooting board.",
+  "parts": [
+   "body",
+   "wide side that serves as sole",
+   "skewed iron",
+   "lever cap",
+   "handle at the back"
+  ],
+  "how": "The plane lies on its side in a track, and the work rests against a fence at 90 degrees to the track. You push the plane along the track and it cuts a thin shaving from the end. The iron is skewed by about 20 degrees, so it enters the cut gradually.",
+  "origin": "Stanley sold the No. 51 plane with the No. 52 chute board from about 1905 to 1943.",
+  "sources": [
+   {
+    "title": "Lie-Nielsen, No. 51 Shoot Board Plane",
+    "url": "https://www.lie-nielsen.com/products/no-51-shoot-board-plane-"
+   },
+   {
+    "title": "In the Woodshop, LN 51 Shooting Plane",
+    "url": "https://www.inthewoodshop.com/ToolReviews/LN51ShootingPlane.html"
+   },
+   {
+    "title": "Wikipedia, Shooting board",
+    "url": "https://en.wikipedia.org/wiki/Shooting_board"
+   }
+  ]
+ },
+ {
+  "id": "toothing-plane",
+  "name": "toothing plane",
+  "also": [
+   "toothed plane",
+   "Zahnhobel",
+   "rabot à dents"
+  ],
+  "gloss": "scores a surface before gluing",
+  "group": "bench-planes",
+  "use": "It roughens a surface before veneer is glued on, and it takes saw marks off veneer. It can also level wood with difficult grain.",
+  "parts": [
+   "wooden body",
+   "steep bed",
+   "grooved iron",
+   "wedge"
+  ],
+  "how": "Fine grooves are cut along the face of the iron, so its edge is a row of small teeth. The iron stands almost upright and scrapes more than it cuts. You work across the surface in several directions. Then glue fills the fine grooves.",
+  "variants": "Toothed irons are also sold for iron scraper planes.",
+  "size": "It is about as large as a smoothing plane. The iron stands at 70 to 90 degrees.",
+  "sources": [
+   {
+    "title": "Wikipedia (German), Zahnhobel",
+    "url": "https://de.wikipedia.org/wiki/Zahnhobel"
+   },
+   {
+    "title": "Anthony Hay, Cabinetmaker: The Toothing Plane",
+    "url": "https://anthonyhaycabinetmaker.wordpress.com/2011/01/29/the-toothing-plane-a-tool-of-our-time/"
+   },
+   {
+    "title": "Woodworking for Beginners, Charles G. Wheeler",
+    "url": "https://www.gutenberg.org/files/43604/43604-h/43604-h.htm"
+   },
+   {
+    "title": "Wikipedia (French), Glossaire de la menuiserie",
+    "url": "https://fr.wikipedia.org/wiki/Lexique_de_la_menuiserie"
+   },
+   {
+    "title": "Handwork in Wood, William Noyes (1910)",
+    "url": "https://www.gutenberg.org/files/20846/20846-h/20846-h.htm"
+   }
+  ]
+ },
+ {
+  "id": "edge-trimming-plane",
+  "name": "edge-trimming plane",
+  "also": [
+   "no. 95 plane",
+   "edge plane"
+  ],
+  "gloss": "trims an edge exactly square",
+  "group": "bench-planes",
+  "use": "It makes the edge of a board square to its face.",
+  "parts": [
+   "body with two faces at 90 degrees",
+   "skewed iron",
+   "lever cap"
+  ],
+  "how": "The sole has two faces that meet at 90 degrees. One face rides on the face of the board as a fence. The other holds the iron and planes the edge. The iron is skewed and cuts with a slicing action.",
+  "variants": "New ones are made for the left and the right hand.",
+  "size": "150 mm (6 in) long, with an iron 19 mm (3/4 in) wide.",
+  "origin": "Stanley made the No. 95 from about 1911 to 1961.",
+  "sources": [
+   {
+    "title": "Handplane Central, Stanley No. 95 Edge-Trimming Block Plane",
+    "url": "https://www.handplane.com/151/stanley-no-95-edge-trimming-block-plane/"
+   },
+   {
+    "title": "Old Woodworking Tools, Stanley No. 95",
+    "url": "https://www.oldwoodworkingtools.com/stanley-no-95-edge-trimming-block-plane/"
+   }
+  ]
+ },
+ {
+  "id": "rabbet-plane",
+  "name": "rabbet plane",
+  "also": [
+   "rebate plane",
+   "Simshobel",
+   "guillaume"
+  ],
+  "gloss": "cuts a step along an edge",
+  "group": "joinery-planes",
+  "use": "It cuts or cleans rabbets, which are steps along the edge of a board.",
+  "parts": [
+   "narrow body",
+   "iron as wide as the sole",
+   "wedge",
+   "side opening for shavings"
+  ],
+  "how": "The iron is as wide as the sole, so it cuts right into the corner. The shavings come out of a hole in the side. The simple plane has no fence. You guide it with your fingers, along a batten or in a line cut with a gauge.",
+  "variants": "The iron can be square or skewed. A skewed iron throws the shaving to one side. German makers also sell one with a cap iron for cleaning up. With a fence and a depth stop it becomes a fillister.",
+  "joint": "rabbet",
+  "sources": [
+   {
+    "title": "Lost Art Press, Rabbets and Rabbet Planes",
+    "url": "https://blog.lostartpress.com/2022/01/04/rabbets-rabbet-planes/"
+   },
+   {
+    "title": "Wikipedia, Rebate plane",
+    "url": "https://en.wikipedia.org/wiki/Rebate_plane"
+   },
+   {
+    "title": "Wikipedia (German), Simshobel",
+    "url": "https://de.wikipedia.org/wiki/Simshobel"
+   },
+   {
+    "title": "Wikipedia (French), Guillaume (outil)",
+    "url": "https://fr.wikipedia.org/wiki/Guillaume_(outil)"
+   }
+  ]
+ },
+ {
+  "id": "badger-plane",
+  "name": "badger plane",
+  "gloss": "large rabbet plane with handle",
+  "group": "joinery-planes",
+  "use": "It planes wide rabbets and the bevels of raised panels.",
+  "parts": [
+   "bench plane body",
+   "handle",
+   "skewed iron at one side of the sole",
+   "wedge"
+  ],
+  "how": "It looks like a wooden jack plane. The iron is skewed and leans to one side, so one corner of the edge comes out at the side of the sole. The plane can therefore work up to a shoulder.",
+  "size": "One example is 430 mm (17 in) long.",
+  "uncertain": "The details come from one description by a tool dealer. Other sources only name the plane.",
+  "sources": [
+   {
+    "title": "Time Tested Tools, Wooden Bench Planes",
+    "url": "https://www.timetestedtools.net/2017/07/18/wooden-bench-planes-most-commonly-found-on-carpenters-benches-by-tom-strader/"
+   },
+   {
+    "title": "Sawmill Creek, Shop made fence for panel raising with hand planes",
+    "url": "https://sawmillcreek.org/threads/shop-made-fence-for-panel-raising-with-hand-planes.106932/"
+   },
+   {
+    "title": "Thackeray Planes, Coach Makers' Rabbet or Badger Plane",
+    "url": "http://www.thackerayplanes.com/thackeray-coach-makers-rabbet-or-badger-plane/"
+   }
+  ]
+ },
+ {
+  "id": "moving-fillister",
+  "name": "moving fillister",
+  "also": [
+   "fillister plane",
+   "filletster",
+   "Falzhobel",
+   "feuilleret"
+  ],
+  "gloss": "rabbet plane with sliding fence",
+  "group": "joinery-planes",
+  "use": "It cuts rabbets of a set width and depth on the near edge of a board, with the grain or across it.",
+  "parts": [
+   "body",
+   "skewed iron",
+   "wedge",
+   "nicker",
+   "fence under the sole",
+   "depth stop"
+  ],
+  "how": "The fence is screwed under the sole and slides sideways to set the width. The depth stop touches the board when the rabbet is deep enough. The nicker is a small blade ahead of the iron. It cuts the fibres first, so work across the grain stays clean.",
+  "variants": "A plane with a fixed fence cuts only one width.",
+  "joint": "rabbet",
+  "sources": [
+   {
+    "title": "The English Woodworker, Learn to use a fillister plane",
+    "url": "https://www.theenglishwoodworker.com/how-to-use-a-fillister-plane/"
+   },
+   {
+    "title": "Woodworking Masterclasses, Plough, fillister, moving fillister, sash fillister",
+    "url": "https://woodworkingmasterclasses.com/discussions/topic/plough-fillister-moving-fillister-sash-fillister-combination-planes/"
+   },
+   {
+    "title": "Wikipedia, Rebate plane",
+    "url": "https://en.wikipedia.org/wiki/Rebate_plane"
+   },
+   {
+    "title": "Wikipedia (French), Feuilleret",
+    "url": "https://fr.wikipedia.org/wiki/Feuilleret"
+   }
+  ]
+ },
+ {
+  "id": "sash-fillister",
+  "name": "sash fillister",
+  "gloss": "cuts rabbets on the far side",
+  "group": "joinery-planes",
+  "use": "It cuts the rabbet for the glass in window bars. The fence stays on the face side while the rabbet is cut on the far side.",
+  "parts": [
+   "body",
+   "two arms",
+   "fence",
+   "iron",
+   "wedge",
+   "nicker",
+   "depth stop"
+  ],
+  "how": "The fence sits on two arms that go through the body, as in a plough plane. It runs along the near face of the bar, and the iron cuts at the far edge. The bar does not have to be turned round between the moulding and the rabbet.",
+  "uncertain": "Sources do not agree on which side of the body the nicker and the depth stop sit.",
+  "joint": "rabbet",
+  "sources": [
+   {
+    "title": "Pre-industrial Window Making with English Sash Planes",
+    "url": "https://jlhotka.wordpress.com/2018/01/28/pre-industrial-window-making-with-english-sash-planes/"
+   },
+   {
+    "title": "Woodworking Masterclasses, Plough, fillister, moving fillister, sash fillister",
+    "url": "https://woodworkingmasterclasses.com/discussions/topic/plough-fillister-moving-fillister-sash-fillister-combination-planes/"
+   },
+   {
+    "title": "Find My Tool, Wooden Sash Fillister Planes",
+    "url": "https://www.findmytool.co.uk/wooden-fillister-plane-review.php"
+   }
+  ]
+ },
+ {
+  "id": "duplex-rabbet-plane",
+  "name": "duplex rabbet plane",
+  "also": [
+   "no. 78 plane",
+   "duplex fillister",
+   "duplex rebate plane"
+  ],
+  "gloss": "iron fillister with two iron seats",
+  "group": "joinery-planes",
+  "use": "It cuts rabbets along an edge, and it can also work close to a corner or a stopped end.",
+  "parts": [
+   "cast body with handle",
+   "two seats for the iron",
+   "iron",
+   "lever cap",
+   "fence on a rod",
+   "depth stop",
+   "spur"
+  ],
+  "how": "The iron goes in the middle seat for normal work. It goes in the front seat to reach near a corner. The fence can be fixed on either side and sets the width, and the stop sets the depth. For work across the grain, the spur scores the wood just ahead of the iron.",
+  "origin": "Stanley made the No. 78 in the USA from 1884 to 1984.",
+  "joint": "rabbet",
+  "sources": [
+   {
+    "title": "Stanley, No. 78 Duplex Rabbet Plane Instructions",
+    "url": "https://support.stanleytools.com/hc/en-us/articles/360012603777-No-78-Duplex-Rabbet-Plane-Instructions"
+   },
+   {
+    "title": "Paul Sellers, The No. 78 Filletster Plane",
+    "url": "https://paulsellers.com/2016/05/rebate-plane-no1-78-filletster-plane/"
+   },
+   {
+    "title": "Old Woodworking Tools, Stanley No. 78",
+    "url": "https://www.oldwoodworkingtools.com/stanley-no-78-duplex-rabbet-plane/"
+   }
+  ]
+ },
+ {
+  "id": "bench-rabbet-plane",
+  "name": "bench rabbet plane",
+  "also": [
+   "carriage maker's rabbet plane",
+   "jack rabbet plane",
+   "no. 10 plane"
+  ],
+  "gloss": "bench plane cutting its full width",
+  "group": "joinery-planes",
+  "use": "It planes large rabbets and big tenons up to the shoulder. Carriage makers and timber framers use it.",
+  "parts": [
+   "bench plane body with open sides",
+   "iron as wide as the sole",
+   "cap iron",
+   "lever cap",
+   "handle",
+   "front knob"
+  ],
+  "how": "It is built like a jack or smoothing plane, but the sides are cut open at the mouth. The iron reaches both edges of the sole. It can therefore plane a wide surface right into an inside corner.",
+  "variants": "The No. 10 1/2 is the shorter one. The No. 10 1/4 has a handle that tilts for work in narrow places.",
+  "joint": "tenon",
+  "sources": [
+   {
+    "title": "Old Woodworking Tools, Stanley No. 10 Rabbet Plane",
+    "url": "https://www.oldwoodworkingtools.com/stanley-no-10-rabbet-plane/"
+   },
+   {
+    "title": "Timber Frame HQ, Tools of the Trade",
+    "url": "https://timberframehq.com/tools-of-the-trade/"
+   },
+   {
+    "title": "Old Woodworking Tools, Stanley Specialty Planes",
+    "url": "https://www.oldwoodworkingtools.com/stanley-speciality-planes/"
+   }
+  ]
+ },
+ {
+  "id": "shoulder-plane",
+  "name": "shoulder plane",
+  "gloss": "trims tenon shoulders and corners",
+  "group": "joinery-planes",
+  "use": "It trims the shoulders of tenons and cleans up rabbets and dadoes.",
+  "parts": [
+   "narrow metal body with square sides",
+   "iron as wide as the body",
+   "wedge or lever cap"
+  ],
+  "how": "The iron is flush with both sides of the body, and the sides are square to the sole. You can lay the plane on its side in a corner and trim both faces. The long sole ahead of the iron keeps the cut straight.",
+  "variants": "A bullnose plane has a very short front. On some planes the front comes off, and the plane becomes a chisel plane.",
+  "joint": "tenon",
+  "sources": [
+   {
+    "title": "Wikipedia, Shoulder plane",
+    "url": "https://en.wikipedia.org/wiki/Shoulder_plane"
+   },
+   {
+    "title": "British Woodworking, John Lloyd on shoulder planes",
+    "url": "https://www.johnlloydfinefurniture.co.uk/wp-content/uploads/2015/10/bw23.p54-59.lloydshoulder.pdf"
+   },
+   {
+    "title": "The Renaissance Woodworker, Shoulder Planes???",
+    "url": "https://www.renaissancewoodworker.com/shoulder-planes/"
+   }
+  ]
+ },
+ {
+  "id": "bullnose-plane",
+  "name": "bullnose plane",
+  "also": [
+   "bull-nosed plane"
+  ],
+  "gloss": "works close to a corner",
+  "group": "joinery-planes",
+  "use": "It planes rabbets and stopped cuts where a longer plane hits the end.",
+  "parts": [
+   "small body",
+   "iron near the front",
+   "very short nose",
+   "lever cap or wedge"
+  ],
+  "how": "The iron sits almost at the front, so only a short piece of sole is ahead of it. It cuts nearly up to the inside corner. A chisel finishes the last bit.",
+  "size": "The Stanley No. 90 is 100 mm (4 in) long and 25 mm (1 in) wide.",
+  "sources": [
+   {
+    "title": "Wikipedia, Plane (tool)",
+    "url": "https://en.wikipedia.org/wiki/Plane_(tool)"
+   },
+   {
+    "title": "Woodworking for Beginners, Charles G. Wheeler",
+    "url": "https://www.gutenberg.org/files/43604/43604-h/43604-h.htm"
+   },
+   {
+    "title": "Patrick's Blood and Gore, Stanley planes 90 to 100",
+    "url": "https://supertool.com/StanleyBG/stan11.htm"
+   },
+   {
+    "title": "British Woodworking, John Lloyd on shoulder planes",
+    "url": "https://www.johnlloydfinefurniture.co.uk/wp-content/uploads/2015/10/bw23.p54-59.lloydshoulder.pdf"
+   }
+  ]
+ },
+ {
+  "id": "chisel-plane",
+  "name": "chisel plane",
+  "also": [
+   "cabinet maker's edge plane",
+   "no. 97 plane"
+  ],
+  "gloss": "plane with nothing before the iron",
+  "group": "joinery-planes",
+  "use": "It removes glue and trims plugs and dovetails flush with a surface. It reaches right into corners.",
+  "parts": [
+   "body",
+   "sole",
+   "iron at the front end",
+   "lever cap",
+   "knob"
+  ],
+  "how": "The iron is at the very front, and there is no sole ahead of it. You set the edge level with the sole. One hand presses on the back and the other guides the front. Without support in front it digs in easily, so it is not used for normal planing.",
+  "sources": [
+   {
+    "title": "Lie-Nielsen, Small Chisel Plane",
+    "url": "https://www.lie-nielsen.com/products/chisel-plane"
+   },
+   {
+    "title": "British Woodworking, John Lloyd on shoulder planes",
+    "url": "https://www.johnlloydfinefurniture.co.uk/wp-content/uploads/2015/10/bw23.p54-59.lloydshoulder.pdf"
+   },
+   {
+    "title": "Patrick's Blood and Gore, Stanley planes 90 to 100",
+    "url": "https://supertool.com/StanleyBG/stan11.htm"
+   }
+  ]
+ },
+ {
+  "id": "side-rabbet-plane",
+  "name": "side rabbet plane",
+  "also": [
+   "side rebate plane"
+  ],
+  "gloss": "planes the wall of a groove",
+  "group": "joinery-planes",
+  "use": "It planes the side wall of a rabbet, groove or dado to make it a little wider.",
+  "parts": [
+   "thin body",
+   "narrow sole",
+   "skewed iron that cuts at the side",
+   "wedge or clamp screw",
+   "depth stop"
+  ],
+  "how": "The iron cuts at the side of the plane and not at the bottom. You stand the plane in the groove and push it along the wall. Two planes, one for each hand, let you work with the grain on both walls.",
+  "variants": "Wooden ones and the Stanley No. 98 and No. 99 are pairs. The No. 79 has two irons in one body. With a dovetail fence it can turn a dado into a sliding dovetail.",
+  "sources": [
+   {
+    "title": "Find My Tool, What Is a Side Rabbet Plane?",
+    "url": "https://www.findmytool.co.uk/encyclopedia/what-is-a-side-rabbet-plane.php"
+   },
+   {
+    "title": "BR Woodworkers, Rabbets, Dados and Plows",
+    "url": "https://www.brwoodworkers.com/wp-content/uploads/2016/02/Rabbets-Dados-and-Plows.pdf"
+   },
+   {
+    "title": "Patrick's Blood and Gore, Stanley planes 90 to 100",
+    "url": "https://supertool.com/StanleyBG/stan11.htm"
+   },
+   {
+    "title": "Heartwood Tools, Side Rabbet Plane with Dovetail Fence",
+    "url": "https://www.heartwoodtools.com/hntgordon/side-rabbet-plane-pair-with-dovetail-fence"
+   }
+  ]
+ },
+ {
+  "id": "plough-plane",
+  "name": "plough plane",
+  "also": [
+   "plow plane",
+   "plow",
+   "grooving plane",
+   "Nuthobel"
+  ],
+  "gloss": "cuts grooves along the grain",
+  "group": "joinery-planes",
+  "use": "It cuts grooves of different widths along the grain, for panels, drawer bottoms and loose tongues.",
+  "parts": [
+   "body",
+   "metal skate",
+   "iron",
+   "wedge",
+   "fence",
+   "two arms",
+   "depth stop"
+  ],
+  "how": "The fence sits on two arms and sets the distance of the groove from the edge. A thin metal skate takes the place of the sole and runs in the groove. You start near the far end with short strokes and make each stroke longer toward you. The depth stop ends the cut.",
+  "variants": "The arms are held by wedges or by wooden screws and nuts.",
+  "size": "A full set has eight irons, from 3 to 16 mm (1/8 to 5/8 in) wide.",
+  "origin": "Screw arms are known in Germany from the 1570s and in England from about 1770.",
+  "joint": "tongue and groove",
+  "sources": [
+   {
+    "title": "Wikipedia, Grooving plane",
+    "url": "https://en.wikipedia.org/wiki/Grooving_plane"
+   },
+   {
+    "title": "Lost Art Press, The Use of the Plow Plane",
+    "url": "https://blog.lostartpress.com/2021/11/30/the-use-of-the-plow-plane/"
+   },
+   {
+    "title": "The Valley Woodworker, The mighty plough plane",
+    "url": "http://thevalleywoodworker.blogspot.com/2021/02/the-mighty-plough-plane.html"
+   },
+   {
+    "title": "Woodwork Joints, Ploughing",
+    "url": "https://chestofbooks.com/home-improvement/woodworking/Woodwork-Joints/Ploughing.html"
+   },
+   {
+    "title": "Working Wooden Planes, Who Invented the Screw Arm Plow Plane?",
+    "url": "https://workingwoodenplanes.com/p/who-invented-the-screw-arm-plow-plane"
+   }
+  ]
+ },
+ {
+  "id": "combination-plane",
+  "name": "combination plane",
+  "also": [
+   "multi-plane",
+   "universal plane",
+   "no. 45 plane",
+   "no. 55 plane"
+  ],
+  "gloss": "one metal plane with many cutters",
+  "group": "joinery-planes",
+  "use": "It does the work of plough, dado, rabbet, beading and tongue planes with one body.",
+  "parts": [
+   "main body with skate",
+   "sliding section with second skate",
+   "two rods",
+   "fence",
+   "cutters",
+   "spurs",
+   "depth stop",
+   "handle"
+  ],
+  "how": "The second skate slides on two rods, and you set it to the width of the cutter. The cutter is held at both sides by the skates. The fence sets the distance from the edge. Small spurs score the wood for dadoes across the grain.",
+  "variants": "The Stanley No. 45 came with about 20 cutters. The No. 55 has two fences and a third skate that moves up and down, so it can also cut unequal mouldings.",
+  "sources": [
+   {
+    "title": "Patrick's Blood and Gore, Stanley plane 45",
+    "url": "https://supertool.com/StanleyBG/stan6.htm"
+   },
+   {
+    "title": "Woodworkers Institute, Combination planes, the old and the new",
+    "url": "https://woodworkersinstitute.com/combination-planes-the-old-and-the-new/"
+   },
+   {
+    "title": "Jon Zimmers, Stanley No. 45 and No. 55",
+    "url": "https://www.jonzimmersantiquetools.com/features/combo.html"
+   }
+  ]
+ },
+ {
+  "id": "match-planes",
+  "name": "match planes",
+  "also": [
+   "tongue and groove planes",
+   "bouvet"
+  ],
+  "gloss": "pair for tongue and groove",
+  "group": "joinery-planes",
+  "use": "They cut a tongue on one board and a groove that fits it on the next.",
+  "parts": [
+   "groove plane",
+   "tongue plane",
+   "fence on each body",
+   "irons",
+   "wedges"
+  ],
+  "how": "One plane cuts the groove and the other the tongue. Each has a fixed fence that runs on the same face of the boards, so the faces meet level. Each pair fits one thickness of board.",
+  "variants": "The Stanley No. 48 does both cuts with one body. Its fence turns round to cover one of two cutters. The No. 49 is for thinner boards.",
+  "joint": "tongue and groove",
+  "sources": [
+   {
+    "title": "Lost Art Press, Tongue and Groove Planes",
+    "url": "https://blog.lostartpress.com/2024/10/22/tongue-groove-planes/"
+   },
+   {
+    "title": "Wikipedia (French), Bouvet (outil)",
+    "url": "https://fr.wikipedia.org/wiki/Bouvet_(outil)"
+   },
+   {
+    "title": "Handwork in Wood, William Noyes (1910)",
+    "url": "https://www.gutenberg.org/files/20846/20846-h/20846-h.htm"
+   },
+   {
+    "title": "BR Woodworkers, Rabbets, Dados and Plows",
+    "url": "https://www.brwoodworkers.com/wp-content/uploads/2016/02/Rabbets-Dados-and-Plows.pdf"
+   },
+   {
+    "title": "Old Woodworking Tools, Stanley No. 48",
+    "url": "https://www.oldwoodworkingtools.com/stanley-no-48-tongue-and-groove-plane/"
+   }
+  ]
+ },
+ {
+  "id": "dado-plane",
+  "name": "dado plane",
+  "also": [
+   "trenching plane"
+  ],
+  "gloss": "cuts grooves across the grain",
+  "group": "joinery-planes",
+  "use": "It cuts dadoes, which are grooves across the grain, for example for shelves.",
+  "parts": [
+   "narrow body",
+   "iron",
+   "double nicker",
+   "two wedges",
+   "depth stop"
+  ],
+  "how": "A blade with two points runs ahead of the iron and scores both walls of the dado. The iron then lifts out the wood between them. The plane has no fence. You clamp a batten to the board and run the plane along it.",
+  "variants": "Each wooden plane cuts one width. The Stanley No. 39 is an iron plane and came in widths from 1/4 to 1 in.",
+  "size": "The Stanley No. 39 is 200 mm (8 in) long.",
+  "joint": "dado",
+  "sources": [
+   {
+    "title": "Handwork in Wood, William Noyes (1910)",
+    "url": "https://www.gutenberg.org/files/20846/20846-h/20846-h.htm"
+   },
+   {
+    "title": "Kingston Civic Collection, Plane, Dado",
+    "url": "https://www.kingstonciviccollection.ca/explore-collection/browse/90-1372"
+   },
+   {
+    "title": "Hyperkitten, Molding Plane Basics",
+    "url": "https://www.hyperkitten.com/tools/articles/Molding_Plane_Basics.php"
+   },
+   {
+    "title": "Patrick's Blood and Gore, Stanley planes 39 to 44",
+    "url": "https://supertool.com/StanleyBG/stan5.htm"
+   }
+  ]
+ },
+ {
+  "id": "dovetail-plane",
+  "name": "dovetail plane",
+  "also": [
+   "Grathobel",
+   "sliding dovetail plane"
+  ],
+  "gloss": "cuts the sliding dovetail tongue",
+  "group": "joinery-planes",
+  "use": "It cuts the sloped tongue of a sliding dovetail on the end or edge of a board. The joint holds shelves and battens.",
+  "parts": [
+   "body with sloped sole",
+   "skewed iron",
+   "wedge",
+   "nicker",
+   "fence",
+   "depth stop"
+  ],
+  "how": "The sole is not square to the side but slopes by about 10 degrees. The nicker scores the shoulder first, because the cut goes across the grain. The fence sets how long the tongue is. You cut one side, turn the board and cut the other. For a tapered joint you plane the last shavings to a line.",
+  "variants": "The groove is usually sawn and then cleaned with a router plane. Planes for the groove exist but are rare.",
+  "size": "German makers give slopes of 10 and 17 degrees.",
+  "joint": "sliding dovetail",
+  "sources": [
+   {
+    "title": "Wikipedia (German), Grathobel",
+    "url": "https://de.wikipedia.org/wiki/Grathobel"
+   },
+   {
+    "title": "Dictum, Grathobel",
+    "url": "https://www.dictum.com/werkzeug/holzbearbeitungswerkzeuge-metallbearbeitungswerkzeuge/hobel/holzhobel/holzhobel-nach-typ/grathobel/"
+   },
+   {
+    "title": "Philly Planes, Dovetail Plane",
+    "url": "http://www.phillyplanes.co.uk/dovetail.html"
+   }
+  ]
+ },
+ {
+  "id": "router-plane",
+  "name": "router plane",
+  "also": [
+   "old woman's tooth",
+   "Grundhobel",
+   "guimbarde"
+  ],
+  "gloss": "makes a recess level",
+  "group": "joinery-planes",
+  "use": "It makes the bottom of grooves, dadoes, hinge recesses and other sunk places flat and even in depth.",
+  "parts": [
+   "flat sole",
+   "bent iron",
+   "clamp or wedge",
+   "depth screw",
+   "two handles"
+  ],
+  "how": "The iron is bent like a foot and hangs below the sole. The sole rests on the surface around the recess, so the bottom comes out parallel to that surface. First you saw the edges and chisel out most of the wood. Then you lower the iron a little for each pass.",
+  "variants": "The old woman's tooth is the wooden form, with an iron held by a wedge. In the Stanley No. 71 the sole is open in front of the iron. The No. 71 1/2 has a closed sole. A small router plane is made for inlay and small hinges.",
+  "joint": "dado",
+  "sources": [
+   {
+    "title": "Wikipedia, Router plane",
+    "url": "https://en.wikipedia.org/wiki/Router_plane"
+   },
+   {
+    "title": "In the Woodshop, The Veritas Router Plane",
+    "url": "https://www.inthewoodshop.com/ToolReviews/The%20Veritas%20Router%20Plane.html"
+   },
+   {
+    "title": "Lie-Nielsen, Router Planes",
+    "url": "https://d3h1zj156zzd4j.cloudfront.net/pdf/router-planes-122319.pdf"
+   },
+   {
+    "title": "Wikipedia (French), Guimbarde (outil)",
+    "url": "https://fr.wikipedia.org/wiki/Guimbarde_(outil)"
+   }
+  ]
+ },
+ {
+  "id": "butt-mortise-plane",
+  "name": "butt mortise plane",
+  "also": [
+   "hinge plane"
+  ],
+  "gloss": "cuts shallow hinge recesses",
+  "group": "joinery-planes",
+  "use": "It cuts the shallow recesses for hinges, lock fronts and strike plates.",
+  "parts": [
+   "long narrow body",
+   "long open mouth",
+   "upright iron"
+  ],
+  "how": "You first mark the outline of the hinge and cut it in. The iron stands in a long open slot, so you see the work in front of the edge. The sole rests on the wood around the recess and keeps the depth even.",
+  "size": "245 mm (9 5/8 in) long and 38 mm (1 1/2 in) wide.",
+  "origin": "The modern plane follows a design by W. A. Dohmeyer from 1948.",
+  "sources": [
+   {
+    "title": "Lie-Nielsen, No. 40B Butt Mortise Plane",
+    "url": "https://www.lie-nielsen.com/products/butt-mortise-plane"
+   },
+   {
+    "title": "Canadian Woodworking forum, Butt Mortise Plane",
+    "url": "https://forum.canadianwoodworking.com/forum/tools/hand-tools/17007-butt-mortise-plane"
+   }
+  ]
+ },
+ {
+  "id": "panel-raising-plane",
+  "name": "panel-raising plane",
+  "also": [
+   "panel raiser",
+   "fielding plane"
+  ],
+  "gloss": "cuts the bevel around a panel",
+  "group": "joinery-planes",
+  "use": "It cuts the wide bevel around a raised panel, so that its thin edge fits the groove of the frame.",
+  "parts": [
+   "wide body",
+   "sloped sole",
+   "skewed iron",
+   "wedge",
+   "nicker",
+   "fence",
+   "depth stop"
+  ],
+  "how": "The nicker scores the wall of the raised field. The wide skewed iron cuts the bevel. A fence and a depth stop set the width and depth. The skew helps on the two sides where the plane goes across the grain.",
+  "variants": "Some makers build a left and a right plane, so they can always work with the grain. A fillister or a badger plane can do the same work more slowly.",
+  "sources": [
+   {
+    "title": "Red Rose Reproductions, Panel Raising Plane",
+    "url": "https://redrosereproductions.com/panel-raising-plane/"
+   },
+   {
+    "title": "Fine Woodworking, A Pair of Panel-Raising Planes",
+    "url": "https://www.finewoodworking.com/1981/10/01/a-pair-of-panel-raising-planes"
+   },
+   {
+    "title": "The Renaissance Woodworker, Mini Panel Raising Plane",
+    "url": "https://www.renaissancewoodworker.com/mini-panel-raising-plane/"
+   },
+   {
+    "title": "Sawmill Creek, Shop made fence for panel raising with hand planes",
+    "url": "https://sawmillcreek.org/threads/shop-made-fence-for-panel-raising-with-hand-planes.106932/"
+   }
+  ]
+ },
+ {
+  "id": "t-rabbet-plane",
+  "name": "coachmaker's T rabbet plane",
+  "also": [
+   "coachmaker's rabbet plane",
+   "bat wing plane"
+  ],
+  "gloss": "short rabbet plane for curved work",
+  "group": "joinery-planes",
+  "use": "It cuts rabbets in the curved parts of carriage bodies.",
+  "parts": [
+   "narrow grip",
+   "wider sole",
+   "iron as wide as the sole",
+   "wedge"
+  ],
+  "how": "Seen from the end it has the shape of a T. The sole is wider than the grip above it, so the hand has room beside the work. The plane is short, and the sole is often curved along its length to follow a bent part.",
+  "variants": "The sole can be flat, curved along its length, or curved across.",
+  "uncertain": "Sources are dealers and forums. Some writers say that other trades used these planes too.",
+  "joint": "rabbet",
+  "sources": [
+   {
+    "title": "Jim Bode Tools, Coach maker's T Rabbet Plane",
+    "url": "https://www.jimbodetools.com/products/brass-coach-makers-t-rabbet-plane-81915r"
+   },
+   {
+    "title": "Woodwork Forums, T shaped rebate plane",
+    "url": "https://www.woodworkforums.com/archive/index.php/t-242251.html"
+   },
+   {
+    "title": "OldTools.com, Coachmaker Planes and Tools",
+    "url": "https://www.oldtools.com/category/coachmakers"
+   }
+  ]
+ },
+ {
+  "id": "hollows-and-rounds",
+  "name": "hollows and rounds",
+  "gloss": "pairs that shape most mouldings",
+  "group": "moulding-planes",
+  "use": "They shape curved mouldings one curve at a time. With a few pairs you can make almost any profile.",
+  "parts": [
+   "narrow body",
+   "curved sole",
+   "iron",
+   "wedge"
+  ],
+  "how": "The names describe the sole. A hollow has a concave sole and cuts a convex shape. A round has a convex sole and cuts a groove. They have no fence. You first cut rabbets or bevels to the profile, and the plane runs on their corners.",
+  "variants": "A full set has 18 pairs. The radius goes from 1/16 in to 1 1/2 in. A half set has only every second size.",
+  "size": "About 240 mm (9 1/2 in) long.",
+  "sources": [
+   {
+    "title": "Australian Wood Review, Hand worked mouldings",
+    "url": "https://www.woodreview.com.au/how-to/hand-worked-mouldings"
+   },
+   {
+    "title": "Lost Art Press, The Case for Hollows and Rounds",
+    "url": "https://blog.lostartpress.com/2025/08/15/the-case-for-hollows-and-rounds/"
+   },
+   {
+    "title": "Hyperkitten, Molding Plane Basics",
+    "url": "https://hyperkitten.com/old/tools/articles/Molding_Plane_Basics.php"
+   },
+   {
+    "title": "M. S. Bickford, Full Set of Hollows and Rounds",
+    "url": "https://msbickford.com/product/full-set-of-hollows-rounds/"
+   }
+  ]
+ },
+ {
+  "id": "side-bead-plane",
+  "name": "side bead plane",
+  "also": [
+   "beading plane"
+  ],
+  "gloss": "cuts a bead on an edge",
+  "group": "moulding-planes",
+  "use": "It cuts a bead, a small half-round, along the edge of a board. It often hides the gap between boards.",
+  "parts": [
+   "narrow body with shaped sole",
+   "iron",
+   "wedge",
+   "fence on the sole",
+   "hardwood strip for the quirk"
+  ],
+  "how": "The fence is part of the sole and runs along the edge of the board. The iron cuts the round and the small groove beside it, which is called the quirk. You take shavings until the sole rests on the wood and stops the cut.",
+  "variants": "A strip of boxwood is often let into the sole at the quirk, because the thin edge wears fast.",
+  "sources": [
+   {
+    "title": "Hyperkitten, Molding Plane Basics",
+    "url": "https://hyperkitten.com/old/tools/articles/Molding_Plane_Basics.php"
+   },
+   {
+    "title": "Lost Art Press, The Case for Hollows and Rounds",
+    "url": "https://blog.lostartpress.com/2025/08/15/the-case-for-hollows-and-rounds/"
+   },
+   {
+    "title": "Find My Tool, What Is a Moulding Plane?",
+    "url": "https://www.findmytool.co.uk/encyclopedia/what-is-a-moulding-plane.php"
+   }
+  ]
+ },
+ {
+  "id": "centre-bead-plane",
+  "name": "centre bead and reeding planes",
+  "also": [
+   "center bead plane",
+   "reeding plane"
+  ],
+  "gloss": "beads away from the edge",
+  "group": "moulding-planes",
+  "use": "They cut one bead or several beads side by side in the middle of a board.",
+  "parts": [
+   "narrow body with shaped sole",
+   "iron",
+   "wedge"
+  ],
+  "how": "They have no fence. A batten clamped to the board guides the first cut. A reeding plane runs in the last bead that you cut and adds the next one, so the rows stay even.",
+  "variants": "Some reeding planes cut three or more beads at once.",
+  "sources": [
+   {
+    "title": "The Patriot Woodworker, Center Bead Moulding Plane",
+    "url": "https://thepatriotwoodworker.com/forums/topic/42215-14-center-bead-moulding-plane/"
+   },
+   {
+    "title": "New Heritage Woodworks, Reeding Plane",
+    "url": "https://newheritagewoodworks.com/products/reeding-plane-1-4"
+   },
+   {
+    "title": "UKworkshop, Moulding planes",
+    "url": "https://www.ukworkshop.co.uk/threads/moulding-planes.95192/"
+   },
+   {
+    "title": "Handplane Central, Specialty Wooden Planes and Scrapers",
+    "url": "http://www.handplane.com/59/specialty-wooden-planes-and-scrapers/"
+   }
+  ]
+ },
+ {
+  "id": "complex-moulding-plane",
+  "name": "complex moulding plane",
+  "also": [
+   "ogee plane",
+   "moulding plane",
+   "ovolo plane",
+   "molding plane"
+  ],
+  "gloss": "cuts one full profile",
+  "group": "moulding-planes",
+  "use": "It cuts a whole moulding, for example an ogee or an ovolo, with one plane.",
+  "parts": [
+   "body with shaped sole",
+   "shaped iron",
+   "wedge",
+   "fence and stop on the sole"
+  ],
+  "how": "The sole is the reverse of the moulding, and the iron is ground to the same line. A fence on the sole runs along the edge of the board. You push until the stop on the sole meets the wood. Each plane makes one profile in one size.",
+  "variants": "You can make an ogee with hollows and rounds, but this plane is quicker for a profile that you use often.",
+  "sources": [
+   {
+    "title": "Wikipedia, Moulding plane",
+    "url": "https://en.wikipedia.org/wiki/Moulding_plane"
+   },
+   {
+    "title": "Fine Woodworking forum, Advice on wooden molding planes",
+    "url": "https://www.finewoodworking.com/forum/advice-on-wooden-molding-planes"
+   },
+   {
+    "title": "Hyperkitten, Molding Plane Basics",
+    "url": "https://hyperkitten.com/old/tools/articles/Molding_Plane_Basics.php"
+   },
+   {
+    "title": "Find My Tool, What Is a Moulding Plane?",
+    "url": "https://www.findmytool.co.uk/encyclopedia/what-is-a-moulding-plane.php"
+   }
+  ]
+ },
+ {
+  "id": "snipe-bill-plane",
+  "name": "snipe bill plane",
+  "also": [
+   "snipe's bill plane"
+  ],
+  "gloss": "cuts and cleans narrow quirks",
+  "group": "moulding-planes",
+  "use": "It cuts the narrow groove beside a bead and cleans it up. It also makes the first track for a hollow or a round.",
+  "parts": [
+   "narrow body",
+   "sole with a thin sharp edge",
+   "iron",
+   "wedge"
+  ],
+  "how": "The sole ends in a thin point at one side, like the bill of a bird. The point runs along a line and cuts a fine groove. Planes come in pairs, left and right, so that you can always work with the grain.",
+  "sources": [
+   {
+    "title": "Hyperkitten, Molding Plane Basics",
+    "url": "https://hyperkitten.com/old/tools/articles/Molding_Plane_Basics.php"
+   },
+   {
+    "title": "Australian Wood Review, Hand worked mouldings",
+    "url": "https://www.woodreview.com.au/how-to/hand-worked-mouldings"
+   },
+   {
+    "title": "Woodwork Forums, ID of Wooden Moulding Planes?",
+    "url": "https://www.woodworkforums.com/f152/id-wooden-moulding-planes-261154"
+   }
+  ]
+ },
+ {
+  "id": "side-round-plane",
+  "name": "side round plane",
+  "gloss": "cuts the side of a hollow",
+  "group": "moulding-planes",
+  "use": "It works on the steep side of a hollow, where a normal round does not cut well.",
+  "parts": [
+   "narrow body",
+   "sole with a quarter round at one side",
+   "iron",
+   "wedge"
+  ],
+  "how": "Only one side of the sole is rounded. You use it after the round to widen or clean one side of the hollow. The planes come in pairs, left and right.",
+  "uncertain": "Sources name the plane and its pair, but they say little about how it is used.",
+  "sources": [
+   {
+    "title": "Hyperkitten, Molding Plane Basics",
+    "url": "https://hyperkitten.com/old/tools/articles/Molding_Plane_Basics.php"
+   },
+   {
+    "title": "Australian Wood Review, Hand worked mouldings",
+    "url": "https://www.woodreview.com.au/how-to/hand-worked-mouldings"
+   },
+   {
+    "title": "Woodwork Forums, ID of Wooden Moulding Planes?",
+    "url": "https://www.woodworkforums.com/f152/id-wooden-moulding-planes-261154"
+   }
+  ]
+ },
+ {
+  "id": "sash-moulding-plane",
+  "name": "sash moulding plane",
+  "also": [
+   "sash plane",
+   "sash ovolo plane"
+  ],
+  "gloss": "shapes window bars",
+  "group": "moulding-planes",
+  "use": "It cuts the moulding on the bars and frames of a window sash.",
+  "parts": [
+   "body with shaped sole",
+   "shaped iron",
+   "wedge",
+   "fence on the sole"
+  ],
+  "how": "You first cut the rabbet for the glass with a sash fillister. Then this plane cuts the moulding on the other side of the bar. The planes were often sold in pairs. No. 1 removes most of the wood, and No. 2 takes the last fine shavings.",
+  "variants": "Some planes cut both sides of the profile at once. The most common profile is the ovolo.",
+  "size": "Common mouldings are 14 to 16 mm (9/16 and 5/8 in).",
+  "sources": [
+   {
+    "title": "Pre-industrial Window Making with English Sash Planes",
+    "url": "https://jlhotka.wordpress.com/2018/01/28/pre-industrial-window-making-with-english-sash-planes/"
+   },
+   {
+    "title": "The Valley Woodworker, Sash planes and window making",
+    "url": "http://thevalleywoodworker.blogspot.com/2017/03/sash-planes-and-window-making.html"
+   },
+   {
+    "title": "UKworkshop, Sash ovolo plane sizes",
+    "url": "https://www.ukworkshop.co.uk/threads/sash-ovolo-plane-sizes.80707/"
+   }
+  ]
+ },
+ {
+  "id": "cornice-plane",
+  "name": "cornice plane",
+  "also": [
+   "crown moulding plane",
+   "crown plane"
+  ],
+  "gloss": "wide moulding plane for two people",
+  "group": "moulding-planes",
+  "use": "It cuts the wide mouldings of cornices in one profile.",
+  "parts": [
+   "wide body with shaped sole",
+   "wide shaped iron",
+   "wedge",
+   "handle",
+   "hole for a rope or side pegs"
+  ],
+  "how": "The iron is so wide that one person cannot push it. The master holds the handle and steers. An apprentice walks in front and pulls with a rope or with peg handles.",
+  "size": "150 mm (6 in) wide or more.",
+  "sources": [
+   {
+    "title": "Wikipedia, Moulding plane",
+    "url": "https://en.wikipedia.org/wiki/Moulding_plane"
+   },
+   {
+    "title": "The English Woodworker, 18th Century Cornice Plane",
+    "url": "https://www.theenglishwoodworker.com/18th-century-cornice-plane-video/"
+   },
+   {
+    "title": "Old Hand Tools, R Fairclough Ovolo Moulding Plane",
+    "url": "https://www.oldhandtools.co.uk/r-fairclough-ovolo-moulding-plane"
+   }
+  ]
+ },
+ {
+  "id": "nosing-plane",
+  "name": "nosing plane",
+  "gloss": "rounds the front of stair treads",
+  "group": "moulding-planes",
+  "use": "It rounds the front edge of stair treads and window sills.",
+  "parts": [
+   "body with deep hollow sole",
+   "one or two curved irons",
+   "wedges"
+  ],
+  "how": "The sole is a deep half-round hollow. You run it along the edge, and it makes an almost full half circle. Many later planes have two irons, one behind the other, that share the cut.",
+  "variants": "A hollow makes only a shallow part of a circle. A nosing plane makes nearly 180 degrees.",
+  "sources": [
+   {
+    "title": "Find My Tool, What Is a Nosing Plane?",
+    "url": "https://www.findmytool.co.uk/encyclopedia/what-is-a-nosing-plane.php"
+   },
+   {
+    "title": "Kingston Civic Collection, Plane, Nosing",
+    "url": "https://www.kingstonciviccollection.ca/explore-collection/browse/90-1342"
+   },
+   {
+    "title": "Time Tested Tools, Wooden Bench Planes",
+    "url": "https://www.timetestedtools.net/2017/07/18/wooden-bench-planes-most-commonly-found-on-carpenters-benches-by-tom-strader/"
+   }
+  ]
+ },
+ {
+  "id": "table-planes",
+  "name": "table planes",
+  "also": [
+   "rule joint planes"
+  ],
+  "gloss": "pair for the rule joint",
+  "group": "moulding-planes",
+  "use": "They shape the two matching curves of the rule joint, the joint between a table top and its hinged leaf.",
+  "parts": [
+   "convex plane",
+   "concave plane",
+   "irons",
+   "wedges",
+   "fence"
+  ],
+  "how": "One plane rounds the edge of the table top. The other cuts the hollow in the edge of the leaf. The two curves have the same radius, so the leaf turns without an open gap.",
+  "uncertain": "The name table planes comes from old American catalogues, as quoted in a forum.",
+  "joint": "rule joint",
+  "sources": [
+   {
+    "title": "Practical Joinery, Moulding plane",
+    "url": "https://www.practicaljoinery.com/tools/planes/moulding-plane"
+   },
+   {
+    "title": "Sawmill Creek, Drop leaf table joints?",
+    "url": "https://sawmillcreek.org/archive/index.php/t-156790.html"
+   },
+   {
+    "title": "M. S. Bickford, Rule Joint Planes",
+    "url": "https://msbickford.com/does-m-s-bickford-make-rule-joint-planes/"
+   }
+  ]
+ },
+ {
+  "id": "chamfer-plane",
+  "name": "chamfer plane",
+  "also": [
+   "no. 72 plane"
+  ],
+  "gloss": "cuts an even bevel on edges",
+  "group": "moulding-planes",
+  "use": "It cuts a chamfer of the same width along an edge.",
+  "parts": [
+   "body",
+   "sole with a V of 90 degrees",
+   "sliding front part",
+   "iron",
+   "lever cap",
+   "handle",
+   "knob"
+  ],
+  "how": "The V-shaped sole sits on the corner of the wood. The front part slides up or down, and this sets the width. The iron stops cutting when the chamfer is as wide as you set it.",
+  "variants": "A bullnose front lets you work closer to a stop. The No. 72 1/2 also has a holder for beading cutters.",
+  "size": "The No. 72 cuts chamfers from 6 to 32 mm (1/4 to 1 1/4 in) wide.",
+  "origin": "Stanley made the No. 72 from 1885 to 1938.",
+  "sources": [
+   {
+    "title": "Handplane Central, The Stanley 72 Chamfer Plane",
+    "url": "https://www.handplane.com/5/the-stanley-72-chamfer-plane/"
+   },
+   {
+    "title": "Find My Tool, Stanley Chamfer Plane 72",
+    "url": "https://www.findmytool.co.uk/stanley-other-plane-72-review.php"
+   },
+   {
+    "title": "Wikipedia, Chamfer plane",
+    "url": "https://en.wikipedia.org/wiki/Chamfer_plane"
+   }
+  ]
+ },
+ {
+  "id": "corner-rounding-plane",
+  "name": "corner-rounding plane",
+  "also": [
+   "no. 144 plane"
+  ],
+  "gloss": "rounds a square edge",
+  "group": "moulding-planes",
+  "use": "It rounds the edges of shelves and casings to one fixed radius.",
+  "parts": [
+   "metal body",
+   "quarter-round hollow sole",
+   "curved iron"
+  ],
+  "how": "The sole is a quarter of a circle, like half of a bead plane. You hold it on the corner and push. Each plane cuts only one radius.",
+  "size": "Made for radii of 1/4, 3/8 and 1/2 in.",
+  "sources": [
+   {
+    "title": "Find My Tool, Stanley Corner Rounding Plane 144",
+    "url": "https://www.findmytool.co.uk/stanley-other-plane-144-review.php"
+   },
+   {
+    "title": "Michael Rouillard Antique Tools, Stanley 144",
+    "url": "https://michaelrouillardtools.com/product/superb-stanley-144-3-8-corner-rounding-plane-sweetheart-model/"
+   }
+  ]
+ },
+ {
+  "id": "compass-plane",
+  "name": "compass plane",
+  "also": [
+   "Schiffhobel"
+  ],
+  "gloss": "planes curved surfaces",
+  "group": "moulding-planes",
+  "use": "It smooths curved parts such as wheel rims, arches and coach work.",
+  "parts": [
+   "wooden body",
+   "sole curved along its length",
+   "iron",
+   "wedge"
+  ],
+  "how": "The sole is curved from front to back. A convex sole works inside a hollow curve. A concave sole works on the outside of a round. The plane fits only curves that are near its own.",
+  "size": "A copy sold today has a sole radius of about 250 mm (10 in).",
+  "sources": [
+   {
+    "title": "Western Australian Museum, compass plane H1994.101",
+    "url": "https://museum.wa.gov.au/online-collections/content/H1994.101"
+   },
+   {
+    "title": "Highland Woodworking, Compass Plane",
+    "url": "https://www.highlandwoodworking.com/compassplane.aspx"
+   },
+   {
+    "title": "Making Wood Tools, Compass Plane",
+    "url": "https://makingwoodtools.wordpress.com/block-plane-2/compass-plane/"
+   }
+  ]
+ },
+ {
+  "id": "circular-plane",
+  "name": "circular plane",
+  "also": [
+   "adjustable compass plane",
+   "no. 113 plane"
+  ],
+  "gloss": "compass plane with flexible sole",
+  "group": "moulding-planes",
+  "use": "It planes convex and concave curves of many sizes with one tool.",
+  "parts": [
+   "body",
+   "flexible steel sole",
+   "two arms",
+   "gears",
+   "adjusting knob",
+   "iron",
+   "cap iron",
+   "lever cap"
+  ],
+  "how": "The sole is a thin plate of spring steel. When you turn the front knob, two arms bend it up or down into a hollow or a round curve. Gears move both arms together. You set the curve to the work, and then plane with the grain.",
+  "size": "The sole of the No. 113 is about 260 mm (10 1/4 in) long, and the iron is 44 mm (1 3/4 in) wide.",
+  "origin": "Leonard Bailey designed the first of these planes in 1871.",
+  "uncertain": "Another source connects the older No. 13 with a patent of 1862.",
+  "sources": [
+   {
+    "title": "Fine Woodworking, Why You Need a Compass Plane",
+    "url": "https://www.finewoodworking.com/2012/05/31/why-you-need-a-compass-plane"
+   },
+   {
+    "title": "Old Woodworking Tools, Stanley No. 113",
+    "url": "https://www.oldwoodworkingtools.com/stanley-no-113-circular-plane/"
+   },
+   {
+    "title": "Woodworking for Beginners, Charles G. Wheeler",
+    "url": "https://www.gutenberg.org/files/43604/43604-h/43604-h.htm"
+   }
+  ]
+ },
+ {
+  "id": "radius-plane",
+  "name": "radius plane",
+  "also": [
+   "spoon-bottom plane",
+   "convex-sole block plane"
+  ],
+  "gloss": "hollows seats and bowls",
+  "group": "moulding-planes",
+  "use": "It hollows chair seats and other dished surfaces.",
+  "parts": [
+   "small body",
+   "sole convex in both directions",
+   "iron with a round edge",
+   "lever cap or wedge"
+  ],
+  "how": "The sole is curved along its length and also across. Only a small part touches the wood, so the plane can go into a dish. You work in short strokes and change direction with the grain.",
+  "variants": "The Stanley No. 100 1/2 is a small one for model makers. It has a curled handle at the back, called a squirrel tail.",
+  "sources": [
+   {
+    "title": "Heartwood Tools, HNT Gordon Radius Plane",
+    "url": "https://www.heartwoodtools.com/hntgordon/radius-plane"
+   },
+   {
+    "title": "Paul Sellers, Making a Curve-soled Plane",
+    "url": "https://paulsellers.com/2013/11/making-curve-soled-plane-comes/"
+   },
+   {
+    "title": "Lost Art Press, Stanley No. 100-1/2",
+    "url": "https://blog.lostartpress.com/2010/08/20/sold-stanley-no-100-12-modelers-plane/"
+   }
+  ]
+ },
+ {
+  "id": "spar-plane",
+  "name": "spar plane",
+  "also": [
+   "mast plane"
+  ],
+  "gloss": "rounds masts and spars",
+  "group": "moulding-planes",
+  "use": "It rounds masts, spars and oars.",
+  "parts": [
+   "wooden body",
+   "hollow sole",
+   "iron with hollow edge",
+   "wedge"
+  ],
+  "how": "You first plane the square timber to eight sides and then to sixteen. The hollow sole then takes off the corners and leaves a round. You turn the timber a little after each pass.",
+  "size": "About 250 mm (10 in) long. The hollow is made in different radii.",
+  "uncertain": "Few sources describe it. Most are a trade catalogue and boatbuilders’ forums.",
+  "sources": [
+   {
+    "title": "William Marples and Sons, catalogue history: planes",
+    "url": "https://williammarplesandsons.com/category/planes/page/2/"
+   },
+   {
+    "title": "WoodenBoat Forum, Shaping plane for rounding a spar",
+    "url": "http://forum.woodenboat.com/showthread.php?144707-Shaping-plane-for-rounding-a-spar="
+   },
+   {
+    "title": "DIY Wood Boat, Wooden Mast and Spar building",
+    "url": "https://www.diy-wood-boat.com/Mast.html"
+   }
+  ]
+ },
+ {
+  "id": "gutter-plane",
+  "name": "gutter plane",
+  "gloss": "hollows wooden gutters",
+  "group": "moulding-planes",
+  "use": "It smooths the inside of gutters that are cut from one length of wood.",
+  "parts": [
+   "long body",
+   "round sole",
+   "iron with round edge",
+   "wedge",
+   "handle"
+  ],
+  "how": "The body is as large as a jack plane, and the sole is evenly rounded across. You push it along the hollow of the gutter.",
+  "uncertain": "Only one source, a forum of British woodworkers, was found.",
+  "sources": [
+   {
+    "title": "UKworkshop, Wooden gutters",
+    "url": "https://www.ukworkshop.co.uk/threads/wooden-gutters.126349/"
+   }
+  ]
+ },
+ {
+  "id": "core-box-plane",
+  "name": "core box plane",
+  "also": [
+   "no. 57 plane"
+  ],
+  "gloss": "cuts an exact half circle",
+  "group": "moulding-planes",
+  "use": "Patternmakers use it to cut half-round channels in core boxes. The boxes are moulds for the sand cores in metal casting.",
+  "parts": [
+   "body with two wings at 90 degrees",
+   "iron at the corner",
+   "handle",
+   "extension wings",
+   "rods",
+   "turnbuckles"
+  ],
+  "how": "The sole is a right angle, and the iron cuts at its corner. The two wings slide on the two edges of the channel. Any right angle whose sides touch the ends of a diameter has its corner on the circle, so the cut becomes a true half circle.",
+  "size": "The Stanley No. 57 cuts up to 125 mm (5 in) across with one pair of extensions and 250 mm (10 in) with all of them.",
+  "sources": [
+   {
+    "title": "Find My Tool, Stanley Core Box Plane 57",
+    "url": "https://www.findmytool.co.uk/stanley-other-plane-57-review.php"
+   },
+   {
+    "title": "Patrick's Blood and Gore, Stanley planes 55 to 57",
+    "url": "https://supertool.com/StanleyBG/stan8.htm"
+   },
+   {
+    "title": "DATAMP, US Patent 916,344, Core-Box Plane",
+    "url": "https://www.datamp.org/patents/advance.php?pn=916344&id=8997&set=6"
+   }
+  ]
+ },
+ {
+  "id": "patternmakers-plane",
+  "name": "patternmaker's plane",
+  "gloss": "one body with many round soles",
+  "group": "moulding-planes",
+  "use": "It hollows curved channels of different radii in wooden patterns for casting.",
+  "parts": [
+   "body with handle",
+   "set of round soles",
+   "irons to match",
+   "dovetail slide or screws"
+  ],
+  "how": "You choose a sole and an iron of the right radius and fix the sole under the body. The body has a wide opening for shavings. Each sole has its own narrow mouth.",
+  "variants": "The soles are held by a dovetail slide or by screws.",
+  "size": "One set has seven soles, 250 mm (10 in) long, with radii from 2 to 18 in.",
+  "sources": [
+   {
+    "title": "Old School Tools, Pattern-maker's Interchangeable Sole Plane",
+    "url": "https://oldschooltools.co.uk/product/pattern-makers-interchangeable-sole-wooden-plane-13952/"
+   },
+   {
+    "title": "Proxibid, Patternmaker's Hollowing Plane with 7 Soles",
+    "url": "https://www.proxibid.com/Art-Antiques-Collectibles/Collectibles/Patternmaker-s-Hollowing-Plane-Set-with-7-Interchangeable-Soles/lotInformation/39197292"
+   },
+   {
+    "title": "LumberJocks, Patternmaker's Pipe Plane",
+    "url": "https://www.lumberjocks.com/threads/patternmakers-pipe-plane.362696/"
+   }
+  ]
+ },
+ {
+  "id": "finger-plane",
+  "name": "finger plane",
+  "also": [
+   "thumb plane",
+   "violin maker's plane",
+   "violin plane"
+  ],
+  "gloss": "violin maker's tiny plane",
+  "group": "moulding-planes",
+  "use": "It shapes the arched top and back plates of violins and other instruments.",
+  "parts": [
+   "small brass or bronze body",
+   "flat or convex sole",
+   "iron",
+   "wedge or screw cap"
+  ],
+  "how": "You hold it between the thumb and the fingers. The convex sole goes into the hollow curves of the plate, and the flat one works on the outside. The metal body is heavy for its size and keeps the cut steady.",
+  "size": "A catalogue of 1909 lists widths from 8 to 24 mm (5/16 to 15/16 in).",
+  "sources": [
+   {
+    "title": "Wikipedia, Finger plane",
+    "url": "https://en.wikipedia.org/wiki/Finger_plane"
+   },
+   {
+    "title": "Tools for Working Wood, A Look at Violin-Maker's Planes",
+    "url": "https://toolsforworkingwood.com/store/blog/797"
+   }
+  ]
+ },
+ {
+  "id": "spill-plane",
+  "name": "spill plane",
+  "gloss": "makes curled shavings for lighting",
+  "group": "moulding-planes",
+  "use": "It makes spills, which are long tight curls of wood. People used them to carry fire from the hearth to a candle.",
+  "parts": [
+   "body with groove or fence",
+   "very skewed iron",
+   "wedge",
+   "hole in the side"
+  ],
+  "how": "Here the shaving is the product. The iron is set at a strong skew, so the shaving rolls up into a tight tube. It comes out of a hole in the side. You use a straight piece of softwood, such as pine, without knots.",
+  "variants": "Some are pushed along the wood like a normal plane. In others, the plane lies on the bench and you push the wood over it.",
+  "sources": [
+   {
+    "title": "Wikipedia, Spill plane",
+    "url": "https://en.wikipedia.org/wiki/Spill_plane"
+   },
+   {
+    "title": "Popular Woodworking, The Spill Plane",
+    "url": "https://www.popularwoodworking.com/tools/the-spill-plane/"
+   },
+   {
+    "title": "Christopher Swingley, Benchtop Spill Plane",
+    "url": "https://swingleydev.com/woodworking/benchtop_spill_plane.php"
+   }
+  ]
+ },
+ {
+  "id": "shingle-plane",
+  "name": "shingle plane",
+  "native": {
+   "text": "spånhyvel",
+   "lang": "sv",
+   "say": "spånhyvel"
+  },
+  "also": [
+   "stickhyvel",
+   "takspånshyvel"
+  ],
+  "gloss": "large plane that slices roof shingles",
+  "group": "moulding-planes",
+  "use": "It slices thin wooden shingles from a block. It was common on farms in Sweden.",
+  "parts": [
+   "large body or frame",
+   "wide iron",
+   "support for the block"
+  ],
+  "how": "You saw logs into blocks as long as the shingle. The big iron slices one shingle at a time from the block, as a cheese slicer does. Some of these planes were pulled by horses.",
+  "uncertain": "Sources describe the work, but they say little about how the tool is built.",
+  "sources": [
+   {
+    "title": "Wiktionary (Swedish), spånhyvel",
+    "url": "https://sv.wiktionary.org/wiki/sp%C3%A5nhyvel"
+   },
+   {
+    "title": "Hålla hus, Spåntak",
+    "url": "https://hallahus.se/renovera/taket/spantak/"
+   },
+   {
+    "title": "Ny Teknik, Stures ljud: Spånhyvel",
+    "url": "https://teknikhistoria.nyteknik.se/teknikhistoria/stures-ljud-spanhyvel/255988"
+   }
+  ]
+ },
+ {
+  "id": "splint-plane",
+  "name": "splint plane",
+  "native": {
+   "text": "Spanhobel",
+   "lang": "de",
+   "say": "Spanhobel"
+  },
+  "gloss": "planes thin strips for boxes",
+  "group": "moulding-planes",
+  "use": "It planes long thin strips of softwood, which are bent into round and oval boxes.",
+  "parts": [
+   "body",
+   "steep iron",
+   "wedge"
+  ],
+  "how": "The shaving is the product, as with a spill plane. The strip has to stay whole and flexible, so the wood must be straight and free of knots.",
+  "uncertain": "One source describes the tool, with an almost upright iron. The second only says that the strips were planed by hand.",
+  "sources": [
+   {
+    "title": "Wagnerei Franz Jörg, Werkzeuge",
+    "url": "https://wagnerei.franzjoerg.de/werkzeuge/"
+   },
+   {
+    "title": "Frutigtaler Kulturgeschichte, Holzspan",
+    "url": "https://kulturgutstiftung.ch/themen-2/industrie/holzspan/"
+   }
+  ]
+ },
+ {
+  "id": "hira-ganna",
+  "name": "hira-ganna",
+  "native": {
+   "text": "平鉋",
+   "lang": "ja",
+   "say": "hira-ganna"
+  },
+  "also": [
+   "kanna",
+   "hira-kanna"
+  ],
+  "gloss": "Japanese flat plane, pulled",
+  "group": "japanese-planes",
+  "use": "It is the normal Japanese plane for making surfaces flat and smooth.",
+  "parts": [
+   "oak body (dai)",
+   "thick tapered iron",
+   "chipbreaker",
+   "steel pin"
+  ],
+  "how": "You pull it toward you. The body is a low block of oak without a handle. The iron is thick and wedge-shaped, and its own taper holds it in two grooves in the body. The chipbreaker sits behind the edge under a pin and stops tearing. Hammer taps on the iron or on the body set the depth.",
+  "variants": "Three planes are used one after the other. Ara-shiko (荒仕工) has a wide mouth and takes thick shavings. Chū-shiko (中仕工) makes the surface even. Jō-shiko (上仕工) takes the last fine shaving. A plane with a single iron is used for the finest finish.",
+  "sources": [
+   {
+    "title": "Wikipedia, Japanese plane",
+    "url": "https://en.wikipedia.org/wiki/Japanese_plane"
+   },
+   {
+    "title": "Takenaka Carpentry Tools Museum, flat planes",
+    "url": "https://www.dougukan.jp/tools/25"
+   },
+   {
+    "title": "Takenaka Carpentry Tools Museum, planes (page 24)",
+    "url": "https://www.dougukan.jp/tools/24"
+   },
+   {
+    "title": "Office Soyama, how to use kanna",
+    "url": "https://office-soyama.com/officesoyama/other/1297/"
+   }
+  ]
+ },
+ {
+  "id": "nagadai-ganna",
+  "name": "nagadai-ganna",
+  "native": {
+   "text": "長台鉋",
+   "lang": "ja",
+   "say": "nagadai-ganna"
+  },
+  "also": [
+   "nagadai kanna"
+  ],
+  "gloss": "long plane for straight edges",
+  "group": "japanese-planes",
+  "use": "It makes edges and long surfaces straight, for example edges that will be glued together.",
+  "parts": [
+   "long oak body",
+   "iron",
+   "chipbreaker",
+   "steel pin"
+  ],
+  "how": "It is a flat plane with a longer body. The long sole bridges the hollows and cuts the high places first. You pull it like the normal plane.",
+  "variants": "A plane with a body of about 35 cm is called chūdai-ganna (中台鉋).",
+  "size": "The body is about 400 mm (16 in) long.",
+  "joint": "edge joint",
+  "sources": [
+   {
+    "title": "Takenaka Carpentry Tools Museum, flat planes",
+    "url": "https://www.dougukan.jp/tools/25"
+   },
+   {
+    "title": "Kagura, types of kanna",
+    "url": "https://www.kagura.co.jp/blog/culture/14300/"
+   },
+   {
+    "title": "Suzuki Tool, Hand Planes / Kanna",
+    "url": "https://suzukitool.com/tools/japanese-woodworking-tools/hand-planes"
+   }
+  ]
+ },
+ {
+  "id": "dainaoshi-ganna",
+  "name": "dainaoshi-ganna",
+  "native": {
+   "text": "台直し鉋",
+   "lang": "ja",
+   "say": "dainaoshi-ganna"
+  },
+  "also": [
+   "tachi-ganna",
+   "立鉋",
+   "立刃鉋"
+  ],
+  "gloss": "scraper plane for plane soles",
+  "group": "japanese-planes",
+  "use": "It trues the soles of other wooden planes.",
+  "parts": [
+   "short oak body",
+   "upright iron"
+  ],
+  "how": "The iron stands steeply and scrapes. The edge comes out so little that you can hardly see it, and you judge the setting by the cut. The iron does not tear the grain, so the mouth can be a little wide. To loosen the iron, you strike the body in a different place than on a normal plane.",
+  "size": "The edge of one plane is ground at more than 40 degrees.",
+  "sources": [
+   {
+    "title": "Daiku-dougu, 立鉋（台直し鉋）",
+    "url": "https://daiku-dougu.jp/tn-a.htm"
+   },
+   {
+    "title": "Suzuki Tool, Hand Planes / Kanna",
+    "url": "https://suzukitool.com/tools/japanese-woodworking-tools/hand-planes"
+   },
+   {
+    "title": "Office Soyama, how to use kanna",
+    "url": "https://office-soyama.com/officesoyama/other/1297/"
+   }
+  ]
+ },
+ {
+  "id": "kiwa-ganna",
+  "name": "kiwa-ganna",
+  "native": {
+   "text": "際鉋",
+   "lang": "ja",
+   "say": "kiwa-ganna"
+  },
+  "also": [
+   "kiwa kanna"
+  ],
+  "gloss": "cuts right into a corner",
+  "group": "japanese-planes",
+  "use": "It planes up to an inside corner and cleans rabbets.",
+  "parts": [
+   "oak body",
+   "skewed iron",
+   "chipbreaker",
+   "steel pin"
+  ],
+  "how": "The iron is set at a skew, so that one corner of its edge comes out exactly at the edge of the sole. You pull the plane with this side against the wall of the corner.",
+  "variants": "It is made for the left and for the right. The nitoku-ganna (二徳鉋) joins the work of this plane and the wakitori-ganna.",
+  "joint": "rabbet",
+  "sources": [
+   {
+    "title": "Kotobank, 鉋",
+    "url": "https://kotobank.jp/word/%E9%89%8B-471061"
+   },
+   {
+    "title": "Takenaka Carpentry Tools Museum, kiwa-ganna",
+    "url": "https://www.dougukan.jp/tools/27"
+   },
+   {
+    "title": "Office Soyama, how to use kanna",
+    "url": "https://office-soyama.com/officesoyama/other/1297/"
+   },
+   {
+    "title": "Wikipedia, Japanese plane",
+    "url": "https://en.wikipedia.org/wiki/Japanese_plane"
+   }
+  ]
+ },
+ {
+  "id": "shakuri-ganna",
+  "name": "shakuri-ganna",
+  "native": {
+   "text": "決り鉋",
+   "lang": "ja",
+   "say": "shakuri-ganna"
+  },
+  "also": [
+   "sakuri-ganna",
+   "作里鉋"
+  ],
+  "gloss": "planes the bottom of grooves",
+  "group": "japanese-planes",
+  "use": "It cuts and levels the bottom of long grooves, such as the tracks for sliding doors.",
+  "parts": [
+   "narrow oak body",
+   "iron as wide as the sole"
+  ],
+  "how": "The iron has the same width as the sole, so the whole plane goes down into the groove. You pull it along the groove. A rough plane comes first, and a second plane makes the bottom smooth.",
+  "variants": "The ara-shakuri (荒決り) is for roughing. The soko-shakuri or sokotori (底取り) finishes the bottom. The Osaka type has a step on the sole that stops at the right depth.",
+  "size": "Usual widths are 5, 6 and 7 bu, about 15, 18 and 21 mm.",
+  "sources": [
+   {
+    "title": "Takenaka Carpentry Tools Museum, grooving planes",
+    "url": "https://www.dougukan.jp/tools/26"
+   },
+   {
+    "title": "Kotobank, 鉋",
+    "url": "https://kotobank.jp/word/%E9%89%8B-471061"
+   },
+   {
+    "title": "Kawai, types and uses of planes",
+    "url": "http://shop-kawai.g.dgdg.jp/kanna_c.html"
+   }
+  ]
+ },
+ {
+  "id": "kikai-shakuri-ganna",
+  "name": "kikai-shakuri-ganna",
+  "native": {
+   "text": "機械決り鉋",
+   "lang": "ja",
+   "say": "kikai-shakuri-ganna"
+  },
+  "also": [
+   "mizo-ganna",
+   "溝鉋",
+   "機械作里鉋"
+  ],
+  "gloss": "Japanese plough plane with fence",
+  "group": "japanese-planes",
+  "use": "It cuts narrow grooves at a set distance from the edge, for panels, drawer bottoms and door tracks.",
+  "parts": [
+   "oak body",
+   "narrow iron",
+   "fence with screws"
+  ],
+  "how": "You set the fence with screws, and this fixes the place of the groove. Then you pull the plane with the fence tight against the edge. Each plane cuts one width.",
+  "size": "One shop lists widths of 3, 4.5, 6, 7.5, 9 and 12 mm.",
+  "origin": "Before the type with screws came, the plane for narrow grooves was called koana-tsuki (小穴突).",
+  "sources": [
+   {
+    "title": "Takenaka Carpentry Tools Museum, grooving planes",
+    "url": "https://www.dougukan.jp/tools/26"
+   },
+   {
+    "title": "Kawai, types and uses of planes",
+    "url": "http://shop-kawai.g.dgdg.jp/kanna_c.html"
+   },
+   {
+    "title": "Kotobank, 鉋",
+    "url": "https://kotobank.jp/word/%E9%89%8B-471061"
+   }
+  ]
+ },
+ {
+  "id": "wakitori-ganna",
+  "name": "wakitori-ganna",
+  "native": {
+   "text": "脇取り鉋",
+   "lang": "ja",
+   "say": "wakitori-ganna"
+  },
+  "gloss": "planes the sides of a groove",
+  "group": "japanese-planes",
+  "use": "It planes the side walls of a groove after the bottom is cut.",
+  "parts": [
+   "narrow oak body",
+   "iron that cuts at one side"
+  ],
+  "how": "The iron cuts at the left or at the right side only. You stand the plane in the groove and pull it along the wall. It is used together with the plane for the bottom.",
+  "variants": "Made for the left and the right, each in a large and a small size.",
+  "sources": [
+   {
+    "title": "Kotobank, 鉋",
+    "url": "https://kotobank.jp/word/%E9%89%8B-471061"
+   },
+   {
+    "title": "Kawai, types and uses of planes",
+    "url": "http://shop-kawai.g.dgdg.jp/kanna_c.html"
+   }
+  ]
+ },
+ {
+  "id": "mentori-ganna",
+  "name": "mentori-ganna",
+  "native": {
+   "text": "面取鉋",
+   "lang": "ja",
+   "say": "mentori-ganna"
+  },
+  "also": [
+   "men-ganna"
+  ],
+  "gloss": "Japanese moulding plane",
+  "group": "japanese-planes",
+  "use": "It cuts mouldings and decorated edges on posts and boards.",
+  "parts": [
+   "short oak body with shaped sole",
+   "shaped iron"
+  ],
+  "how": "The sole and the iron have the reverse shape of the profile. You pull the plane along the edge. Difficult profiles use two irons in one body.",
+  "size": "The body is shorter than that of a normal flat plane.",
+  "uncertain": "Shops today often use the same name for the chamfer plane.",
+  "sources": [
+   {
+    "title": "Takenaka Carpentry Tools Museum, curved planes",
+    "url": "https://www.dougukan.jp/tools/29"
+   },
+   {
+    "title": "Japan House London, tools of The Craft of Carpentry",
+    "url": "https://www.japanhouselondon.uk/read-and-watch/the-tools-used-in-the-craft-of-carpentry/"
+   }
+  ]
+ },
+ {
+  "id": "kakumentori-ganna",
+  "name": "kakumentori-ganna",
+  "native": {
+   "text": "角面取り鉋",
+   "lang": "ja",
+   "say": "kakumentori-ganna"
+  },
+  "gloss": "Japanese chamfer plane with fence",
+  "group": "japanese-planes",
+  "use": "It cuts chamfers of the same width along an edge.",
+  "parts": [
+   "small oak body with iron",
+   "two wooden fences",
+   "screws"
+  ],
+  "how": "Two fences form a V that sits on the corner of the wood and holds the plane at 45 degrees. Screws open or close the gap between them, and this sets the width. The plane stops cutting when the chamfer is as wide as the gap.",
+  "variants": "In the jiyūkaku type (自由角) the angle can be changed too. For wide chamfers you first remove most of the wood with a flat plane.",
+  "sources": [
+   {
+    "title": "Hirade Hamono, 角面取り鉋",
+    "url": "https://www.hamono.gr.jp/item/K0737/"
+   },
+   {
+    "title": "Daiku-dougu, 自由角面取鉋",
+    "url": "https://daiku-dougu.jp/00-kannnakona.html"
+   },
+   {
+    "title": "Suzuki Tool, Hand Planes / Kanna",
+    "url": "https://suzukitool.com/tools/japanese-woodworking-tools/hand-planes"
+   }
+  ]
+ },
+ {
+  "id": "ari-shakuri-ganna",
+  "name": "ari-shakuri-ganna",
+  "native": {
+   "text": "蟻決り鉋",
+   "lang": "ja",
+   "say": "ari-shakuri-ganna"
+  },
+  "gloss": "Japanese sliding dovetail plane",
+  "group": "japanese-planes",
+  "use": "It cuts the dovetail tongue and groove of a sliding dovetail. Battens with this joint keep table tops flat.",
+  "parts": [
+   "oak body with sloped sole",
+   "iron",
+   "fence with screws"
+  ],
+  "how": "One plane shapes the tongue, and another shapes the groove. The sole of each has the slope of the dovetail. On some planes a fence with screws sets the depth of the tongue. You pull it along the edge.",
+  "variants": "Some planes do both jobs. You take the fence off to change from one to the other.",
+  "joint": "sliding dovetail",
+  "sources": [
+   {
+    "title": "Takenaka Carpentry Tools Museum, grooving planes",
+    "url": "https://www.dougukan.jp/tools/26"
+   },
+   {
+    "title": "Hirade Hamono, 片木作里鉋",
+    "url": "https://www.hamono.gr.jp/item/K101/"
+   },
+   {
+    "title": "Mishow, 蟻桟について",
+    "url": "http://mishow-ww.com/wordpress/woodwork/ari/"
+   }
+  ]
+ },
+ {
+  "id": "sori-dai-ganna",
+  "name": "sori-dai-ganna",
+  "native": {
+   "text": "反り台鉋",
+   "lang": "ja",
+   "say": "sori-dai-ganna"
+  },
+  "also": [
+   "sori-kanna",
+   "反り鉋"
+  ],
+  "gloss": "Japanese plane for curved work",
+  "group": "japanese-planes",
+  "use": "It smooths curved parts such as chair backs, brackets and curved legs.",
+  "parts": [
+   "short oak body with sole curved along its length",
+   "iron",
+   "chipbreaker"
+  ],
+  "how": "The sole is curved from front to back. A convex sole works in hollow curves. You pull the plane along the curve.",
+  "variants": "In the shihō-sori-ganna (四方反り鉋) the sole is curved along and also across. It hollows bowls and trays.",
+  "sources": [
+   {
+    "title": "Takenaka Carpentry Tools Museum, curved planes",
+    "url": "https://www.dougukan.jp/tools/29"
+   },
+   {
+    "title": "Hirade Hamono, 反り鉋",
+    "url": "https://www.hamono.gr.jp/item/K0927/"
+   },
+   {
+    "title": "Wikipedia, Japanese plane",
+    "url": "https://en.wikipedia.org/wiki/Japanese_plane"
+   },
+   {
+    "title": "Tsune36, いろんな鉋",
+    "url": "https://www.tsune36.co.jp/kanna_kaitai_shinsho/page_004/"
+   }
+  ]
+ },
+ {
+  "id": "maru-ganna",
+  "name": "uchimaru-ganna and sotomaru-ganna",
+  "native": {
+   "text": "内丸鉋・外丸鉋",
+   "lang": "ja",
+   "say": "uchimaru-ganna, sotomaru-ganna"
+  },
+  "also": [
+   "maru-ganna",
+   "丸鉋"
+  ],
+  "gloss": "Japanese hollow and round planes",
+  "group": "japanese-planes",
+  "use": "They plane long round and hollow shapes along the grain.",
+  "parts": [
+   "oak body with sole curved across",
+   "iron with curved edge"
+  ],
+  "how": "The sotomaru has a convex sole and cuts a hollow. The uchimaru has a concave sole and cuts a round surface. The edge of the iron has the same curve as the sole.",
+  "sources": [
+   {
+    "title": "Takenaka Carpentry Tools Museum, curved planes",
+    "url": "https://www.dougukan.jp/tools/29"
+   },
+   {
+    "title": "Kagura, types of kanna",
+    "url": "https://www.kagura.co.jp/blog/culture/14300/"
+   }
+  ]
+ },
+ {
+  "id": "yari-ganna",
+  "name": "yari-ganna",
+  "native": {
+   "text": "槍鉋",
+   "lang": "ja",
+   "say": "yari-ganna"
+  },
+  "also": [
+   "spear plane"
+  ],
+  "gloss": "old spear-shaped plane",
+  "group": "japanese-planes",
+  "use": "It is the old Japanese tool for smoothing wood, from the time before the plane with a body. Today it is used on temples and for restoration.",
+  "parts": [
+   "leaf-shaped blade with two edges",
+   "long handle"
+  ],
+  "how": "The blade is shaped like a spear point and bent upward. It has edges on both sides. You hold the handle with both hands and mostly pull, but you can also push. It leaves a soft surface with shallow waves.",
+  "origin": "It was used widely until the plane with a body came in the Muromachi period. Nishioka Tsunekazu brought it back for the work at Hōryū-ji.",
+  "uncertain": "One dictionary says that it is pushed. A tool dealer says that it is mostly pulled.",
+  "sources": [
+   {
+    "title": "Kotobank, 槍鉋",
+    "url": "https://kotobank.jp/word/%E6%A7%8D%E9%89%8B-144410"
+   },
+   {
+    "title": "Daiku-dougu, 槍鉋",
+    "url": "https://daiku-dougu.jp/2b-yari.htm"
+   },
+   {
+    "title": "Wikipedia, Tsunekazu Nishioka",
+    "url": "https://en.wikipedia.org/wiki/Tsunekazu_Nishioka"
+   },
+   {
+    "title": "Wikipedia (Japanese), 西岡常一",
+    "url": "https://ja.wikipedia.org/wiki/%E8%A5%BF%E5%B2%A1%E5%B8%B8%E4%B8%80"
+   }
+  ]
+ },
+ {
+  "id": "tui-bao",
+  "name": "tui bao",
+  "native": {
+   "text": "推刨",
+   "lang": "zh",
+   "say": "tuī bào"
+  },
+  "also": [
+   "bao zi",
+   "刨子",
+   "平推刨"
+  ],
+  "gloss": "Chinese flat plane, pushed",
+  "group": "japanese-planes",
+  "use": "It is the normal Chinese bench plane for flattening, straightening and smoothing wood.",
+  "parts": [
+   "hardwood body",
+   "cross handle",
+   "iron",
+   "wedge"
+  ],
+  "how": "A round handle crosses the body behind the iron and sticks out on both sides like two wings. You hold one side in each hand, put the index fingers forward beside the mouth, and push. When you pull the plane back, you lift its rear end to protect the edge.",
+  "variants": "The long plane (长刨) straightens edges. The middle plane (中刨) does rough work. The short plane (短刨 or 光刨) does the last smoothing. A push plane of this kind also came to Japan and was called tsuki-ganna (突き鉋).",
+  "size": "One source gives 450 to 550 mm for the long plane, 300 to 350 mm for the middle one and about 180 mm for the short one.",
+  "origin": "The book Tiangong Kaiwu of 1637 describes it. One scholar thinks that it became common some time before the middle of the Ming period.",
+  "sources": [
+   {
+    "title": "Curtis Evarts, Chinese carpentry tools (1995)",
+    "url": "https://www.chinese-furniture.com/c_resources/curtisevarts_media/1995_tools.pdf"
+   },
+   {
+    "title": "Baidu Baike, 刨子",
+    "url": "https://baike.baidu.com/item/%E5%88%A8%E5%AD%90"
+   },
+   {
+    "title": "Sohu, 传统木工刨分类盘点",
+    "url": "https://www.sohu.com/a/135988659_655328"
+   },
+   {
+    "title": "Kotobank, 台鉋",
+    "url": "https://kotobank.jp/word/%E5%8F%B0%E9%89%8B-90938"
+   }
+  ]
+ },
+ {
+  "id": "cao-bao",
+  "name": "cao bao",
+  "native": {
+   "text": "槽刨",
+   "lang": "zh",
+   "say": "cáo bào"
+  },
+  "also": [
+   "groove plane"
+  ],
+  "gloss": "Chinese grooving plane",
+  "group": "japanese-planes",
+  "use": "It cuts grooves for panels in doors, windows and furniture.",
+  "parts": [
+   "narrow body",
+   "narrow iron",
+   "wedge"
+  ],
+  "how": "It is pushed along the piece and cuts a groove as wide as its iron. Irons of different widths can be put in.",
+  "uncertain": "The sources tell what it is for, but they say little about its fence and body.",
+  "sources": [
+   {
+    "title": "Sohu, 传统木工刨分类盘点",
+    "url": "https://www.sohu.com/a/135988659_655328"
+   },
+   {
+    "title": "Baidu Baike, 刨子",
+    "url": "https://baike.baidu.com/item/%E5%88%A8%E5%AD%90"
+   },
+   {
+    "title": "Nihao Wood, 漫谈中国传统刨",
+    "url": "https://www.nihaowood.com/sys-nd/513.html"
+   }
+  ]
+ },
+ {
+  "id": "bian-bao",
+  "name": "bian bao",
+  "native": {
+   "text": "边刨",
+   "lang": "zh",
+   "say": "biān bào"
+  },
+  "also": [
+   "裁口刨",
+   "平槽刨"
+  ],
+  "gloss": "Chinese rabbet plane",
+  "group": "japanese-planes",
+  "use": "It trims the edge of a board and cuts steps along it.",
+  "parts": [
+   "narrow body",
+   "iron",
+   "wedge",
+   "side opening for shavings"
+  ],
+  "how": "The body is narrower than that of the flat plane. The iron goes in from the sole side and is held by a wedge. The shavings come out of a hole in the side. The edge reaches the side of the body, so it cuts into the corner.",
+  "joint": "rabbet",
+  "sources": [
+   {
+    "title": "Sina, 4类常用木工刨的结构及用途",
+    "url": "https://cj.sina.com.cn/articles/view/7199815848/1ad2478a800100uwbt?from=finance&subch=insurance"
+   },
+   {
+    "title": "Sohu, 传统木工刨分类盘点",
+    "url": "https://www.sohu.com/a/135988659_655328"
+   },
+   {
+    "title": "Baidu Baike, 刨子",
+    "url": "https://baike.baidu.com/item/%E5%88%A8%E5%AD%90"
+   }
+  ]
+ },
+ {
+  "id": "xian-bao",
+  "name": "xian bao",
+  "native": {
+   "text": "线刨",
+   "lang": "zh",
+   "say": "xiàn bào"
+  },
+  "also": [
+   "线脚刨",
+   "起线刨"
+  ],
+  "gloss": "Chinese moulding plane",
+  "group": "japanese-planes",
+  "use": "It cuts mouldings on furniture, doors and window frames.",
+  "parts": [
+   "small body with shaped sole",
+   "shaped iron",
+   "wedge"
+  ],
+  "how": "The sole and the iron have the reverse shape of the moulding. You push the plane along the edge. Each plane cuts one line, so a joiner has many of them.",
+  "origin": "The Tiangong Kaiwu of 1637 mentions a plane for lines with an edge of two fen.",
+  "sources": [
+   {
+    "title": "Baidu Baike, 刨子",
+    "url": "https://baike.baidu.com/item/%E5%88%A8%E5%AD%90"
+   },
+   {
+    "title": "Sohu, 传统木工刨分类盘点",
+    "url": "https://www.sohu.com/a/135988659_655328"
+   },
+   {
+    "title": "Zhihu, Tiangong Kaiwu, chapter 10, on planes",
+    "url": "https://zhuanlan.zhihu.com/p/637582537"
+   }
+  ]
+ },
+ {
+  "id": "wugong-bao",
+  "name": "wugong bao",
+  "native": {
+   "text": "蜈蚣刨",
+   "lang": "zh",
+   "say": "wúgōng bào"
+  },
+  "also": [
+   "centipede plane"
+  ],
+  "gloss": "plane with ten small blades",
+  "group": "japanese-planes",
+  "use": "It gave wood a very smooth surface in old Chinese joinery.",
+  "parts": [
+   "wooden body",
+   "ten or more small blades"
+  ],
+  "how": "More than ten small blades are set in one body, one behind the other, like the legs of a centipede. They scrape the surface very fine.",
+  "origin": "The Tiangong Kaiwu of 1637 describes it.",
+  "uncertain": "It is known mainly from this one old text.",
+  "sources": [
+   {
+    "title": "Curtis Evarts, Chinese carpentry tools (1995)",
+    "url": "https://www.chinese-furniture.com/c_resources/curtisevarts_media/1995_tools.pdf"
+   },
+   {
+    "title": "Zhihu, Tiangong Kaiwu, chapter 10, on planes",
+    "url": "https://zhuanlan.zhihu.com/p/637582537"
+   }
+  ]
+ },
+ {
+  "id": "daepae",
+  "name": "daepae",
+  "native": {
+   "text": "대패",
+   "lang": "ko",
+   "say": "daepae"
+  },
+  "gloss": "Korean plane with cross handle",
+  "group": "japanese-planes",
+  "use": "It is the Korean bench plane. It flattens and smooths wood.",
+  "parts": [
+   "hardwood body",
+   "cross handle",
+   "iron"
+  ],
+  "how": "In the old plane, a handle goes through the body behind the iron, and you push. For heavy work a second person pulls at the front with a grip or a rope. Most old planes have a single iron. Most planes used in Korea today are of the Japanese type and are pulled.",
+  "variants": "They are named by the stage of the work: mak-daepae (막대패) for roughing, jae-daepae (재대패) for the second pass and jan-daepae (잔대패) for finishing.",
+  "origin": "The encyclopedia puts its first use at the end of the Goryeo or the start of the Joseon period.",
+  "uncertain": "Another museum text says that planes with a body were fully developed only in the 17th century.",
+  "sources": [
+   {
+    "title": "Encyclopedia of Korean Culture, 대패",
+    "url": "https://encykorea.aks.ac.kr/Article/E0014875"
+   },
+   {
+    "title": "National Folk Museum of Korea, 대패",
+    "url": "https://www.nfm.go.kr/common/data/home/relic/detailPopup.do?seq=PS0100200100103063500000"
+   },
+   {
+    "title": "Seoul Museum of History, 대패",
+    "url": "https://museum.seoul.go.kr/www/relic/RelicView.do?mcsjgbnc=PS01003026001&mcseqno1=010462&mcseqno2=00000&cdLanguage=KOR&tr_code=sweb"
+   }
+  ]
+ },
+ {
+  "id": "gaetang",
+  "name": "gaetang",
+  "native": {
+   "text": "개탕",
+   "lang": "ko",
+   "say": "gaetang"
+  },
+  "also": [
+   "hom-daepae",
+   "홈대패",
+   "골밀이"
+  ],
+  "gloss": "Korean grooving plane",
+  "group": "japanese-planes",
+  "use": "It cuts grooves and makes them wider.",
+  "parts": [
+   "narrow body",
+   "narrow iron"
+  ],
+  "how": "It is a narrow plane that runs along the line of the groove. A related plane (옆훑이) planes the side wall and makes the groove wider.",
+  "uncertain": "Sources give the names and the use but little about the construction.",
+  "sources": [
+   {
+    "title": "KCI journal paper on Korean plane names",
+    "url": "https://journal.kci.go.kr/snu-ioh/archive/articlePdf?artiId=ART002624163"
+   },
+   {
+    "title": "Encyclopedia of Korean Culture, 대패",
+    "url": "https://encykorea.aks.ac.kr/Article/E0014875"
+   }
+  ]
+ },
+ {
+  "id": "bae-daepae",
+  "name": "bae-daepae",
+  "native": {
+   "text": "배대패",
+   "lang": "ko",
+   "say": "bae-daepae"
+  },
+  "also": [
+   "배밀이"
+  ],
+  "gloss": "Korean plane for hollow curves",
+  "group": "japanese-planes",
+  "use": "It planes hollow curved surfaces.",
+  "parts": [
+   "body with sole shaped like a boat",
+   "iron"
+  ],
+  "how": "The bottom of the body is rounded like the hull of a boat. This lets the edge reach into a hollow part.",
+  "sources": [
+   {
+    "title": "Encyclopedia of Korean Culture, 대패",
+    "url": "https://encykorea.aks.ac.kr/Article/E0014875"
+   },
+   {
+    "title": "Seoul Museum of History, 대패",
+    "url": "https://museum.seoul.go.kr/www/relic/RelicView.do?mcsjgbnc=PS01003026001&mcseqno1=010462&mcseqno2=00000&cdLanguage=KOR&tr_code=sweb"
+   }
+  ]
+ },
+ {
+  "id": "coopers-jointer",
+  "name": "cooper's jointer",
+  "also": [
+   "long jointer",
+   "Fügebank",
+   "Stoßbank",
+   "colombe"
+  ],
+  "gloss": "long plane that stands still",
+  "group": "coopers-planes",
+  "use": "Coopers plane the edges of barrel staves on it, so that the staves fit tightly together.",
+  "parts": [
+   "very long body",
+   "sole that faces up",
+   "iron",
+   "wedge",
+   "legs"
+  ],
+  "how": "The plane lies upside down, with its edge facing up. One end is higher, because it stands on legs. The cooper pushes the stave down over the iron. He holds it at an angle, so the edge gets the right bevel.",
+  "variants": "In China, makers of round tubs used a large plane that also lay with its edge up. The Tiangong Kaiwu of 1637 calls it tuibao (推刨).",
+  "size": "1.8 to 2.1 m (6 to 7 ft) long.",
+  "sources": [
+   {
+    "title": "Farm and Dairy, Of coopers, hoopers, firkins",
+    "url": "https://www.farmanddairy.com/columns/of-coopers-hoopers-firkins-rundlets-swiglers-crozes-scorps-and-butts/848473.html"
+   },
+   {
+    "title": "Museum-digital, Fügebank from a cooper’s workshop",
+    "url": "https://nds.museum-digital.de/object/91587"
+   },
+   {
+    "title": "Musée de Bouray, Le tonnelier",
+    "url": "http://www.musee-bouray.fr/le-tonnelier"
+   },
+   {
+    "title": "Zhihu, Tiangong Kaiwu, chapter 10, on planes",
+    "url": "https://zhuanlan.zhihu.com/p/637582537"
+   }
+  ]
+ },
+ {
+  "id": "sun-plane",
+  "name": "sun plane",
+  "also": [
+   "topping plane",
+   "cooper's sun"
+  ],
+  "gloss": "levels the top of a barrel",
+  "group": "coopers-planes",
+  "use": "It makes the ends of the staves level after the barrel is set up.",
+  "parts": [
+   "body curved to the side",
+   "flat sole",
+   "iron",
+   "wedge"
+  ],
+  "how": "Seen from above, the body is bent to one side like part of a circle. It rides around on the ends of the staves. The cooper first bevels the ends with an adze and then levels them with this plane. The flat ledge then guides the chiv and the croze.",
+  "sources": [
+   {
+    "title": "Maine Memory Network, Sun Plane, 1837",
+    "url": "https://www.mainememory.net/record/14591"
+   },
+   {
+    "title": "Western Australian Museum, topping plane T1970.152",
+    "url": "https://museum.wa.gov.au/online-collections/content/T1970.152"
+   },
+   {
+    "title": "Fine Woodworking, Cooper's planes",
+    "url": "https://www.finewoodworking.com/2021/09/06/coopers-planes"
+   },
+   {
+    "title": "Matheson History Museum, Fitting a Cask Head",
+    "url": "https://mathesontools.weebly.com/blog/fitting-a-cask-head"
+   }
+  ]
+ },
+ {
+  "id": "chiv",
+  "name": "chiv",
+  "also": [
+   "howel",
+   "Stockholm"
+  ],
+  "gloss": "smooths the band for the groove",
+  "group": "coopers-planes",
+  "use": "It cuts a smooth shallow hollow around the inside of a barrel near its end. The croze then cuts the groove for the head there.",
+  "parts": [
+   "large curved fence",
+   "short body with convex sole",
+   "iron",
+   "wedge"
+  ],
+  "how": "The wide fence rests on the ends of the staves. The cooper moves the plane around the inside of the barrel. The iron evens out the joints between the staves and leaves a clean band.",
+  "variants": "The French Stockholm is a large round plane fixed to a board that runs along the ends of the staves.",
+  "uncertain": "Some sources use howel and chiv for the same tool. Others call the hollow itself the howel.",
+  "sources": [
+   {
+    "title": "Wine History Project, Croze, Howel or Chiv?",
+    "url": "https://winehistoryproject.org/croze-howel-or-chiv/"
+   },
+   {
+    "title": "Discover Lewis and Clark, The Cooper's Howel",
+    "url": "https://lewis-clark.org/tools-and-techniques/the-coopers-howel/"
+   },
+   {
+    "title": "Black Creek, History Byte: Coopering Tools",
+    "url": "https://blackcreekbrewery.wordpress.com/2010/08/31/history-byte-coopering-tools-part-3/"
+   },
+   {
+    "title": "Fine Woodworking, Cooper's planes",
+    "url": "https://www.finewoodworking.com/2021/09/06/coopers-planes"
+   },
+   {
+    "title": "Histoires d'outils artisanaux, Jabloir",
+    "url": "https://histoiresdoutilsartisanaux.fr/outil.php?outil=Jabloir"
+   }
+  ]
+ },
+ {
+  "id": "croze",
+  "name": "croze",
+  "also": [
+   "Gargelhobel",
+   "Kimmhobel",
+   "jabloir",
+   "jabloire"
+  ],
+  "gloss": "cuts the groove for barrel heads",
+  "group": "coopers-planes",
+  "use": "It cuts the groove inside a barrel that holds the head, which is the round end.",
+  "parts": [
+   "large curved fence",
+   "block or post",
+   "toothed cutter",
+   "wedge"
+  ],
+  "how": "The fence rests on the ends of the staves, and the cutter sticks out below it. The cooper holds the tool with both hands and moves it to and fro around the inside. The teeth cut the narrow groove at the same distance from the end all round.",
+  "uncertain": "Sources disagree on the groove. Some say that it is square and others that it has the shape of a V.",
+  "sources": [
+   {
+    "title": "Wine History Project, Croze, Howel or Chiv?",
+    "url": "https://winehistoryproject.org/croze-howel-or-chiv/"
+   },
+   {
+    "title": "Fine Woodworking, Cooper's planes",
+    "url": "https://www.finewoodworking.com/2021/09/06/coopers-planes"
+   },
+   {
+    "title": "Histoires d'outils artisanaux, Jabloir",
+    "url": "https://histoiresdoutilsartisanaux.fr/outil.php?outil=Jabloir"
+   },
+   {
+    "title": "Powerhouse Collection, Croze plane",
+    "url": "https://collection.powerhouse.com.au/object/252622"
+   },
+   {
+    "title": "Matheson History Museum, Fitting a Cask Head",
+    "url": "https://mathesontools.weebly.com/blog/fitting-a-cask-head"
+   }
+  ]
+ }
+]
