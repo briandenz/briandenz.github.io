@@ -265,17 +265,13 @@ function load(k){ // a famous setup, in the middle of a field that gives it room
 let roomy=null; // the size of the field before a preset on another page than Life
 
 // ---------- sound: one generation is one sixteenth note ----------
-let A,out,wet,wetGain,noise,cloth,crumbs,squash,muted=false;
+let A,out,wet,wetGain,noise,melody,some,squash,muted=false;
 const rnd=(a=1,b=0)=>b+Math.random()*(a-b),gauss=()=>Math.sqrt(-2*Math.log(1-Math.random()))*Math.cos(6.283*Math.random()),pick=a=>a[Math.random()*a.length|0];
 const buffer=(sec,fill,ch=1)=>{const n=A.sampleRate*sec|0,b=A.createBuffer(ch,n,A.sampleRate);for(let c=0;c<ch;c++)fill(b.getChannelData(c),n);return b};
 function audio(){if(muted)return;if(!A){try{A=new(window.AudioContext||webkitAudioContext)}catch{return}
   out=A.createGain();out.gain.value=.6*V.level;squash=A.createDynamicsCompressor();squash.threshold.value=-18;out.connect(squash).connect(A.destination);
   wet=A.createConvolver();wet.buffer=buffer(3,(d,n)=>{let v=0;for(let i=0;i<n;i++){v+=((Math.random()*2-1)-v)*.45;d[i]=v*(1-i/n)**3}},2);wetGain=A.createGain();wetGain.gain.value=V.wet;wet.connect(wetGain).connect(out);
-  noise=buffer(2,(d,n)=>{for(let i=0;i<n;i++)d[i]=Math.random()*2-1});
-  // cloth: noise whose loudness bunches up and lets go, as folds do
-  cloth=buffer(9,(d,n)=>{const e=new Float32Array(n);for(let k=0;k<130;k++){const at=Math.random()*n|0,up=rnd(.05,.004)*A.sampleRate,dn=rnd(.14,.02)*A.sampleRate,v=Math.random()**2;for(let i=0;i<up+dn&&at+i<n;i++)e[at+i]+=v*(i<up?i/up:(1-(i-up)/dn)**2)}for(let i=0;i<n;i++)d[i]=(Math.random()*2-1)*Math.min(1,e[i])});
-  // crumbs: small separate clicks, for leaves, gravel and rain
-  crumbs=buffer(7,(d,n)=>{for(let k=0;k<900;k++){const at=Math.random()*n|0,v=Math.random()**3,l=rnd(.004,.0006)*A.sampleRate;for(let i=0;i<l*4&&at+i<n;i++)d[at+i]+=(Math.random()*2-1)*v*Math.exp(-i/l)}})}
+  noise=buffer(2,(d,n)=>{for(let i=0;i<n;i++)d[i]=Math.random()*2-1});melody=A.createGain();melody.connect(out);melody.connect(wet);some=A.createGain();some.gain.value=.2;some.connect(wet);warm()}
   if(A.state!=='running')A.resume().then(label,()=>{});label()}
 const on=()=>A&&A.state==='running'&&!muted;
 const label=()=>$('sound').textContent=muted?'Sound is off':on()?'Sound is on':'Turn on sound';
@@ -285,107 +281,177 @@ const hz=m=>440*2**((m-69)/12);
 // Studios call this "humanize". Each player has a slow drift in time and in strength, small errors on each note, accents on the beat and an unsteady tempo.
 // A harder touch is also brighter. `touch` is read by every sound below.
 const HANDS={};let touch={t:0,g:1,b:1,c:0,d:1},beat=0,breath=0,tempo=1;
-function hand(who,strong=1){const h=HANDS[who]??={lag:0,mood:0};h.lag=h.lag*.88+gauss()*.0032;h.mood=h.mood*.92+gauss()*.055;const v=Math.exp(h.mood+gauss()*.15)*strong*(1+.12*Math.sin(breath));
-  touch={t:Math.max(A?A.currentTime+.004:0,beat+h.lag+gauss()*.0055),g:v,b:Math.min(1.7,v**.9),c:gauss()*.045,d:rnd(1.2,.85)}}
+function hand(who,strong=1){const h=HANDS[who]??={lag:0,mood:0};const l=V.loose??1;h.lag=h.lag*.88+gauss()*.0032*l;h.mood=h.mood*.92+gauss()*.055;const v=Math.exp(h.mood+gauss()*.15)*strong*(1+.12*Math.sin(breath));
+  touch={t:Math.max(A?A.currentTime+.004:0,beat+h.lag+gauss()*.0055*l),g:v,b:Math.min(1.7,v**.9),c:gauss()*.045,d:rnd(1.2,.85)}}
 const later=(d,f)=>{const k=touch;touch={...k,t:k.t+d*rnd(1.08,.94),g:k.g*rnd(1.12,.86),c:k.c+gauss()*.02};f();touch=k};
 const accent=s=>s===0?1.18:s%4===0?1.08:s%2?.88:.98;
 
-function shapeOut(node,v,att,dec,pan){const t=touch.t,e=A.createGain(),q=A.createStereoPanner();dec*=touch.d;q.pan.value=Math.max(-1,Math.min(1,pan));e.gain.setValueAtTime(0,t);e.gain.linearRampToValueAtTime(Math.max(.0002,v*touch.g),t+att);e.gain.exponentialRampToValueAtTime(.0001,t+att+dec);node.connect(e).connect(q);q.connect(out);q.connect(wet);return t}
+function shapeOut(node,v,att,dec,pan){const t=touch.t,e=A.createGain(),q=A.createStereoPanner();dec*=touch.d;q.pan.value=Math.max(-1,Math.min(1,pan));e.gain.setValueAtTime(0,t);e.gain.linearRampToValueAtTime(Math.max(.0002,v*touch.g),t+att);e.gain.exponentialRampToValueAtTime(.0001,t+att+dec);node.connect(e).connect(q);send(q);return t}
+const send=q=>{if(touch.dry){q.connect(out);q.connect(some)}else q.connect(melody)};
 const end=(o,t,att,dec)=>{o.start(t);o.stop(t+att+dec*1.25+.05)};
 // a tone; it can slide in from m+bend during `glide` seconds
 function note(type,m,v,att,dec,pan=0,cut=0,bend=0,glide=.07){m+=touch.c;const o=A.createOscillator();o.type=type;let s=o;if(cut){s=A.createBiquadFilter();s.type='lowpass';s.frequency.value=cut*touch.b;o.connect(s)}
   const t=shapeOut(s,v,att,dec,pan);o.frequency.setValueAtTime(hz(m+bend),t);if(bend)o.frequency.exponentialRampToValueAtTime(hz(m),t+glide);end(o,t,att,dec)}
 // struck metal: one sine bends another
 function metal(m,v,ratio,depth,dec,pan=0){const o=A.createOscillator(),n=A.createOscillator(),d=A.createGain(),f=hz(m+touch.c),t=shapeOut(o,v,.003,dec,pan);o.frequency.value=f;n.frequency.value=f*ratio;d.gain.setValueAtTime(f*depth*touch.b,t);d.gain.exponentialRampToValueAtTime(f*.02,t+dec*.6);n.connect(d).connect(o.frequency);end(o,t,.003,dec);end(n,t,.003,dec)}
-// a band of noise that can move from f to g; `src` can be cloth or crumbs
+// a band of noise that can move from f to g;
 function hiss(f,q,v,att,dec,pan=0,g=f,src=noise){const s=A.createBufferSource(),b=A.createBiquadFilter();s.buffer=src;s.loop=true;s.playbackRate.value=rnd(1.12,.9);b.type='bandpass';b.Q.value=q;s.connect(b);const t=shapeOut(b,v,att,dec,pan);f*=touch.b**.4;b.frequency.setValueAtTime(f,t);b.frequency.exponentialRampToValueAtTime(g,t+att+dec);s.start(t,Math.random()*src.duration*.9);s.stop(t+att+dec*1.25+.05)}
-// a mouth: a buzz and some breath through three resonances. It can move from one vowel to another; `size` is the size of the head.
-const MOUTH={a:[800,1200,2700],e:[480,1900,2550],o:[430,800,2500],u:[330,750,2300],i:[300,2250,3000],m:[240,1000,2100]};
-function mouth(m,v,att,dec,pan,a,b=a,fall=0,size=1,air=.12){m+=touch.c*2;const o=A.createOscillator(),n=A.createBufferSource(),ng=A.createGain(),mix=A.createGain(),w=A.createOscillator(),wg=A.createGain();o.type='sawtooth';n.buffer=noise;n.loop=true;ng.gain.value=air;n.connect(ng);
-  const t=shapeOut(mix,v,att,dec,pan),z=t+att+dec*.7;MOUTH[a].forEach((f,i)=>{const p=A.createBiquadFilter(),k=A.createGain();p.type='bandpass';p.Q.value=[6,8,9][i];p.frequency.setValueAtTime(f*size*rnd(1.04,.96),t);p.frequency.linearRampToValueAtTime(MOUTH[b][i]*size,z);k.gain.value=[2.4,1.2,.45][i]*(a==='m'&&i?.25:1);o.connect(p);ng.connect(p);p.connect(k).connect(mix)});
-  o.frequency.setValueAtTime(hz(m-.9),t);o.frequency.linearRampToValueAtTime(hz(m),t+Math.min(.09,att+.03));o.frequency.linearRampToValueAtTime(hz(m+fall),z);w.frequency.value=rnd(6,4.8);wg.gain.setValueAtTime(0,t);wg.gain.linearRampToValueAtTime(hz(m)*.012,t+att+.35);w.connect(wg).connect(o.frequency);for(const u of[o,n,w])end(u,t,att,dec)}
 // a steel pan: the octave blooms just after the fundamental
 function pan_(m,v,dec,p=0){note('sine',m,v,.002,dec,p,0,.25,.03);note('sine',m+12.03,v*.55,.014,dec*.7,p);note('sine',m+19.05,v*.2,.006,dec*.35,p);note('sine',m+24.1,v*.13,.002,dec*.16,p);hiss(2600,1.5,v*.35,.001,.018,p)}
-const foot=(p,v=1)=>{note('sine',33,.32*v,.002,.09,p,0,9,.04);hiss(260,1.2,.5*v,.002,.05,p);later(rnd(.1,.06),()=>{hiss(rnd(1500,900),1,.13*v,.006,.05,p);hiss(2600,.8,.22*v,.004,.06,p,1800,crumbs)})};
-const chirp=(m,p,v=.05)=>{const n=1+rnd(4)|0,up=pick([-5,4,7,-9]);for(let i=0;i<n;i++)later(i*rnd(.1,.07),()=>note('sine',m+i*pick([0,0,2]),v,.008,.05,p,0,up,.05))};
-const drop=(m,p,v=.12)=>note('sine',m,v,.001,.06,p,0,-13,.05);
-const boing=(m,p,v=.1)=>{const o=A.createOscillator(),w=A.createOscillator(),d=A.createGain(),t=shapeOut(o,v,.003,.6,p),f=hz(m+touch.c);o.type='triangle';o.frequency.setValueAtTime(f*.7,t);o.frequency.exponentialRampToValueAtTime(f*1.3,t+.5);w.frequency.setValueAtTime(26,t);w.frequency.linearRampToValueAtTime(11,t+.6);d.gain.setValueAtTime(f*.32,t);d.gain.exponentialRampToValueAtTime(f*.01,t+.6);w.connect(d).connect(o.frequency);end(o,t,.003,.6);end(w,t,.003,.6)};
+// ---------- sampled sounds, computed here once: piano, plucked strings, metal ----------
+const shots={};
+// one buffer for every third key; the keys between them play it a little faster or slower
+function shot(kind,m){const b=Math.round(m/3)*3,k=kind+b;return[shots[k]??=MAKE[kind](hz(b),b),b]}
+const resonate=(d,f,q,v,sr)=>{const w=6.2832*f/sr,r=1-w/(2*q),a=2*r*Math.cos(w),b=-r*r;let y=0,z=0;const o=new Float32Array(d.length);for(let i=0;i<d.length;i++){const n=d[i]*w*w/q+a*y+b*z;z=y;y=n;o[i]=n*v}for(let i=0;i<d.length;i++)d[i]+=o[i]};
+// the same loudness for each key, and no peak above 1
+const even=(d,sr)=>{let e=0,m=0;const n=sr*.25|0;for(let i=0;i<n;i++)e+=d[i]*d[i];for(const v of d)m=Math.max(m,Math.abs(v));const k=Math.min(.95/m,.2/Math.sqrt(e/n));for(let i=0;i<d.length;i++)d[i]*=k};
+// a string: a short noise that goes round a delay line and loses its high end
+const string=(sec,bright,keep,at,body)=>(f)=>buffer(sec,(d,n)=>{const sr=A.sampleRate,L=Math.max(8,Math.round(sr/f-.5)),r=new Float32Array(L);let v=0,sum=0;
+  for(let k=0;k<2*L;k++){const i=k%L;v+=((i<L*at?1-at:-at)*1.6+(Math.random()-.5)*.55-v)*bright;if(k>=L)sum+=r[i]=v}const c=r.map(q=>q-sum/L);
+  const g=Math.pow(.001,1/(f*keep*Math.min(1.6,Math.sqrt(220/f))));let p=c[L-1];for(let i=0;i<n;i++){const j=i%L,x1=c[j];d[i]=x1;c[j]=g*.5*(x1+p);p=x1}for(const[q,w,k]of body||[])resonate(d,q,w,k,sr);even(d,sr);for(let i=0;i<900&&i<n;i++)d[n-1-i]*=i/900});
+const MAKE={
+  // a piano: partials a little too wide, as in stiff steel, two strings for each, a fast and a slow decay, and the knock of the hammer
+  piano:(f,m)=>buffer(m<60?3.4:2.6,(d,n)=>{const sr=A.sampleRate,B=.00035*2**((m-60)/14);for(let k=1;k<=26;k++){const q=f*k*Math.sqrt(1+B*k*k);if(q>9000)break;const a=Math.abs(Math.sin(Math.PI*k/7.6))*k**-.75*Math.exp(-q/2600),T=(m<60?5:3.6*2**((60-m)/18))/(1+.22*k);
+      for(const[e,s]of k<9?[[.62,1],[.38,1+.00045]]:[[1,1]]){const w=6.28318*q*s/sr,c=2*Math.cos(w),u=Math.exp(-6.9/(T*.35*sr)),l=Math.exp(-6.9/(T*sr));let y1=Math.sin(-w),y2=Math.sin(-2*w),p=a*e*.75,z=a*e*.25;for(let i=0;i<n;i++){const y=c*y1-y2;y2=y1;y1=y;d[i]+=y*(p+z);p*=u;z*=l}}}
+    let v=0;for(let i=0;i<sr*.05;i++){v+=((Math.random()*2-1)-v)*.09;d[i]+=v*.55*Math.exp(-i/sr/.011)}even(d,sr);for(let i=0;i<2000;i++)d[n-1-i]*=i/2000}),
+  steel:string(2.6,.75,3.6,.13,[[105,9,.5],[208,11,.35],[390,8,.2]]),nylon:string(1.8,.3,2,.22,[[98,8,.6],[205,9,.45]]),pizz:string(1.2,.4,1.1,.3,[[280,7,.35],[460,8,.3],[1100,5,.15]]),bass:string(2,.16,2.4,.2,[[90,5,.3]]),
+  // six square waves that do not agree: the cymbal of the old drum machines
+  tin:()=>buffer(1.6,(d,n)=>{const F=[205.3,304.4,369.6,522.7,540,800];for(let i=0;i<n;i++){let v=0;for(const f of F)v+=(i*f*2.02/A.sampleRate%1)<.5?1:-1;d[i]=v/6}}),
+  brass:()=>buffer(2.4,(d,n)=>{const F=Array.from({length:12},()=>[2400+Math.random()**1.4*9500,Math.random()*6]);for(let i=0;i<n;i++){let v=(Math.random()*2-1)*2.2;for(let k=0;k<12;k++)v+=Math.sin(F[k][0]*6.2832*i/A.sampleRate+F[k][1])*.32;d[i]=v/5}})};
+// make the shots of a set before they are needed, one after the other, so that no frame waits long
+const warm=()=>{const v=V;(v.shots||[]).flatMap(([k,a,b])=>{const o=[];for(let m=Math.round(a/3)*3;m<=b;m+=3)o.push([k,m]);return o}).forEach(([k,m],i)=>setTimeout(()=>{if(V===v)shot(k,m)},30+i*28))};
+// play a shot: it sounds for `hold` seconds, then a hand stops it. A soft touch is darker.
+function play_(kind,m,v,hold,pan=0,cut=9000,rel=.09){const[b,k]=shot(kind,m),s=A.createBufferSource(),f=A.createBiquadFilter();s.buffer=b;s.playbackRate.value=2**((m+touch.c*.6-k)/12);f.type='lowpass';f.Q.value=.3;f.frequency.value=Math.min(18000,cut*touch.b**1.6);s.connect(f);
+  const t=touch.t,e=A.createGain(),q=A.createStereoPanner();q.pan.value=Math.max(-1,Math.min(1,pan));e.gain.setValueAtTime(v*touch.g,t);e.gain.setTargetAtTime(0,t+hold*touch.d,rel);f.connect(e).connect(q);send(q);s.start(t);s.stop(t+hold*touch.d+rel*7)}
+
+// ---------- synthesizers ----------
+// some oscillators, a little out of tune, through one filter that opens and closes
+function synth_(type,m,v,att,dec,pan,from,to,q=1,det=.08,n=2,sweep=.5){m+=touch.c*.4;const s=A.createBiquadFilter();s.type='lowpass';s.Q.value=q;const t=shapeOut(s,v,att,dec,pan);s.frequency.setValueAtTime(Math.min(16000,from*touch.b),t);s.frequency.exponentialRampToValueAtTime(to,t+Math.max(.03,(att+dec)*sweep));for(let i=0;i<n;i++){const o=A.createOscillator();o.type=type;o.frequency.value=hz(m+(n>1?(i/(n-1)*2-1)*det:0));o.connect(s);end(o,t,att,dec)}}
+// an electric piano: a tine and a bar
+const tines=(m,v,dec,p)=>{metal(m,v,1,1.1,dec,p);metal(m,v*.22,14,2.4,.16,p);note('sine',m-12,v*.16,.004,dec*.5,p)};
+const vibes=(m,v,dec,p)=>{note('sine',m,v,.002,dec,p);note('sine',m+24,v*.2,.001,dec*.3,p);note('sine',m+39.9,v*.07,.001,.05,p)};
+const wood=(m,v,p)=>{note('sine',m,v,.001,m>72?.28:.5,p);note('sine',m+24.02,v*.28,.001,.09,p);note('sine',m+39.4,v*.1,.001,.03,p);hiss(700,1,v*1.1,.001,.016,p)};
+const step1=()=>1/+$('speed').value;
+const echo=(n,gap,f)=>{f();const k=touch;for(let i=1;i<=n;i++){touch={...k,t:k.t+i*gap*step1(),g:k.g*.42**i,b:k.b*.8**i};f()}touch=k};
+
+// ---------- drums ----------
+// drums go past the hall, and past the pump of the dance sets
+const dry=f=>{const k=touch;touch={...k,dry:1};f();touch=k};
+const pump=(low=.25)=>{const q=melody.gain,t=touch.t;q.cancelScheduledValues(t);q.setTargetAtTime(low,t,.006);q.setTargetAtTime(1,t+.07,.085)};
+// noise or metal above a frequency
+function high(f,v,att,dec,pan=0,src=noise){const s=A.createBufferSource(),b=A.createBiquadFilter();s.buffer=src;s.loop=true;b.type='highpass';b.frequency.value=f;s.connect(b);const t=shapeOut(b,v*touch.b**.4,att,dec,pan);end(s,t,att,dec)}
+const KIT={
+  // from a room with real skins
+  kick:(v=1)=>{note('sine',29.5,.62*v,.001,.24,0,0,15,.035);note('sine',42,.2*v,.001,.06,0,0,12,.03);hiss(3000,.8,.16*v,.001,.012)},
+  snare:(v=1)=>{note('sine',54.5,.2*v,.001,.1,.04,0,4,.02);note('sine',61,.11*v,.001,.07,.04,0,3,.02);hiss(2300,.5,.42*v,.001,.13,.04);high(5200,.14*v,.001,.17,.04)},
+  ghost:(v=1)=>{note('sine',55,.06*v,.001,.05,.04);hiss(2600,.6,.12*v,.001,.05,.04)},
+  hat:(v=1,d=.045)=>{high(7600,.19*v,.001,d,.3,shot('brass',0)[0]);high(9500,.06*v,.001,d*.6,.3)},
+  ride:(v=1,p=-.35)=>{high(5200,.085*v,.001,.5,p,shot('brass',0)[0]);metal(88,.014*v,1.47,1.2,.22,p)},
+  crash:(v=1,p=-.4)=>high(3600,.13*v,.002,1.5,p,shot('brass',0)[0]),
+  tom:(m,v=1,p=0)=>{note('sine',m,.36*v,.001,.26,p,0,5,.05);hiss(900,.8,.1*v,.001,.03,p)},
+  rim:(v=1,p=.1)=>{note('triangle',79,.12*v,.001,.022,p);hiss(1750,5,.4*v,.001,.022,p)},
+  // the machines
+  boom:(m=28,v=1,d=.7)=>{note('sine',m,.62*v,.001,d,0,0,20,.032);note('triangle',m+12,.045*v,.002,d*.5,0,420)},
+  thump:(v=1)=>{note('sine',31,.66*v,.001,.2,0,0,26,.045);hiss(3800,.7,.13*v,.001,.008)},
+  crack:(v=1)=>{note('sine',55.5,.17*v,.001,.09,0,0,5,.02);note('sine',64,.08*v,.001,.05);high(2600,.2*v,.001,.15)},
+  clap:(v=1)=>{const k=touch;for(const[a,g]of[[0,.7],[.011,.8],[.023,1]]){touch={...k,t:k.t+a};hiss(1250,1.6,.6*g*v,.001,.012)}touch={...k,t:k.t+.03};hiss(1350,1.1,.5*v,.001,.13);high(4000,.045*v,.001,.12);touch=k},
+  tick:(v=1,d=.035,p=.2)=>high(7800,.36*v,.001,d,p,shot('tin',0)[0]),
+  cow:(v=1,p=.3)=>{note('square',72.6,.05*v,.001,.2,p,2600);note('square',79.4,.04*v,.001,.2,p,2600)},
+  // hands on skins
+  conga:(m,v=1,p=0,slap)=>{note('sine',m,.3*v,.001,slap?.07:.22,p,0,1.2,.02);note('sine',m+7.7,.07*v,.001,.06,p);hiss(slap?1900:800,1.3,(slap?.42:.12)*v,.001,slap?.035:.016,p)},
+  shake:(v=1,p=.4)=>high(6200,.09*v,.018,.035,p),clave:(v=1,p=-.3)=>note('sine',98,.12*v,.001,.045,p)};
+const hits=Object.fromEntries(Object.entries(KIT).map(([k,f])=>[k,(...a)=>dry(()=>f(...a))]));
+// a pattern: one character for each step, x is loud, o is soft
+const beat_=(p,s,f,strong=1)=>{const c=p[s%p.length];if(c==='x')f(strong);else if(c==='o')f(strong*.45)};
+// the bass goes round four chords, two bars each: in a major scale and in a minor one
+const ROUND={major:[0,-5,-3,5],minor:[0,-4,3,-2],soul:[0,5,-2,3]},chordOf=k=>V.root+ROUND[k][(gen>>5)%4];
+const up_=m=>(m-V.root-12)/36; // the height in the field, 0 to 1
 
 // Each set answers the same calls: birth and crowd (new cells), still, pulse, bell (pulsar), walk (four phases), floor (every step), thud.
 const FIVE=[0,2,4,7,9];
 const SETS=[
- {name:'Chamber',group:'Instruments',level:1.25,wet:.45,scale:FIVE,root:41,line:'Chamber: plucked notes, held chords and a soft bass.',
+ {name:'Chamber',group:'Keys and strings',level:1.25,wet:.45,scale:FIVE,root:41,line:'Chamber: plucked notes, held chords and a soft bass.',
   birth:(m,p)=>note('triangle',m+12,.1,.003,.5,p,5200),crowd:(m,p)=>note('sine',m,.1,.004,.7,p),
   still:(m,i,b)=>later(i*.035,()=>{note('sawtooth',m,.028,b*5,b*13,(i-1.5)/3,620);note('sine',m,.04,b*4,b*13,(1.5-i)/3)}),
   pulse:(m,p)=>{note('sine',m,.1,.002,.13,p);note('triangle',m+12,.03,.001,.05,p)},bell:(m,p)=>{note('sine',m+12,.09,.003,1.2,p);note('sine',m+19,.05,.003,.9,p)},
   walk:(m,k,p)=>note('triangle',m,.075,.006,.32,p,2200),
   floor(s,b){if(gen%8===0){const r=29+[0,9,2,7][(gen>>5)%4];note('sine',r,.26,.012,b*7);note('triangle',r+12,.05,.02,b*5,0,500)}},thud:()=>note('sine',29,.2,.002,.16,0,0,22)},
- {name:'Tape studio',group:'Instruments',level:2.6,wet:.75,free:true,line:'Tape studio: sine blips, noise, slides and almost-speech, with no scale and no beat.',
-  birth(m,p,i){const k=i*7%5;if(k<2)note('sine',m+12,.12,.002,.05+k*.05,p);else if(k===2)hiss(hz(m+12),9,.5,.002,.09,p);else if(k===3)note('sine',m+5,.09,.004,.24,p,0,i%2?14:-14,.2);else mouth(m-8,.2,.02,.13,p,pick([...'aeiou']),pick([...'aeiou']))},
-  crowd(m,p,i){i%2?hiss(hz(m)*.6,3,.32,.02,.3,p,hz(m)*2.4):note('square',m-12,.03,.002,.08,p,1800)},
-  still(m,i,b){for(let j=1;j<6;j++)note('sine',m-12+12*Math.log2(j*1.13+.1*i),.026,.01+j*.03,b*9/j+.4,(i-1.5)/2)},
-  pulse:(m,p)=>{note('square',m+12,.035,.001,.012,p);hiss(2600,2,.14,.001,.02,p)},bell:(m,p)=>hiss(hz(m+24),24,.9,.004,.7,p,hz(m+17)),
-  walk:(m,k,p)=>note('sine',m,.09,.02,.3,p,0,k%2?-9:9,.28),
-  floor(s,b){if(gen%48===0)hiss(110,2,.9,b*8,b*20,-.3,240);if(gen%48===29)hiss(3200,6,.13,b*6,b*4,.5,700)},thud:()=>hiss(160,1.5,.6,.004,.2)},
- {name:'Bronze',group:'Instruments',level:.7,wet:.6,scale:[0,1.2,2.7,6.7,7.9],root:44,line:'Bronze: struck metal in a five-note scale that no piano has, over a slow gong.',
-  birth:(m,p)=>metal(m+12,.085,2.76,1.2,.7,p),crowd:(m,p)=>metal(m,.08,1.41,1,.9,p),
-  still:(m,i)=>later(i*.06,()=>{metal(m-12,.075,2.02,.5,3.4,(i-1.5)/3);metal(m-11.88,.05,2.02,.4,3.4,(1.5-i)/3)}),
-  pulse:(m,p)=>metal(m,.07,3.5,.9,.16,p),bell:(m,p)=>metal(m+24,.06,2.4,1.6,1.8,p),walk:(m,k,p)=>metal(m,.08,2.76,.8,.45,p),
-  floor(s){if(gen%32===0){metal(32,.3,1.48,.7,6);metal(32.2,.2,2.1,.3,6)}else if(gen%16===8)metal(44,.14,1.48,.5,2.4,.2)},thud:()=>note('sine',44,.14,.002,.2,0,0,5)},
- {name:'Music box',group:'Instruments',level:1.25,wet:.3,scale:FIVE,root:53,line:'Music box: small bright teeth and a wound spring.',
+ {name:'Music box',group:'Keys and strings',level:1.25,wet:.3,scale:FIVE,root:53,line:'Music box: small bright teeth and a wound spring.',
   birth:(m,p)=>{note('sine',m+12,.09,.001,.9,p);note('sine',m+36.2,.02,.001,.12,p)},crowd:(m,p)=>{note('sine',m,.08,.001,1,p);note('sine',m+24.1,.02,.001,.15,p)},
   still(m,i,b){later(i*b*2,()=>{note('sine',m,.075,.002,1.6,(i-1.5)/3);note('sine',m+24.1,.015,.001,.2,(i-1.5)/3)})},
   pulse:(m,p)=>{note('sine',m+12,.05,.001,.2,p);hiss(5200,3,.045,.001,.012,p)},bell:(m,p)=>note('sine',m+24,.06,.001,1.5,p),walk:(m,k,p)=>{note('sine',m,.08,.001,.7,p);note('sine',m+24.1,.015,.001,.1,p)},
   floor(s){if(gen%8===0)note('triangle',41+[0,5,2,7][(gen>>5)%4],.12,.003,.9,-.2,900)},thud:()=>hiss(900,2,.12,.001,.04)},
- {name:'Wood and skin',group:'Instruments',level:1.35,wet:.22,swing:.12,scale:[0,3,5,7,10],root:43,line:'Wood and skin: blocks, rims, brushes and talking drums.',
+ {name:'Wood and skin',group:'Drums',level:1.35,wet:.22,swing:.12,scale:[0,3,5,7,10],root:43,line:'Wood and skin: blocks, rims, brushes and talking drums.',
   birth:(m,p)=>note('sine',m+17,.17,.001,.07,p,0,4,.02),crowd:(m,p)=>hiss(hz(m+12),4,.4,.002,.06,p),
   still(m,i,b){for(const d of[0,3,6])later((d+i*4)*b,()=>note('sine',m-12,.15,.002,.22,(i-1.5)/2,0,6,.05))},
   pulse:(m,p)=>{note('triangle',m+24,.09,.001,.03,p);hiss(1900,5,.22,.001,.025,p)},bell:(m,p)=>metal(m+36,.03,1.52,1,1,p),walk:(m,k,p)=>note('sine',m-12,.2,.004,.26,p,0,k%2?5:-5,.14),
   floor(s){if(s===0||s===6||s===10)note('sine',31,.36,.002,.22,0,0,17,.05);if(s%4===2)hiss(6800,1,.07,.001,.04,.25)},thud:()=>hiss(1500,.8,.3,.001,.12,-.2)},
- {name:'Choir',group:'People',level:1.45,wet:.8,scale:[0,2,3,7,9],root:41,line:'Choir: vowels for the living, breath for the nodders.',
-  birth:(m,p,i)=>mouth(m+(m>70?0:12),.13,.04,.4,p,'aeo'[i%3]),crowd:(m,p)=>mouth(m,.13,.06,.55,p,'u'),
-  still:(m,i,b)=>mouth(m,.15,b*4,b*14,(i-1.5)/2,'ou'[i%2],'ua'[i%2]),
-  pulse:(m,p)=>hiss(4200,1.5,.07,.004,.05,p),bell:(m,p)=>mouth(m+12,.16,.02,1.1,p,'i'),walk:(m,k,p)=>mouth(m-(m>76?12:0),.17,.03,.34,p,'aoeo'[k]),
-  floor(s,b){if(s===0)mouth(29+[0,7,3,10][(gen>>5)%4]+12,.22,b*2,b*14,0,'o')},thud(){}},
- {name:'Steel drums',group:'Instruments',level:1,wet:.32,swing:.14,scale:FIVE,root:48,line:'Steel drums: tuned pans, rolled chords and a bass pan on the beach.',
+ {name:'Steel drums',group:'Keys and strings',level:1,wet:.32,swing:.14,scale:FIVE,root:48,line:'Steel drums: tuned pans, rolled chords and a bass pan on the beach.',
   birth:(m,p)=>pan_(m+(m>78?0:12),.1,.55,p),crowd:(m,p)=>{pan_(m,.085,.6,p);later(.012,()=>pan_(m+7,.05,.5,p))},
   still(m,i,b){const n=Math.min(22,Math.max(6,b*9/.068|0));for(let k=0;k<n;k++)later(k*.068+i*.017,()=>note('sine',m,.012+.03*Math.sin(Math.PI*(k+1)/(n+1)),.004,.14,(i-1.5)/3))},
   pulse:(m,p)=>{hiss(6200,1.2,.11,.001,.035,p);note('triangle',m+24,.02,.001,.03,p)},bell:(m,p)=>{pan_(m+12,.07,1.1,p);later(.13,()=>pan_(m+19,.05,.9,p))},walk:(m,k,p)=>pan_(m,.075,.35,p),
   floor(s){const r=36+[0,5,7,5][(gen>>5)%4];if(s===0||s===6||s===8||s===14)pan_(r+(s===6||s===14?7:0),.17,.5,-.1);if(s%4===2)hiss(7800,.9,.06,.012,.03,.4)},thud:()=>note('sine',31,.26,.002,.18,0,0,14)},
- {name:'Outdoors',group:'Places',level:2.15,wet:.4,free:true,line:'Outdoors: birds, drops, frogs and leaves. The wind comes and goes.',
-  birth(m,p,i){const k=i*7%6;if(k<2)chirp(m+27,p);else if(k===2)drop(m+18,p);else if(k===3)hiss(3400,.7,.7,.02,.16,p,2200,crumbs);else if(k===4)note('sine',m+30,.045,.02,.18,p,0,pick([-7,6]),.16);else drop(m+10,p,.15)},
-  crowd:(m,p)=>hiss(rnd(4200,2200),.6,.75,.08,.4,p,1800,crumbs),
-  still(m,i,b){for(const k of[0,1,2])later(i*.4+k*rnd(.2,.15),()=>{for(let j=0;j<4;j++)later(j*.021,()=>note('sawtooth',m-14+i,.07,.003,.018,(i-1.5)/2,900))})},
-  pulse:(m,p)=>{for(let j=0;j<3;j++)later(j*.024,()=>note('sine',101+m/24,.02,.004,.014,p))},bell:(m,p)=>{note('sine',76,.075,.02,.2,p);hiss(hz(76),12,.1,.02,.15,p);later(.3,()=>note('sine',72,.075,.02,.34,p))},
-  walk:(m,k,p)=>note('sine',m+17,.055,.03,.2,p,0,[-4,3,-2,6][k],.17),
-  floor(s,b){if(gen%40===0)hiss(rnd(500,300),1.1,.42,2.2,3.2,rnd(.7,-.7),rnd(900,500));if(gen%56===20)for(let k=0;k<6;k++)later(k*rnd(.35,.1),()=>drop(rnd(90,74),rnd(.8,-.8),.06))},thud:()=>hiss(75,.8,1.1,.05,1.2,rnd(.4,-.4),48)},
- {name:'Bedclothes',group:'Places',level:1.05,wet:.18,free:true,line:'Bedclothes: sheets, sleeves and a pillow. Somebody turns over and sighs.',
-  birth:(m,p,i)=>hiss(900+m*38+rnd(500),.7,.62,rnd(.05,.01),rnd(.2,.07),p,1500+rnd(1800),cloth),crowd:(m,p)=>hiss(2300,.5,.75,.12,.42,p,rnd(4200,1100),cloth),
-  still(m,i,b){if(i<2)later(i*.5,()=>{hiss(700,.5,.8,.3,.8,(i-.5)*.8,2600,cloth);hiss(180,1,.3,.2,.6,(i-.5)*.8)})},
-  pulse:(m,p)=>{note('sine',40+m/12,.16,.004,.07,p,0,5,.03);hiss(500,.8,.2,.003,.04,p)},bell:(m,p)=>{later(rnd(.05),()=>note('triangle',m+7,.018,.03,.25,p,2600,pick([-5,4]),.2));note('sawtooth',m+19,.006,.02,.18,p,3000,3,.16)},
-  walk:(m,k,p)=>hiss([1200,1700,2500,1600][k],.9,.6,.05,.2,p,[1900,2700,1500,1000][k],cloth),
-  floor(s,b){if(gen%40===0)hiss(650,1.4,.2,1.1,.7,-.15,1150);if(gen%40===20)hiss(900,1.2,.24,.3,1.7,-.15,380);if(gen%16===0){note('sine',30,.1,.01,.12);later(.2,()=>note('sine',28,.07,.01,.14))}},thud:()=>{note('sine',29,.3,.004,.22,0,0,8);hiss(240,.7,.6,.004,.2);later(.05,()=>hiss(1400,.5,.7,.03,.3,0,700,cloth))}},
- {name:'Oh and ah',group:'People',level:1.5,wet:.28,scale:FIVE,root:45,line:'Oh and ah: small surprises, hums, a finger snap and somebody who walks about.',
-  birth(m,p,i){const who=[.94,1.06,1.14,1.22,1][i%5],q=m>74?m-12:m,k=(i*3+rnd(3)|0)%6,v=.17;if(k<2)mouth(q+4,v,.025,rnd(.3,.18),p,'o','u',-3,who);else if(k===2)mouth(q+5,v,.03,rnd(.42,.24),p,'a','a',-4,who,.3);else if(k===3)mouth(q,v,.03,.2,p,'u','o',5,who);else if(k===4)mouth(q,v*1.3,.03,.16,p,'m','m',2,who);else mouth(q+2,v,.012,.09,p,'e','a',1,who)},
-  crowd(m,p,i){const who=rnd(1.2,.95);if(i%3===0)for(let k=0;k<3;k++)later(k*.13,()=>mouth(Math.min(m,70)+3-k,.12,.012,.07,p,'a','a',-1,who,.5));else if(i%3===1)hiss(4800,.8,.16,.04,.14,p,3000);else mouth(Math.min(m,72),.11,.12,.3,p,'a','a',3,who,1.4)},
-  still:(m,i,b)=>later(i*.05,()=>mouth(m>62?m-12:m,.2,b*3,b*12,(i-1.5)/2,'m','m',0,.95+i*.07)),
-  pulse(m,p){if(m>66){hiss(2100,3,.5,.001,.035,p);hiss(1250,5,.3,.001,.05,p)}else note('sine',m+16,.13,.001,.035,p,0,9,.025)},bell:(m,p)=>{note('sine',m+17,.06,.04,.5,p,0,-3,.12);hiss(hz(m+17),14,.09,.04,.4,p)},
-  walk:(m,k,p)=>mouth(m>72?m-12:m,.17,.018,.2,p,'uaua'[k],'uaua'[k],0,1.05),
-  floor(s){if(gen%4===0)foot(gen%8?.22:-.22,gen%8?.85:1)},thud(){for(const d of[0,.013,.021])later(d,()=>hiss(rnd(1500,1000),1.2,.4,.001,.05))}},
- {name:'Kitchen',group:'Places',level:1.45,wet:.25,scale:[0,2,3,7,8],root:46,line:'Kitchen: glasses, spoons, a knife on a board and water.',
-  birth(m,p,i){const k=i*7%4;if(k<2){note('sine',m+24,.06,.001,.7,p);note('sine',m+24+16.3,.028,.001,.35,p);note('sine',m+24+25.8,.012,.001,.14,p)}else if(k===2)metal(m+29,.035,1.71,1.5,.22,p);else{note('triangle',m+7,.11,.001,.09,p);hiss(1400,3,.2,.001,.03,p)}},
-  crowd:(m,p)=>{for(let k=0;k<3;k++)later(k*rnd(.07,.03),()=>metal(m+31+rnd(7),.022,1.83,2,.13,p+rnd(.2,-.2)))},
-  still:(m,i,b)=>{note('sine',m+12,.045,b*6,b*13,(i-1.5)/3);note('sine',m+12.06,.035,b*7,b*12,(1.5-i)/3)},
-  pulse:(m,p)=>{note('triangle',52+m/12,.16,.001,.045,p,1500,5,.01);hiss(3000,1.4,.2,.001,.018,p)},bell:(m,p)=>{for(let k=0;k<4;k++)later(k*.055,()=>metal(94,.03,2.4,.8,.35,p))},
-  walk:(m,k,p)=>drop(m+7+k,p,.14),
-  floor(s,b){if(s%8===0)note('sine',34+[0,7,3,8][(gen>>5)%4],.2,.004,.35,0,0,2,.05);if(gen%48===24)for(let k=0;k<11;k++)later(k*rnd(.11,.06),()=>drop(62+k*1.4+rnd(5),.2,.055));if(gen%64===0)hiss(5200,1,.12,2,1.4,.5,6800)},thud:()=>{note('sine',38,.2,.001,.1,0,0,8);metal(61,.05,1.37,1.2,.5)}},
- {name:'Toy cupboard',group:'Places',level:1.6,wet:.2,swing:.1,scale:[0,2,4,5,7],root:48,line:'Toy cupboard: springs, squeaks, pops, a slide whistle and a tuba that does its best.',
-  birth(m,p,i){const k=i*7%6;if(k<2)note('sine',m+14,.15,.001,.05,p,0,-15,.035);else if(k===2)boing(m,p);else if(k===3)note('sawtooth',m+22,.022,.01,.09,p,3800,pick([-6,-3]),.08);else{note('triangle',m+12,.09,.001,.28,p);note('sine',m+31.4,.03,.001,.07,p);hiss(2600,3,.1,.001,.012,p)}},
-  crowd:(m,p)=>{for(let k=0;k<5;k++)later(k*.034,()=>hiss(5200,2,.4,.002,.03,p,4200,crumbs))},
-  still:(m,i,b)=>note('square',m,.018,b*1.5,b*7,(i-1.5)/3,1500),
-  pulse:(m,p)=>{for(let k=0;k<3;k++)later(k*.03,()=>hiss(3100,6,.2,.001,.008,p))},bell:(m,p)=>{for(let k=0;k<5;k++)later(k*.062,()=>metal(91+k%2*.4,.028,1.5,1.2,.3,p))},
-  walk:(m,k,p)=>note('sine',m+12+[0,5,9,4][k],.075,.02,.24,p,0,[-7,-5,-4,5][k],.2),
-  floor(s){const r=36+[0,5,7,0][(gen>>5)%4];if(s%8===0)note('sawtooth',r-(s===8?5:0),.13,.025,.22,0,360,-1,.05);if(s%8===4)later(.006,()=>{note('square',r+16,.018,.01,.09,.3,1300);note('square',r+19,.018,.01,.09,-.3,1300)})},thud:()=>boing(40,0,.16)}];
+ {name:'Grand piano',group:'Keys and strings',level:0.7,wet:.24,scale:FIVE,root:41,shots:[['piano',30,90]],line:'Grand piano: single notes, broken chords and a slow left hand.',
+  birth:(m,p)=>play_('piano',m,.3,.7,p*.5,5200),crowd:(m,p)=>play_('piano',m,.18,.5,p*.5,3400),
+  still:(m,i,b)=>later(i*b*2,()=>play_('piano',m-(m>70?12:0),.2,b*8,(i-1.5)/5,2600,.25)),
+  pulse:(m,p)=>play_('piano',m,.13,.14,p*.5,3000),bell:(m,p)=>{play_('piano',m,.2,1.2,p*.5,6000);play_('piano',m+12,.12,1.2,p*.5,6000)},walk:(m,k,p)=>play_('piano',m,.2,.3,p*.5,4200),
+  floor(s,b){const r=chordOf('major');if(gen%32===0)play_('piano',r-(r>40?12:0),.38,b*12,-.2,1900,.3);else if(s===8)play_('piano',r+7,.17,b*5,-.15,1800,.2);else if(s===12)play_('piano',r+12,.15,b*4,-.1,1900,.2)},thud:()=>play_('piano',chordOf('major')-(chordOf('major')>40?12:0),.2,.5,-.2,1200)},
+ {name:'Electric piano',group:'Keys and strings',level:0.95,wet:.3,swing:.1,scale:FIVE,root:43,shots:[['bass',30,51]],line:'Electric piano: warm tines, a finger-played bass and a soft rim.',
+  birth:(m,p)=>tines(m,.1,.8,p),crowd:(m,p)=>{tines(m,.06,.6,p);tines(m+7,.035,.5,p)},
+  still:(m,i,b)=>later(i*.018,()=>tines(m-(m>72?12:0),.075,b*11,Math.sin(gen/16+i)*.5)),
+  pulse:(m,p)=>tines(m,.05,.14,p),bell:(m,p)=>{tines(m+12,.06,1.5,p);tines(m+16,.03,1.2,p)},walk:(m,k,p)=>tines(m,.08,.35,p),
+  floor(s,b){const r=chordOf('major')-(chordOf('major')>43?12:0);beat_('x.....o...x.....',s,v=>play_('bass',r+(s===10?7:0),.36*v,b*4,0,1100));beat_('....x.......x...',s,v=>hits.rim(.35*v));if(s%4===2)hits.hat(.35)},thud:()=>tines(chordOf('major')+12,.05,.6,0)},
+ {name:'Acoustic guitar',group:'Keys and strings',level:0.7,wet:.2,scale:FIVE,root:40,shots:[['steel',36,88]],line:'Acoustic guitar: picked steel strings, slow strums and a thumb on the low string.',
+  birth:(m,p)=>play_('steel',m,.24,.9,p*.6,6500),crowd:(m,p)=>{play_('steel',m,.13,.5,p*.6,4000);later(.02,()=>play_('steel',m+7,.1,.5,p*.6,4000))},
+  still:(m,i,b)=>later(i*.028,()=>play_('steel',m-(m>68?12:0),.2,b*10,-.25,5200,.2)),
+  pulse:(m,p)=>play_('steel',m,.13,.05,p*.6,2200,.02),bell:(m,p)=>{play_('steel',m,.15,1.5,p*.6,8000);note('sine',m+12,.04,.002,1,p)},walk:(m,k,p)=>play_('steel',m,.2,.35,p*.6,5000),
+  floor(s,b){const r=chordOf('major')-(chordOf('major')>41?12:0);beat_('x.......o.......',s,v=>play_('steel',r+(s===8?7:0),.36*v,b*7,-.1,2600,.2))},thud:()=>dry(()=>{note('sine',43,.2,.001,.09,0,0,4);hiss(320,1.2,.24,.001,.05)})},
+ {name:'Marimba',group:'Keys and strings',level:1.15,wet:.26,scale:FIVE,root:45,line:'Marimba: warm wooden bars, rolls and a vibraphone above them.',
+  birth:(m,p)=>wood(m,.17,p),crowd:(m,p)=>{wood(m,.1,p);later(step1()*.5,()=>wood(m+7,.08,p))},
+  still(m,i,b){const n=Math.min(16,Math.max(4,b*8/.085|0));for(let k=0;k<n;k++)later(k*.085+i*.02,()=>wood(m-12,.018+.045*Math.sin(Math.PI*(k+1)/(n+1)),(i-1.5)/3))},
+  pulse:(m,p)=>wood(m+12,.06,p),bell:(m,p)=>vibes(m+12,.07,1.8,p),walk:(m,k,p)=>vibes(m,.08,.8,p),
+  floor(s){const r=chordOf('major');beat_('x..o..x...o.o...',s,v=>wood(r-(r>45?12:0)+(s===6||s===12?7:0),.24*v,-.15));if(s%4===2)hits.shake(.6)},thud:()=>wood(chordOf('major')-12,.16,0)},
+ {name:'String section',group:'Keys and strings',level:0.52,wet:.5,scale:[0,2,3,7,10],root:43,shots:[['pizz',34,90]],line:'String section: plucked strings over long bows.',
+  birth:(m,p)=>play_('pizz',m,.36,.5,p*.7,5000),crowd:(m,p)=>{for(const k of[0,.5])later(k*step1(),()=>synth_('sawtooth',m,.05,.02,.16,p*.7,2600,1400,.6,.07,3))},
+  still:(m,i,b)=>synth_('sawtooth',m-(i%2?0:12),.05,b*5,b*14,(i-1.5)/2.2,900,1700,.5,.09,4),
+  pulse:(m,p)=>play_('pizz',m,.2,.15,p*.7,3000),bell:(m,p)=>{for(let k=0;k<6;k++)later(k*.075,()=>synth_('sawtooth',m+12,.022,.02,.09,p,3600,2600,.5,.06,2))},walk:(m,k,p)=>synth_('sawtooth',m,.055,.05,.34,p*.7,2300,1300,.6,.06,3),
+  floor(s,b){const r=chordOf('minor');if(gen%32===0)synth_('sawtooth',r-(r>43?12:0),.1,b*3,b*32,.15,500,700,.5,.05,3);if(s%8===0)play_('pizz',r-(r>43?12:0),.34,.6,.1,1600)},thud:()=>play_('pizz',chordOf('minor'),.25,.4,0,1500)},
+ {name:'Studio drums',group:'Drums',level:1.1,wet:.2,swing:.06,scale:[0,3,5,7,10],root:40,shots:[['brass',0,0],['bass',26,55]],line:'Studio drums: a full kit and a bass guitar. High cells play cymbals, low cells play toms.',
+  birth(m,p){const u=up_(m);if(u>.66)hits.ride(.9,p);else if(u>.33)hits.ghost(1.1);else hits.tom(41+u*30,.55,p)},crowd:(m,p)=>{const u=up_(m);hits.tom(43+u*16,.6,p);later(step1()*.5,()=>hits.tom(41+u*16,.5,p))},
+  still(m,i,b){if(i<2)later((i*6+3)*b,()=>play_('bass',m-24+(m<64?12:0),.24,b*1.6,.1,1800))},pulse:(m,p)=>hits.rim(.5,p),bell:(m,p)=>hits.crash(.8,p),walk:(m,k,p)=>hits.tom(41+[9,6,3,0][k],.55,[-.4,-.1,.2,.5][k]),
+  floor(s,b){const r=chordOf('minor')-12+(chordOf('minor')<40?12:0),two=gen>>4&1;beat_(two?'x..o..x...x.....':'x......x..x.....',s,hits.kick);beat_('....x.......x...',s,hits.snare);beat_(two?'.......o.o.....o':'.......o.o......',s,hits.ghost);beat_('x.o.x.o.x.o.x.o.',s,v=>hits.hat(v*(gen%32===30?1.2:1),gen%32===30?.3:.045));beat_('x......x..x.....',s,v=>play_('bass',r,.42*v,b*2.4,0,1500));if(gen%128===0)hits.crash(1)},thud:()=>hits.tom(38,.7,.3)},
+ {name:'Hip-hop machine',group:'Drums',level:1.25,wet:.18,loose:.35,scale:[0,3,5,7,10],root:41,shots:[['tin',0,0]],line:'Hip-hop machine: a deep 808 bass drum, claps, fast hats and a few dark bells.',
+  birth(m,p,i){const u=up_(m);if(u>.6){const n=[1,2,3][i%3];for(let k=0;k<n;k++){const t=touch;touch={...t,t:t.t+k*step1()/n};hits.tick(1.15-.18*k,.04,p);touch=t}}else if(u>.25)note('triangle',m+12,.075,.002,.34,p,2600);else hits.rim(.55,p)},crowd:(m,p)=>echo(2,3,()=>metal(m+12,.04,2,.8,.4,p)),
+  still:(m,i,b)=>synth_('triangle',m,.05,b*2,b*12,(i-1.5)/2,900,500,.7,.06,2),pulse:(m,p)=>hits.tick(.5,.025,p),bell:(m,p)=>hits.cow(.7,p),walk:(m,k,p)=>hits.tom(46-k*3,.45,p),
+  floor(s){const r=chordOf('minor')-12,two=gen>>4&1;beat_(two?'x..x......x..o..':'x.....x...x.....',s,v=>hits.boom(r,v,s===0?.9:.45));beat_('....x.......x...',s,hits.clap);beat_('x.x.x.x.x.x.x.x.',s,v=>hits.tick(v*.8));if(gen%32===22)hits.tick(1,.32)},thud:()=>hits.crack(.5)},
+ {name:'Congas and claves',group:'Drums',level:0.8,wet:.24,swing:.05,scale:FIVE,root:43,shots:[['bass',28,55],['nylon',50,90]],line:'Congas and claves: hands on skins, a shaker, a clave and a nylon guitar.',
+  birth(m,p,i){const u=up_(m);if(u>.6)play_('nylon',m-12,.26,.3,p,4200);else hits.conga(53+Math.round(u*14),.75,p,i%3===0)},crowd:(m,p)=>{hits.conga(58,.7,p,1);later(step1()*.5,()=>hits.conga(53,.7,p))},
+  still:(m,i,b)=>{for(const k of[0,3,6,10])later(k*b+i*.012,()=>play_('nylon',m-(m>70?12:0),.12,b*1.2,.3,3400,.04))},pulse:(m,p)=>hits.conga(65,.45,p,1),bell:(m,p)=>hits.cow(.8,p),walk:(m,k,p)=>hits.conga([53,58,53,60][k],.7,p,k===3),
+  floor(s,b){const r=chordOf('major')-(chordOf('major')>43?12:0);beat_(gen>>4&1?'....x...x.......':'x.....x.....x...',s,hits.clave);hits.shake(s%4===0?1:s%2?.4:.65);beat_('x.....x.....x...',s,v=>play_('bass',r+(s===6?7:s===12?12:0),.4*v,b*4,0,1100));beat_('x.......x.......',s,()=>hits.kick(.45))},thud:()=>hits.conga(48,.8,-.2)},
+ {name:'Lo-fi beat',group:'Electronic',level:1.15,wet:.22,swing:.2,loose:1.2,scale:[0,3,5,7,10],root:41,shots:[['brass',0,0],['bass',26,55]],line:'Lo-fi beat: a sleepy drum loop, a round bass and dusty keys.',
+  birth:(m,p)=>{note('triangle',m,.1,.004,.4,p*.7,1500);note('sine',m+.12,.05,.006,.5,-p*.5)},crowd:(m,p)=>tines(m-12,.05,.5,p),
+  still:(m,i,b)=>later(i*.03,()=>{tines(m-(m>66?12:0),.07,b*10,(i-1.5)/4)}),pulse:(m,p)=>hits.rim(.3,p),bell:(m,p)=>vibes(m,.05,1.4,p),walk:(m,k,p)=>note('triangle',m,.075,.01,.3,p,1200,k%2?-.6:.6,.1),
+  floor(s,b){const r=chordOf('soul')-(chordOf('soul')>43?12:0),two=gen>>4&1;beat_(two?'x.....ox..o.....':'x.......x.x.....',s,v=>hits.kick(v*.8));beat_('....x.......x...',s,v=>{hits.snare(v*.5);hits.rim(v*.4)});beat_('x.x.x.x.x.x.x.xo',s,v=>hits.hat(v*(s%4?.35:.55)));beat_('x......o..x.....',s,v=>play_('bass',r-(s===10?5:0)+(r<34&&s===10?12:0),.44*v,b*4,0,700))},thud:()=>hits.kick(.4)},
+ {name:'Synthwave',group:'Electronic',level:1.05,wet:.42,loose:.25,scale:[0,3,5,7,10],root:40,shots:[['tin',0,0]],pump:true,line:'Synthwave: a running bass, wide pads and a big snare.',
+  birth:(m,p)=>echo(2,3,()=>synth_('sawtooth',m,.05,.003,.24,p,4200,700,3,.1,2)),crowd:(m,p)=>synth_('square',m+12,.022,.004,.3,p,3800,1100,2,.1,2),
+  still:(m,i,b)=>synth_('sawtooth',m-(m>70?12:0),.036,b*3,b*15,(i-1.5)/1.8,700,1900,.8,.14,4),pulse:(m,p)=>synth_('square',m,.03,.002,.07,p,2600,900,2,0,1),bell:(m,p)=>echo(3,3,()=>metal(m+12,.05,3.5,1.2,.8,p)),walk:(m,k,p)=>synth_('sawtooth',m,.055,.01,.26,p,3000,800,4,.08,2),
+  floor(s){const r=chordOf('minor')-(chordOf('minor')>41?12:0);if(s%2===0)synth_('sawtooth',r+(s%4===2?12:0),.13,.003,.15,0,1100,220,5,.06,2);beat_('x...x...x...x...',s,v=>{hits.thump(v*.9);pump(.5)});beat_('....x.......x...',s,v=>{hits.crack(v*1.1);high(1800,.07,.004,.4)});beat_('..x...x...x...x.',s,v=>hits.tick(v*.7,.09))},thud:()=>{hits.tom(43,.6,-.4);later(step1(),()=>hits.tom(38,.6,.4))}},
+ {name:'House',group:'Electronic',level:1.2,wet:.26,loose:.2,swing:.08,scale:[0,3,5,7,10],root:41,shots:[['tin',0,0]],pump:true,line:'House: four to the floor, open hats, short organ chords and a round bass.',
+  birth:(m,p)=>{note('sine',m,.1,.002,.16,p);note('sine',m+12,.06,.002,.12,p);note('sine',m+19,.03,.001,.06,p)},crowd:(m,p)=>echo(2,3,()=>{for(const k of[0,3,7])synth_('sawtooth',m-12+k,.024,.003,.16,p,2600,500,2,.08,2)}),
+  still:(m,i,b)=>{for(const k of[2,5,10])later(k*b+i*.004,()=>{note('square',m,.024,.002,.13,(i-1.5)/3,1700);note('sine',m,.05,.002,.15,(i-1.5)/3)})},pulse:(m,p)=>hits.shake(.8,p),bell:(m,p)=>echo(3,3,()=>vibes(m,.07,.6,p)),walk:(m,k,p)=>synth_('sawtooth',m,.05,.004,.2,p,2400,600,3,.1,2),
+  floor(s){const r=chordOf('minor')-(chordOf('minor')>43?12:0);beat_('x...x...x...x...',s,v=>{hits.thump(v);pump(.22)});beat_('....x.......x...',s,v=>hits.clap(v*.75));beat_('..x...x...x...x.',s,v=>hits.tick(v*.9,.17));if(s%2)hits.tick(.28);beat_('..x..x....x..o..',s,v=>{note('sine',r,.3*v,.004,.17);note('triangle',r+12,.09*v,.003,.12,0,800)})},thud:()=>hits.conga(55,.6,.3)},
+ {name:'Techno',group:'Electronic',level:1.35,wet:.24,loose:.15,scale:[0,3,5,7,10],root:38,shots:[['tin',0,0]],pump:true,line:'Techno: a hard bass drum and an acid line whose filter follows the cells.',
+  birth:(m,p,i)=>synth_('sawtooth',m-12,.075,.002,.15,p*.5,700+up_(m)*3600,260,13,0,1,.7),crowd:(m,p)=>synth_('square',m-12,.05,.002,.2,p*.5,4200,300,12,0,1,.7),
+  still:(m,i,b)=>{for(const k of[3,11])later(k*b,()=>echo(2,3,()=>synth_('sawtooth',m,.022,.003,.14,(i-1.5)/2,1700,500,3,.1,3)))},pulse:(m,p)=>hits.tick(.6,.02,p),bell:(m,p)=>echo(4,3,()=>metal(m+12,.045,1.41,1.8,.3,p)),walk:(m,k,p)=>hits.tom(45-k*2,.45,p),
+  floor(s){beat_('x...x...x...x...',s,v=>{hits.thump(v*1.1);pump(.3)});beat_('..x...x...x...x.',s,v=>hits.tick(v,.12));beat_('....x.......x..o',s,v=>hits.clap(v*.45));if(s%4)note('sine',V.root-12+(gen%64>47?3:0),.2,.004,.1);if(s%2)hits.tick(.3,.02)},thud:()=>hits.crack(.45)},
+ {name:'Dream pads',group:'Electronic',level:1.3,wet:.85,scale:FIVE,root:41,line:'Dream pads: slow warm chords, soft bells and long echoes. No drums.',
+  birth:(m,p)=>echo(3,3,()=>vibes(m+(m>74?0:12),.045,1.1,p)),crowd:(m,p)=>synth_('triangle',m,.06,.15,1.3,p,1400,600,.6,.1,3),
+  still:(m,i,b)=>synth_('sawtooth',m,.034,b*7,b*22,(i-1.5)/1.7,350,1300,.7,.13,4),pulse:(m,p)=>note('sine',m+12,.028,.02,.4,p),bell:(m,p)=>metal(m+12,.04,3.01,.7,2.6,p),walk:(m,k,p)=>note('sine',m,.06,.08,.8,p,0,-2,.12),
+  floor(s,b){if(gen%32===0){const r=chordOf('major');note('sine',r-(r>38?12:0),.2,b*4,b*34);synth_('sawtooth',r,.045,b*6,b*32,0,260,520,.6,.1,3)}},thud:()=>note('sine',36,.09,.05,.7)},
+ {name:'8-bit',group:'Electronic',level:1.9,wet:.06,loose:.1,scale:FIVE,root:45,line:'8-bit: square waves, fast broken chords and noise drums from an old game console.',
+  birth:(m,p)=>{note('square',m,.05,.001,.07,p*.6);later(step1()*.3,()=>note('square',m+12,.035,.001,.09,p*.6))},crowd:(m,p)=>{for(let k=0;k<6;k++)later(k*.03,()=>note('square',m+[0,4,7][k%3],.03,.001,.03,p*.6))},
+  still:(m,i,b)=>later(i*b*.5,()=>{for(let k=0;k<4;k++)later(k*b*2,()=>note('square',m,.022,.001,b*.45,(i-1.5)/3))}),pulse:(m,p)=>note('square',m+12,.022,.001,.03,p*.6),bell:(m,p)=>{note('square',m+12,.03,.001,.07,p);later(.07,()=>note('square',m+17,.03,.001,.34,p))},walk:(m,k,p)=>note('square',m,.035,.001,.12,p*.6,0,k%2?5:-5,.05),
+  floor(s){const r=chordOf('major')-(chordOf('major')>45?12:0);if(s%2===0)note('triangle',r+(s%8===6?12:0),.2,.001,.13);beat_('x.....x.x.......',s,v=>dry(()=>note('triangle',36,.34*v,.001,.07,0,0,22,.05)));beat_('....x.......x...',s,v=>dry(()=>high(1500,.13*v,.001,.09)));if(s%4===2)dry(()=>high(7000,.05,.001,.02))},thud:()=>dry(()=>high(700,.12,.001,.16))}];
 let V=SETS[0];
 const pitch=(y,oct=3)=>{const u=1-((y%H+H)%H+.5)/H;if(V.free)return 46+u*42*oct/3;const k=Math.max(0,Math.floor(u*5*oct));return V.root+12+V.scale[k%5]+12*(k/5|0)};
 const side=X=>(((X%W+W)%W)/W-.5)*1.5;
@@ -791,8 +857,8 @@ const lists={};let listNow='';
 function presets3(){const v=page==='vivo'&&!!Y.stash,k=v?W+'x'+H:'all';if(k!==listNow){listNow=k;$('setup3').innerHTML=lists[k]??=presetList(v?i=>roomFor(i,W,H)>=0:()=>true)}$('setup3').value=setup}
 const pick3=k=>{audio();k>=0?load(k):P().sow(k===-2)};$('setup3').onchange=e=>pick3(+e.target.value);$('again3').onclick=()=>pick3(setup);
 $('setup').onchange=e=>pickSetup(+e.target.value);$('again').onclick=()=>pickSetup(setup);
-$('voice').innerHTML=['Instruments','People','Places'].map(q=>`<optgroup label="${q}">${SETS.map((s,i)=>s.group===q?`<option value="${i}">${s.name}</option>`:'').join('')}</optgroup>`).join('');
-const voice=i=>{V=SETS[i]||SETS[i=0];$('voice').value=i;if(A){wetGain.gain.value=V.wet;out.gain.value=.6*V.level}};
+$('voice').innerHTML=['Keys and strings','Drums','Electronic'].map(q=>`<optgroup label="${q}">${SETS.map((s,i)=>s.group===q?`<option value="${i}">${s.name}</option>`:'').join('')}</optgroup>`).join('');
+const voice=i=>{V=SETS[i]||SETS[i=0];$('voice').value=i;if(A){wetGain.gain.value=V.wet;out.gain.value=.6*V.level;melody.gain.cancelScheduledValues(0);melody.gain.value=1;warm()}};
 $('voice').onchange=e=>{audio();voice(+e.target.value);line(V.line,true)};
 $('clear').onclick=()=>{keep();g.fill(0);age.fill(0);last.fill(-99);gen=0;guests=false;play(false);changed();line('An empty field. Draw a few cells, then press Play.',true)};
 const undoIt=()=>{const u=undo.pop();if(!u)return;g=u[0];age=u[1];gen=u[2];last.fill(-99);changed();$('undo').disabled=!undo.length;line('Undone.',true)};
