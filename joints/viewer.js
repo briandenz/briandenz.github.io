@@ -107,7 +107,7 @@ export const makeView = (canvas, slider, on) => {
 
   // ---- contact shadow: the joint seen from the table, blurred
   const S = 384, rt = [0, 1].map(() => new T.WebGLRenderTarget(S, S, { type: T.HalfFloatType })), under = new T.OrthographicCamera(-1, 1, 1, -1, 0, 1);
-  const dark = new T.ShaderMaterial({ side: T.DoubleSide, uniforms: { uBend: { value: 0 } }, vertexShader: 'attribute vec3 bent; uniform float uBend; void main(){ gl_Position = projectionMatrix * modelViewMatrix * vec4(mix(position, bent, uBend), 1.); }', fragmentShader: 'void main(){ float h = gl_FragCoord.z; gl_FragColor = vec4(0., 0., 0., pow(1. - h, 2.2)); }' });
+  const dark = new T.ShaderMaterial({ side: T.DoubleSide, uniforms: { uBend: { value: 0 } }, vertexShader: 'attribute vec3 bent; uniform float uBend; void main(){ gl_Position = projectionMatrix * modelViewMatrix * vec4(mix(position, bent, uBend), 1.); }', fragmentShader: 'void main(){ float h = gl_FragCoord.z; gl_FragColor = vec4(0., 0., 0., pow(max(1. - h, 0.), 2.2)); }' });
   const quadCam = new T.OrthographicCamera(-1, 1, 1, -1, 0, 1), blur = new T.ShaderMaterial({ depthTest: false, uniforms: { t: { value: null }, d: { value: new T.Vector2() } }, vertexShader: 'varying vec2 u; void main(){ u = uv; gl_Position = vec4(position.xy, 0., 1.); }',
     fragmentShader: 'uniform sampler2D t; uniform vec2 d; varying vec2 u; void main(){ float a = 0., s = 0.; for (int i = -8; i <= 8; i++) { float w = exp(-float(i * i) / 26.); a += w * texture2D(t, u + d * float(i)).a; s += w; } gl_FragColor = vec4(0., 0., 0., a / s); }' });
   const quad = new T.Mesh(new T.PlaneGeometry(2, 2), blur), quadScene = new T.Scene(); quad.frustumCulled = false; quadScene.add(quad);
@@ -132,7 +132,7 @@ export const makeView = (canvas, slider, on) => {
     for (const p of parts) { p.mesh.position.copy(p.off); p.mesh.material.userData.u.uBend.value = p.bend; box.union(tmp.copy(p.mesh.geometry.boundingBox).translate(p.off)); }
   };
   const free = () => { // the part of the window that is not covered by text
-    if (innerWidth > 1099) return [23 * 16, 21 * 16, 40, 120]; if (innerWidth > 760) return [17 * 16, 0, 30, H - innerHeight * .58]; return [14, 14, 50, H * .13];
+    if (innerWidth > 1099) return [23 * 16, 21 * 16, 40, 120]; if (innerWidth > 760) return [18 * 16, 16, 30, H * .08]; return [14, 14, 50, H * .13];
   };
   const size = () => { W = canvas.clientWidth; H = canvas.clientHeight; if (!W || !H) return; gl.setPixelRatio(Math.min(devicePixelRatio || 1, 2)); gl.setSize(W, H, false); wake(); };
 

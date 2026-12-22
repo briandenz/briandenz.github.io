@@ -668,8 +668,7 @@
    "group": "head",
    "also": [
     "鎌継",
-    "kamatsugi",
-    "蛇頭"
+    "kamatsugi"
    ],
    "use": "Ties and purlins. It is known from the seventh century.",
    "how": "A long neck ends in a wider head shaped like a blunt arrow. It drops into a socket of the same shape.",
@@ -817,9 +816,7 @@
    "ro": "kaneore mechigai-tsugi",
    "en": "L-shaped stub tongue",
    "group": "tongue",
-   "also": [
-    "鉤形目違い"
-   ],
+   "also": [],
    "use": "The rail nageshi.",
    "how": "The tongue is bent into an L, so one short joint holds two directions.",
    "force": "Resists shifting and twist, not a pull.",
@@ -870,9 +867,7 @@
    "ro": "jūji mechigai-tsugi",
    "en": "cross-shaped stub tongue",
    "group": "tongue",
-   "also": [
-    "十文字目違い"
-   ],
+   "also": [],
    "use": "The rail nageshi, and new feet for posts.",
    "how": "A tongue in the shape of a cross enters a cross-shaped socket.",
    "force": "The cross resists twist and shifting both ways. It does not resist a pull.",
@@ -2117,8 +2112,7 @@
    "en": "dowelled edge joint",
    "group": "edge",
    "also": [
-    "ダボはぎ",
-    "駄棒矧ぎ"
+    "ダボはぎ"
    ],
    "use": "Table tops and case panels.",
    "how": "Short dowels stand in matching holes in both edges.",
@@ -2144,8 +2138,7 @@
    "group": "edge",
    "also": [
     "千切り",
-    "契り",
-    "蝶千切り"
+    "契り"
    ],
    "use": "Wide boards, and cracks in single slabs.",
    "how": "Small keys, narrow in the middle, are let in across the line. In a slab they stop a crack from growing.",
@@ -2610,9 +2603,7 @@
    "ro": "tenbin-zashi",
    "en": "dovetail with fine pins",
    "group": "arigumi",
-   "also": [
-    "天秤指し"
-   ],
+   "also": [],
    "use": "Fine boxes and drawers.",
    "how": "A dovetail whose pins come almost to a point. The shape recalls the cords of a carrying pole, tenbin. It is mostly cut by hand.",
    "force": "As the through dovetail.",
@@ -2854,9 +2845,7 @@
    "ro": "tomegata sanmai-tsugi",
    "en": "mitred bridle joint",
    "group": "mitre",
-   "also": [
-    "留三枚ほぞ"
-   ],
+   "also": [],
    "use": "Door and mirror frames.",
    "how": "Both faces are mitred. Between them a tongue on one piece fills a slot in the other.",
    "force": "Two large glue faces make it far stronger than a plain mitre.",
@@ -2973,7 +2962,6 @@
    "en": "bridle joint",
    "group": "kamachi",
    "also": [
-    "三枚ほぞ",
     "三枚継ぎ"
    ],
    "use": "Frames.",
@@ -3050,8 +3038,7 @@
    "en": "lattice half laps",
    "group": "ji",
    "also": [
-    "合欠き",
-    "格子組"
+    "合欠き"
    ],
    "use": "Paper screens and transoms.",
    "how": "Every strip is cut halfway through at each crossing. One set lies below and the other drops onto it.",
