@@ -86,10 +86,9 @@ splice('koshikake-kama-tsugi', D(U(left(0), box(-1, 20, -1, 60, -99, 99)), kama(
 splice('mechigai-koshikake-kama-tsugi', D(U(left(0), box(-1, 20, -1, 60, -99, 99), box(19, 38, -1, 60, -12, 12)), kama(0, 60, 200, .05)),
   [['B', [0, 110, 0]]], { view: [0.5, 0.35] });
 // stub-tongue splices: outline of the tongue in end view [y,z]
-const tongues = (id, parts, o = {}) => splice(id, D(left(0), ...parts), [['B', [o.pull || 110, 0, 0]]], { view: o.view || [0.75, 0.4], env: o.env });
+const tongues = (id, parts, o = {}) => splice(id, D(left(0), ...parts), [['B', [o.pull || 165, 0, 0]]], { view: o.view || [-0.72, 0.34], env: o.env });
 tongues('mechigai-tsugi', [box(-30, 1, 24, 96, -14, 14)]);
 tongues('kaneore-mechigai-tsugi', [U(box(-24, 1, 25, 41, -40, 40), box(-24, 1, 25, 121, 24, 40))]);
-tongues('hako-mechigai-tsugi', [U(box(-24, 1, 24, 40, -40, 40), box(-24, 1, 24, 121, 24, 40), box(-24, 1, 24, 121, -40, -24))]);
 tongues('juji-mechigai-tsugi', [U(box(-24, 1, -1, 121, -9, 9), box(-24, 1, 51, 69, -99, 99))]);
 { // sao with two shachi keys, straight splice
   const rod = box(-170, 1, 45, 121, -14, 14);
@@ -172,7 +171,7 @@ join('ogi-hozo', U(post(0, 230), prismY([[-32, -20], [-32, 20], [42, 32], [42, -
 join('kone-hozo', U(box(60, 300, -120, 0, -45, 45), box(-60, 61, -100, -48, -15, 15), box(20, 61, -49, -16, -15, 15)),
   box(60, 300, -120, 0, -45, 45), box(-60, 60, -300, 0, -60, 60), [['B', [170, 0, 0]]], { gf: 'y', gm: 'x', view: [0.55, 0.42] });
 join('nimai-hozo', U(box(60, 300, -75, 75, -60, 60), box(-20, 61, -60, 60, -34, -14), box(-20, 61, -60, 60, 14, 34)),
-  box(60, 300, -75, 75, -60, 60), post(-190, 190), [['B', [150, 0, 0]]], { gf: 'y', gm: 'x', view: [-0.75, 0.3] });
+  box(60, 300, -75, 75, -60, 60), post(-190, 190), [['B', [190, 0, 0]]], { gf: 'y', gm: 'x', view: [-0.8, 0.45] });
 { // stacked tenon: post, then beam, then purlin
   const po = U(post(-190, 0), box(-45, 45, -1, 104, -15, 15), box(-15, 15, 103, 200, -15, 15));
   const cogs = U(box(-60, 60, 120, 151, 45, 61), box(-60, 60, 120, 151, -61, -45));
@@ -195,9 +194,9 @@ join('nimai-hozo', U(box(60, 300, -75, 75, -60, 60), box(-20, 61, -60, 60, -34, 
   const po = post(-190, 190);
   const slot = prismZ([[61, 72], [60, 72], [-40, 66], [-40, -50], [60, -35], [61, -35]], -15, 15);
   const w = prismZ([[-40, 50], [84, 50], [84, 73.44], [-40, 66]], -15, 15);
-  add('sage-kama', { env: U(po, nuki, w), gap: 0, view: [-0.6, 0.35],
+  add('sage-kama', { env: U(po, nuki, w), gap: 0, view: [0.55, 0.28],
     pieces: { A: P(D(po, slot), 'y'), B: P(nuki, 'x'), w: P(w, 'x', KEY) },
-    steps: [['w', [130, 0, 0]], ['w', [0, 55, 0]], ['B', [0, 15.5, 0]], ['B', [130, 0, 0]]] });
+    steps: [['w', [130, 0, 0]], ['w', [0, 55, 0]], ['B', [0, 15.5, 0]], ['B', [175, 0, 0]]] });
 }
 
 /* ---------- laps and crossings ---------- */
@@ -219,9 +218,9 @@ join('nimai-hozo', U(box(60, 300, -75, 75, -60, 60), box(-20, 61, -60, 60, -34, 
 }
 
 /* ---------- housed and dovetailed beam ends ---------- */
-join('o-ire', box(44, 310, -75, 75, -52, 52), box(60, 310, -75, 75, -52, 52), post(-190, 190), [['B', [120, 0, 0]]], { gf: 'y', gm: 'x', view: [-0.75, 0.32] });
+join('o-ire', box(44, 310, -75, 75, -52, 52), box(60, 310, -75, 75, -52, 52), post(-190, 190), [['B', [140, 0, 0]]], { gf: 'y', gm: 'x', view: [0.62, 0.3] });
 join('katagi-o-ire-hozo', U(prismZ([[310, 85], [60, 85], [42, -85], [310, -85]], -52, 52), box(-25, 61, -55, 55, -15, 15)),
-  box(60, 310, -85, 85, -52, 52), post(-200, 200), [['B', [150, 0, 0]]], { gf: 'y', gm: 'x', view: [-0.8, 0.3] });
+  box(60, 310, -85, 85, -52, 52), post(-200, 200), [['B', [185, 0, 0]]], { gf: 'y', gm: 'x', view: [0.4, 0.26] });
 {
   const g = box(-60, 60, 0, 150, -210, 210), j = box(60, 300, 30, 150, -45, 45);
   const tail = (y0, x0) => prismY([[x0 + 1, -15], [x0, -15], [x0 - 42, -26], [x0 - 42, 26], [x0, 15], [x0 + 1, 15]], y0, 150);
@@ -285,7 +284,7 @@ boards('dabo-hagi', null, [['d1 d2 d3', [0, 0, 45], null, ['B', [0, 0, 90]]]], {
 }
 { // clamped ends
   const env = box(-230, 55, 0, 32, -120, 120), brd = box(-230, 0, 0, 32, -120, 120);
-  const mk = (id, B, steps) => add(id, { env, gap: 0, view: [-0.75, 0.55], pieces: { A: P(I(env, B), 'x'), B: P(D(env, B), 'z') }, steps });
+  const mk = (id, B, steps) => add(id, { env, gap: 0, view: [0.62, 0.62], pieces: { A: P(I(env, B), 'x'), B: P(D(env, B), 'z') }, steps });
   mk('honzane-hashibame', U(brd, box(-1, 16, 11, 21, -121, 121)), [['B', [75, 0, 0]]]);
   mk('arigata-hashibame', U(brd, prismZ([[-1, 12], [0, 12], [18, 8], [18, 24], [0, 20], [-1, 20]], -121, 121)), [['B', [0, 0, 255]]]);
   mk('tome-hashibame', U(brd, prismY([[-1, 121], [56, 121], [0, 65], [-1, 65]], -1, 33), prismY([[-1, -121], [56, -121], [0, -65], [-1, -65]], -1, 33), box(-1, 16, 11, 21, -90, 90)), [['B', [75, 0, 0]]]);
@@ -298,10 +297,14 @@ boards('dabo-hagi', null, [['d1 d2 d3', [0, 0, 45], null, ['B', [0, 0, 90]]]], {
 
 /* ---------- box corners: P stands (x 0..t), Q lies (y 0..t), width along z ---------- */
 const t = 24, Z = 75, up = box(0, t, t, 190, -Z, Z), flat = box(t, 190, 0, t, -Z, Z), corner = box(0, t, 0, t, -Z, Z);
+const lift = 'lift';
 const box2 = (id, q, steps, o = {}) => { // q = the part of the corner that belongs to the lying board
   const Q = q ? U(box(t - .001, 190, 0, t, -Z, Z), I(q, corner)) : flat;
   const env = U(up, flat, corner);
-  add(id, { env, gap: 0, view: o.view || [-0.65, 0.5], pieces: { A: P(D(env, Q), 'y'), B: P(Q, 'x') }, steps });
+  // dovetails are worked out on the lying board, then the corner is turned over so the tails stand and can be seen
+  const turn = m => m.transform([0, 1, 0, 0, 1, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]);
+  if (steps === lift) return add(id, { env, gap: 0, view: [-0.62, 0.42], pieces: { A: P(turn(Q), 'y'), B: P(turn(D(env, Q)), 'x') }, steps: [['B', [95, 0, 0]]] });
+  add(id, { env, gap: 0, view: o.view || [-0.65, 0.42], pieces: { A: P(D(env, Q), 'y'), B: P(Q, 'x') }, steps });
 };
 box2('uchitsuke-tsugi', null, [['B', [75, 0, 0]]]);
 box2('tsutsumi-tsugi', box(8, 99, -1, 99, -99, 99), [['B', [75, 0, 0]]]);
@@ -314,7 +317,6 @@ const tails = (n, pin, sl, x0, y0) => { // tails on the lying board, wider at th
   for (let i = 0; i < n; i++) { const c = -Z + (i + .5) * w, h = w / 2 - pin / 2; a.push(prismY([[x0, c - h], [x0, c + h], [t + 1, c + h - sl * (t - x0 + 1) / (t - x0)], [t + 1, c - h + sl * (t - x0 + 1) / (t - x0)]], y0, 99)); }
   return U(...a);
 };
-const lift = [['A', [0, 95, 0]]];
 box2('ari-gumi', tails(3, 15, 5, 0, -1), lift);
 box2('tenbin-zashi', tails(4, 2.4, 5, 0, -1), lift);
 box2('tsutsumi-ari-gumi', tails(3, 14, 4, 8, -1), lift);
@@ -333,7 +335,7 @@ box2('kakushi-ari-gumi', U(tails(3, 14, 4, 8, 7.9), box(8, 99, -1, 8, -99, 99)),
 { // shelf into the face of an upright
   const pan = box(0, 28, -140, 140, -Z, Z), sh = box(28, 210, -12, 12, -Z, Z);
   const mk = (id, B, steps) => add(id, { env: U(pan, sh), gap: 0, view: [0.65, 0.42], pieces: { A: P(D(pan, B), 'y'), B: P(B, 'x') }, steps });
-  mk('oire-tsugi', U(sh, box(18, 29, -12, 12, -Z, Z)), [['B', [85, 0, 0]]]);
+  mk('oire-tsugi', U(sh, box(18, 29, -12, 12, -Z, Z)), [['B', [105, 0, 0]]]);
   mk('katadotsuki-oire', U(sh, box(18, 29, -12, 0, -Z, Z)), [['B', [85, 0, 0]]]);
   mk('arigata-oire', U(sh, prismZ([[29, -8], [28, -8], [17, -12], [17, 12], [28, 8], [29, 8]], -Z, Z)), [['B', [0, 0, 175]]]);
 }

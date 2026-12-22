@@ -1,0 +1,3369 @@
+{
+ "about": "Japanese wood joints. Text written from the listed sources. The shapes were built from written descriptions and tested by script (see build/report.json); they were not checked against drawings. Sizes are ours where a source gives none.",
+ "families": [
+  {
+   "id": "tsugite",
+   "ja": "継手",
+   "ro": "tsugite",
+   "en": "end to end",
+   "groups": [
+    {
+     "id": "butt",
+     "ja": "突付け・殺ぎ",
+     "ro": "tsukitsuke, sogi",
+     "en": "butts and scarfs"
+    },
+    {
+     "id": "lap",
+     "ja": "相欠き・略鎌",
+     "ro": "aikaki, ryakukama",
+     "en": "laps and hooked laps"
+    },
+    {
+     "id": "head",
+     "ja": "蟻・鎌",
+     "ro": "ari, kama",
+     "en": "dovetails and goosenecks"
+    },
+    {
+     "id": "tongue",
+     "ja": "目違い",
+     "ro": "mechigai",
+     "en": "stub tongues"
+    },
+    {
+     "id": "rod",
+     "ja": "竿・雇い",
+     "ro": "sao, yatoi",
+     "en": "rods and loose pieces"
+    },
+    {
+     "id": "post",
+     "ja": "柱の継手",
+     "ro": "hashira no tsugite",
+     "en": "splices for posts"
+    }
+   ]
+  },
+  {
+   "id": "shiguchi",
+   "ja": "仕口",
+   "ro": "shiguchi",
+   "en": "at an angle",
+   "groups": [
+    {
+     "id": "hozo",
+     "ja": "ほぞ",
+     "ro": "hozo",
+     "en": "tenons"
+    },
+    {
+     "id": "nuki",
+     "ja": "貫",
+     "ro": "nuki",
+     "en": "ties through posts"
+    },
+    {
+     "id": "cross",
+     "ja": "相欠き・渡り",
+     "ro": "aikaki, watari",
+     "en": "laps and crossings"
+    },
+    {
+     "id": "ire",
+     "ja": "大入れ・蟻掛け",
+     "ro": "ōire, ari-kake",
+     "en": "housings and beam dovetails"
+    },
+    {
+     "id": "sashi",
+     "ja": "寄せ蟻・篠差し",
+     "ro": "yose-ari, shinosashi",
+     "en": "hung and sliding dovetails"
+    },
+    {
+     "id": "hikidokko",
+     "ja": "竿差し・雇いほぞ",
+     "ro": "sao-zashi, yatoi-hozo",
+     "en": "beams drawn to a post"
+    }
+   ]
+  },
+  {
+   "id": "hagi",
+   "ja": "矧ぎ",
+   "ro": "hagi",
+   "en": "board to board",
+   "groups": [
+    {
+     "id": "edge",
+     "ja": "板矧ぎ",
+     "ro": "ita-hagi",
+     "en": "edge to edge"
+    },
+    {
+     "id": "end",
+     "ja": "端嵌め・桟",
+     "ro": "hashibame, san",
+     "en": "keeping boards flat"
+    }
+   ]
+  },
+  {
+   "id": "kumite",
+   "ja": "組手",
+   "ro": "kumite",
+   "en": "corners of boxes",
+   "groups": [
+    {
+     "id": "plain",
+     "ja": "打付け・追入れ",
+     "ro": "uchitsuke, oiire",
+     "en": "plain and housed"
+    },
+    {
+     "id": "finger",
+     "ja": "組接ぎ",
+     "ro": "kumi-tsugi",
+     "en": "fingers"
+    },
+    {
+     "id": "arigumi",
+     "ja": "蟻組",
+     "ro": "ari-gumi",
+     "en": "box dovetails"
+    }
+   ]
+  },
+  {
+   "id": "tome",
+   "ja": "留め・框",
+   "ro": "tome, kamachi",
+   "en": "mitres and frames",
+   "groups": [
+    {
+     "id": "mitre",
+     "ja": "留め接ぎ",
+     "ro": "tome-tsugi",
+     "en": "mitres"
+    },
+    {
+     "id": "kamachi",
+     "ja": "框組",
+     "ro": "kamachi-gumi",
+     "en": "door frames"
+    }
+   ]
+  },
+  {
+   "id": "kumiko",
+   "ja": "組子",
+   "ro": "kumiko",
+   "en": "fine lattice",
+   "groups": [
+    {
+     "id": "ji",
+     "ja": "組手と地組",
+     "ro": "kumite, jigumi",
+     "en": "crossings"
+    }
+   ]
+  },
+  {
+   "id": "lock",
+   "ja": "栓・楔",
+   "ro": "sen, kusabi",
+   "en": "what locks them",
+   "groups": [
+    {
+     "id": "pins",
+     "ja": "栓",
+     "ro": "sen",
+     "en": "pins and keys"
+    },
+    {
+     "id": "wedge",
+     "ja": "楔・太枘",
+     "ro": "kusabi, dabo",
+     "en": "wedges and dowels"
+    }
+   ]
+  }
+ ],
+ "joints": [
+  {
+   "id": "tsukitsuke-tsugi",
+   "ja": "突付継ぎ",
+   "kana": "つきつけつぎ",
+   "ro": "tsukitsuke-tsugi",
+   "en": "butt joint",
+   "group": "butt",
+   "also": [],
+   "use": "Rafters and other light timber, always over a support.",
+   "how": "The two ends are cut square and pushed together. Nothing in the wood holds them; a nail or a plate must.",
+   "force": "Carries only pressure along the timber.",
+   "model": "tsukitsuke-tsugi",
+   "sources": [
+    {
+     "title": "Wikipedia, 垂木",
+     "url": "https://ja.wikipedia.org/wiki/%E5%9E%82%E6%9C%A8"
+    },
+    {
+     "title": "JAANUS, tsukitsuke 突付",
+     "url": "https://www.aisf.or.jp/~jaanus/deta/t/tsukitsuke.htm"
+    }
+   ]
+  },
+  {
+   "id": "sogi-tsugi",
+   "ja": "殺ぎ継ぎ",
+   "kana": "そぎつぎ",
+   "ro": "sogi-tsugi",
+   "en": "plain scarf",
+   "group": "butt",
+   "also": [
+    "殺継",
+    "削ぎ継ぎ",
+    "sogitsugi"
+   ],
+   "use": "Rafters and light trim.",
+   "how": "Both ends are cut at the same slant and laid one on the other. A nail goes in from above.",
+   "force": "The slant gives the ends more surface to share, but the joint is only for light timber.",
+   "model": "sogi-tsugi",
+   "sources": [
+    {
+     "title": "JAANUS, sogitsugi 殺継",
+     "url": "https://www.aisf.or.jp/~jaanus/deta/s/sogitsugi.htm"
+    },
+    {
+     "title": "Wikipedia, 垂木",
+     "url": "https://ja.wikipedia.org/wiki/%E5%9E%82%E6%9C%A8"
+    }
+   ]
+  },
+  {
+   "id": "isuka-tsugi",
+   "ja": "いすか継ぎ",
+   "kana": "いすかつぎ",
+   "ro": "isuka-tsugi",
+   "en": "crossbill scarf",
+   "group": "butt",
+   "also": [
+    "鶍継ぎ",
+    "交喙継ぎ",
+    "isukatsugi"
+   ],
+   "use": "Ceiling battens and other thin pieces seen from two or three sides.",
+   "how": "Each end is split down the middle and its two halves are cut at opposite slants, like the crossed bill of the bird it is named after. The ends push together lengthwise. JAANUS adds a key.",
+   "force": "The crossed slants stop the pieces shifting up, down or sideways. It is weak in tension.",
+   "variants": "平いすか (flat) and 四方いすか (four-sided) are listed too.",
+   "model": "isuka-tsugi",
+   "sources": [
+    {
+     "title": "JAANUS, isukatsugi いすか継",
+     "url": "https://www.aisf.or.jp/~jaanus/deta/i/isukatsugi.htm"
+    },
+    {
+     "title": "アラキ工務店, 宮島継",
+     "url": "https://www.kyoto-araki.jp/kyomachiya/kigumi/miyajima.html"
+    },
+    {
+     "title": "木材継ぎ手の種類 (totomo.net)",
+     "url": "https://totomo.net/11002-tugite.htm"
+    }
+   ]
+  },
+  {
+   "id": "shiho-isuka-tsugi",
+   "ja": "四方いすか継ぎ",
+   "kana": "しほういすかつぎ",
+   "ro": "shihō-isuka-tsugi",
+   "en": "four-sided crossbill scarf",
+   "group": "butt",
+   "also": [
+    "四面いすか継ぎ"
+   ],
+   "use": "Pieces that are seen from all sides.",
+   "how": "A crossbill scarf worked so that the crossed slants show on all four faces.",
+   "force": "",
+   "model": null,
+   "noModel": "The sources name its parts but not closely enough to build from.",
+   "uncertain": "The two sources give the name and little about the cut.",
+   "sources": [
+    {
+     "title": "アラキ工務店, 四方いすか継",
+     "url": "https://www.kyoto-araki.jp/kyomachiya/kigumi/isuka.html"
+    },
+    {
+     "title": "金崎健治, Wood Joinery System, Keio University (2011)",
+     "url": "https://fab.sfc.keio.ac.jp/paper/files/2011_kanasaki.pdf"
+    }
+   ]
+  },
+  {
+   "id": "miyajima-tsugi",
+   "ja": "宮島継ぎ",
+   "kana": "みやじまつぎ",
+   "ro": "miyajima-tsugi",
+   "en": "Miyajima scarf",
+   "group": "butt",
+   "also": [],
+   "use": "Ceiling battens that show three faces.",
+   "how": "A change on the crossbill scarf. From below, the crossbill shows a stepped line; this one shows a plain straight butt. JAANUS describes three faces, oblique cuts and a key.",
+   "force": "",
+   "model": null,
+   "noModel": "The sources describe how it looks from outside, but not the cut inside.",
+   "sources": [
+    {
+     "title": "アラキ工務店, 宮島継",
+     "url": "https://www.kyoto-araki.jp/kyomachiya/kigumi/miyajima.html"
+    },
+    {
+     "title": "JAANUS, isukatsugi いすか継",
+     "url": "https://www.aisf.or.jp/~jaanus/deta/i/isukatsugi.htm"
+    }
+   ]
+  },
+  {
+   "id": "aikaki-tsugi",
+   "ja": "相欠き継ぎ",
+   "kana": "あいかきつぎ",
+   "ro": "aikaki-tsugi",
+   "en": "half-lap splice",
+   "group": "lap",
+   "also": [
+    "相欠継",
+    "aigaki"
+   ],
+   "use": "Light members that lie on a support.",
+   "how": "Half the depth is cut from each end and the two halves are laid together.",
+   "force": "Simple, but each timber keeps only half its section, and nothing resists a pull.",
+   "model": "aikaki-tsugi",
+   "sources": [
+    {
+     "title": "Wikipedia, 継手",
+     "url": "https://ja.wikipedia.org/wiki/%E7%B6%99%E6%89%8B"
+    },
+    {
+     "title": "JAANUS, aigaki 相欠",
+     "url": "https://www.aisf.or.jp/~jaanus/deta/a/aigaki.htm"
+    }
+   ]
+  },
+  {
+   "id": "koshikake-tsugi",
+   "ja": "腰掛け継ぎ",
+   "kana": "こしかけつぎ",
+   "ro": "koshikake-tsugi",
+   "en": "seat lap",
+   "group": "lap",
+   "also": [
+    "腰掛継",
+    "敷面"
+   ],
+   "use": "Floor joists. More often it is one part of a larger joint.",
+   "how": "One timber ends in a short seat and the other sits on it. The lap is shorter and shallower than a half lap.",
+   "force": "Holds the upper timber up. It does nothing against a pull, so a dovetail or gooseneck is usually added.",
+   "model": "koshikake-tsugi",
+   "sources": [
+    {
+     "title": "JAANUS, koshikake 腰掛",
+     "url": "https://www.aisf.or.jp/~jaanus/deta/k/koshikake.htm"
+    },
+    {
+     "title": "JAANUS, tsugite 継手",
+     "url": "https://www.aisf.or.jp/~jaanus/deta/t/tsugite.htm"
+    },
+    {
+     "title": "伝統的構法の設計法検討委員会, report 5.3 on joints (2010)",
+     "url": "http://green-arch.or.jp/dentoh/pdf/dentoh_h22_5_3.pdf"
+    }
+   ]
+  },
+  {
+   "id": "ryakukama-tsugi",
+   "ja": "略鎌継ぎ",
+   "kana": "りゃくかまつぎ",
+   "ro": "ryakukama-tsugi",
+   "en": "hooked lap",
+   "group": "lap",
+   "also": [
+    "追掛け継ぎ",
+    "okkake-tsugi",
+    "鉤型付きの相欠き"
+   ],
+   "use": "Tie beams that run through posts. The joint is placed inside the post.",
+   "how": "A long lap whose sloping faces step in the middle, so each half hooks behind the other. One drops onto the other; the post and its wedges then keep them together. The name means half a gooseneck.",
+   "force": "The hook resists a pull. It can still lift apart, which the post prevents.",
+   "variants": "追掛け継ぎ is the plain long form without pins.",
+   "model": "ryakukama-tsugi",
+   "sources": [
+    {
+     "title": "JAANUS, ryakukama 略鎌",
+     "url": "https://www.aisf.or.jp/~jaanus/deta/r/ryakukama.htm"
+    },
+    {
+     "title": "下山眞司, 通称「略鎌」",
+     "url": "https://blog.goo.ne.jp/gooogami/e/c60447e99495860955f3384faa2ba21a"
+    },
+    {
+     "title": "金崎健治, Wood Joinery System, Keio University (2011)",
+     "url": "https://fab.sfc.keio.ac.jp/paper/files/2011_kanasaki.pdf"
+    }
+   ]
+  },
+  {
+   "id": "okkake-daisen-tsugi",
+   "ja": "追掛け大栓継ぎ",
+   "kana": "おっかけだいせんつぎ",
+   "ro": "okkake daisen-tsugi",
+   "en": "hooked scarf with two pins",
+   "group": "lap",
+   "also": [
+    "追掛大栓継",
+    "おいかけだいせんつぎ"
+   ],
+   "use": "Purlins, eave beams and floor girders, where the splice must work like one timber.",
+   "how": "Two matching halves with upright hooked faces. The upper one is lowered from above. The middle step leans about one in ten, so the last of the drop pulls the shoulders tight. Two hardwood pins then go through from the side.",
+   "force": "Resists pull and bending better than almost any other splice. In one set of tests its average breaking load was above that of kanawa-tsugi, though the test pieces differed in size.",
+   "model": "okkake-daisen-tsugi",
+   "sources": [
+    {
+     "title": "アラキ工務店, 追掛大栓継",
+     "url": "https://www.kyoto-araki.jp/kyomachiya/kigumi/okkake.html"
+    },
+    {
+     "title": "ものつくり WBT, 追掛大栓継ぎ",
+     "url": "http://www.monotsukuri.net/wbt/wbt_tsugite/t0826/t0826.htm"
+    },
+    {
+     "title": "展開図ラボ, 追掛け大栓継ぎ",
+     "url": "https://tenkaizulab.com/column/okkake-daisen/"
+    },
+    {
+     "title": "JAANUS, okkake daisentsugi 追掛大栓継",
+     "url": "https://projects.mcah.columbia.edu/jaanus/node/1926"
+    }
+   ]
+  },
+  {
+   "id": "kanawa-tsugi",
+   "ja": "金輪継ぎ",
+   "kana": "かなわつぎ",
+   "ro": "kanawa-tsugi",
+   "en": "keyed scarf with T-shaped tongues",
+   "group": "lap",
+   "also": [
+    "金輪継",
+    "kanawatsugi"
+   ],
+   "use": "New feet for old posts, and sills, wall plates and eave purlins.",
+   "how": "Two identical halves. They are laid together a little apart and then pushed lengthwise, so the T-shaped tongue on each tip enters the other piece. That opens a square hole in the middle, and a key driven through it locks everything.",
+   "force": "Strong in every direction while the key is in. The tongues stop the tips from twisting open.",
+   "variants": "隠し金輪継ぎ hides the joint on two faces.",
+   "model": "kanawa-tsugi",
+   "sources": [
+    {
+     "title": "Wikipedia, 金輪継",
+     "url": "https://ja.wikipedia.org/wiki/%E9%87%91%E8%BC%AA%E7%B6%99"
+    },
+    {
+     "title": "JAANUS, kanawatsugi 金輪継",
+     "url": "https://www.aisf.or.jp/~jaanus/deta/k/kanawatsugi.htm"
+    },
+    {
+     "title": "アラキ工務店, 金輪継",
+     "url": "https://www.kyoto-araki.jp/kyomachiya/kigumi/kanawa.html"
+    },
+    {
+     "title": "展開図ラボ, 金輪継ぎ",
+     "url": "https://tenkaizulab.com/column/kanawa-tsugi/"
+    }
+   ]
+  },
+  {
+   "id": "shippasami-tsugi",
+   "ja": "尻挟み継ぎ",
+   "kana": "しっぱさみつぎ",
+   "ro": "shippasami-tsugi",
+   "en": "keyed scarf with hidden tongues",
+   "group": "lap",
+   "also": [
+    "尻挟継",
+    "しりばさみつぎ",
+    "shiribasami-tsugi"
+   ],
+   "use": "Post repairs, beams and sills, where the joint should show a clean line.",
+   "how": "Close to kanawa-tsugi, but the tongues are set inside the timber and do not show on the faces. The halves can be brought in from the side, pushed together and locked with a key in the middle.",
+   "force": "Carpenters rate it about equal to kanawa-tsugi.",
+   "model": "shippasami-tsugi",
+   "uncertain": "Sources differ on the shape of the tongue. Here it is a plain hidden block.",
+   "sources": [
+    {
+     "title": "マクス, 尻挟み継ぎ",
+     "url": "https://www.macs-inc.co.jp/maruyama/foreman2-a-20180803/"
+    },
+    {
+     "title": "マクス, 金輪継ぎと尻挟み",
+     "url": "https://www.macs-inc.co.jp/macs/blog2/180918"
+    },
+    {
+     "title": "木材継ぎ手の種類 (totomo.net)",
+     "url": "https://totomo.net/11002-tugite.htm"
+    },
+    {
+     "title": "JAANUS, shippasamitsugi 尻挟継",
+     "url": "https://aisf.or.jp/~jaanus/deta/sOri/shippasamitsugi.htm"
+    }
+   ]
+  },
+  {
+   "id": "kakushi-kanawa-tsugi",
+   "ja": "隠し金輪継ぎ",
+   "kana": "かくしかなわつぎ",
+   "ro": "kakushi kanawa-tsugi",
+   "en": "hidden keyed scarf",
+   "group": "lap",
+   "also": [],
+   "use": "Shop-front sills and edge beams, where two faces are seen and two are hidden.",
+   "how": "A kanawa-tsugi arranged so that its key and steps fall on the hidden faces. It is locked with a pin.",
+   "force": "",
+   "model": null,
+   "noModel": "The sources say where it is used and how it is locked, but not the exact cut.",
+   "sources": [
+    {
+     "title": "木材継ぎ手の種類 (totomo.net)",
+     "url": "https://totomo.net/11002-tugite.htm"
+    },
+    {
+     "title": "伝統的構法の設計法検討委員会, report 5.3 on joints (2010)",
+     "url": "http://green-arch.or.jp/dentoh/pdf/dentoh_h22_5_3.pdf"
+    },
+    {
+     "title": "木造建築の継手と仕口, Ohmsha (contents page)",
+     "url": "https://www.ohmsha.co.jp/book/9784274069710.html"
+    }
+   ]
+  },
+  {
+   "id": "daimochi-tsugi",
+   "ja": "台持ち継ぎ",
+   "kana": "だいもちつぎ",
+   "ro": "daimochi-tsugi",
+   "en": "long bearing scarf",
+   "group": "lap",
+   "also": [
+    "台持継",
+    "daimochitsugi"
+   ],
+   "use": "Large roof beams, always above a post or another beam.",
+   "how": "The lower timber carries the upper one on a long sloping face. Two loose hardwood tenons stand in that face and stop it sliding. Small tongues at the tips stop it twisting. The upper timber drops straight on.",
+   "force": "Good under load from above, and that load keeps it closed. Where no post stands on it, bolts are used.",
+   "model": "daimochi-tsugi",
+   "sources": [
+    {
+     "title": "下山眞司, 軒桁、小屋梁の継手・仕口",
+     "url": "https://blog.goo.ne.jp/ar-ss0107/e/1ff1a890acba14695ffd70d76fc49ebb"
+    },
+    {
+     "title": "伝統的構法データベース, 台持ち継ぎ",
+     "url": "http://www.denmoku-db.jp/files/libs/197/201805091208474795.pdf"
+    },
+    {
+     "title": "JAANUS, nagekakebari 投掛梁",
+     "url": "https://www.aisf.or.jp/~jaanus/deta/n/nagekakebari.htm"
+    }
+   ]
+  },
+  {
+   "id": "hako-daimochi-tsugi",
+   "ja": "箱台持ち継ぎ",
+   "kana": "はこだいもちつぎ",
+   "ro": "hako daimochi-tsugi",
+   "en": "box bearing scarf",
+   "group": "lap",
+   "also": [],
+   "use": "The same places as the hidden kanawa-tsugi.",
+   "how": "Closed with shachi keys driven from the one hidden side, where the hidden kanawa-tsugi uses a pin.",
+   "force": "",
+   "model": null,
+   "noModel": "The sources say how it is locked, but not how it is cut.",
+   "sources": [
+    {
+     "title": "木材継ぎ手の種類 (totomo.net)",
+     "url": "https://totomo.net/11002-tugite.htm"
+    },
+    {
+     "title": "木造建築の継手と仕口, Ohmsha (contents page)",
+     "url": "https://www.ohmsha.co.jp/book/9784274069710.html"
+    }
+   ]
+  },
+  {
+   "id": "ari-tsugi",
+   "ja": "蟻継ぎ",
+   "kana": "ありつぎ",
+   "ro": "ari-tsugi",
+   "en": "dovetail splice",
+   "group": "head",
+   "also": [
+    "蟻継",
+    "aritsugi"
+   ],
+   "use": "Boards, furniture and door frames. In heavy timber it is joined with a seat.",
+   "how": "A flared tail on one end drops into a matching socket in the other.",
+   "force": "Resists a light pull. It can be lifted out the way it went in.",
+   "model": "ari-tsugi",
+   "sources": [
+    {
+     "title": "JAANUS, aritsugi 蟻継",
+     "url": "https://www.aisf.or.jp/~jaanus/deta/a/aritsugi.htm"
+    },
+    {
+     "title": "伝統的構法データベース, 蟻継ぎ",
+     "url": "http://www.denmoku-db.jp/files/libs/198/201805091208507764.pdf"
+    }
+   ]
+  },
+  {
+   "id": "koshikake-ari-tsugi",
+   "ja": "腰掛け蟻継ぎ",
+   "kana": "こしかけありつぎ",
+   "ro": "koshikake ari-tsugi",
+   "en": "seated dovetail",
+   "group": "head",
+   "also": [
+    "腰掛蟻継",
+    "koshikakearitsugi"
+   ],
+   "use": "Sills, floor beams and roof purlins.",
+   "how": "The upper half ends in a dovetail, the lower half in a seat. The second timber drops from above; the seat carries it and the tail holds it.",
+   "force": "Only the dovetail resists a pull, so it is weaker than the gooseneck.",
+   "model": "koshikake-ari-tsugi",
+   "sources": [
+    {
+     "title": "JAANUS, koshikake aritsugi 腰掛蟻継",
+     "url": "https://www.aisf.or.jp/~jaanus/deta/k/koshikakearitsugi.htm"
+    },
+    {
+     "title": "アラキ工務店, 腰掛蟻継",
+     "url": "https://www.kyoto-araki.jp/kyomachiya/kigumi/koshiari.html"
+    },
+    {
+     "title": "ものつくり WBT, 腰掛け蟻継ぎ",
+     "url": "http://monotsukuri.net/wbt/wbt_tsugite/t0501/t0501.htm"
+    },
+    {
+     "title": "東建コーポレーション, 腰掛け蟻継ぎ",
+     "url": "https://www.token.co.jp/estate/useful/archipedia/word.php?jid=00016&wid=29273&wdid=01"
+    }
+   ]
+  },
+  {
+   "id": "kama-tsugi",
+   "ja": "鎌継ぎ",
+   "kana": "かまつぎ",
+   "ro": "kama-tsugi",
+   "en": "gooseneck splice",
+   "group": "head",
+   "also": [
+    "鎌継",
+    "kamatsugi",
+    "蛇頭"
+   ],
+   "use": "Ties and purlins. It is known from the seventh century.",
+   "how": "A long neck ends in a wider head shaped like a blunt arrow. It drops into a socket of the same shape.",
+   "force": "The shoulders of the head resist a pull better than a dovetail does.",
+   "model": "kama-tsugi",
+   "sources": [
+    {
+     "title": "JAANUS, kamatsugi 鎌継",
+     "url": "https://www.aisf.or.jp/~jaanus/deta/k/kamatsugi.htm"
+    },
+    {
+     "title": "下山眞司, 「鎌継ぎ」は何処へ",
+     "url": "https://blog.goo.ne.jp/gooogami/e/adca5f71899b54f24a1dd7b78e001543"
+    }
+   ]
+  },
+  {
+   "id": "koshikake-kama-tsugi",
+   "ja": "腰掛け鎌継ぎ",
+   "kana": "こしかけかまつぎ",
+   "ro": "koshikake kama-tsugi",
+   "en": "seated gooseneck",
+   "group": "head",
+   "also": [
+    "腰掛鎌継",
+    "敷面鎌継ぎ"
+   ],
+   "use": "Sills, purlins and eave beams. Still common in houses.",
+   "how": "The gooseneck in the upper half drops into its socket while the lower half rests on a seat. The shoulders of the head lean slightly, so the last of the drop draws the ends together. The neck and head are usually 120 to 180 mm long.",
+   "force": "Better in tension than the seated dovetail, weaker than the hooked scarfs.",
+   "model": "koshikake-kama-tsugi",
+   "sources": [
+    {
+     "title": "アラキ工務店, 腰掛鎌継",
+     "url": "https://www.kyoto-araki.jp/kyomachiya/kigumi/koshikama.html"
+    },
+    {
+     "title": "下山眞司, 土台の継手",
+     "url": "https://blog.goo.ne.jp/ar-ss0107/e/b4749238f905f86ab3f02918207a47c7"
+    },
+    {
+     "title": "展開図ラボ, 鎌継ぎ",
+     "url": "https://tenkaizulab.com/column/kama-tsugi/"
+    }
+   ]
+  },
+  {
+   "id": "mechigai-koshikake-kama-tsugi",
+   "ja": "目違い付き腰掛け鎌継ぎ",
+   "kana": "めちがいつきこしかけかまつぎ",
+   "ro": "mechigai-tsuki koshikake kama-tsugi",
+   "en": "seated gooseneck with stub tongue",
+   "group": "head",
+   "also": [
+    "腰掛け鎌継ぎ目違い付"
+   ],
+   "use": "Sills and purlins that might twist as they dry.",
+   "how": "A seated gooseneck with a small upright tongue on the seat side. The tongue enters a groove in the lower half of the other timber.",
+   "force": "The tongue stops the lower halves from twisting out of line.",
+   "model": "mechigai-koshikake-kama-tsugi",
+   "sources": [
+    {
+     "title": "ものつくり WBT, 腰掛け鎌継ぎ目違い付",
+     "url": "http://monotsukuri.net/wbt/wbt_tsugite/t0701/t0701.htm"
+    },
+    {
+     "title": "林建築, 目違い付き腰掛鎌継ぎ",
+     "url": "https://www.hayashikenchiku.jp/2021/04/03/%E7%9B%AE%E9%81%95%E3%81%84%E4%BB%98%E3%81%8D%E8%85%B0%E6%8E%9B%E9%8E%8C%E7%B6%99%E3%81%8E/"
+    },
+    {
+     "title": "JAANUS, mechigaihozotsuki kamatsugi 目違ほぞ付鎌継",
+     "url": "https://www.aisf.or.jp/~jaanus/deta/m/mechigaihozotsukikamatsugi.htm"
+    },
+    {
+     "title": "下山眞司, 土台の継手",
+     "url": "https://blog.goo.ne.jp/ar-ss0107/e/b4749238f905f86ab3f02918207a47c7"
+    }
+   ]
+  },
+  {
+   "id": "noge-tsugi",
+   "ja": "芒継ぎ",
+   "kana": "のげつぎ",
+   "ro": "noge-tsugi",
+   "en": "gooseneck with a scarfed edge",
+   "group": "head",
+   "also": [
+    "茅負鎌継",
+    "nogetsugi"
+   ],
+   "use": "The eave member called kayaoi.",
+   "how": "A gooseneck joined with a stub tongue and a slanted edge. 芒 is the slanted part and 鎌 the gooseneck.",
+   "force": "",
+   "model": null,
+   "noModel": "The sources name its parts but not closely enough to build from.",
+   "sources": [
+    {
+     "title": "JAANUS, nogetsugi 芒継",
+     "url": "https://www.aisf.or.jp/~jaanus/deta/n/nogetsugi.htm"
+    },
+    {
+     "title": "金崎健治, Wood Joinery System, Keio University (2011)",
+     "url": "https://fab.sfc.keio.ac.jp/paper/files/2011_kanasaki.pdf"
+    },
+    {
+     "title": "木造建築の継手と仕口, Ohmsha (contents page)",
+     "url": "https://www.ohmsha.co.jp/book/9784274069710.html"
+    }
+   ]
+  },
+  {
+   "id": "mechigai-tsugi",
+   "ja": "目違い継ぎ",
+   "kana": "めちがいつぎ",
+   "ro": "mechigai-tsugi",
+   "en": "stub-tongue splice",
+   "group": "tongue",
+   "also": [
+    "目違継"
+   ],
+   "use": "Long trim such as the rail nageshi, and as a part of other joints.",
+   "how": "A short upright tongue on one end enters a socket in the other. They push together lengthwise.",
+   "force": "Keeps the faces level and resists twist. It does not resist a pull.",
+   "variants": "両目違い has a tongue on each side.",
+   "model": "mechigai-tsugi",
+   "sources": [
+    {
+     "title": "JAANUS, mechigaitsugi 目違継",
+     "url": "https://www.aisf.or.jp/~jaanus/deta/m/mechigaitsugi.htm"
+    },
+    {
+     "title": "コトバンク, 継手",
+     "url": "https://kotobank.jp/word/%E7%B6%99%E6%89%8B-99118"
+    },
+    {
+     "title": "伝統的構法の設計法検討委員会, report 5.3 on joints (2010)",
+     "url": "http://green-arch.or.jp/dentoh/pdf/dentoh_h22_5_3.pdf"
+    }
+   ]
+  },
+  {
+   "id": "kaneore-mechigai-tsugi",
+   "ja": "矩折れ目違い継ぎ",
+   "kana": "かねおれめちがいつぎ",
+   "ro": "kaneore mechigai-tsugi",
+   "en": "L-shaped stub tongue",
+   "group": "tongue",
+   "also": [
+    "鉤形目違い"
+   ],
+   "use": "The rail nageshi.",
+   "how": "The tongue is bent into an L, so one short joint holds two directions.",
+   "force": "Resists shifting and twist, not a pull.",
+   "model": "kaneore-mechigai-tsugi",
+   "sources": [
+    {
+     "title": "JAANUS, mechigaitsugi 目違継",
+     "url": "https://www.aisf.or.jp/~jaanus/deta/m/mechigaitsugi.htm"
+    },
+    {
+     "title": "伝統的構法の設計法検討委員会, report 5.3 on joints (2010)",
+     "url": "http://green-arch.or.jp/dentoh/pdf/dentoh_h22_5_3.pdf"
+    }
+   ]
+  },
+  {
+   "id": "hako-mechigai-tsugi",
+   "ja": "箱目違い継ぎ",
+   "kana": "はこめちがいつぎ",
+   "ro": "hako mechigai-tsugi",
+   "en": "box stub tongue",
+   "group": "tongue",
+   "also": [],
+   "use": "Trim seen from two or three sides.",
+   "how": "The tongue is a hollow, three-sided box. A shachi key driven from the hidden side draws the ends together.",
+   "force": "Resists twist.",
+   "model": null,
+   "noModel": "The shape of the tongue is described, but not where the hidden key runs.",
+   "sources": [
+    {
+     "title": "木材継ぎ手の種類 (totomo.net)",
+     "url": "https://totomo.net/11002-tugite.htm"
+    },
+    {
+     "title": "コトバンク, 継手",
+     "url": "https://kotobank.jp/word/%E7%B6%99%E6%89%8B-99118"
+    },
+    {
+     "title": "伝統的構法の設計法検討委員会, report 5.3 on joints (2010)",
+     "url": "http://green-arch.or.jp/dentoh/pdf/dentoh_h22_5_3.pdf"
+    }
+   ]
+  },
+  {
+   "id": "juji-mechigai-tsugi",
+   "ja": "十字目違い継ぎ",
+   "kana": "じゅうじめちがいつぎ",
+   "ro": "jūji mechigai-tsugi",
+   "en": "cross-shaped stub tongue",
+   "group": "tongue",
+   "also": [
+    "十文字目違い"
+   ],
+   "use": "The rail nageshi, and new feet for posts.",
+   "how": "A tongue in the shape of a cross enters a cross-shaped socket.",
+   "force": "The cross resists twist and shifting both ways. It does not resist a pull.",
+   "model": "juji-mechigai-tsugi",
+   "sources": [
+    {
+     "title": "建築用語, 十字目違い継ぎ",
+     "url": "https://www.kentikulink.net/architectjiten/ag03/ag03_922.html"
+    },
+    {
+     "title": "コトバンク, 継手",
+     "url": "https://kotobank.jp/word/%E7%B6%99%E6%89%8B-99118"
+    },
+    {
+     "title": "伝統的構法の設計法検討委員会, report 5.3 on joints (2010)",
+     "url": "http://green-arch.or.jp/dentoh/pdf/dentoh_h22_5_3.pdf"
+    }
+   ]
+  },
+  {
+   "id": "kainokuchi-tsugi",
+   "ja": "貝の口継ぎ",
+   "kana": "かいのくちつぎ",
+   "ro": "kai-no-kuchi-tsugi",
+   "en": "quartered pillar splice",
+   "group": "tongue",
+   "also": [
+    "貝の口継"
+   ],
+   "use": "Very tall pillars, above all the centre pillar of a pagoda.",
+   "how": "The end of each pillar is quartered. Two opposite quarters stand out and two are cut away, with a raised lip at the tips. The upper pillar is lowered straight onto the lower.",
+   "force": "Resists twist well. Weak against a pull, so on pagodas iron bands or boards are put around it.",
+   "model": "kainokuchi-tsugi",
+   "sources": [
+    {
+     "title": "JAANUS, kai-no-kuchitsugi 貝の口継",
+     "url": "https://www.aisf.or.jp/~jaanus/deta/k/kainokuchitsugi.htm"
+    },
+    {
+     "title": "コトバンク, 貝の口継",
+     "url": "https://kotobank.jp/word/%E8%B2%9D%E3%81%AE%E5%8F%A3%E7%B6%99-1286852"
+    }
+   ]
+  },
+  {
+   "id": "sao-shachi-tsugi",
+   "ja": "竿車知継ぎ",
+   "kana": "さおしゃちつぎ",
+   "ro": "sao shachi-tsugi",
+   "en": "rod splice with shachi keys",
+   "group": "rod",
+   "also": [
+    "竿シャチ継ぎ",
+    "車知継ぎ",
+    "saoshachitsugi"
+   ],
+   "use": "Beams and ties that must be drawn tight.",
+   "how": "A long narrow rod on one timber lies in a slot in the other. Two thin hardwood keys, shachi, are driven in at an angle across the edges of the rod.",
+   "force": "The slanted keys pull the shoulders together and hold them against a pull.",
+   "model": "sao-shachi-tsugi",
+   "sources": [
+    {
+     "title": "JAANUS, saoshachitsugi 竿車知継",
+     "url": "https://www.aisf.or.jp/~jaanus/deta/s/saoshachitsugi.htm"
+    },
+    {
+     "title": "marusei-j.co.jp, 車知継ぎ",
+     "url": "https://www.marusei-j.co.jp/%E3%80%9C%E8%BB%8A%E7%9F%A5%E7%B6%99%E3%81%8E%E3%80%9C-%E6%97%A5%E6%9C%AC%E3%81%AE%E4%BC%9D%E7%B5%B1%E7%9A%84%E3%81%AA%E6%9C%A8%E5%B7%A5%E6%8A%80%E8%A1%93/"
+    },
+    {
+     "title": "日本建築学会構造系論文集 79 (695), 竿車知継手",
+     "url": "https://www.jstage.jst.go.jp/article/aijs/79/695/79_93/_pdf"
+    }
+   ]
+  },
+  {
+   "id": "chigiri-tsugi",
+   "ja": "千切り継ぎ",
+   "kana": "ちぎりつぎ",
+   "ro": "chigiri-tsugi",
+   "en": "butterfly key splice",
+   "group": "rod",
+   "also": [
+    "千切継",
+    "契り"
+   ],
+   "use": "Boards and timbers joined end to end.",
+   "how": "The ends butt. A separate key, wide at both ends and narrow in the middle, is let into both from above.",
+   "force": "The key resists a light pull.",
+   "variants": "蟻形 is the butterfly shape. 杵形 is shaped like a pestle.",
+   "model": "chigiri-tsugi",
+   "sources": [
+    {
+     "title": "JAANUS, chigiri 千切",
+     "url": "https://www.aisf.or.jp/~jaanus/deta/c/chigiri.htm"
+    },
+    {
+     "title": "金崎健治, Wood Joinery System, Keio University (2011)",
+     "url": "https://fab.sfc.keio.ac.jp/paper/files/2011_kanasaki.pdf"
+    }
+   ]
+  },
+  {
+   "id": "yatoi-kama-tsugi",
+   "ja": "雇い鎌継ぎ",
+   "kana": "やといかまつぎ",
+   "ro": "yatoi kama-tsugi",
+   "en": "loose gooseneck splice",
+   "group": "rod",
+   "also": [],
+   "use": "Used where cutting a neck from the timber itself would waste wood.",
+   "how": "The gooseneck is a separate hardwood piece let into both ends.",
+   "force": "",
+   "model": null,
+   "noModel": "The sources name its parts but not closely enough to build from.",
+   "uncertain": "The committee report names it in a list and gives no shape.",
+   "sources": [
+    {
+     "title": "伝統的構法の設計法検討委員会, report 5.3 on joints (2010)",
+     "url": "http://green-arch.or.jp/dentoh/pdf/dentoh_h22_5_3.pdf"
+    },
+    {
+     "title": "金崎健治, Wood Joinery System, Keio University (2011)",
+     "url": "https://fab.sfc.keio.ac.jp/paper/files/2011_kanasaki.pdf"
+    }
+   ]
+  },
+  {
+   "id": "soegi-tsugi",
+   "ja": "添え木継ぎ",
+   "kana": "そえぎつぎ",
+   "ro": "soegi-tsugi",
+   "en": "splint joint",
+   "group": "rod",
+   "also": [
+    "添え板継ぎ",
+    "soegi itatsugi",
+    "添え板ボルト継"
+   ],
+   "use": "Simple or temporary splices.",
+   "how": "The ends butt and a board is fixed along the side, now usually with bolts.",
+   "force": "",
+   "model": null,
+   "noModel": "It is held by nails or bolts, not by a cut in the wood.",
+   "sources": [
+    {
+     "title": "JAANUS, tsugite 継手",
+     "url": "https://www.aisf.or.jp/~jaanus/deta/t/tsugite.htm"
+    },
+    {
+     "title": "Wikipedia, 継手",
+     "url": "https://ja.wikipedia.org/wiki/%E7%B6%99%E6%89%8B"
+    }
+   ]
+  },
+  {
+   "id": "shiho-ari-tsugi",
+   "ja": "四方蟻継ぎ",
+   "kana": "しほうありつぎ",
+   "ro": "shihō ari-tsugi",
+   "en": "four-faced dovetail",
+   "group": "post",
+   "also": [
+    "四方蟻継"
+   ],
+   "use": "Square posts, and as a puzzle.",
+   "how": "Every face shows a dovetail, which looks impossible. Inside, two dovetailed rails run from corner to corner, so the pieces slide together at 45 degrees.",
+   "force": "Resists a pull along the post. It is held by weight and a tight fit.",
+   "model": "shiho-ari-tsugi",
+   "sources": [
+    {
+     "title": "継手をモチーフにした木製玩具 (Campfire)",
+     "url": "https://camp-fire.jp/projects/532250/view"
+    },
+    {
+     "title": "弥无元, 四方蟻継のモデル",
+     "url": "https://blog-yawugen.cocolog-nifty.com/blog/2019/05/post-52d858.html"
+    }
+   ]
+  },
+  {
+   "id": "shiho-kama-tsugi",
+   "ja": "四方鎌継ぎ",
+   "kana": "しほうかまつぎ",
+   "ro": "shihō kama-tsugi",
+   "en": "four-faced gooseneck",
+   "group": "post",
+   "also": [
+    "四方鎌継",
+    "四方かま継手"
+   ],
+   "use": "Square posts.",
+   "how": "Two gooseneck rails run diagonally through the post. All four faces show the same gooseneck, and the pieces slide in along the diagonal.",
+   "force": "Resists a pull along the post.",
+   "model": "shiho-kama-tsugi",
+   "sources": [
+    {
+     "title": "渡邉邸改新日記, 四方かま継手",
+     "url": "https://watanabetei.sakura.ne.jp/nikki.html"
+    },
+    {
+     "title": "kumikiya.com, 四方鎌継ぎ",
+     "url": "https://www.kumikiya.com/single-post/2019/06/08/%E3%80%8C%E5%9B%9B%E6%96%B9%E9%8E%8C%E7%B6%99%E3%81%8E%E3%80%8D%E3%81%A8%E3%80%8C%E4%B8%8D%E5%8F%AF%E8%83%BD%E5%9B%9B%E6%96%B9%E9%8E%8C%E7%B6%99%E3%81%8E%E3%80%8D"
+    },
+    {
+     "title": "継手をモチーフにした木製玩具 (Campfire)",
+     "url": "https://camp-fire.jp/projects/532250/view"
+    }
+   ]
+  },
+  {
+   "id": "otemon-tsugi",
+   "ja": "大阪城大手門控柱の継手",
+   "kana": "おおさかじょうおおてもんひかえばしらのつぎて",
+   "ro": "Ōsaka-jō Ōtemon hikae-bashira no tsugite",
+   "en": "Osaka castle gate post joint",
+   "group": "post",
+   "also": [
+    "婆娑羅継ぎ",
+    "basara-tsugi",
+    "独鈷組み"
+   ],
+   "use": "The repaired foot of a post at the main gate of Osaka castle. Accounts date the repair to 1923.",
+   "how": "Two opposite faces show a dovetail and the other two a slanted scarf. No direction of assembly can be guessed from outside. X-rays in 1983 showed the inside.",
+   "force": "",
+   "model": null,
+   "noModel": "The accounts agree on the outside, but the X-ray drawing of the inside was not available.",
+   "uncertain": "The popular names are recent and not agreed.",
+   "sources": [
+    {
+     "title": "上毛新聞, 三山春秋 2025/2/11",
+     "url": "https://www.jomo-news.co.jp/articles/-/609888"
+    },
+    {
+     "title": "ホームプロ, 住まいを支える「ほぞ」",
+     "url": "https://www.homepro.jp/wafu/wafu-basic/773/"
+    },
+    {
+     "title": "mochizuki-komuten.co.jp, 婆娑羅継ぎ",
+     "url": "https://mochizuki-komuten.co.jp/2024/07/%E5%A9%86%E5%A8%91%E7%BE%85%E7%B6%99%E3%81%8E/"
+    }
+   ]
+  },
+  {
+   "id": "hako-tsugi",
+   "ja": "箱継ぎ",
+   "kana": "はこつぎ",
+   "ro": "hako-tsugi",
+   "en": "box splice for posts",
+   "group": "post",
+   "also": [],
+   "use": "New feet for posts whose faces are all seen.",
+   "how": "Each piece loses half its section along the diagonal, so a plain line shows on the faces. Shachi keys in the middle hold it.",
+   "force": "",
+   "model": null,
+   "noModel": "The sources name its parts but not closely enough to build from.",
+   "sources": [
+    {
+     "title": "カワカミ ユキヲ, 柱の根継ぎ",
+     "url": "https://note.com/kominkanist/n/nab9e417a716b"
+    },
+    {
+     "title": "金崎健治, Wood Joinery System, Keio University (2011)",
+     "url": "https://fab.sfc.keio.ac.jp/paper/files/2011_kanasaki.pdf"
+    }
+   ]
+  },
+  {
+   "id": "tan-hozo",
+   "ja": "短ほぞ差し",
+   "kana": "たんほぞさし",
+   "ro": "tan-hozo-sashi",
+   "en": "short tenon",
+   "group": "hozo",
+   "also": [
+    "短枘",
+    "平ほぞ",
+    "hirahozo"
+   ],
+   "use": "Posts on sills and under beams.",
+   "how": "A short flat tenon drops into a shallow mortise.",
+   "force": "Keeps the post in place. It does not resist lifting, so houses now add metal straps.",
+   "model": "tan-hozo",
+   "sources": [
+    {
+     "title": "JAANUS, hirahozo 平ほぞ",
+     "url": "https://www.aisf.or.jp/~jaanus/deta/h/hirahozo.htm"
+    },
+    {
+     "title": "永井昭夫建築設計事務所, 長ほぞ込み栓打ち",
+     "url": "https://nagai-sekkei.com/4-f190.html"
+    }
+   ]
+  },
+  {
+   "id": "naga-hozo-komisen",
+   "ja": "長ほぞ差し込栓打ち",
+   "kana": "ながほぞさしこみせんうち",
+   "ro": "naga-hozo-sashi komisen-uchi",
+   "en": "long tenon with draw pin",
+   "group": "hozo",
+   "also": [
+    "長枘",
+    "込み栓",
+    "縫栓"
+   ],
+   "use": "Posts to sills and posts to beams.",
+   "how": "A long tenon goes deep into the other timber. A square hardwood pin through both holds it.",
+   "force": "The pin resists lifting. Strength depends on the pin and on the wood behind it.",
+   "model": "naga-hozo-komisen",
+   "sources": [
+    {
+     "title": "アラキ工務店, 長ほぞ込栓打",
+     "url": "https://www.kyoto-araki.jp/kyomachiya/kigumi/hozokomi.html"
+    },
+    {
+     "title": "永井昭夫建築設計事務所, 長ほぞ込み栓打ち",
+     "url": "https://nagai-sekkei.com/4-f190.html"
+    },
+    {
+     "title": "JAANUS, sen 栓",
+     "url": "https://www.aisf.or.jp/~jaanus/deta/s/sen.htm"
+    }
+   ]
+  },
+  {
+   "id": "naga-hozo-hanasen",
+   "ja": "長ほぞ差し鼻栓打ち",
+   "kana": "ながほぞさしはなせんうち",
+   "ro": "naga-hozo-sashi hanasen-uchi",
+   "en": "through tenon with nose pin",
+   "group": "hozo",
+   "also": [
+    "鼻栓"
+   ],
+   "use": "Beams into posts, mostly in farmhouses.",
+   "how": "The tenon passes through the post and stands out on the far side. A tapered pin through that nose bears on the post.",
+   "force": "Driving the pin pulls the beam tight, and it can be tightened again later.",
+   "model": "naga-hozo-hanasen",
+   "sources": [
+    {
+     "title": "アラキ工務店, 長ほぞ鼻栓打",
+     "url": "https://www.kyoto-araki.jp/kyomachiya/kigumi/hozohana.html"
+    },
+    {
+     "title": "建築用語, 鼻栓",
+     "url": "https://kenchikuyogo.com/?page_id=8981"
+    },
+    {
+     "title": "JAANUS, sen 栓",
+     "url": "https://www.aisf.or.jp/~jaanus/deta/s/sen.htm"
+    }
+   ]
+  },
+  {
+   "id": "wari-kusabi",
+   "ja": "割り楔締めほぞ",
+   "kana": "わりくさびじめほぞ",
+   "ro": "wari-kusabi",
+   "en": "wedged through tenon",
+   "group": "hozo",
+   "also": [
+    "割楔",
+    "割りくさび"
+   ],
+   "use": "Sill corners, tie beams, lattice doors and furniture.",
+   "how": "The mortise widens towards the far side. Once the tenon is through, wedges driven into saw cuts in its end spread it to fill the space.",
+   "force": "The spread tenon cannot pull back. It is not meant to be taken apart; here the wedges come out so you can see them.",
+   "model": "wari-kusabi",
+   "sources": [
+    {
+     "title": "JAANUS, warikusabi 割楔",
+     "url": "https://www.aisf.or.jp/~jaanus/deta/w/warikusabi.htm"
+    },
+    {
+     "title": "建築用語, 割り楔",
+     "url": "https://kenchikuyogo.com/?page_id=11912"
+    },
+    {
+     "title": "下山眞司, 胴差・梁・桁の継手、通し柱との仕口",
+     "url": "https://blog.goo.ne.jp/ar-ss0107/e/302f3ee7fb3e2af9c175704715a5b953"
+    }
+   ]
+  },
+  {
+   "id": "jigoku-hozo",
+   "ja": "地獄ほぞ",
+   "kana": "じごくほぞ",
+   "ro": "jigoku-hozo",
+   "en": "blind wedged tenon",
+   "group": "hozo",
+   "also": [
+    "地獄枘",
+    "地獄楔"
+   ],
+   "use": "Hanging struts, chair arms and other places where no end grain should show.",
+   "how": "The mortise is blind and wider at the bottom. Wedges are set in the end of the tenon first. As the tenon goes home, the bottom of the mortise drives them in and the tenon spreads.",
+   "force": "It cannot be undone, and there is one chance to get it right. The name means hell tenon. Here it opens only so you can look inside.",
+   "model": "jigoku-hozo",
+   "sources": [
+    {
+     "title": "コトバンク, 地獄枘",
+     "url": "https://kotobank.jp/word/%E5%9C%B0%E7%8D%84%E6%9E%98-518664"
+    },
+    {
+     "title": "JAANUS, jigokuhozo 地獄ほぞ",
+     "url": "https://www.aisf.or.jp/~jaanus/deta/j/jigokuhozo.htm"
+    },
+    {
+     "title": "半布里工房, 地獄ほぞ",
+     "url": "https://www.haburikobo.com/knowledge/k0043.htm"
+    }
+   ]
+  },
+  {
+   "id": "ogi-hozo",
+   "ja": "扇ほぞ",
+   "kana": "おうぎほぞ",
+   "ro": "ōgi-hozo",
+   "en": "fan-shaped tenon",
+   "group": "hozo",
+   "also": [
+    "扇枘",
+    "ougihozo"
+   ],
+   "use": "The foot of corner posts, at the end of a sill.",
+   "how": "The tenon is a trapezium in plan instead of a rectangle.",
+   "force": "The shape leaves more wood at the end of the sill.",
+   "model": "ogi-hozo",
+   "uncertain": "Which way the wide end faces is not stated. Here it faces into the sill.",
+   "sources": [
+    {
+     "title": "建築用語, 扇ほぞ",
+     "url": "https://www.kentikulink.net/architectjiten/ag03/ag03_261.html"
+    },
+    {
+     "title": "JAANUS, hozo ほぞ",
+     "url": "https://www.aisf.or.jp/~jaanus/deta/h/hozo.htm"
+    }
+   ]
+  },
+  {
+   "id": "kone-hozo",
+   "ja": "小根ほぞ",
+   "kana": "こねほぞ",
+   "ro": "kone-hozo",
+   "en": "haunched tenon",
+   "group": "hozo",
+   "also": [
+    "小根枘",
+    "小根付きほぞ",
+    "konehozo"
+   ],
+   "use": "Beams to corner posts, sill corners and door frames.",
+   "how": "A full tenon beside a shorter step, the haunch. The short part leaves wood near the end of the other piece.",
+   "force": "Resists twist better than a narrow tenon alone. It is often finished with a wedge or a pin.",
+   "model": "kone-hozo",
+   "sources": [
+    {
+     "title": "JAANUS, konehozo 小根ほぞ",
+     "url": "https://www.aisf.or.jp/~jaanus/deta/k/konehozo.htm"
+    },
+    {
+     "title": "コトバンク, 小根枘",
+     "url": "https://kotobank.jp/word/%E5%B0%8F%E6%A0%B9%E6%9E%98-1319555"
+    },
+    {
+     "title": "ものつくり WBT, 小根ほぞ差し割楔締め",
+     "url": "http://monotsukuri.net/wbt/wbt_tsugite/t0601/t0601.htm"
+    }
+   ]
+  },
+  {
+   "id": "nimai-hozo",
+   "ja": "二枚ほぞ",
+   "kana": "にまいほぞ",
+   "ro": "nimai-hozo",
+   "en": "twin tenon",
+   "group": "hozo",
+   "also": [
+    "二枚枘",
+    "nimaihozo"
+   ],
+   "use": "Door rails and wide members.",
+   "how": "Two thin tenons side by side enter two mortises.",
+   "force": "Twice the glue surface, and less twist.",
+   "model": "nimai-hozo",
+   "sources": [
+    {
+     "title": "JAANUS, hozo ほぞ",
+     "url": "https://www.aisf.or.jp/~jaanus/deta/h/hozo.htm"
+    },
+    {
+     "title": "コトバンク, 枘",
+     "url": "https://kotobank.jp/word/%E6%9E%98-630221"
+    },
+    {
+     "title": "木工の継手 代表的な18種",
+     "url": "https://diy-ie.com/ch-wood-fittings-types.html"
+    }
+   ]
+  },
+  {
+   "id": "ju-hozo",
+   "ja": "重ほぞ",
+   "kana": "じゅうほぞ",
+   "ro": "jū-hozo",
+   "en": "stacked tenon",
+   "group": "hozo",
+   "also": [
+    "重枘",
+    "二重ほぞ",
+    "juuhozo"
+   ],
+   "use": "The head of a post where a beam and a purlin cross on top of it.",
+   "how": "A smaller tenon stands on a larger one. The larger holds the beam, the smaller reaches on into the purlin above. Beam and purlin are notched over each other.",
+   "force": "Ties three timbers with one post. As the wood dries the tenon can loosen.",
+   "model": "ju-hozo",
+   "sources": [
+    {
+     "title": "コトバンク, 重枘",
+     "url": "https://kotobank.jp/word/%E9%87%8D%E6%9E%98-1336430"
+    },
+    {
+     "title": "JAANUS, juuhozo 重ほぞ",
+     "url": "https://www.aisf.or.jp/~jaanus/deta/j/juuhozo.htm"
+    },
+    {
+     "title": "matsui-ikuo.jp, 折置組",
+     "url": "https://matsui-ikuo.jp/blog/%E3%80%8C%E6%8A%98%E7%BD%AE%E7%B5%84%E3%80%8D%E3%81%AE%E7%9C%9F%E5%AE%9F"
+    }
+   ]
+  },
+  {
+   "id": "eriwa-kone-hozo",
+   "ja": "襟輪小根ほぞ差し",
+   "kana": "えりわこねほぞさし",
+   "ro": "eriwa kone-hozo-sashi",
+   "en": "haunched tenon with collar",
+   "group": "hozo",
+   "also": [
+    "襟輪ほぞ"
+   ],
+   "use": "Outer corners of the sill.",
+   "how": "A haunched tenon with a shallow collar housed into the other timber.",
+   "force": "",
+   "model": null,
+   "noModel": "The sources name its parts but not closely enough to build from.",
+   "sources": [
+    {
+     "title": "建築用語, 襟輪小根ほぞ差し",
+     "url": "https://www.kentikulink.net/architectjiten/ag26/ag26_135.html"
+    },
+    {
+     "title": "JAANUS, eriwa 襟輪",
+     "url": "https://www.aisf.or.jp/~jaanus/deta/e/eriwa.htm"
+    }
+   ]
+  },
+  {
+   "id": "nagare-hozo",
+   "ja": "流れほぞ",
+   "kana": "ながれほぞ",
+   "ro": "nagare-hozo",
+   "en": "slanted tenon",
+   "group": "hozo",
+   "also": [
+    "流ほぞ",
+    "nagarehozo"
+   ],
+   "use": "The end of a beam.",
+   "how": "A tenon cut at a slant on the end of a beam. A saddle-shaped kind is called 鞍掛ほぞ.",
+   "force": "",
+   "model": null,
+   "noModel": "The sources name its parts but not closely enough to build from.",
+   "uncertain": "Only one source found.",
+   "sources": [
+    {
+     "title": "JAANUS, nagarehozo 流ほぞ",
+     "url": "https://projects.mcah.columbia.edu/jaanus/node/2243"
+    }
+   ]
+  },
+  {
+   "id": "toshi-nuki",
+   "ja": "通し貫と楔",
+   "kana": "とおしぬきとくさび",
+   "ro": "tōshi-nuki to kusabi",
+   "en": "through tie with wedges",
+   "group": "nuki",
+   "also": [
+    "貫",
+    "nuki"
+   ],
+   "use": "Walls of temples and houses, where ties run through rows of posts.",
+   "how": "The slot in the post is a little taller than the tie, so the tie passes easily. Wedges driven in from both sides then press it down.",
+   "force": "Friction and pressure on the wood let the frame lean and return. The wedges can be driven again when they loosen.",
+   "model": "toshi-nuki",
+   "sources": [
+    {
+     "title": "堀伸太, 貫を入れる",
+     "url": "https://note.com/shinta_hori/n/n5c069fd99f55"
+    },
+    {
+     "title": "下山眞司, 通称「略鎌」",
+     "url": "https://blog.goo.ne.jp/gooogami/e/c60447e99495860955f3384faa2ba21a"
+    },
+    {
+     "title": "JAANUS, kusabi 楔",
+     "url": "https://www.aisf.or.jp/~jaanus/deta/k/kusabi.htm"
+    }
+   ]
+  },
+  {
+   "id": "sage-kama",
+   "ja": "下げ鎌",
+   "kana": "さげかま",
+   "ro": "sage-kama",
+   "en": "dropped hook tenon",
+   "group": "nuki",
+   "also": [
+    "下鎌",
+    "落とし鎌",
+    "sagekama"
+   ],
+   "use": "Ties into posts, at the end of a wall.",
+   "how": "The underside of the tenon is cut like half a dovetail. It enters high, drops onto the sloping floor of the mortise, and a wedge above keeps it down.",
+   "force": "Resists a pull as long as the wedge is in.",
+   "variants": "上げ鎌 is the same joint turned over.",
+   "model": "sage-kama",
+   "sources": [
+    {
+     "title": "JAANUS, arigata aigakihozo 蟻形相欠ほぞ",
+     "url": "https://www.aisf.or.jp/~jaanus/deta/a/arigataaigakihozo.htm"
+    },
+    {
+     "title": "伝統的構法の設計法検討委員会, report 5.3 on joints (2010)",
+     "url": "http://green-arch.or.jp/dentoh/pdf/dentoh_h22_5_3.pdf"
+    }
+   ]
+  },
+  {
+   "id": "aikaki",
+   "ja": "相欠き",
+   "kana": "あいかき",
+   "ro": "aikaki",
+   "en": "cross lap",
+   "group": "cross",
+   "also": [
+    "相欠",
+    "合い欠き",
+    "aigaki",
+    "十字相欠き"
+   ],
+   "use": "Lattices, frames and crossing beams.",
+   "how": "Half the depth is cut from each piece where they cross, and one drops into the other. The faces end up level.",
+   "force": "Each piece loses half its strength at the cut. In a lattice, many crossings pressed together resist sway.",
+   "variants": "The same cut is used for corners (矩) and tees (丁字).",
+   "model": "aikaki",
+   "sources": [
+    {
+     "title": "JAANUS, aigaki 相欠",
+     "url": "https://www.aisf.or.jp/~jaanus/deta/a/aigaki.htm"
+    },
+    {
+     "title": "伝統的構法データベース, 相欠き仕口",
+     "url": "http://www.denmoku-db.jp/files/libs/210/201805241741077379.pdf"
+    },
+    {
+     "title": "suke-dachi.jp, 相欠き",
+     "url": "https://media.suke-dachi.jp/glossary/work-name/halving-joint"
+    }
+   ]
+  },
+  {
+   "id": "arigata-aikaki",
+   "ja": "蟻形相欠き",
+   "kana": "ありがたあいかき",
+   "ro": "arigata aikaki",
+   "en": "dovetail lap",
+   "group": "cross",
+   "also": [
+    "蟻形相欠き継ぎ"
+   ],
+   "use": "Tees and corners in frames.",
+   "how": "A half lap whose tongue widens like a dovetail. It drops in from above.",
+   "force": "The flare resists a sideways pull, which a plain lap does not.",
+   "model": "arigata-aikaki",
+   "sources": [
+    {
+     "title": "kagu-diy, 蟻形相欠き継ぎ",
+     "url": "https://kagu-diy.com/diy/setugo/setu3"
+    },
+    {
+     "title": "suke-dachi.jp, 相欠き",
+     "url": "https://media.suke-dachi.jp/glossary/work-name/halving-joint"
+    },
+    {
+     "title": "INFINITY, 相欠き接ぎ",
+     "url": "https://infinity00.amebaownd.com/posts/14076567"
+    }
+   ]
+  },
+  {
+   "id": "watari-ago",
+   "ja": "渡り顎",
+   "kana": "わたりあご",
+   "ro": "watari-ago",
+   "en": "cogged crossing",
+   "group": "cross",
+   "also": [
+    "渡腮",
+    "渡りあご",
+    "watariago"
+   ],
+   "use": "Roof beams on eave beams, and floor joists on girders.",
+   "how": "The lower timber has shallow notches at both edges and the upper one a wide notch below. They lock over the ridge that is left.",
+   "force": "The lower timber loses little wood, so it stays strong, and the crossing cannot slide either way. It does not resist lifting.",
+   "variants": "渡り顎蟻掛け adds a dovetail.",
+   "model": "watari-ago",
+   "sources": [
+    {
+     "title": "JAANUS, watariago 渡腮",
+     "url": "https://www.aisf.or.jp/~jaanus/deta/w/watariago.htm"
+    },
+    {
+     "title": "建築用語, 渡り顎",
+     "url": "https://kenchikuyogo.com/?page_id=11887"
+    },
+    {
+     "title": "東建コーポレーション, 顎",
+     "url": "https://www.token.co.jp/estate/useful/archipedia/word.php?jid=00015&wid=27757&wdid=01"
+    }
+   ]
+  },
+  {
+   "id": "watari-gaki",
+   "ja": "渡り欠き",
+   "kana": "わたりがき",
+   "ro": "watari-gaki",
+   "en": "notched crossing",
+   "group": "cross",
+   "also": [
+    "渡欠",
+    "watarikaki"
+   ],
+   "use": "Light joists over a beam.",
+   "how": "Only the upper timber is notched. It sits over the whole width of the lower one.",
+   "force": "The upper timber is weakened, and nothing stops it sliding along the lower one. The cogged crossing is preferred.",
+   "model": "watari-gaki",
+   "sources": [
+    {
+     "title": "建築用語, 渡り欠き",
+     "url": "https://kenchikuyogo.com/?page_id=11890"
+    },
+    {
+     "title": "建築用語, 渡り顎",
+     "url": "https://kenchikuyogo.com/?page_id=11887"
+    },
+    {
+     "title": "JAANUS, watariago 渡腮",
+     "url": "https://www.aisf.or.jp/~jaanus/deta/w/watariago.htm"
+    }
+   ]
+  },
+  {
+   "id": "neji-gumi",
+   "ja": "捻組",
+   "kana": "ねじぐみ",
+   "ro": "neji-gumi",
+   "en": "twisted crossing",
+   "group": "cross",
+   "also": [
+    "捻子組",
+    "ねじ組",
+    "nejigumi"
+   ],
+   "use": "Eave purlins that cross at the corner of a building, under the hip rafter.",
+   "how": "The meeting faces are cut on a twist, so both purlins share the load of the hip rafter.",
+   "force": "",
+   "model": null,
+   "noModel": "The twisted faces need a drawing. None of the sources read gave their angles.",
+   "sources": [
+    {
+     "title": "JAANUS, nejigumi 捻組",
+     "url": "https://www.aisf.or.jp/~jaanus/deta/n/nejigumi.htm"
+    },
+    {
+     "title": "建築用語, 捻組み",
+     "url": "https://kenchikuyogo.com/?page_id=8482"
+    },
+    {
+     "title": "平成建設大工ブログ, 捻組",
+     "url": "http://blog.heiseikensetu.co.jp/blog/carpenter/310"
+    }
+   ]
+  },
+  {
+   "id": "o-ire",
+   "ja": "大入れ",
+   "kana": "おおいれ",
+   "ro": "ōire",
+   "en": "housing",
+   "group": "ire",
+   "also": [
+    "追入れ",
+    "おいいれ",
+    "ooire"
+   ],
+   "use": "Beams into posts or girders.",
+   "how": "The whole end of the beam enters a shallow recess.",
+   "force": "The recess carries the load down. A pin or dovetail is needed against a pull.",
+   "model": "o-ire",
+   "sources": [
+    {
+     "title": "JAANUS, ooire 大入",
+     "url": "https://www.aisf.or.jp/~jaanus/deta/o/ooire.htm"
+    },
+    {
+     "title": "京町家用語集, 大入れ",
+     "url": "http://sugiitakunn.blog.shinobi.jp/%E3%81%8A/%E5%A4%A7%E5%85%A5%E3%82%8C%E3%81%A8%E3%81%AF%EF%BC%9F%EF%BC%88%E3%81%8A%E3%81%8A%E3%81%84%E3%82%8C%EF%BC%89"
+    }
+   ]
+  },
+  {
+   "id": "katagi-o-ire-hozo",
+   "ja": "傾ぎ大入れほぞ差し",
+   "kana": "かたぎおおいれほぞさし",
+   "ro": "katagi ōire hozo-sashi",
+   "en": "sloped housing with tenon",
+   "group": "ire",
+   "also": [
+    "傾木大入れ",
+    "傾き大入れ",
+    "かしぎおおいれ",
+    "kashigi ōire"
+   ],
+   "use": "Floor girders into tall posts.",
+   "how": "The shoulder of the beam slopes, so only its lower part enters the post. A tenon behind it holds the line.",
+   "force": "The sloped foot carries the full load of the beam, and the post loses little wood. Bolts or a pin are needed against a pull.",
+   "model": "katagi-o-ire-hozo",
+   "sources": [
+    {
+     "title": "建築用語, 傾き大入れ",
+     "url": "https://kenchikuyogo.com/?page_id=3357"
+    },
+    {
+     "title": "べんりや日記, 傾木大入れ短ホゾ差し",
+     "url": "https://blog.goo.ne.jp/sumaino_benriya/e/9f80c273ea50df46ca8971934e15d194"
+    },
+    {
+     "title": "下山眞司, 胴差・梁・桁の継手、通し柱との仕口",
+     "url": "https://blog.goo.ne.jp/ar-ss0107/e/302f3ee7fb3e2af9c175704715a5b953"
+    },
+    {
+     "title": "JAANUS, ooire 大入",
+     "url": "https://www.aisf.or.jp/~jaanus/deta/o/ooire.htm"
+    }
+   ]
+  },
+  {
+   "id": "ari-kake",
+   "ja": "蟻掛け",
+   "kana": "ありかけ",
+   "ro": "ari-kake",
+   "en": "lapped beam dovetail",
+   "group": "ire",
+   "also": [
+    "蟻掛",
+    "arikake"
+   ],
+   "use": "Sills and floor joists meeting the side of another timber.",
+   "how": "The upper half of the beam end laps onto a bench and ends in a dovetail. It drops in from above.",
+   "force": "Resists a pull. The other beam loses wood only from half its side.",
+   "model": "ari-kake",
+   "sources": [
+    {
+     "title": "JAANUS, arikake 蟻掛",
+     "url": "https://www.aisf.or.jp/~jaanus/deta/a/arikake.htm"
+    },
+    {
+     "title": "下山眞司, 「日本家屋構造」 仕口",
+     "url": "https://blog.goo.ne.jp/gooogami/e/ad79a30fe6b1961a31d9b88e41389b53"
+    }
+   ]
+  },
+  {
+   "id": "o-ire-ari-kake",
+   "ja": "大入れ蟻掛け",
+   "kana": "おおいれありかけ",
+   "ro": "ōire ari-kake",
+   "en": "housed beam dovetail",
+   "group": "ire",
+   "also": [
+    "大入蟻掛"
+   ],
+   "use": "Small beams into large ones.",
+   "how": "The full end of the beam enters a shallow recess, with a dovetail beyond it. It drops in from above.",
+   "force": "The recess carries the load and the dovetail resists the pull. The larger beam loses more wood.",
+   "model": "o-ire-ari-kake",
+   "sources": [
+    {
+     "title": "JAANUS, arikake 蟻掛",
+     "url": "https://www.aisf.or.jp/~jaanus/deta/a/arikake.htm"
+    },
+    {
+     "title": "伝統的構法の設計法検討委員会, report 5.3 on joints (2010)",
+     "url": "http://green-arch.or.jp/dentoh/pdf/dentoh_h22_5_3.pdf"
+    },
+    {
+     "title": "torisumi.net, プレカットの加工内容",
+     "url": "https://www.torisumi.net/news/1892/"
+    }
+   ]
+  },
+  {
+   "id": "kabuto-ari-kake",
+   "ja": "兜蟻掛け",
+   "kana": "かぶとありかけ",
+   "ro": "kabuto ari-kake",
+   "en": "helmet dovetail",
+   "group": "ire",
+   "also": [
+    "兜蟻",
+    "京呂蟻掛"
+   ],
+   "use": "Roof beams on top of an eave beam.",
+   "how": "The dovetail drops into the eave beam while the upper part of the roof beam covers it. The covered end is said to look like a helmet.",
+   "force": "Common, but the end of the roof beam is cut deeply. As it dries the dovetail loosens, so metal ties are advised.",
+   "model": "kabuto-ari-kake",
+   "sources": [
+    {
+     "title": "下山眞司, 軒桁、小屋梁の継手・仕口",
+     "url": "https://blog.goo.ne.jp/ar-ss0107/e/1ff1a890acba14695ffd70d76fc49ebb"
+    },
+    {
+     "title": "JAANUS, arikake 蟻掛",
+     "url": "https://www.aisf.or.jp/~jaanus/deta/a/arikake.htm"
+    },
+    {
+     "title": "torisumi.net, プレカットの加工内容",
+     "url": "https://www.torisumi.net/news/1892/"
+    }
+   ]
+  },
+  {
+   "id": "yose-ari",
+   "ja": "寄せ蟻",
+   "kana": "よせあり",
+   "ro": "yose-ari",
+   "en": "sliding dovetail with relief hole",
+   "group": "sashi",
+   "also": [
+    "送り蟻",
+    "okuri-ari",
+    "送り寄せ蟻",
+    "yoseari"
+   ],
+   "use": "Struts that hang a lintel, and cleats on boards.",
+   "how": "The tail goes into a wider hole beside its seat and is then slid along, under the edges of the groove.",
+   "force": "Resists a pull straight out, and shows nothing once the hole is covered.",
+   "model": "yose-ari",
+   "uncertain": "One source treats 落し蟻 as the same joint. Another describes that as a separate, drop-in dovetail.",
+   "sources": [
+    {
+     "title": "コトバンク, 寄せ蟻",
+     "url": "https://kotobank.jp/word/%E5%AF%84%E3%81%9B%E8%9F%BB-654365"
+    },
+    {
+     "title": "建築用語, 寄せ蟻",
+     "url": "https://kenchikuyogo.com/?page_id=11368"
+    },
+    {
+     "title": "半布里工房, 寄せ蟻",
+     "url": "https://www.haburikobo.com/knowledge/k0021.htm"
+    }
+   ]
+  },
+  {
+   "id": "shinosashi-ari",
+   "ja": "篠差し蟻",
+   "kana": "しのさしあり",
+   "ro": "shinosashi ari",
+   "en": "dovetail with bamboo slips",
+   "group": "sashi",
+   "also": [
+    "蟻落とし篠差し",
+    "ari-otoshi shinosashi"
+   ],
+   "use": "Struts under a veranda beam or over a lintel.",
+   "how": "The hole is as wide as the foot of the tail, so the tail goes straight in. Thin slips, shino, are then pushed in from the side to fill the space beside it.",
+   "force": "The slips act as wedges, and the tail cannot come back out until they are removed.",
+   "model": "shinosashi-ari",
+   "sources": [
+    {
+     "title": "下山眞司, 縁側、その各部の構造",
+     "url": "https://ameblo.jp/archi1217ss/entry-12901203288.html"
+    },
+    {
+     "title": "アラキ工務店, 蟻落篠差し",
+     "url": "https://www.kyoto-araki.jp/kyomachiya/kigumi/arishino.html"
+    },
+    {
+     "title": "伝統的構法の設計法検討委員会, report 5.3 on joints (2010)",
+     "url": "http://green-arch.or.jp/dentoh/pdf/dentoh_h22_5_3.pdf"
+    }
+   ]
+  },
+  {
+   "id": "sao-shachi-sashi",
+   "ja": "竿車知継ぎ（柱）",
+   "kana": "さおしゃちつぎ",
+   "ro": "sao shachi-tsugi, through a post",
+   "en": "rod through a post with shachi keys",
+   "group": "hikidokko",
+   "also": [
+    "二方差し",
+    "nihō-zashi",
+    "竿シャチ継ぎ"
+   ],
+   "use": "Two girders meeting at a tall post.",
+   "how": "A rod cut on one beam passes through the post and into a slot in the beam opposite. Shachi keys driven beside the rod draw both beams against the post.",
+   "force": "Holds the beams through the post, so they act together.",
+   "model": "sao-shachi-sashi",
+   "sources": [
+    {
+     "title": "下山眞司, 通し柱と２階床組",
+     "url": "https://blog.goo.ne.jp/gooogami/e/cdfcfeee2039ee67800b0b141508826b"
+    },
+    {
+     "title": "日本建築学会構造系論文集 79 (695), 竿車知継手",
+     "url": "https://www.jstage.jst.go.jp/article/aijs/79/695/79_93/_pdf"
+    },
+    {
+     "title": "コトバンク, 車知栓",
+     "url": "https://kotobank.jp/word/%E8%BB%8A%E7%9F%A5%E6%A0%93-2048205"
+    }
+   ]
+  },
+  {
+   "id": "yatoi-hozo-shachi",
+   "ja": "雇いほぞ車知栓継ぎ",
+   "kana": "やといほぞしゃちせんつぎ",
+   "ro": "yatoi-hozo shachisen-tsugi",
+   "en": "loose tenon with shachi keys",
+   "group": "hikidokko",
+   "also": [
+    "引独鈷",
+    "hikidokko",
+    "ひきどっこ",
+    "雇い竿シャチ継ぎ"
+   ],
+   "use": "Beams or lintels meeting at a post, when they are too short to have a rod cut on them.",
+   "how": "A separate hardwood tenon goes through the post and into both beams. Keys on each side pull them in.",
+   "force": "Draws both beams tight. It can be opened again by taking out the keys.",
+   "model": "yatoi-hozo-shachi",
+   "sources": [
+    {
+     "title": "イシモク, 雇い臍車知栓継ぎ",
+     "url": "https://suginoie.jp/report/post-1225/"
+    },
+    {
+     "title": "下山眞司, 通し柱と２階床組",
+     "url": "https://blog.goo.ne.jp/gooogami/e/cdfcfeee2039ee67800b0b141508826b"
+    },
+    {
+     "title": "金崎健治, Wood Joinery System, Keio University (2011)",
+     "url": "https://fab.sfc.keio.ac.jp/paper/files/2011_kanasaki.pdf"
+    }
+   ]
+  },
+  {
+   "id": "shiho-zashi",
+   "ja": "四方差し",
+   "kana": "しほうざし",
+   "ro": "shihō-zashi",
+   "en": "four beams into one post",
+   "group": "hikidokko",
+   "also": [
+    "三方差し",
+    "sanpō-zashi"
+   ],
+   "use": "A tall post inside a house, with girders on all four sides.",
+   "how": "Rods or tenons from the four sides pass each other at different heights. Two and three sides are called 二方差し and 三方差し.",
+   "force": "The post is cut from all sides. A post of at least 120 mm is asked for, and 135 to 150 mm is better.",
+   "model": null,
+   "noModel": "It is an arrangement of other joints, and its heights change from house to house.",
+   "sources": [
+    {
+     "title": "下山眞司, 通し柱と２階床組",
+     "url": "https://blog.goo.ne.jp/gooogami/e/cdfcfeee2039ee67800b0b141508826b"
+    },
+    {
+     "title": "下山眞司, 胴差・梁・桁の継手、通し柱との仕口",
+     "url": "https://blog.goo.ne.jp/ar-ss0107/e/302f3ee7fb3e2af9c175704715a5b953"
+    }
+   ]
+  },
+  {
+   "id": "imo-hagi",
+   "ja": "芋矧ぎ",
+   "kana": "いもはぎ",
+   "ro": "imo-hagi",
+   "en": "plain edge joint",
+   "group": "edge",
+   "also": [
+    "すり合わせ矧ぎ",
+    "平矧ぎ",
+    "surawase-hagi"
+   ],
+   "use": "Table tops and panels.",
+   "how": "Two straight edges are planed to fit and glued.",
+   "force": "All its strength is in the glue.",
+   "model": "imo-hagi",
+   "sources": [
+    {
+     "title": "kagunosato, はぎ手",
+     "url": "https://plaza.rakuten.co.jp/kagunosato/diary/201401070000/"
+    },
+    {
+     "title": "kagu-diy, 木材の基本的な継ぎ方５８個",
+     "url": "https://kagu-diy.com/diy/mokkou/setugou"
+    }
+   ]
+  },
+  {
+   "id": "aijakuri-hagi",
+   "ja": "合決り矧ぎ",
+   "kana": "あいじゃくりはぎ",
+   "ro": "aijakuri-hagi",
+   "en": "shiplap",
+   "group": "edge",
+   "also": [
+    "相欠き矧ぎ",
+    "合决",
+    "違矧"
+   ],
+   "use": "Ceilings and wall boards.",
+   "how": "Half the thickness is cut from each edge, and the edges overlap.",
+   "force": "Hides the gap when boards shrink. It holds nothing by itself.",
+   "model": "aijakuri-hagi",
+   "sources": [
+    {
+     "title": "JAANUS, hagi 矧",
+     "url": "https://www.aisf.or.jp/~jaanus/deta/h/hagi.htm"
+    },
+    {
+     "title": "kagunosato, はぎ手",
+     "url": "https://plaza.rakuten.co.jp/kagunosato/diary/201401070000/"
+    }
+   ]
+  },
+  {
+   "id": "honzane-hagi",
+   "ja": "本実矧ぎ",
+   "kana": "ほんざねはぎ",
+   "ro": "honzane-hagi",
+   "en": "tongue and groove",
+   "group": "edge",
+   "also": [
+    "本核矧ぎ",
+    "実矧",
+    "sanehagi"
+   ],
+   "use": "Floors and panels.",
+   "how": "A tongue along one edge enters a groove along the other. The tongue is about a third of the thickness.",
+   "force": "Keeps the boards level while letting them move in width.",
+   "model": "honzane-hagi",
+   "sources": [
+    {
+     "title": "JAANUS, sane 実",
+     "url": "https://www.aisf.or.jp/~jaanus/deta/s/sane.htm"
+    },
+    {
+     "title": "kagunosato, はぎ手",
+     "url": "https://plaza.rakuten.co.jp/kagunosato/diary/201401070000/"
+    },
+    {
+     "title": "kagu-diy, 本実はぎ",
+     "url": "https://kagu-diy.com/diy/setugo/setu1"
+    }
+   ]
+  },
+  {
+   "id": "yatoizane-hagi",
+   "ja": "雇い実矧ぎ",
+   "kana": "やといざねはぎ",
+   "ro": "yatoizane-hagi",
+   "en": "loose tongue",
+   "group": "edge",
+   "also": [
+    "雇い核矧ぎ",
+    "雇実矧"
+   ],
+   "use": "Panels and table tops.",
+   "how": "Both edges are grooved and a separate strip, usually hardwood, joins them.",
+   "force": "Saves the width that a cut tongue would use.",
+   "model": "yatoizane-hagi",
+   "sources": [
+    {
+     "title": "JAANUS, hagi 矧",
+     "url": "https://www.aisf.or.jp/~jaanus/deta/h/hagi.htm"
+    },
+    {
+     "title": "kagunosato, はぎ手",
+     "url": "https://plaza.rakuten.co.jp/kagunosato/diary/201401070000/"
+    },
+    {
+     "title": "半布里工房, 雇い実接ぎ",
+     "url": "https://www.haburikobo.com/knowledge/k0015.htm"
+    }
+   ]
+  },
+  {
+   "id": "arizane-hagi",
+   "ja": "蟻実矧ぎ",
+   "kana": "ありざねはぎ",
+   "ro": "arizane-hagi",
+   "en": "dovetail tongue",
+   "group": "edge",
+   "also": [
+    "蟻ざねはぎ",
+    "蟻矧ぎ"
+   ],
+   "use": "Boards that must not part without glue.",
+   "how": "The tongue is flared, so it can only slide in from the end.",
+   "force": "Resists being pulled apart.",
+   "model": "arizane-hagi",
+   "uncertain": "Only one source found, and it gives the name. The shape is taken from the name.",
+   "sources": [
+    {
+     "title": "kagu-diy, 木材の基本的な継ぎ方５８個",
+     "url": "https://kagu-diy.com/diy/mokkou/setugou"
+    }
+   ]
+  },
+  {
+   "id": "dabo-hagi",
+   "ja": "太枘矧ぎ",
+   "kana": "だぼはぎ",
+   "ro": "dabo-hagi",
+   "en": "dowelled edge joint",
+   "group": "edge",
+   "also": [
+    "ダボはぎ",
+    "駄棒矧ぎ"
+   ],
+   "use": "Table tops and case panels.",
+   "how": "Short dowels stand in matching holes in both edges.",
+   "force": "Keeps the boards in line and helps the glue.",
+   "model": "dabo-hagi",
+   "sources": [
+    {
+     "title": "kagunosato, はぎ手",
+     "url": "https://plaza.rakuten.co.jp/kagunosato/diary/201401070000/"
+    },
+    {
+     "title": "kagu-diy, 木材の基本的な継ぎ方５８個",
+     "url": "https://kagu-diy.com/diy/mokkou/setugou"
+    }
+   ]
+  },
+  {
+   "id": "chigiri-hagi",
+   "ja": "千切り矧ぎ",
+   "kana": "ちぎりはぎ",
+   "ro": "chigiri-hagi",
+   "en": "butterfly keys",
+   "group": "edge",
+   "also": [
+    "千切り",
+    "契り",
+    "蝶千切り"
+   ],
+   "use": "Wide boards, and cracks in single slabs.",
+   "how": "Small keys, narrow in the middle, are let in across the line. In a slab they stop a crack from growing.",
+   "force": "Resist opening. They are often left in view.",
+   "model": "chigiri-hagi",
+   "sources": [
+    {
+     "title": "JAANUS, chigiri 千切",
+     "url": "https://www.aisf.or.jp/~jaanus/deta/c/chigiri.htm"
+    },
+    {
+     "title": "建築用語, 千切り",
+     "url": "https://kenchikuyogo.com/?page_id=7183"
+    }
+   ]
+  },
+  {
+   "id": "honzane-hashibame",
+   "ja": "本実端嵌め",
+   "kana": "ほんざねはしばめ",
+   "ro": "honzane hashibame",
+   "en": "grooved end board",
+   "group": "end",
+   "also": [
+    "端喰",
+    "端ばめ",
+    "hashibami"
+   ],
+   "use": "Doors, table tops and shelves.",
+   "how": "A tongue along the end of the board enters a groove in a crosswise piece.",
+   "force": "Holds the board flat and covers its end grain. The board must still be free to shrink.",
+   "model": "honzane-hashibame",
+   "sources": [
+    {
+     "title": "JAANUS, hashibami 端喰",
+     "url": "https://www.aisf.or.jp/~jaanus/deta/h/hashibami.htm"
+    },
+    {
+     "title": "isamu-f, 端ばめ接ぎ",
+     "url": "https://isamu-f.com/edge-fit/"
+    },
+    {
+     "title": "INFINITY, 端ばめ接ぎ",
+     "url": "https://infinity00.amebaownd.com/posts/7076590"
+    }
+   ]
+  },
+  {
+   "id": "arigata-hashibame",
+   "ja": "蟻形端嵌め",
+   "kana": "ありがたはしばめ",
+   "ro": "arigata hashibame",
+   "en": "dovetailed end board",
+   "group": "end",
+   "also": [
+    "蟻形実端嵌"
+   ],
+   "use": "Table tops.",
+   "how": "The tongue is a dovetail, and the crosswise piece slides on from the side.",
+   "force": "Cannot be pulled off the end. In soft wood it can loosen after years.",
+   "model": "arigata-hashibame",
+   "sources": [
+    {
+     "title": "JAANUS, hashibami 端喰",
+     "url": "https://www.aisf.or.jp/~jaanus/deta/h/hashibami.htm"
+    },
+    {
+     "title": "isamu-f, 端ばめ接ぎ",
+     "url": "https://isamu-f.com/edge-fit/"
+    },
+    {
+     "title": "INFINITY, 端ばめ接ぎ",
+     "url": "https://infinity00.amebaownd.com/posts/7076590"
+    }
+   ]
+  },
+  {
+   "id": "tome-hashibame",
+   "ja": "留め端嵌め",
+   "kana": "とめはしばめ",
+   "ro": "tome hashibame",
+   "en": "mitred end board",
+   "group": "end",
+   "also": [
+    "留形端嵌め",
+    "本核留め端嵌め"
+   ],
+   "use": "Fine table tops and lids.",
+   "how": "As the grooved end board, but its ends are cut at 45 degrees, so no end grain shows at the edges.",
+   "force": "On wide boards the mitres open as the wood moves. One maker sets the limit near 300 mm.",
+   "model": "tome-hashibame",
+   "sources": [
+    {
+     "title": "木木木の工房 INFINITY, glossary",
+     "url": "https://infinity-00.com/free/glossary"
+    },
+    {
+     "title": "mishow-ww.com, 端嵌め",
+     "url": "http://mishow-ww.com/wordpress/tag/%E7%AB%AF%E5%B5%8C%E3%82%81/"
+    },
+    {
+     "title": "JAANUS, hashibami 端喰",
+     "url": "https://www.aisf.or.jp/~jaanus/deta/h/hashibami.htm"
+    }
+   ]
+  },
+  {
+   "id": "suitsuki-zan",
+   "ja": "吸付き桟",
+   "kana": "すいつきざん",
+   "ro": "suitsuki-zan",
+   "en": "sliding dovetail batten",
+   "group": "end",
+   "also": [
+    "蟻桟",
+    "吸い付き桟",
+    "suitsuki arizan"
+   ],
+   "use": "Under table tops and behind doors.",
+   "how": "A batten with a dovetailed edge slides into a groove across the board. No glue is used.",
+   "force": "Stops cupping and lets the board shrink across its width.",
+   "model": "suitsuki-zan",
+   "sources": [
+    {
+     "title": "コトバンク, 吸付桟",
+     "url": "https://kotobank.jp/word/%E5%90%B8%E4%BB%98%E6%A1%9F-2052727"
+    },
+    {
+     "title": "建築用語, 吸付き桟",
+     "url": "https://kenchikuyogo.com/?page_id=4933"
+    },
+    {
+     "title": "半布里工房, 吸い付き桟",
+     "url": "https://www.haburikobo.com/knowledge/k0017.htm"
+    },
+    {
+     "title": "JAANUS, suitsuki arizan 吸付蟻桟",
+     "url": "https://www.aisf.or.jp/~jaanus/deta/s/suitsukiarizan.htm"
+    }
+   ]
+  },
+  {
+   "id": "uchitsuke-tsugi",
+   "ja": "打付け接ぎ",
+   "kana": "うちつけつぎ",
+   "ro": "uchitsuke-tsugi",
+   "en": "butted corner",
+   "group": "plain",
+   "also": [
+    "平打ち付けつぎ"
+   ],
+   "use": "Simple boxes.",
+   "how": "One board is set against the other and nailed.",
+   "force": "Depends on the nails.",
+   "model": "uchitsuke-tsugi",
+   "sources": [
+    {
+     "title": "kagu-diy, 木材の基本的な継ぎ方５８個",
+     "url": "https://kagu-diy.com/diy/mokkou/setugou"
+    },
+    {
+     "title": "INFINITY, 包み接ぎ",
+     "url": "https://infinity00.amebaownd.com/posts/7076478"
+    }
+   ]
+  },
+  {
+   "id": "tsutsumi-tsugi",
+   "ja": "包み接ぎ",
+   "kana": "つつみつぎ",
+   "ro": "tsutsumi-tsugi",
+   "en": "rabbeted corner",
+   "group": "plain",
+   "also": [
+    "包み打付け接ぎ"
+   ],
+   "use": "Boxes and drawers.",
+   "how": "One board is cut back by the thickness of the other, and wraps its end.",
+   "force": "More surface than a plain butt, and less end grain shows.",
+   "model": "tsutsumi-tsugi",
+   "sources": [
+    {
+     "title": "INFINITY, 包み接ぎ",
+     "url": "https://infinity00.amebaownd.com/posts/7076478"
+    },
+    {
+     "title": "kagu-diy, 木材の基本的な継ぎ方５８個",
+     "url": "https://kagu-diy.com/diy/mokkou/setugou"
+    }
+   ]
+  },
+  {
+   "id": "oire-tsugi",
+   "ja": "追入れ接ぎ",
+   "kana": "おいいれつぎ",
+   "ro": "oiire-tsugi",
+   "en": "housed shelf",
+   "group": "plain",
+   "also": [
+    "大入れ接ぎ",
+    "ōire-tsugi",
+    "おおいれつぎ"
+   ],
+   "use": "Shelves and dividers.",
+   "how": "The end of one board enters a groove across the other, about a third of its thickness deep.",
+   "force": "Carries the shelf well. Only glue resists a pull.",
+   "model": "oire-tsugi",
+   "sources": [
+    {
+     "title": "INFINITY, 大入れ接ぎ",
+     "url": "https://infinity00.amebaownd.com/posts/6723319"
+    },
+    {
+     "title": "kagu-diy, 大入れ継ぎ",
+     "url": "https://kagu-diy.com/diy/setugo/setu5"
+    },
+    {
+     "title": "isamu-f, 棚板の接合",
+     "url": "https://isamu-f.com/joiningmethod-2/"
+    }
+   ]
+  },
+  {
+   "id": "katadotsuki-oire",
+   "ja": "片胴付き追入れ接ぎ",
+   "kana": "かたどうつきおいいれつぎ",
+   "ro": "kata-dōtsuki oiire-tsugi",
+   "en": "housed joint with one shoulder",
+   "group": "plain",
+   "also": [],
+   "use": "Drawers and cabinets.",
+   "how": "Half the thickness enters the groove. The other half makes a shoulder.",
+   "force": "The shoulder keeps the boards square and hides the groove on one side.",
+   "model": "katadotsuki-oire",
+   "sources": [
+    {
+     "title": "isamu-f, 片胴付き追い入れ接ぎ",
+     "url": "https://isamu-f.com/oss-dadojoint/"
+    },
+    {
+     "title": "kagu-diy, 木材の基本的な継ぎ方５８個",
+     "url": "https://kagu-diy.com/diy/mokkou/setugou"
+    }
+   ]
+  },
+  {
+   "id": "arigata-oire",
+   "ja": "蟻形追入れ接ぎ",
+   "kana": "ありがたおいいれつぎ",
+   "ro": "arigata oiire-tsugi",
+   "en": "dovetailed housing",
+   "group": "plain",
+   "also": [
+    "蟻形大入れ接ぎ"
+   ],
+   "use": "Shelves that hold the sides of a cabinet together.",
+   "how": "The groove is wider at the bottom, and the shelf slides in from the front or back.",
+   "force": "Resists a pull without glue.",
+   "variants": "片蟻 has the slope on one side only.",
+   "model": "arigata-oire",
+   "sources": [
+    {
+     "title": "kagu-diy, 大入れ継ぎ",
+     "url": "https://kagu-diy.com/diy/setugo/setu5"
+    },
+    {
+     "title": "INFINITY, 大入れ接ぎ",
+     "url": "https://infinity00.amebaownd.com/posts/6723319"
+    },
+    {
+     "title": "isamu-f, 棚板の接合",
+     "url": "https://isamu-f.com/joiningmethod-2/"
+    }
+   ]
+  },
+  {
+   "id": "sanmai-gumi",
+   "ja": "三枚組",
+   "kana": "さんまいぐみ",
+   "ro": "sanmai-gumi",
+   "en": "three-part finger joint",
+   "group": "finger",
+   "also": [
+    "三枚組接ぎ",
+    "三枚組手"
+   ],
+   "use": "Drawers.",
+   "how": "The width is divided in three. Two fingers of one board take one of the other.",
+   "force": "The fingers hold in one direction and the glue in the other.",
+   "model": "sanmai-gumi",
+   "sources": [
+    {
+     "title": "ki-kobo, 三枚・五枚・あられ組み接",
+     "url": "https://blog.goo.ne.jp/ki-kobo/e/cd23ec87efd5fd07d84191aa7c153625"
+    },
+    {
+     "title": "kiri-shimizu.com, 伝統的な仕口・組手",
+     "url": "https://www.kiri-shimizu.com/fitting/"
+    },
+    {
+     "title": "kagunosato, 組み手",
+     "url": "https://plaza.rakuten.co.jp/kagunosato/diary/201402030000/"
+    }
+   ]
+  },
+  {
+   "id": "gomai-gumi",
+   "ja": "五枚組",
+   "kana": "ごまいぐみ",
+   "ro": "gomai-gumi",
+   "en": "five-part finger joint",
+   "group": "finger",
+   "also": [
+    "五枚組接ぎ",
+    "五枚組手"
+   ],
+   "use": "The sides and tops of chests.",
+   "how": "The width is divided in five.",
+   "force": "More glue surface than three parts.",
+   "variants": "七枚組 has seven parts.",
+   "model": "gomai-gumi",
+   "sources": [
+    {
+     "title": "ki-kobo, 三枚・五枚・あられ組み接",
+     "url": "https://blog.goo.ne.jp/ki-kobo/e/cd23ec87efd5fd07d84191aa7c153625"
+    },
+    {
+     "title": "kiri-shimizu.com, 伝統的な仕口・組手",
+     "url": "https://www.kiri-shimizu.com/fitting/"
+    },
+    {
+     "title": "kagunosato, 組み手",
+     "url": "https://plaza.rakuten.co.jp/kagunosato/diary/201402030000/"
+    }
+   ]
+  },
+  {
+   "id": "kizami-gumi",
+   "ja": "刻み組",
+   "kana": "きざみぐみ",
+   "ro": "kizami-gumi",
+   "en": "fine finger joint",
+   "group": "finger",
+   "also": [
+    "石畳組",
+    "ishidatami-gumi",
+    "あられ組",
+    "arare-gumi",
+    "石垣つぎ"
+   ],
+   "use": "Boxes.",
+   "how": "Many equal fingers, each narrower than the board is thick.",
+   "force": "A large glue surface makes it strong.",
+   "model": "kizami-gumi",
+   "uncertain": "Sources disagree. One uses あられ組 for fingers wider than the board is thick. Others use all the names for the same joint.",
+   "sources": [
+    {
+     "title": "ki-kobo, 三枚・五枚・あられ組み接",
+     "url": "https://blog.goo.ne.jp/ki-kobo/e/cd23ec87efd5fd07d84191aa7c153625"
+    },
+    {
+     "title": "kagu-diy, 刻み組みつぎ",
+     "url": "https://kagu-diy.com/diy/setugo/setu9"
+    },
+    {
+     "title": "INFINITY, あられ組接ぎ",
+     "url": "https://infinity00.amebaownd.com/posts/6710992"
+    }
+   ]
+  },
+  {
+   "id": "naname-gumi",
+   "ja": "斜め組接ぎ",
+   "kana": "ななめくみつぎ",
+   "ro": "naname kumi-tsugi",
+   "en": "slanted finger joint",
+   "group": "finger",
+   "also": [],
+   "use": "Boxes and cabinets.",
+   "how": "A finger joint with a dovetail slope on every finger.",
+   "force": "The slopes make it hard to pull apart.",
+   "model": null,
+   "noModel": "The sources say the fingers slope, but not which way.",
+   "sources": [
+    {
+     "title": "斜め組接ぎ (video)",
+     "url": "https://www.youtube.com/watch?v=6HkW23143uw"
+    },
+    {
+     "title": "木工の継手と仕口 (contents page)",
+     "url": "https://wood.jp/bk/2008-2/book2008-2-1371.html"
+    }
+   ]
+  },
+  {
+   "id": "mizu-gumi",
+   "ja": "水組",
+   "kana": "みずぐみ",
+   "ro": "mizu-gumi",
+   "en": "twisted finger joint",
+   "group": "finger",
+   "also": [
+    "捻り組み接ぎ",
+    "捻じ組み",
+    "neji-gumi",
+    "水組み接ぎ"
+   ],
+   "use": "Boxes, and as a show of skill.",
+   "how": "The fingers slope whichever side you look from. The boards only go together along the diagonal of the corner, both at once.",
+   "force": "Even without glue it does not open when pulled along either board.",
+   "variants": "It is said to be named for the character 水, which the corner resembles.",
+   "model": "mizu-gumi",
+   "sources": [
+    {
+     "title": "半布里工房, ほぞ接ぎ・組接ぎ手",
+     "url": "https://www.haburikobo.com/knowledge/k0033.htm"
+    },
+    {
+     "title": "mishow-ww.com, 水組の試作",
+     "url": "http://mishow-ww.com/wordpress/woodwork/mizukumi/"
+    },
+    {
+     "title": "もかげら, 水組",
+     "url": "https://teruogarag.exblog.jp/14989569"
+    }
+   ]
+  },
+  {
+   "id": "ari-gumi",
+   "ja": "蟻組接ぎ",
+   "kana": "ありくみつぎ",
+   "ro": "ari-kumi-tsugi",
+   "en": "through dovetail",
+   "group": "arigumi",
+   "also": [
+    "蟻組み",
+    "ari-gumi"
+   ],
+   "use": "Boxes, chests and drawers.",
+   "how": "Flared tails on one board fit between pins on the other. They close in one direction only.",
+   "force": "Resists a pull even without glue.",
+   "model": "ari-gumi",
+   "sources": [
+    {
+     "title": "半布里工房, 蟻組み接ぎ",
+     "url": "https://www.haburikobo.com/knowledge/k0007.htm"
+    },
+    {
+     "title": "kiri-shimizu.com, 伝統的な仕口・組手",
+     "url": "https://www.kiri-shimizu.com/fitting/"
+    },
+    {
+     "title": "kagunosato, 組み手",
+     "url": "https://plaza.rakuten.co.jp/kagunosato/diary/201402030000/"
+    }
+   ]
+  },
+  {
+   "id": "tenbin-zashi",
+   "ja": "天秤差し",
+   "kana": "てんびんざし",
+   "ro": "tenbin-zashi",
+   "en": "dovetail with fine pins",
+   "group": "arigumi",
+   "also": [
+    "天秤指し"
+   ],
+   "use": "Fine boxes and drawers.",
+   "how": "A dovetail whose pins come almost to a point. The shape recalls the cords of a carrying pole, tenbin. It is mostly cut by hand.",
+   "force": "As the through dovetail.",
+   "model": "tenbin-zashi",
+   "sources": [
+    {
+     "title": "半布里工房, 天秤差し",
+     "url": "https://www.haburikobo.com/knowledge/k0064.htm"
+    },
+    {
+     "title": "木木木の工房 INFINITY, glossary",
+     "url": "https://infinity-00.com/free/glossary"
+    }
+   ]
+  },
+  {
+   "id": "tsutsumi-ari-gumi",
+   "ja": "包み蟻組接ぎ",
+   "kana": "つつみありくみつぎ",
+   "ro": "tsutsumi ari-kumi-tsugi",
+   "en": "half-blind dovetail",
+   "group": "arigumi",
+   "also": [
+    "包み蟻",
+    "tsutsumi arigumi"
+   ],
+   "use": "Drawer fronts.",
+   "how": "The tails stop about two thirds of the way through the front, so nothing shows from there.",
+   "force": "Resists the pull on a drawer front.",
+   "model": "tsutsumi-ari-gumi",
+   "sources": [
+    {
+     "title": "INFINITY, 包蟻",
+     "url": "https://infinity00.amebaownd.com/posts/7076280"
+    },
+    {
+     "title": "kiri-shimizu.com, 伝統的な仕口・組手",
+     "url": "https://www.kiri-shimizu.com/fitting/"
+    }
+   ]
+  },
+  {
+   "id": "kakushi-ari-gumi",
+   "ja": "隠し蟻組接ぎ",
+   "kana": "かくしありくみつぎ",
+   "ro": "kakushi ari-kumi-tsugi",
+   "en": "blind dovetail",
+   "group": "arigumi",
+   "also": [
+    "隠し蟻",
+    "kakushi arigumi"
+   ],
+   "use": "Fine cabinet work.",
+   "how": "Both boards keep a thin skin over the dovetails, so none show outside.",
+   "force": "As strong as the smaller tails allow.",
+   "model": "kakushi-ari-gumi",
+   "sources": [
+    {
+     "title": "半布里工房, 留形隠し蟻組み接ぎ",
+     "url": "https://www.haburikobo.com/knowledge/k0008.htm"
+    },
+    {
+     "title": "家具の組み方の違い",
+     "url": "https://www.coordinatekagu.jp/c/oyakudati/oyakudati_choose/kumikata"
+    },
+    {
+     "title": "kagu-diy, 木材の基本的な継ぎ方５８個",
+     "url": "https://kagu-diy.com/diy/mokkou/setugou"
+    }
+   ]
+  },
+  {
+   "id": "tomegata-kakushi-ari-gumi",
+   "ja": "留形隠し蟻組接ぎ",
+   "kana": "とめがたかくしありくみつぎ",
+   "ro": "tomegata kakushi ari-kumi-tsugi",
+   "en": "blind mitred dovetail",
+   "group": "arigumi",
+   "also": [
+    "留形隠し蟻組み"
+   ],
+   "use": "The finest boxes and cabinets.",
+   "how": "Outside there is only a mitre. Inside, dovetails hold it. The edges of the boards are mitred too.",
+   "force": "Holds like a dovetail and looks like a plain mitre.",
+   "model": "tomegata-kakushi-ari-gumi",
+   "sources": [
+    {
+     "title": "半布里工房, 留形隠し蟻組み接ぎ",
+     "url": "https://www.haburikobo.com/knowledge/k0008.htm"
+    },
+    {
+     "title": "木木木の工房 INFINITY, glossary",
+     "url": "https://infinity-00.com/free/glossary"
+    }
+   ]
+  },
+  {
+   "id": "hira-dome",
+   "ja": "平留め接ぎ",
+   "kana": "ひらどめつぎ",
+   "ro": "hiradome-tsugi",
+   "en": "plain mitre",
+   "group": "mitre",
+   "also": [
+    "留め",
+    "半留め"
+   ],
+   "use": "Picture frames and trim.",
+   "how": "Both ends are cut at 45 degrees and glued.",
+   "force": "No end grain shows, but glue on end grain is weak, so the mitre is nearly always strengthened.",
+   "model": "hira-dome",
+   "sources": [
+    {
+     "title": "JAANUS, tome 留",
+     "url": "https://www.aisf.or.jp/~jaanus/deta/t/tome.htm"
+    },
+    {
+     "title": "INFINITY, 留め接ぎ",
+     "url": "https://infinity00.amebaownd.com/posts/8669065"
+    },
+    {
+     "title": "Atelier MM, 留め継ぎ補強",
+     "url": "http://www7a.biglobe.ne.jp/~atelier_mm/j38.htm"
+    }
+   ]
+  },
+  {
+   "id": "hikikomi-dome",
+   "ja": "挽き込み留め接ぎ",
+   "kana": "ひきこみどめつぎ",
+   "ro": "hikikomi-dome-tsugi",
+   "en": "mitre with a slip",
+   "group": "mitre",
+   "also": [
+    "かんざし",
+    "kanzashi"
+   ],
+   "use": "Picture frames.",
+   "how": "After gluing, a saw cut is made across the outer corner and a thin slip is glued in.",
+   "force": "The slip crosses the mitre and gives long-grain glue surface.",
+   "model": "hikikomi-dome",
+   "sources": [
+    {
+     "title": "INFINITY, 留め接ぎ",
+     "url": "https://infinity00.amebaownd.com/posts/8669065"
+    },
+    {
+     "title": "Atelier MM, 留め継ぎ補強",
+     "url": "http://www7a.biglobe.ne.jp/~atelier_mm/j38.htm"
+    }
+   ]
+  },
+  {
+   "id": "yatoizane-dome",
+   "ja": "雇い実留め接ぎ",
+   "kana": "やといざねどめつぎ",
+   "ro": "yatoizane-dome-tsugi",
+   "en": "mitre with a loose tongue",
+   "group": "mitre",
+   "also": [
+    "雇い核留め接ぎ"
+   ],
+   "use": "Frames and box corners.",
+   "how": "A loose tongue is slid into grooves in both mitred faces from the inner side.",
+   "force": "Keeps the faces level and strengthens the glue.",
+   "model": "yatoizane-dome",
+   "sources": [
+    {
+     "title": "kagu-diy, 雇ざね留めつぎ",
+     "url": "https://kagu-diy.com/diy/setugo/setu7"
+    },
+    {
+     "title": "INFINITY, 留め接ぎ",
+     "url": "https://infinity00.amebaownd.com/posts/8669065"
+    },
+    {
+     "title": "kagunosato, 仕口",
+     "url": "https://plaza.rakuten.co.jp/kagunosato/diary/201401240000/"
+    }
+   ]
+  },
+  {
+   "id": "chigiri-dome",
+   "ja": "千切り留め接ぎ",
+   "kana": "ちぎりどめつぎ",
+   "ro": "chigiri-dome-tsugi",
+   "en": "mitre with a butterfly key",
+   "group": "mitre",
+   "also": [
+    "蟻形千切り留め接ぎ"
+   ],
+   "use": "Frames and flat trim.",
+   "how": "A butterfly key is let in across the mitre.",
+   "force": "The key resists opening.",
+   "model": "chigiri-dome",
+   "sources": [
+    {
+     "title": "kagu-diy, 木材の基本的な継ぎ方５８個",
+     "url": "https://kagu-diy.com/diy/mokkou/setugou"
+    },
+    {
+     "title": "木工の継手と仕口 (contents page)",
+     "url": "https://wood.jp/bk/2008-2/book2008-2-1371.html"
+    }
+   ]
+  },
+  {
+   "id": "tomegata-aikaki",
+   "ja": "留形相欠き",
+   "kana": "とめがたあいかき",
+   "ro": "tomegata aikaki",
+   "en": "mitred half lap",
+   "group": "mitre",
+   "also": [
+    "大留",
+    "oodome",
+    "留め相欠き継ぎ"
+   ],
+   "use": "Trim and light frames.",
+   "how": "A mitre shows on the front. Behind it the pieces overlap by half their thickness.",
+   "force": "The lap gives the glue a good surface.",
+   "model": "tomegata-aikaki",
+   "uncertain": "大留 also names a different joint, a mitre with crossed loose tongues.",
+   "sources": [
+    {
+     "title": "JAANUS, tome 留",
+     "url": "https://www.aisf.or.jp/~jaanus/deta/t/tome.htm"
+    },
+    {
+     "title": "kagu-diy, 木材の基本的な継ぎ方５８個",
+     "url": "https://kagu-diy.com/diy/mokkou/setugou"
+    }
+   ]
+  },
+  {
+   "id": "tomegata-sanmai",
+   "ja": "留形三枚接ぎ",
+   "kana": "とめがたさんまいつぎ",
+   "ro": "tomegata sanmai-tsugi",
+   "en": "mitred bridle joint",
+   "group": "mitre",
+   "also": [
+    "留三枚ほぞ"
+   ],
+   "use": "Door and mirror frames.",
+   "how": "Both faces are mitred. Between them a tongue on one piece fills a slot in the other.",
+   "force": "Two large glue faces make it far stronger than a plain mitre.",
+   "model": "tomegata-sanmai",
+   "uncertain": "JAANUS describes the kind whose tongue is hidden. The sources only name the open kind shown here.",
+   "sources": [
+    {
+     "title": "kagu-diy, 木材の基本的な継ぎ方５８個",
+     "url": "https://kagu-diy.com/diy/mokkou/setugou"
+    },
+    {
+     "title": "JAANUS, tome 留",
+     "url": "https://www.aisf.or.jp/~jaanus/deta/t/tome.htm"
+    }
+   ]
+  },
+  {
+   "id": "ari-dome",
+   "ja": "蟻留",
+   "kana": "ありどめ",
+   "ro": "aridome",
+   "en": "mitred housed dovetail",
+   "group": "mitre",
+   "also": [],
+   "use": "The front rail of an alcove, and other flat timber.",
+   "how": "A housed dovetail whose front corner and top edge are mitred, so that the groove does not show.",
+   "force": "",
+   "model": null,
+   "noModel": "The sources name its parts but not closely enough to build from.",
+   "uncertain": "Only one source found.",
+   "sources": [
+    {
+     "title": "JAANUS, aridome 蟻留",
+     "url": "https://www.aisf.or.jp/~jaanus/deta/a/aridome.htm"
+    }
+   ]
+  },
+  {
+   "id": "hako-dome",
+   "ja": "箱留",
+   "kana": "はこどめ",
+   "ro": "hakodome",
+   "en": "box mitre",
+   "group": "mitre",
+   "also": [],
+   "use": "Trim and furniture.",
+   "how": "A mitred corner with a rabbeted tenon inside.",
+   "force": "",
+   "model": null,
+   "noModel": "The sources name its parts but not closely enough to build from.",
+   "uncertain": "Only one source found.",
+   "sources": [
+    {
+     "title": "JAANUS, tome 留",
+     "url": "https://www.aisf.or.jp/~jaanus/deta/t/tome.htm"
+    }
+   ]
+  },
+  {
+   "id": "shachi-dome",
+   "ja": "車知留め",
+   "kana": "しゃちどめ",
+   "ro": "shachi-dome",
+   "en": "mitre with shachi keys",
+   "group": "mitre",
+   "also": [],
+   "use": "Table frames.",
+   "how": "Slanted channels cross the mitre, and shachi keys driven into them pull it closed along its whole length.",
+   "force": "Draws tight without clamps.",
+   "model": null,
+   "noModel": "The two makers cut the channels in different ways.",
+   "sources": [
+    {
+     "title": "工房通信 悠悠, 車知栓による三方留",
+     "url": "https://koubou-yuh.com/blog/?p=10214"
+    },
+    {
+     "title": "車知留をやってみた",
+     "url": "https://macaron.makiwarist.tokyo/2022/03/28/1089/"
+    }
+   ]
+  },
+  {
+   "id": "sanpo-dome",
+   "ja": "三方留め",
+   "kana": "さんぽうどめ",
+   "ro": "sanpō-dome",
+   "en": "three-way mitre",
+   "group": "mitre",
+   "also": [
+    "三方留"
+   ],
+   "use": "The corners of low tables and stands.",
+   "how": "Two rails and a leg meet in one point with mitres on every face, so no end grain shows. Tongues and a tenon inside hold them.",
+   "force": "Handsome, but little wood is left inside. The leg must not be pushed outwards.",
+   "model": "sanpo-dome",
+   "uncertain": "Makers arrange the inside differently. The tongue and tenon here are one simple way.",
+   "sources": [
+    {
+     "title": "工房通信 悠悠, 車知栓による三方留",
+     "url": "https://koubou-yuh.com/blog/?p=10214"
+    },
+    {
+     "title": "mishow-ww.com, 三方留めの練習",
+     "url": "http://mishow-ww.com/wordpress/woodwork/sanpoudome/"
+    }
+   ]
+  },
+  {
+   "id": "sanmai-tsugi",
+   "ja": "三枚接ぎ",
+   "kana": "さんまいつぎ",
+   "ro": "sanmai-tsugi",
+   "en": "bridle joint",
+   "group": "kamachi",
+   "also": [
+    "三枚ほぞ",
+    "三枚継ぎ"
+   ],
+   "use": "Frames.",
+   "how": "The thickness is divided in three. One piece keeps the middle and the other the two outsides.",
+   "force": "Two wide glue faces. Easy to cut.",
+   "model": "sanmai-tsugi",
+   "sources": [
+    {
+     "title": "木工の継手 代表的な18種",
+     "url": "https://diy-ie.com/ch-wood-fittings-types.html"
+    },
+    {
+     "title": "kagu-diy, 木材の基本的な継ぎ方５８個",
+     "url": "https://kagu-diy.com/diy/mokkou/setugou"
+    }
+   ]
+  },
+  {
+   "id": "men-goshi",
+   "ja": "面腰",
+   "kana": "めんごし",
+   "ro": "mengoshi",
+   "en": "mitred moulding at a joint",
+   "group": "kamachi",
+   "also": [],
+   "use": "Door and screen frames.",
+   "how": "Where the rail meets the stile, only the moulded edge is mitred, so the moulding turns the corner without a break.",
+   "force": "",
+   "model": null,
+   "noModel": "Its shape depends on the moulding, and the sources give none in detail.",
+   "sources": [
+    {
+     "title": "furusu.jp, 面腰という仕口",
+     "url": "https://furusu.jp/blog/archives/317"
+    },
+    {
+     "title": "工房通信 悠悠, 面腰・蛇口",
+     "url": "https://koubou-yuh.com/blog/?p=7638"
+    }
+   ]
+  },
+  {
+   "id": "uma-nori",
+   "ja": "馬乗り",
+   "kana": "うまのり",
+   "ro": "umanori",
+   "en": "coped moulding at a joint",
+   "group": "kamachi",
+   "also": [
+    "蛇口",
+    "jaguchi"
+   ],
+   "use": "Door frames made by machine.",
+   "how": "The shoulder of the rail is cut to the reverse of the moulding and rides over it.",
+   "force": "",
+   "model": null,
+   "noModel": "Its shape depends on the moulding, and the sources give none in detail.",
+   "sources": [
+    {
+     "title": "工房通信 悠悠, 蛇口（馬乗り）",
+     "url": "https://koubou-yuh.com/blog/?p=5762"
+    },
+    {
+     "title": "工房通信 悠悠, 面腰・蛇口",
+     "url": "https://koubou-yuh.com/blog/?p=7638"
+    }
+   ]
+  },
+  {
+   "id": "kumiko-aikaki",
+   "ja": "組子の相欠き",
+   "kana": "くみこのあいかき",
+   "ro": "kumiko no aikaki",
+   "en": "lattice half laps",
+   "group": "ji",
+   "also": [
+    "合欠き",
+    "格子組"
+   ],
+   "use": "Paper screens and transoms.",
+   "how": "Every strip is cut halfway through at each crossing. One set lies below and the other drops onto it.",
+   "force": "Many small tight laps make a stiff panel.",
+   "model": "kumiko-aikaki",
+   "sources": [
+    {
+     "title": "茨城県工業技術センター研究報告 14, 建具組子",
+     "url": "https://www.itic.pref.ibaraki.jp/publication/doc/research/s60/N14P09.pdf"
+    },
+    {
+     "title": "徹釣の隠し部屋, 組子の基本",
+     "url": "https://www.tettyou.com/%E6%89%8B%E5%B7%A5%E8%8A%B8/%E7%B5%84%E5%AD%90%E7%B4%B0%E5%B7%A5/%E5%9F%BA%E6%9C%AC/"
+    }
+   ]
+  },
+  {
+   "id": "mitsu-kude",
+   "ja": "三つ組手",
+   "kana": "みつくで",
+   "ro": "mitsu-kude",
+   "en": "three-way crossing",
+   "group": "ji",
+   "also": [
+    "三ツ組手",
+    "三組手",
+    "mitsukude"
+   ],
+   "use": "The base of patterns such as the hemp leaf.",
+   "how": "Three strips cross in one point at 60 degrees. Each keeps a third of its depth: one at the bottom, one in the middle, one at the top.",
+   "force": "Each strip is thin at the crossing until all three are in place.",
+   "model": "mitsu-kude",
+   "sources": [
+    {
+     "title": "茨城県工業技術センター研究報告 14, 建具組子",
+     "url": "https://www.itic.pref.ibaraki.jp/publication/doc/research/s60/N14P09.pdf"
+    },
+    {
+     "title": "竹中大工道具館, 木組みの小宇宙 (Kobecco)",
+     "url": "https://kobecco.hpg.co.jp/81176/"
+    },
+    {
+     "title": "組子の製作工程",
+     "url": "https://shokunin.site/volume/kumiko/process"
+    }
+   ]
+  },
+  {
+   "id": "yotsu-kude",
+   "ja": "四つ組手",
+   "kana": "よつくで",
+   "ro": "yotsu-kude",
+   "en": "four-way crossing",
+   "group": "ji",
+   "also": [
+    "四ツ組手"
+   ],
+   "use": "The hardest of the usual screens.",
+   "how": "Four strips cross in one point, and each keeps a quarter of its depth.",
+   "force": "The thin parts chip and break easily.",
+   "model": null,
+   "noModel": "The source gives the depths but not the angles or the order.",
+   "uncertain": "Only one source found.",
+   "sources": [
+    {
+     "title": "茨城県工業技術センター研究報告 14, 建具組子",
+     "url": "https://www.itic.pref.ibaraki.jp/publication/doc/research/s60/N14P09.pdf"
+    }
+   ]
+  },
+  {
+   "id": "jigoku-gumi",
+   "ja": "地獄組",
+   "kana": "じごくぐみ",
+   "ro": "jigoku-gumi",
+   "en": "woven lattice",
+   "group": "ji",
+   "also": [
+    "網代組",
+    "千鳥格子",
+    "捩子組"
+   ],
+   "use": "Screens and doors.",
+   "how": "The notches face up and down in turn, so the strips are woven like cloth. To do this the strips are bent while the last ones are passed through.",
+   "force": "Both faces move alike, so it stays flat. It cannot be taken apart without harm.",
+   "model": null,
+   "noModel": "It only goes together by bending the strips. A model of stiff pieces would be false.",
+   "sources": [
+    {
+     "title": "tategucafe, 地獄組",
+     "url": "https://tategucafe.exblog.jp/37899235/"
+    },
+    {
+     "title": "白石建具店, 地獄組",
+     "url": "https://shiraishi-tategu.com/work/6507.html"
+    }
+   ]
+  },
+  {
+   "id": "asa-no-ha",
+   "ja": "麻の葉",
+   "kana": "あさのは",
+   "ro": "asa-no-ha",
+   "en": "hemp-leaf infill",
+   "group": "ji",
+   "also": [
+    "葉組み"
+   ],
+   "use": "Decorative screens.",
+   "how": "Small pieces with ends planed to 30 degrees, called leaves, are fitted into the triangles of a three-way lattice.",
+   "force": "The leaves brace the lattice. Rice glue holds them.",
+   "model": null,
+   "noModel": "Not modelled. The base lattice is shown at three-way crossing.",
+   "sources": [
+    {
+     "title": "竹中大工道具館, 木組みの小宇宙 (Kobecco)",
+     "url": "https://kobecco.hpg.co.jp/81176/"
+    },
+    {
+     "title": "阿部興業, 麻の葉",
+     "url": "https://www.abekogyo.co.jp/news/blog/kumikoasanoha/"
+    },
+    {
+     "title": "組子の製作工程",
+     "url": "https://shokunin.site/volume/kumiko/process"
+    }
+   ]
+  },
+  {
+   "id": "komisen",
+   "ja": "込栓",
+   "kana": "こみせん",
+   "ro": "komisen",
+   "en": "draw pin",
+   "group": "pins",
+   "also": [
+    "込み栓",
+    "縫栓"
+   ],
+   "use": "Through a tenon and its mortise.",
+   "how": "A square hardwood pin, usually oak or zelkova.",
+   "force": "Works in shear, across its own grain.",
+   "model": "naga-hozo-komisen",
+   "shownIn": "naga-hozo-komisen",
+   "sources": [
+    {
+     "title": "JAANUS, sen 栓",
+     "url": "https://www.aisf.or.jp/~jaanus/deta/s/sen.htm"
+    },
+    {
+     "title": "アラキ工務店, 長ほぞ込栓打",
+     "url": "https://www.kyoto-araki.jp/kyomachiya/kigumi/hozokomi.html"
+    }
+   ]
+  },
+  {
+   "id": "hanasen",
+   "ja": "鼻栓",
+   "kana": "はなせん",
+   "ro": "hanasen",
+   "en": "nose pin",
+   "group": "pins",
+   "also": [],
+   "use": "Through the end of a tenon that stands out behind a post.",
+   "how": "Usually a flat pin that widens like a wedge, so it tightens as it is driven.",
+   "force": "",
+   "model": "naga-hozo-hanasen",
+   "shownIn": "naga-hozo-hanasen",
+   "sources": [
+    {
+     "title": "建築用語, 鼻栓",
+     "url": "https://kenchikuyogo.com/?page_id=8981"
+    },
+    {
+     "title": "アラキ工務店, 長ほぞ鼻栓打",
+     "url": "https://www.kyoto-araki.jp/kyomachiya/kigumi/hozohana.html"
+    }
+   ]
+  },
+  {
+   "id": "daisen",
+   "ja": "大栓",
+   "kana": "だいせん",
+   "ro": "daisen",
+   "en": "large pin",
+   "group": "pins",
+   "also": [],
+   "use": "The two pins of the hooked scarf.",
+   "how": "Driven through from the side at the quarter points of the joint.",
+   "force": "",
+   "model": "okkake-daisen-tsugi",
+   "shownIn": "okkake-daisen-tsugi",
+   "sources": [
+    {
+     "title": "ものつくり WBT, 追掛大栓継ぎ",
+     "url": "http://www.monotsukuri.net/wbt/wbt_tsugite/t0826/t0826.htm"
+    },
+    {
+     "title": "アラキ工務店, 追掛大栓継",
+     "url": "https://www.kyoto-araki.jp/kyomachiya/kigumi/okkake.html"
+    }
+   ]
+  },
+  {
+   "id": "shachi-sen",
+   "ja": "車知栓",
+   "kana": "しゃちせん",
+   "ro": "shachisen",
+   "en": "drawing key",
+   "group": "pins",
+   "also": [
+    "車知",
+    "鯱",
+    "シャチ",
+    "shachi"
+   ],
+   "use": "Beside a rod or loose tenon.",
+   "how": "A thin, long hardwood key driven at a slant across the joint line. As it goes in it pulls the two pieces together.",
+   "force": "",
+   "model": "sao-shachi-tsugi",
+   "shownIn": "sao-shachi-tsugi",
+   "sources": [
+    {
+     "title": "JAANUS, shachi 車知",
+     "url": "https://www.aisf.or.jp/~jaanus/deta/s/shachi2.htm"
+    },
+    {
+     "title": "コトバンク, 車知栓",
+     "url": "https://kotobank.jp/word/%E8%BB%8A%E7%9F%A5%E6%A0%93-2048205"
+    },
+    {
+     "title": "京町家net, 栓、車知、楔",
+     "url": "http://www.kyomachiya.net/library/yogo/sen.html"
+    }
+   ]
+  },
+  {
+   "id": "kusabi",
+   "ja": "楔",
+   "kana": "くさび",
+   "ro": "kusabi",
+   "en": "wedge",
+   "group": "wedge",
+   "also": [
+    "くさび"
+   ],
+   "use": "Above ties in posts, and in the ends of tenons.",
+   "how": "A tapered piece that presses harder the further it is driven.",
+   "force": "",
+   "model": "toshi-nuki",
+   "shownIn": "toshi-nuki",
+   "sources": [
+    {
+     "title": "JAANUS, kusabi 楔",
+     "url": "https://www.aisf.or.jp/~jaanus/deta/k/kusabi.htm"
+    },
+    {
+     "title": "堀伸太, 貫を入れる",
+     "url": "https://note.com/shinta_hori/n/n5c069fd99f55"
+    }
+   ]
+  },
+  {
+   "id": "shino",
+   "ja": "篠",
+   "kana": "しの",
+   "ro": "shino",
+   "en": "slip",
+   "group": "wedge",
+   "also": [],
+   "use": "Beside a dropped dovetail.",
+   "how": "A thin slip of bamboo or hardwood pushed in from the side.",
+   "force": "",
+   "model": "shinosashi-ari",
+   "shownIn": "shinosashi-ari",
+   "sources": [
+    {
+     "title": "下山眞司, 縁側、その各部の構造",
+     "url": "https://ameblo.jp/archi1217ss/entry-12901203288.html"
+    },
+    {
+     "title": "アラキ工務店, 蟻落篠差し",
+     "url": "https://www.kyoto-araki.jp/kyomachiya/kigumi/arishino.html"
+    }
+   ]
+  },
+  {
+   "id": "dabo",
+   "ja": "太枘",
+   "kana": "だぼ",
+   "ro": "dabo",
+   "en": "loose tenon or dowel",
+   "group": "wedge",
+   "also": [
+    "ダボ",
+    "駄棒"
+   ],
+   "use": "Between two faces that would slide.",
+   "how": "A short hardwood piece, about 15 to 30 mm square in building work, set half in each timber.",
+   "force": "",
+   "model": "daimochi-tsugi",
+   "shownIn": "daimochi-tsugi",
+   "sources": [
+    {
+     "title": "コトバンク, 太枘",
+     "url": "https://kotobank.jp/word/%E5%A4%AA%E6%9E%98-562614"
+    },
+    {
+     "title": "建築用語, 太ほぞ",
+     "url": "https://kenchikuyogo.com/?page_id=6466"
+    }
+   ]
+  }
+ ]
+}

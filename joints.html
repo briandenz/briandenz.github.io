@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Japanese wood joints</title>
+<meta name="description" content="A list of Japanese wood joints. Turn them, open them, look inside.">
+<link rel="stylesheet" href="joints/style.css">
+<link rel="preload" href="joints/data.json" as="fetch" crossorigin>
+</head>
+<body>
+
+<canvas id="view" tabindex="0" role="application"></canvas>
+
+<header>
+<a href="./" aria-label="Back to the home page">←</a>
+<button id="list" type="button" aria-expanded="false" aria-controls="tree">all joints</button>
+</header>
+
+<nav id="tree" aria-label="Joints">
+<h1>Japanese wood joints</h1>
+<input id="find" type="search" placeholder="search" aria-label="Search by name, meaning or use" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false">
+<p id="none" role="status"></p>
+<div id="branches"></div>
+</nav>
+
+<main>
+<div id="space"></div>
+<div id="pull">
+<input id="open" type="range" min="0" max="1000" value="0" aria-label="Open the joint">
+<p id="hint" aria-hidden="true">pull to open</p>
+</div>
+<p id="nomodel"></p>
+<article id="text" aria-live="polite"></article>
+</main>
+
+<noscript><p style="position:relative;max-width:34em;margin:6em auto;padding:0 1em">This page needs JavaScript. The whole list, with its sources, can be read in <a href="joints/data.json">data.json</a>.</p></noscript>
+<script type="module" src="joints/app.js"></script>
+</body>
+</html>

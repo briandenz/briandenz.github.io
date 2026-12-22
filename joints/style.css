@@ -1,0 +1,92 @@
+:root { --paper: #fdfcfa; --ink: #1a1815; --soft: #6f6a63; --line: #dcd8d1; color-scheme: light; }
+* { box-sizing: border-box; }
+html { background: var(--paper); }
+body { margin: 0; color: var(--ink); font: 16px/1.5 "Times New Roman", Times, "Hiragino Mincho ProN", "Yu Mincho", "Noto Serif CJK JP", "Noto Serif JP", serif; }
+a { color: inherit; text-underline-offset: .2em; text-decoration-thickness: 1px; }
+h1, h2, p, ul { margin: 0; padding: 0; font-size: inherit; font-weight: normal; }
+ul { list-style: none; }
+button, input { font: inherit; color: inherit; background: none; border: 0; border-radius: 0; padding: 0; margin: 0; }
+button, summary { cursor: pointer; }
+:focus-visible { outline: 1px solid var(--ink); outline-offset: 3px; }
+#view { position: fixed; inset: 0; width: 100%; height: 100%; touch-action: none; cursor: grab; outline-offset: -6px; opacity: 0; transition: opacity .5s; }
+#view.on { opacity: 1; }
+#view.held { cursor: grabbing; }
+header { position: fixed; z-index: 3; top: 1.2em; left: 1.5em; }
+header a { text-decoration: none; display: inline-block; padding: .3em .5em .3em 0; }
+#list { display: none; }
+
+/* the tree */
+#tree { position: fixed; z-index: 2; top: 0; left: 0; bottom: 0; width: 23em; padding: 4.2em 1em 2em 1.5em; overflow-y: auto; scrollbar-width: thin; scrollbar-color: var(--line) transparent; pointer-events: auto; }
+#find { width: 15em; max-width: 100%; padding: .35em 0; border-bottom: 1px solid var(--line); margin: 1em 0 1.1em; outline: none; appearance: none; -webkit-appearance: none; }
+#find::placeholder { color: var(--soft); opacity: 1; }
+#find:focus { border-color: var(--ink); }
+#find::-webkit-search-cancel-button { display: none; }
+#none { color: var(--soft); }
+#none:empty { display: none; }
+details > summary { list-style: none; padding: .22em 0; }
+summary::-webkit-details-marker { display: none; }
+summary .en, li .en { color: var(--soft); font-size: .84em; margin-left: .5em; }
+#branches { font-size: .94em; }
+details details, details ul { margin-left: .3em; padding-left: 1em; border-left: 1px solid var(--line); }
+details details > summary { padding: .18em 0; }
+li a { display: block; text-decoration: none; padding: .18em 0; line-height: 1.35; position: relative; }
+li a:hover, summary:hover { text-decoration: underline; text-decoration-color: var(--line); }
+li a[aria-current]::before { content: ""; position: absolute; left: calc(-1em - 1px); top: .2em; bottom: .2em; width: 1px; background: var(--ink); }
+
+/* one joint */
+main { pointer-events: none; }
+main a, main summary, #pull input, #text { pointer-events: auto; }
+#pull { position: fixed; z-index: 1; left: 23em; right: 21em; bottom: 2.6em; text-align: center; }
+#open { appearance: none; -webkit-appearance: none; width: min(17em, 70%); height: 44px; cursor: grab; touch-action: none; outline: none; }
+#open:active { cursor: grabbing; }
+#open::-webkit-slider-runnable-track { height: 1px; background: var(--soft); }
+#open::-moz-range-track { height: 1px; background: var(--soft); }
+#open::-webkit-slider-thumb { -webkit-appearance: none; width: 19px; height: 19px; margin-top: -9px; border-radius: 50%; border: 0; background: var(--ink); }
+#open::-moz-range-thumb { width: 19px; height: 19px; border-radius: 50%; border: 0; background: var(--ink); }
+#open:focus-visible::-webkit-slider-thumb { outline: 1px solid var(--ink); outline-offset: 4px; }
+#open:focus-visible::-moz-range-thumb { outline: 1px solid var(--ink); outline-offset: 4px; }
+#hint { color: var(--soft); font-size: .84em; line-height: 1; transition: opacity .8s; }
+.used #hint { opacity: 0; }
+#text { position: fixed; z-index: 1; right: 0; bottom: 0; width: 20em; max-height: 100%; overflow-y: auto; padding: 2em 2em 2.4em 0; scrollbar-width: none; }
+#text h2 { font-size: 1.75em; line-height: 1.3; }
+#text .ro { margin-bottom: .1em; }
+#text .en { color: var(--soft); margin-bottom: 1em; }
+#text p + p.b { margin-top: .6em; }
+#text .small, #text details { color: var(--soft); font-size: .84em; margin-top: 1em; }
+#text details li { padding: .15em 0; line-height: 1.35; }
+#text details ul { margin: .2em 0 .8em; }
+#nomodel { position: fixed; z-index: 1; left: 23em; right: 21em; top: 42%; text-align: center; color: var(--soft); padding: 0 1em; }
+#nomodel:empty, .nomodel #pull { display: none; }
+#text nav { display: none; }
+
+/* without WebGL the page is a tree and text */
+.flat #view, .flat #pull { display: none; }
+
+@media (max-width: 1099px) and (min-width: 761px) {
+  #tree { width: 17em; } #find { width: 13em; }
+  #pull, #nomodel { left: 17em; right: 0; bottom: auto; top: 58vh; }
+  #nomodel { top: 32vh; }
+  #text { left: 19em; width: auto; right: 0; top: calc(58vh + 5em); padding: 0 2em 2em 0; max-width: 34em; }
+}
+@media (max-width: 760px) {
+  #view { position: absolute; height: 62svh; -webkit-mask: linear-gradient(#000 90%, transparent); mask: linear-gradient(#000 90%, transparent); }
+  header { position: absolute; left: 0; right: 0; top: 0; padding: .7em 1.1em; display: flex; justify-content: space-between; align-items: center; pointer-events: none; }
+  header a, #list { pointer-events: auto; min-height: 44px; min-width: 44px; display: flex; align-items: center; padding: 0; }
+  #list { justify-content: flex-end; text-decoration: underline; text-underline-offset: .2em; text-decoration-thickness: 1px; }
+  #tree { display: none; width: auto; right: 0; background: var(--paper); padding: 4.6em 1.2em 3em; }
+  .listing #tree { display: block; }
+  .listing header { position: fixed; background: var(--paper); }
+  .listing, .listing body { overflow: hidden; }
+  #find { width: 100%; }
+  details > summary, details details > summary, li a { padding: .5em 0; }
+  main { position: relative; }
+  #space { height: 60svh; }
+  #pull { position: relative; left: 0; right: 0; bottom: 0; }
+  #open { width: 72%; }
+  #nomodel { position: absolute; left: 0; right: 0; top: 24svh; padding: 0 2em; }
+  #text { position: static; width: auto; max-width: 34em; margin: 0 auto; padding: 1.4em 1.2em 3em; max-height: none; }
+  .nomodel #space { height: 44svh; } .flat #space { height: 5em; } .flat #nomodel { position: static; padding: 0 1.2em; text-align: left; }
+  #text nav { display: flex; justify-content: space-between; gap: 2em; margin-top: 2em; }
+  #text nav a { padding: .6em 0; }
+}
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
