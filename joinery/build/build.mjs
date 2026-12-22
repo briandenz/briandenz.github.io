@@ -1,6 +1,6 @@
 // Builds joinery/models/*.json from the model files of each tradition and tests every joint. Any failure stops the build.
 import fs from 'node:fs'; import path from 'node:path'; import { fileURLToPath } from 'node:url';
-import { meshOf, fromMesh, Manifold } from './solid.mjs';
+import { meshOf, fromMesh, isOpen } from './solid.mjs';
 import japanese from './japanese.mjs'; import american from './american.mjs';
 const models = { ...japanese, ...american };
 if (Object.keys(models).length !== Object.keys(japanese).length + Object.keys(american).length) throw new Error('an id is used twice');
@@ -21,9 +21,7 @@ for (const [id, j] of Object.entries(models)) {
     const m = meshOf(parts.length === 1 ? parts[0] : s); mesh[p] = m;
     if (pc.warp) { m.pos1 = Float64Array.from(m.pos); for (let i = 0; i < m.pos.length; i += 3) { const v = [m.pos[i], m.pos[i + 1], m.pos[i + 2]]; pc.warp(v, 1); m.pos1.set(v, i); } }
     // closed: every edge is used once in each direction (vertices joined by position)
-    const key = i => [0, 1, 2].map(k => m.pos[i * 3 + k].toFixed(4)).join(), E = new Map();
-    for (let i = 0; i < m.tri.length; i += 3) for (let k = 0; k < 3; k++) { const a = key(m.tri[i + k]), b = key(m.tri[i + (k + 1) % 3]); if (a === b) continue; E.set(a + '|' + b, (E.get(a + '|' + b) || 0) + 1); }
-    for (const [e, n] of E) { const [a, b] = e.split('|'); if ((E.get(b + '|' + a) || 0) !== n) { err.push(`${p}: surface is open`); break; } }
+    if (isOpen(m)) err.push(`${p}: surface is open`);
   }
   if (Object.keys(mesh).length !== ids.length) { bad++; report.push([id, err]); continue; }
   const cache = {};

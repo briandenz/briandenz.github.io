@@ -1,7 +1,7 @@
 // Small set of helpers over Manifold. Units are millimetres. y is up.
 import Module from 'manifold-3d';
 const wasm = await Module(); wasm.setup();
-export const { Manifold, CrossSection, Mesh } = wasm;
+export const { Manifold, CrossSection, Mesh, triangulate } = wasm;
 
 export const box = (x0, x1, y0, y1, z0, z1) =>
   Manifold.cube([x1 - x0, y1 - y0, z1 - z0]).translate([x0, y0, z0]);
@@ -45,4 +45,11 @@ export const meshOf = m => {
 export const fromMesh = (pos, tri) => {
   const m = new Mesh({ numProp: 3, vertProperties: Float32Array.from(pos), triVerts: Uint32Array.from(tri) });
   m.merge(); return new Manifold(m);
+};
+// True when the surface has a hole: some edge is not used once in each direction (corners are joined by position).
+export const isOpen = m => {
+  const key = i => [0, 1, 2].map(k => m.pos[i * 3 + k].toFixed(4)).join(), E = new Map();
+  for (let i = 0; i < m.tri.length; i += 3) for (let k = 0; k < 3; k++) { const a = key(m.tri[i + k]), b = key(m.tri[i + (k + 1) % 3]); if (a === b) continue; E.set(a + '|' + b, (E.get(a + '|' + b) || 0) + 1); }
+  for (const [e, n] of E) { const [a, b] = e.split('|'); if ((E.get(b + '|' + a) || 0) !== n) return true; }
+  return false;
 };
