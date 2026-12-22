@@ -1,10 +1,9 @@
 // Every joint, as separate solids, with the real order of taking it apart.
 // `env` is the timber the closed joint must fill. One piece is carved; its mate is the exact rest of `env`.
 // `steps` run from closed to open: [pieces that move, [dx,dy,dz], flex?].
-import { box, prismX, prismY, prismZ, prismDiag, hull, cylY, cylZ, U, D, I } from './solid.mjs';
+import { box, prismX, prismY, prismZ, prismDiag, hull, cylY, cylZ, U, D, I, P } from './solid.mjs';
 const J = {};
 const add = (id, o) => { J[id] = o; };
-const P = (solid, grain, o = {}) => ({ solid, grain, ...o });
 const KEY = { wood: 'oak' };
 const W = 60; // half width of a 120 mm timber
 

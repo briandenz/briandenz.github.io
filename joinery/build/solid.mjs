@@ -31,6 +31,9 @@ export const U = (...m) => m.reduce((a, b) => a.add(b));
 export const D = (a, ...m) => m.reduce((x, y) => x.subtract(y), a);
 export const I = (a, ...m) => m.reduce((x, y) => x.intersect(y), a);
 
+// One piece of a joint. grain: the axis the fibres run along. ray: the axis from bark to pith; faces that hold both show quartersawn figure.
+export const P = (solid, grain, o = {}) => ({ solid, grain, ...o });
+
 // Halfspaces as big boxes / prisms
 export const BIG = 2000;
 

@@ -1,12 +1,14 @@
-// Builds joints/models/*.json from models.mjs and tests every joint. Any failure stops the build.
+// Builds joinery/models/*.json from the model files of each tradition and tests every joint. Any failure stops the build.
 import fs from 'node:fs'; import path from 'node:path'; import { fileURLToPath } from 'node:url';
 import { meshOf, fromMesh, Manifold } from './solid.mjs';
-import models from './models.mjs';
+import japanese from './japanese.mjs'; import american from './american.mjs';
+const models = { ...japanese, ...american };
+if (Object.keys(models).length !== Object.keys(japanese).length + Object.keys(american).length) throw new Error('an id is used twice');
 const here = path.dirname(fileURLToPath(import.meta.url)), out = path.join(here, '../models');
 const checkOnly = process.argv.includes('--check'), only = process.argv.slice(2).filter(a => !a.startsWith('-'));
 const EPS = 2;           // mm³ of overlap allowed (rounding); the smallest timber is about 50 000 mm³
 const STEP = 1.5;        // mm between samples on the path
-const norm = steps => steps.map(([ids, d, flex, also]) => ({ move: [[ids.split(' '), d], ...(also ? [[also[0].split(' '), also[1]]] : [])], flex: flex || {} }));
+const norm = steps => steps.map(([ids, d, flex, ...also]) => ({ move: [[ids, d], ...also].map(([p, v]) => [p.split(' '), v]), flex: flex || {} }));
 const report = []; let bad = 0;
 for (const [id, j] of Object.entries(models)) {
   if (only.length && !only.includes(id)) continue;
@@ -60,7 +62,7 @@ for (const [id, j] of Object.entries(models)) {
   if (!checkOnly && !err.length) {
     const r = v => Math.round(v * 100) / 100, flat = a => Array.from(a, r);
     fs.mkdirSync(out, { recursive: true });
-    fs.writeFileSync(path.join(out, id + '.json'), JSON.stringify({ view: j.view, pieces: ids.map(p => ({ id: p, grain: j.pieces[p].grain, wood: j.pieces[p].wood || 'soft', pos: flat(mesh[p].pos), ...(mesh[p].pos1 ? { bent: flat(mesh[p].pos1) } : {}), tri: Array.from(mesh[p].tri) })), steps }));
+    fs.writeFileSync(path.join(out, id + '.json'), JSON.stringify({ view: j.view, pieces: ids.map(p => ({ id: p, grain: j.pieces[p].grain, ...(j.pieces[p].ray ? { ray: j.pieces[p].ray } : {}), wood: j.pieces[p].wood || 'soft', pos: flat(mesh[p].pos), ...(mesh[p].pos1 ? { bent: flat(mesh[p].pos1) } : {}), tri: Array.from(mesh[p].tri) })), steps }));
   }
 }
 for (const [id, err, info] of report) console.log(err.length ? 'FAIL' : 'ok  ', id.padEnd(32), err.length ? err.join('; ') : `${info.pieces} pieces, worst overlap ${info.worst} mm³, gap ${info.gap} mm³${info.locked ? ', key locks' : ''}`);
