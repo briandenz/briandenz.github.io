@@ -1,193 +1,305 @@
 {
- "about": "Japanese wood joints. Text written from the listed sources. The shapes were built from written descriptions and tested by script (see build/report.json); they were not checked against drawings. Sizes are ours where a source gives none.",
- "families": [
+ "about": "Wood joints. Text written from the listed sources. The shapes were built from written descriptions and tested by script (see build/report.json); they were not checked against measured drawings. Sizes are ours where a source gives none.",
+ "traditions": [
   {
-   "id": "tsugite",
-   "ja": "継手",
-   "ro": "tsugite",
-   "en": "end to end",
-   "groups": [
+   "id": "japan",
+   "en": "Japanese",
+   "families": [
     {
-     "id": "butt",
-     "ja": "突付け・殺ぎ",
-     "ro": "tsukitsuke, sogi",
-     "en": "butts and scarfs"
+     "id": "tsugite",
+     "ja": "継手",
+     "ro": "tsugite",
+     "en": "end to end",
+     "groups": [
+      {
+       "id": "butt",
+       "ja": "突付け・殺ぎ",
+       "ro": "tsukitsuke, sogi",
+       "en": "butts and scarfs"
+      },
+      {
+       "id": "lap",
+       "ja": "相欠き・略鎌",
+       "ro": "aikaki, ryakukama",
+       "en": "laps and hooked laps"
+      },
+      {
+       "id": "head",
+       "ja": "蟻・鎌",
+       "ro": "ari, kama",
+       "en": "dovetails and goosenecks"
+      },
+      {
+       "id": "tongue",
+       "ja": "目違い",
+       "ro": "mechigai",
+       "en": "stub tongues"
+      },
+      {
+       "id": "rod",
+       "ja": "竿・雇い",
+       "ro": "sao, yatoi",
+       "en": "rods and loose pieces"
+      },
+      {
+       "id": "post",
+       "ja": "柱の継手",
+       "ro": "hashira no tsugite",
+       "en": "splices for posts"
+      }
+     ]
     },
     {
-     "id": "lap",
-     "ja": "相欠き・略鎌",
-     "ro": "aikaki, ryakukama",
-     "en": "laps and hooked laps"
+     "id": "shiguchi",
+     "ja": "仕口",
+     "ro": "shiguchi",
+     "en": "at an angle",
+     "groups": [
+      {
+       "id": "hozo",
+       "ja": "ほぞ",
+       "ro": "hozo",
+       "en": "tenons"
+      },
+      {
+       "id": "nuki",
+       "ja": "貫",
+       "ro": "nuki",
+       "en": "ties through posts"
+      },
+      {
+       "id": "cross",
+       "ja": "相欠き・渡り",
+       "ro": "aikaki, watari",
+       "en": "laps and crossings"
+      },
+      {
+       "id": "ire",
+       "ja": "大入れ・蟻掛け",
+       "ro": "ōire, ari-kake",
+       "en": "housings and beam dovetails"
+      },
+      {
+       "id": "sashi",
+       "ja": "寄せ蟻・篠差し",
+       "ro": "yose-ari, shinosashi",
+       "en": "hung and sliding dovetails"
+      },
+      {
+       "id": "hikidokko",
+       "ja": "竿差し・雇いほぞ",
+       "ro": "sao-zashi, yatoi-hozo",
+       "en": "beams drawn to a post"
+      }
+     ]
     },
     {
-     "id": "head",
-     "ja": "蟻・鎌",
-     "ro": "ari, kama",
-     "en": "dovetails and goosenecks"
+     "id": "hagi",
+     "ja": "矧ぎ",
+     "ro": "hagi",
+     "en": "board to board",
+     "groups": [
+      {
+       "id": "edge",
+       "ja": "板矧ぎ",
+       "ro": "ita-hagi",
+       "en": "edge to edge"
+      },
+      {
+       "id": "end",
+       "ja": "端嵌め・桟",
+       "ro": "hashibame, san",
+       "en": "keeping boards flat"
+      }
+     ]
     },
     {
-     "id": "tongue",
-     "ja": "目違い",
-     "ro": "mechigai",
-     "en": "stub tongues"
+     "id": "kumite",
+     "ja": "組手",
+     "ro": "kumite",
+     "en": "corners of boxes",
+     "groups": [
+      {
+       "id": "plain",
+       "ja": "打付け・追入れ",
+       "ro": "uchitsuke, oiire",
+       "en": "plain and housed"
+      },
+      {
+       "id": "finger",
+       "ja": "組接ぎ",
+       "ro": "kumi-tsugi",
+       "en": "fingers"
+      },
+      {
+       "id": "arigumi",
+       "ja": "蟻組",
+       "ro": "ari-gumi",
+       "en": "box dovetails"
+      }
+     ]
     },
     {
-     "id": "rod",
-     "ja": "竿・雇い",
-     "ro": "sao, yatoi",
-     "en": "rods and loose pieces"
+     "id": "tome",
+     "ja": "留め・框",
+     "ro": "tome, kamachi",
+     "en": "mitres and frames",
+     "groups": [
+      {
+       "id": "mitre",
+       "ja": "留め接ぎ",
+       "ro": "tome-tsugi",
+       "en": "mitres"
+      },
+      {
+       "id": "kamachi",
+       "ja": "框組",
+       "ro": "kamachi-gumi",
+       "en": "door frames"
+      }
+     ]
     },
     {
-     "id": "post",
-     "ja": "柱の継手",
-     "ro": "hashira no tsugite",
-     "en": "splices for posts"
+     "id": "kumiko",
+     "ja": "組子",
+     "ro": "kumiko",
+     "en": "fine lattice",
+     "groups": [
+      {
+       "id": "ji",
+       "ja": "組手と地組",
+       "ro": "kumite, jigumi",
+       "en": "crossings"
+      }
+     ]
+    },
+    {
+     "id": "lock",
+     "ja": "栓・楔",
+     "ro": "sen, kusabi",
+     "en": "what locks them",
+     "groups": [
+      {
+       "id": "pins",
+       "ja": "栓",
+       "ro": "sen",
+       "en": "pins and keys"
+      },
+      {
+       "id": "wedge",
+       "ja": "楔・太枘",
+       "ro": "kusabi, dabo",
+       "en": "wedges and dowels"
+      }
+     ]
     }
-   ]
+   ],
+   "basis": "The shape was built from written descriptions like these, not from measured drawings. Sizes are approximate."
   },
   {
-   "id": "shiguchi",
-   "ja": "仕口",
-   "ro": "shiguchi",
-   "en": "at an angle",
-   "groups": [
+   "id": "america",
+   "en": "American Arts and Crafts",
+   "families": [
     {
-     "id": "hozo",
-     "ja": "ほぞ",
-     "ro": "hozo",
-     "en": "tenons"
+     "id": "us-tenon",
+     "en": "mortise and tenon",
+     "groups": [
+      {
+       "id": "us-through",
+       "en": "tenons that show"
+      },
+      {
+       "id": "us-hidden",
+       "en": "tenons that do not show"
+      },
+      {
+       "id": "us-show",
+       "en": "for show"
+      }
+     ]
     },
     {
-     "id": "nuki",
-     "ja": "貫",
-     "ro": "nuki",
-     "en": "ties through posts"
+     "id": "us-post",
+     "en": "posts and boards",
+     "groups": [
+      {
+       "id": "us-figure",
+       "en": "posts with figure on every side"
+      },
+      {
+       "id": "us-boards",
+       "en": "boards edge to edge"
+      }
+     ]
     },
     {
-     "id": "cross",
-     "ja": "相欠き・渡り",
-     "ro": "aikaki, watari",
-     "en": "laps and crossings"
+     "id": "us-corner",
+     "en": "corners and drawers",
+     "groups": [
+      {
+       "id": "us-drawer",
+       "en": "drawers"
+      },
+      {
+       "id": "us-case",
+       "en": "corners"
+      }
+     ]
     },
     {
-     "id": "ire",
-     "ja": "大入れ・蟻掛け",
-     "ro": "ōire, ari-kake",
-     "en": "housings and beam dovetails"
+     "id": "us-lap",
+     "en": "laps, grooves and frames",
+     "groups": [
+      {
+       "id": "us-cross",
+       "en": "crossings"
+      },
+      {
+       "id": "us-groove",
+       "en": "grooves and housings"
+      }
+     ]
     },
     {
-     "id": "sashi",
-     "ja": "寄せ蟻・篠差し",
-     "ro": "yose-ari, shinosashi",
-     "en": "hung and sliding dovetails"
+     "id": "us-chair",
+     "en": "slats, spindles and brackets",
+     "groups": [
+      {
+       "id": "us-rack",
+       "en": "slats and spindles"
+      },
+      {
+       "id": "us-bracket",
+       "en": "brackets"
+      }
+     ]
     },
     {
-     "id": "hikidokko",
-     "ja": "竿差し・雇いほぞ",
-     "ro": "sao-zashi, yatoi-hozo",
-     "en": "beams drawn to a post"
+     "id": "us-metal",
+     "en": "screws, plugs and tops",
+     "groups": [
+      {
+       "id": "us-plug",
+       "en": "screws under plugs"
+      },
+      {
+       "id": "us-top",
+       "en": "fixing the top"
+      }
+     ]
+    },
+    {
+     "id": "us-house",
+     "en": "in houses",
+     "groups": [
+      {
+       "id": "us-greene-house",
+       "en": "Greene and Greene houses"
+      }
+     ]
     }
-   ]
-  },
-  {
-   "id": "hagi",
-   "ja": "矧ぎ",
-   "ro": "hagi",
-   "en": "board to board",
-   "groups": [
-    {
-     "id": "edge",
-     "ja": "板矧ぎ",
-     "ro": "ita-hagi",
-     "en": "edge to edge"
-    },
-    {
-     "id": "end",
-     "ja": "端嵌め・桟",
-     "ro": "hashibame, san",
-     "en": "keeping boards flat"
-    }
-   ]
-  },
-  {
-   "id": "kumite",
-   "ja": "組手",
-   "ro": "kumite",
-   "en": "corners of boxes",
-   "groups": [
-    {
-     "id": "plain",
-     "ja": "打付け・追入れ",
-     "ro": "uchitsuke, oiire",
-     "en": "plain and housed"
-    },
-    {
-     "id": "finger",
-     "ja": "組接ぎ",
-     "ro": "kumi-tsugi",
-     "en": "fingers"
-    },
-    {
-     "id": "arigumi",
-     "ja": "蟻組",
-     "ro": "ari-gumi",
-     "en": "box dovetails"
-    }
-   ]
-  },
-  {
-   "id": "tome",
-   "ja": "留め・框",
-   "ro": "tome, kamachi",
-   "en": "mitres and frames",
-   "groups": [
-    {
-     "id": "mitre",
-     "ja": "留め接ぎ",
-     "ro": "tome-tsugi",
-     "en": "mitres"
-    },
-    {
-     "id": "kamachi",
-     "ja": "框組",
-     "ro": "kamachi-gumi",
-     "en": "door frames"
-    }
-   ]
-  },
-  {
-   "id": "kumiko",
-   "ja": "組子",
-   "ro": "kumiko",
-   "en": "fine lattice",
-   "groups": [
-    {
-     "id": "ji",
-     "ja": "組手と地組",
-     "ro": "kumite, jigumi",
-     "en": "crossings"
-    }
-   ]
-  },
-  {
-   "id": "lock",
-   "ja": "栓・楔",
-   "ro": "sen, kusabi",
-   "en": "what locks them",
-   "groups": [
-    {
-     "id": "pins",
-     "ja": "栓",
-     "ro": "sen",
-     "en": "pins and keys"
-    },
-    {
-     "id": "wedge",
-     "ja": "楔・太枘",
-     "ro": "kusabi, dabo",
-     "en": "wedges and dowels"
-    }
-   ]
+   ],
+   "basis": "The shape was built from descriptions like these, read as text. It was not checked against measured drawings or photographs. Sizes are approximate."
   }
  ],
  "joints": [
@@ -3349,6 +3461,1633 @@
     {
      "title": "建築用語, 太ほぞ",
      "url": "https://kenchikuyogo.com/?page_id=6466"
+    }
+   ]
+  },
+  {
+   "id": "keyed-tenon",
+   "en": "Keyed through tenon",
+   "group": "us-through",
+   "also": [
+    "tenon-and-key",
+    "tusk tenon",
+    "keyed mortise and tenon",
+    "keyed tenon"
+   ],
+   "use": "Stretchers and shelves of tables, bookcases, desks and book racks.",
+   "how": "The tenon goes through the upright and stands well out on the far side. A tapered key drops through a slot in it. The slot begins just inside the outer face, so the key bears on the upright and draws the shoulder up tight.",
+   "force": "The key resists a pull on the stretcher, and needs no glue. The wood beyond the slot is the weak place: it can split out if it is short.",
+   "gloss": "a tenon that passes right through and is held by a loose wedge",
+   "makers": [
+    "Gustav Stickley",
+    "L. & J. G. Stickley",
+    "Charles Rohlfs",
+    "Roycroft"
+   ],
+   "pieces": [
+    "library table",
+    "sideboard",
+    "bookcase",
+    "sawhorse",
+    "chair"
+   ],
+   "example": "Gustav Stickley’s six-legged library table, about 1906",
+   "show": "Often both. It is a real knock-down joint, but the Metropolitan Museum says that Stickley’s early pieces show such parts for decoration.",
+   "moves": "In a shelf, Windsor makes the mortise 1/8 inch wider than the tenon on each side, so that the shelf does not split as it shrinks.",
+   "evidence": "period and modern",
+   "variants": "Rohlfs carved the wedges. For Roycroft we found only modern copies of its keyed pieces.",
+   "model": "keyed-tenon",
+   "sources": [
+    {
+     "title": "Metropolitan Museum, Stickley sideboard table, about 1901",
+     "url": "https://www.metmuseum.org/art/collection/search/7509"
+    },
+    {
+     "title": "Metropolitan Museum, Stickley library table, about 1906",
+     "url": "https://www.metmuseum.org/art/collection/search/4786"
+    },
+    {
+     "title": "H. H. Windsor, Mission Furniture, How to Make It, part 1 (1909)",
+     "url": "https://www.gutenberg.org/files/23770/23770-h/23770-h.htm"
+    },
+    {
+     "title": "William Noyes, Handwork in Wood (1910)",
+     "url": "https://www.gutenberg.org/files/20846/20846-h/20846-h.htm"
+    },
+    {
+     "title": "Stickley Museum, bungalow library table no. 415",
+     "url": "https://www.stickleymuseum.org/collections/s/wrought/item/2493"
+    },
+    {
+     "title": "Fine Woodworking, Capturing Charles Rohlfs’s Arts and Crafts Style",
+     "url": "https://www.finewoodworking.com/2025/05/12/capturing-charles-rohlfs-arts-and-crafts-style"
+    },
+    {
+     "title": "Popular Woodworking, Tusk-tenon Bookrack",
+     "url": "https://www.popularwoodworking.com/projects/tusk-tenon-bookrack/"
+    }
+   ]
+  },
+  {
+   "id": "keyed-shelf",
+   "en": "Shelf on two keyed tenons",
+   "group": "us-through",
+   "also": [
+    "double-key tenon",
+    "double keyed tenon"
+   ],
+   "use": "Bookcase shelves and book troughs, where the shelf holds the two sides together.",
+   "how": "Two tenons side by side go through each end piece, and each has its own key.",
+   "force": "Two tenons keep a wide board flat against the side and stop it from twisting.",
+   "gloss": "a wide shelf held at each end by two tenons and two keys",
+   "makers": [
+    "L. & J. G. Stickley"
+   ],
+   "pieces": [
+    "bookcase",
+    "book trough"
+   ],
+   "example": "L. & J. G. Stickley bookcase, about 1906 to 1912",
+   "show": "It holds the case together.",
+   "moves": "The mortises are wider than the tenons, so the shelf can move.",
+   "evidence": "period and modern",
+   "model": "keyed-shelf",
+   "sources": [
+    {
+     "title": "H. H. Windsor, Mission Furniture, How to Make It, part 3 (1912)",
+     "url": "https://www.gutenberg.org/files/23666/23666-h/23666-h.htm"
+    },
+    {
+     "title": "H. H. Windsor, Mission Furniture, How to Make It, part 1 (1909)",
+     "url": "https://www.gutenberg.org/files/23770/23770-h/23770-h.htm"
+    },
+    {
+     "title": "Voorhees Craftsman, L. and J. G. Stickley bookcase, about 1906 to 1912",
+     "url": "https://www.voorheescraftsman.com/product/58/L.&J.G.%20Stickley%20Original%20Vintage%20Oak%20Bookcase%20Circa%201906%20to%201912.html"
+    }
+   ]
+  },
+  {
+   "id": "flush-tenon",
+   "en": "Flush through tenon",
+   "group": "us-through",
+   "also": [],
+   "use": "Sides of desks and cases. It took the place of the earlier keyed tenons that stood out.",
+   "how": "The tenon ends in the plane of the outer face, so that only its end grain shows. On Stickley’s desk no. 550 one lies flat at the top and two stand upright below.",
+   "force": "Glue on the long cheeks holds it. Without a key or a pin it has little else against a pull.",
+   "gloss": "a tenon that passes through and is cut level with the face",
+   "makers": [
+    "Gustav Stickley"
+   ],
+   "pieces": [
+    "desk"
+   ],
+   "example": "Gustav Stickley writing desk no. 550, about 1902 to 1904",
+   "show": "Structural, and meant to be seen.",
+   "evidence": "museum record of a period piece",
+   "model": "flush-tenon",
+   "sources": [
+    {
+     "title": "Stickley Museum, writing desk no. 550",
+     "url": "https://www.stickleymuseum.org/collections/s/circa/item/1498"
+    },
+    {
+     "title": "Popular Woodworking, The Question of Through-tenons",
+     "url": "https://www.popularwoodworking.com/techniques/joinery/the-question-of-through-tenons"
+    }
+   ]
+  },
+  {
+   "id": "pinned-through-tenon",
+   "en": "Pinned through tenon",
+   "group": "us-through",
+   "also": [
+    "pegged through tenon"
+   ],
+   "use": "Rails and legs of chairs, settles and tables.",
+   "how": "The tenon passes through the leg and stands out a little, with its edges bevelled. A round pin goes through the leg and the tenon.",
+   "force": "The pin stops the rail from pulling out even if the glue fails. The long tenon resists racking.",
+   "gloss": "a tenon that stands a little proud, with a wooden pin across it",
+   "makers": [
+    "Gustav Stickley",
+    "Stickley Brothers"
+   ],
+   "pieces": [
+    "Morris chair",
+    "settle",
+    "chest of drawers",
+    "armchair"
+   ],
+   "example": "Gustav Stickley settle no. 210",
+   "show": "Structural, and shown on purpose.",
+   "evidence": "period and modern",
+   "variants": "The work was not always neat. One signed Gustav Stickley rocker has through mortises with rough, unsquared ends and a gap.",
+   "model": "pinned-through-tenon",
+   "sources": [
+    {
+     "title": "David Cathers, Stickley Style (sample text, Library of Congress)",
+     "url": "https://catdir.loc.gov/catdir/enhancements/fy0640/99024774-s.html"
+    },
+    {
+     "title": "Popular Woodworking, Detailed Drawings of the Stickley #210",
+     "url": "https://www.popularwoodworking.com/design-matters/detailed-drawings-of-the-stickley-210/"
+    },
+    {
+     "title": "Popular Woodworking, Gustav Stickley Morris Chair",
+     "url": "https://www.popularwoodworking.com/article/gustav-stickley-morris-chair/"
+    },
+    {
+     "title": "Fine Woodworking, Craftsman-Style Comfort in a Morris Chair",
+     "url": "https://www.finewoodworking.com/project-guides/chairs-benches-and-stools/craftsman-style-comfort-in-a-morris-chair"
+    },
+    {
+     "title": "Popular Woodworking, The Question of Through-tenons",
+     "url": "https://www.popularwoodworking.com/techniques/joinery/the-question-of-through-tenons"
+    },
+    {
+     "title": "LiveAuctioneers, Stickley Brothers Quaint armchair",
+     "url": "https://www.liveauctioneers.com/price-result/stickley-bros-quaint-furniture-oak-armchair/"
+    },
+    {
+     "title": "joenevo.net, early Gustav Stickley chest of drawers",
+     "url": "https://joenevo.net/product/superb-antique-early-gustav-stickley-chest-of-drawers-w5489/"
+    }
+   ]
+  },
+  {
+   "id": "twin-through-tenon",
+   "en": "Twin through tenon",
+   "group": "us-through",
+   "also": [],
+   "use": "Top and bottom shelves of magazine stands.",
+   "how": "Two short tenons at the end of the shelf go through the side. A pin from the front edge and a pin from the back edge hold them.",
+   "force": "It ties the two sides together at top and bottom. In the magazine stand the low stretchers take the racking.",
+   "gloss": "two tenons on one shelf, each pinned from the edge",
+   "makers": [
+    "Gustav Stickley"
+   ],
+   "pieces": [
+    "magazine stand"
+   ],
+   "example": "Gustav Stickley magazine stand no. 79",
+   "show": "Structural. The middle shelves show no dado, and the writers suspect dowels there.",
+   "evidence": "study of surviving pieces",
+   "model": "twin-through-tenon",
+   "uncertain": "Only one source found, but it is a study of original pieces.",
+   "sources": [
+    {
+     "title": "Popular Woodworking, Joint Design on the Stickley Magazine Stand",
+     "url": "https://www.popularwoodworking.com/techniques/joint-design-on-the-stickley-magazine-stand/"
+    }
+   ]
+  },
+  {
+   "id": "wedged-tenon",
+   "en": "Wedged through tenon",
+   "group": "us-through",
+   "also": [],
+   "use": "Legs of small tables, up through the top.",
+   "how": "The end of the leg is sawn down its middle. When it is in place a wedge is driven into the cut, and the two halves spread into a mortise that widens towards the outside. Then it is cut level.",
+   "force": "Once spread, the tenon is wider than the hole it came through, so it cannot go back.",
+   "gloss": "a leg that comes up through the top, split and wedged",
+   "makers": [
+    "Gustav Stickley"
+   ],
+   "pieces": [
+    "tabouret"
+   ],
+   "example": "Eastwood tabouret (known to us from a replica)",
+   "show": "Structural.",
+   "moves": "The wedge stands across the grain of the top, so that it presses on end grain and does not split the board.",
+   "evidence": "period and modern",
+   "model": "wedged-tenon",
+   "uncertain": "Noyes describes the joint in 1910. For its use by Stickley we have only a dealer’s account of a replica.",
+   "sources": [
+    {
+     "title": "William Noyes, Handwork in Wood (1910)",
+     "url": "https://www.gutenberg.org/files/20846/20846-h/20846-h.htm"
+    },
+    {
+     "title": "Voorhees Craftsman, replica of the Eastwood tabouret",
+     "url": "https://www.voorheescraftsman.com/product/149/Accurate%20Replica%20Rare%20Gustav%20Stickley%20Eastwood%20Tabourette.html"
+    }
+   ]
+  },
+  {
+   "id": "arm-over-post",
+   "en": "Post through the arm",
+   "group": "us-through",
+   "also": [],
+   "use": "Front and back legs of Morris chairs and settles.",
+   "how": "The leg is cut down to a shouldered tenon, which goes through a mortise in the arm and stands slightly above it. Small dowels from the edge of the arm pin it.",
+   "force": "The shoulders carry the arm and the weight on it. Windsor calls it better than a lag screw.",
+   "gloss": "the top of the leg passes through the flat arm of the chair",
+   "makers": [
+    "Gustav Stickley"
+   ],
+   "pieces": [
+    "Morris chair",
+    "settle",
+    "rocker"
+   ],
+   "show": "Structural, and the most visible joint in the chair.",
+   "evidence": "period and modern",
+   "variants": "Modern plans for the bent arm cut a wedge from the arm and glue it under the front, so that the mortises stay upright.",
+   "model": "arm-over-post",
+   "sources": [
+    {
+     "title": "H. H. Windsor, Mission Furniture, How to Make It, part 1 (1909)",
+     "url": "https://www.gutenberg.org/files/23770/23770-h/23770-h.htm"
+    },
+    {
+     "title": "H. H. Windsor, Mission Furniture, How to Make It, part 2 (1910)",
+     "url": "https://www.gutenberg.org/files/23991/23991-h/23991-h.htm"
+    },
+    {
+     "title": "Popular Woodworking, Gustav Stickley Morris Chair",
+     "url": "https://www.popularwoodworking.com/article/gustav-stickley-morris-chair/"
+    },
+    {
+     "title": "Fine Woodworking, Craftsman-Style Comfort in a Morris Chair",
+     "url": "https://www.finewoodworking.com/project-guides/chairs-benches-and-stools/craftsman-style-comfort-in-a-morris-chair"
+    }
+   ]
+  },
+  {
+   "id": "pull-pin-tenon",
+   "en": "Tenon with a pull pin",
+   "group": "us-through",
+   "also": [],
+   "use": "Front and back rails of a large settle, so that it can be taken apart.",
+   "how": "The sides are glued for good. The long rails have through tenons, held by large pins of about 7/8 by 4 5/8 inches that pull out.",
+   "force": "The pin does the work of the glue.",
+   "gloss": "a rail held by a pin that can be taken out again",
+   "makers": [
+    "Gustav Stickley"
+   ],
+   "pieces": [
+    "settle"
+   ],
+   "example": "Gustav Stickley settle no. 210",
+   "show": "Structural.",
+   "evidence": "drawings of a period piece",
+   "model": null,
+   "noModel": "The source gives the size of the pin, but not clearly where it runs.",
+   "uncertain": "Only one source found.",
+   "sources": [
+    {
+     "title": "Popular Woodworking, Detailed Drawings of the Stickley #210",
+     "url": "https://www.popularwoodworking.com/design-matters/detailed-drawings-of-the-stickley-210/"
+    }
+   ]
+  },
+  {
+   "id": "rose-valley-pin",
+   "en": "Loose tenon with a carved pin",
+   "group": "us-through",
+   "also": [
+    "loose mortise and tenon"
+   ],
+   "use": "Trestle tables made at Rose Valley, near Philadelphia.",
+   "how": "The tenon is not glued. A carved pin, sometimes a small figure, holds it in its mortise. When the pins are out the table comes apart and can be moved.",
+   "force": "The pin carries any pull. The shop used almost no glue.",
+   "gloss": "a trestle joint that comes apart when its carved pin is pulled",
+   "makers": [
+    "Rose Valley",
+    "William L. Price"
+   ],
+   "pieces": [
+    "library table",
+    "trestle table"
+   ],
+   "example": "Rose Valley library table, 1904",
+   "show": "Structural, and carved. The Chipstone study says that Price always used working joints.",
+   "evidence": "museum record of a period piece",
+   "model": null,
+   "noModel": "The sources describe the pins, but not their direction or the shape of the tenon. The keyed through tenon is close to it.",
+   "sources": [
+    {
+     "title": "Metropolitan Museum, Rose Valley library table, 1904",
+     "url": "https://www.metmuseum.org/art/collection/search/14282"
+    },
+    {
+     "title": "William Lightfoot Price: His Furniture and Its Context (Chipstone, 2012)",
+     "url": "https://chipstone.org/article.php/638/American-Furniture-2012/William-Lightfoot-Price:-His-Furniture-and-Its-Context"
+    }
+   ]
+  },
+  {
+   "id": "pinned-blind-tenon",
+   "en": "Pinned blind tenon",
+   "group": "us-hidden",
+   "also": [
+    "pegged tenon",
+    "stub tenon with pin"
+   ],
+   "use": "Rails, posts and doors.",
+   "how": "The tenon ends inside the leg. A wooden pin goes in from the face and through the tenon.",
+   "force": "The pin keeps the joint from pulling apart. A blind tenon is shorter than a through tenon, so it has less glue surface.",
+   "gloss": "a tenon that stops inside the leg, with only the pin to be seen",
+   "makers": [
+    "Gustav Stickley",
+    "Byrdcliffe"
+   ],
+   "pieces": [
+    "chair",
+    "table",
+    "cabinet door"
+   ],
+   "show": "Structural.",
+   "evidence": "period and modern",
+   "variants": "It is often said that these pins were drawbored, which means that the holes are set a little out of line to pull the joint tight. We found no source that shows this in an original piece. Byrdcliffe furniture was largely made by hand, with mortise, tenon and dovetail joints.",
+   "model": "pinned-blind-tenon",
+   "sources": [
+    {
+     "title": "William Noyes, Handwork in Wood (1910)",
+     "url": "https://www.gutenberg.org/files/20846/20846-h/20846-h.htm"
+    },
+    {
+     "title": "H. H. Windsor, Mission Furniture, How to Make It, part 2 (1910)",
+     "url": "https://www.gutenberg.org/files/23991/23991-h/23991-h.htm"
+    },
+    {
+     "title": "Popular Woodworking, Make Clean Through-Mortises",
+     "url": "https://www.popularwoodworking.com/techniques/make-clean-through-mortises/"
+    },
+    {
+     "title": "Woodcraft, Stickley Music Cabinet",
+     "url": "https://www.woodcraft.com/blogs/cabinetry-furniture-making/stickley-music-cabinet"
+    },
+    {
+     "title": "Head, Heart and Hand at Byrdcliffe (Arts and Crafts Collector)",
+     "url": "https://artsandcraftscollector.com/collectors-article/head-heart-and-hand-at-byrdcliffe-an-early-arts-and-crafts-utopia/"
+    }
+   ]
+  },
+  {
+   "id": "housed-tenon",
+   "en": "Housed tenon",
+   "group": "us-hidden",
+   "also": [
+    "housed mortise and tenon"
+   ],
+   "use": "Aprons, rails and legs of Greene and Greene furniture.",
+   "how": "The full end of the rail sits in a shallow recess that fits closely. A shorter tenon goes on behind it into a deeper mortise. X-rays showed that this inner mortise is rough and loose.",
+   "force": "The close fit of the recess holds the rail in place and hides the joint line. The bearing is on the full rail, not only on the tenon.",
+   "gloss": "the whole end of the rail is let into the leg",
+   "makers": [
+    "Greene and Greene",
+    "Peter and John Hall"
+   ],
+   "pieces": [
+    "table",
+    "chair"
+   ],
+   "show": "Structural.",
+   "evidence": "X-rays of period pieces",
+   "variants": "It is older than the Greenes. It appears in their work mostly after they began to work with the Halls.",
+   "model": "housed-tenon",
+   "sources": [
+    {
+     "title": "Edward S. Cooke Jr., The Collaboration of the Greenes and the Halls (Chipstone, 1993)",
+     "url": "https://chipstone.org/article.php/388/American-Furniture-1993/Scandinavian-Modern-Furniture-in-the-Arts-and-Crafts-Period:-The-Collaboration-of-the-Greenes-and-the-Halls"
+    },
+    {
+     "title": "Stu’s Woodworks, Housed Tenons",
+     "url": "https://stuswoodworks.com/design-elements/2009/08/13/housed-tenons/"
+    }
+   ]
+  },
+  {
+   "id": "doweled-rail",
+   "en": "Doweled rail",
+   "group": "us-hidden",
+   "also": [
+    "dowel joint"
+   ],
+   "use": "Rails and posts of plain and cheaper pieces.",
+   "how": "The end of the rail is cut square. Dowels, three to a joint in Windsor’s plan, go half into the rail and half into the post.",
+   "force": "It is quick to make. Each dowel has little glue on long grain, so it can work loose: in one old Morris chair the front and back rails came loose after about a century.",
+   "gloss": "round pegs in place of a tenon",
+   "makers": [
+    "Onken",
+    "home builders"
+   ],
+   "pieces": [
+    "chair",
+    "Morris chair"
+   ],
+   "example": "An Onken Morris chair, copied in Popular Woodworking",
+   "show": "Structural but hidden. Some doweled pieces have a false peg outside, to suggest a tenon.",
+   "evidence": "period and modern",
+   "model": "doweled-rail",
+   "sources": [
+    {
+     "title": "H. H. Windsor, Mission Furniture, How to Make It, part 1 (1909)",
+     "url": "https://www.gutenberg.org/files/23770/23770-h/23770-h.htm"
+    },
+    {
+     "title": "Popular Woodworking, Morris Chair",
+     "url": "https://www.popularwoodworking.com/projects/morris_chair/"
+    },
+    {
+     "title": "Popular Woodworking, Make Clean Through-Mortises",
+     "url": "https://www.popularwoodworking.com/techniques/make-clean-through-mortises/"
+    }
+   ]
+  },
+  {
+   "id": "applied-tenon-end",
+   "en": "Applied tenon end",
+   "group": "us-show",
+   "also": [
+    "false tenon",
+    "fake through tenon"
+   ],
+   "use": "Cheaper factory pieces, later alterations and fakes.",
+   "how": "The real joint inside is something else, here a blind tenon. A small block of end grain is glued or nailed to the outside of the post.",
+   "force": "The block does no work at all.",
+   "gloss": "a block on the outside that looks like a through tenon",
+   "makers": [
+    "unnamed makers"
+   ],
+   "pieces": [
+    "bookcase"
+   ],
+   "example": "A bookcase with false tenons, fixed with small nails under wood filler",
+   "show": "Wholly for show.",
+   "evidence": "remarks by later writers",
+   "model": "applied-tenon-end",
+   "uncertain": "The sources name no workshop. We found no proof that the known makers did this.",
+   "sources": [
+    {
+     "title": "Popular Woodworking, Make Clean Through-Mortises",
+     "url": "https://www.popularwoodworking.com/techniques/make-clean-through-mortises/"
+    },
+    {
+     "title": "If It’s Too Good To Be True (Arts and Crafts Collector)",
+     "url": "https://artsandcraftscollector.com/journey-article/if-its-too-good-to-be-true/"
+    }
+   ]
+  },
+  {
+   "id": "quadralinear-post",
+   "en": "Quadralinear post",
+   "group": "us-figure",
+   "also": [
+    "quadrilinear post",
+    "four-piece post"
+   ],
+   "use": "Legs of chairs, settles and tables.",
+   "how": "White oak cut on the quarter shows its ray figure on two faces only. Here four such boards are joined at the corners round a square core, so that all four sides show it. A step in each mitre keeps the boards from sliding as they are clamped.",
+   "force": "It is a way to build a post, not to join two parts. The glue lines run the full length at the corners, where they hardly show.",
+   "gloss": "four quartersawn boards mitred round a core",
+   "makers": [
+    "L. & J. G. Stickley",
+    "Leopold Stickley"
+   ],
+   "pieces": [
+    "Morris chair",
+    "settle",
+    "table"
+   ],
+   "example": "L. & J. G. Stickley Morris chair, about 1917",
+   "show": "It is made for the look of the wood.",
+   "evidence": "period and modern",
+   "variants": "Some sources count four pieces and some five, with the core. Modern makers use a lock mitre.",
+   "model": "quadralinear-post",
+   "sources": [
+    {
+     "title": "Antiques Roadshow, L. and J. G. Stickley Morris chair, about 1917",
+     "url": "https://www.pbs.org/wgbh/roadshow/appraisals/morris-chair-by-leopold-john-george-stickley-ca-1917/"
+    },
+    {
+     "title": "Popular Woodworking, Stickley Morris Chairs, A Close Look at Details",
+     "url": "https://www.popularwoodworking.com/editors-blog/stickley-morris-chairs-%E2%80%94-a-close-look-at-details/"
+    },
+    {
+     "title": "Popular Woodworking, 4-Sided Quartersawn Legs",
+     "url": "https://www.popularwoodworking.com/techniques/4-sided-quartersawn-legs/"
+    },
+    {
+     "title": "Fine Woodworking, Stickley-Style Legs",
+     "url": "https://www.finewoodworking.com/1996/12/01/stickley-style-legs"
+    }
+   ]
+  },
+  {
+   "id": "veneered-post",
+   "en": "Veneered post",
+   "group": "us-figure",
+   "also": [
+    "laminated leg"
+   ],
+   "use": "Legs of Morris chairs, settles and tables.",
+   "how": "Two or three quartersawn boards are glued together to make the thickness. The sides that show the glue lines are then covered with quartersawn veneer.",
+   "force": "The veneer can crack along the glue line below it, because the boards under it move differently.",
+   "gloss": "boards glued face to face, with a thin quartersawn face over the joint lines",
+   "makers": [
+    "Gustav Stickley"
+   ],
+   "pieces": [
+    "Morris chair",
+    "table"
+   ],
+   "show": "It is made for the look of the wood.",
+   "evidence": "study of period pieces",
+   "variants": "The veneer is drawn thicker here than it would be.",
+   "model": "veneered-post",
+   "sources": [
+    {
+     "title": "Popular Woodworking, Gustav Stickley Morris Chair",
+     "url": "https://www.popularwoodworking.com/article/gustav-stickley-morris-chair/"
+    },
+    {
+     "title": "Popular Woodworking, 4-Sided Quartersawn Legs",
+     "url": "https://www.popularwoodworking.com/techniques/4-sided-quartersawn-legs/"
+    },
+    {
+     "title": "Fine Woodworking, Stickley-Style Legs",
+     "url": "https://www.finewoodworking.com/1996/12/01/stickley-style-legs"
+    }
+   ]
+  },
+  {
+   "id": "splined-top",
+   "en": "Splined boards",
+   "group": "us-boards",
+   "also": [
+    "spline joint",
+    "slip-feather"
+   ],
+   "use": "Table tops, and tops and shelves of cases.",
+   "how": "A groove is cut along each edge. A thin strip of wood, half in each groove, lines the boards up and is glued in. It shows at the end of the top.",
+   "force": "It adds glue surface, and keeps the faces level.",
+   "gloss": "a loose strip in two grooves joins the boards",
+   "makers": [
+    "Charles Limbert",
+    "L. & J. G. Stickley",
+    "Stickley Brothers"
+   ],
+   "pieces": [
+    "table",
+    "bookcase"
+   ],
+   "example": "Stickley Brothers two-door bookcase",
+   "show": "Structural.",
+   "evidence": "period and modern",
+   "model": "splined-top",
+   "sources": [
+    {
+     "title": "Popular Woodworking, Grove Park Inn Round Tabouret",
+     "url": "https://www.popularwoodworking.com/techniques/grove_park_tabouret/"
+    },
+    {
+     "title": "Voorhees Craftsman, Stickley Brothers two door bookcase",
+     "url": "https://www.voorheescraftsman.com/product/469/Stickley%20Brothers%20two%20door%20bookcase.html"
+    },
+    {
+     "title": "William Noyes, Handwork in Wood (1910)",
+     "url": "https://www.gutenberg.org/files/20846/20846-h/20846-h.htm"
+    }
+   ]
+  },
+  {
+   "id": "shallow-tongue",
+   "en": "Shallow tongue and groove",
+   "group": "us-boards",
+   "also": [],
+   "use": "Table tops from Gustav Stickley’s shops.",
+   "how": "A short tongue is cut on the edge of one board and a groove in the other. The same shops also used plain glued edges.",
+   "force": "The tongue is so short that the glue carries most of the load. A spline is stronger.",
+   "gloss": "a low ridge on one board fits a groove in the next",
+   "makers": [
+    "Gustav Stickley"
+   ],
+   "pieces": [
+    "table",
+    "tabouret"
+   ],
+   "example": "Tabouret no. 603, at the Grove Park Inn",
+   "show": "Structural.",
+   "evidence": "study of a period piece",
+   "model": "shallow-tongue",
+   "uncertain": "Only one source found.",
+   "sources": [
+    {
+     "title": "Popular Woodworking, Grove Park Inn Round Tabouret",
+     "url": "https://www.popularwoodworking.com/techniques/grove_park_tabouret/"
+    }
+   ]
+  },
+  {
+   "id": "chamfered-boards",
+   "en": "Chamfered boards",
+   "group": "us-boards",
+   "also": [
+    "V-groove back",
+    "V-jointed boards"
+   ],
+   "use": "Backs of bookcases, sides and backs of chests, and undersides of drawers.",
+   "how": "The corners of each board are planed off, so that a V runs down each joint. The boards here are simply butted, as the Stickley Museum records for a drawer bottom.",
+   "force": "It makes a plain joint look intended, and hides small gaps as the boards shrink.",
+   "gloss": "boards with bevelled edges, so that each joint is a V",
+   "makers": [
+    "Gustav Stickley",
+    "L. & J. G. Stickley"
+   ],
+   "pieces": [
+    "bookcase",
+    "chest of drawers"
+   ],
+   "example": "Gustav Stickley triple-door bookcase, 1902 to 1903",
+   "show": "The V is for looks. Later backs were plywood panels.",
+   "moves": "Each board can move by itself.",
+   "evidence": "records of period pieces",
+   "variants": "The listings do not say whether the edges of the backs have a tongue or a spline inside.",
+   "model": "chamfered-boards",
+   "sources": [
+    {
+     "title": "Voorhees Craftsman, L. and J. G. Stickley bookcase, about 1906 to 1912",
+     "url": "https://www.voorheescraftsman.com/product/58/L.&J.G.%20Stickley%20Original%20Vintage%20Oak%20Bookcase%20Circa%201906%20to%201912.html"
+    },
+    {
+     "title": "Voorhees Craftsman, Gustav Stickley triple door bookcase, 1902 to 1903",
+     "url": "https://www.voorheescraftsman.com/product/470/Rare%20Gustav%20Stickley%20Early%20triple%20door%20mitered%20mullion%20bookcase,%20original%20finish,%20signed.%201902-1903.html"
+    },
+    {
+     "title": "Stickley Museum, chest of drawers no. 621",
+     "url": "https://www.stickleymuseum.org/collections/s/onlinecollection/item/2882"
+    },
+    {
+     "title": "joenevo.net, early Gustav Stickley chest of drawers",
+     "url": "https://joenevo.net/product/superb-antique-early-gustav-stickley-chest-of-drawers-w5489/"
+    }
+   ]
+  },
+  {
+   "id": "butterfly-key",
+   "en": "Butterfly key",
+   "group": "us-boards",
+   "also": [
+    "butterfly joint",
+    "double dovetail",
+    "double-dovetail key"
+   ],
+   "use": "Doors, and table tops of wide boards.",
+   "how": "A key shaped like two dovetails, tail to tail, is let into the face across the joint. Its grain runs across the joint.",
+   "force": "The flare on each side stops the boards from moving apart. It is only as strong as its narrow waist.",
+   "gloss": "a double dovetail let in across a joint",
+   "makers": [
+    "Gustav Stickley",
+    "Rose Valley"
+   ],
+   "pieces": [
+    "sideboard",
+    "library table"
+   ],
+   "example": "Gustav Stickley sideboard, about 1901",
+   "show": "On Stickley’s sideboard doors the Metropolitan Museum calls it a show of structure for decoration. At Rose Valley it held table tops.",
+   "evidence": "museum records of period pieces",
+   "model": "butterfly-key",
+   "sources": [
+    {
+     "title": "Metropolitan Museum, Stickley sideboard table, about 1901",
+     "url": "https://www.metmuseum.org/art/collection/search/7509"
+    },
+    {
+     "title": "Metropolitan Museum, Rose Valley library table, 1904",
+     "url": "https://www.metmuseum.org/art/collection/search/14282"
+    },
+    {
+     "title": "William Lightfoot Price: His Furniture and Its Context (Chipstone, 2012)",
+     "url": "https://chipstone.org/article.php/638/American-Furniture-2012/William-Lightfoot-Price:-His-Furniture-and-Its-Context"
+    },
+    {
+     "title": "William Noyes, Handwork in Wood (1910)",
+     "url": "https://www.gutenberg.org/files/20846/20846-h/20846-h.htm"
+    }
+   ]
+  },
+  {
+   "id": "breadboard-end",
+   "en": "Breadboard end",
+   "group": "us-boards",
+   "also": [
+    "breadboard",
+    "clamped end",
+    "batten end"
+   ],
+   "use": "Tops of tables and desks by Greene and Greene.",
+   "how": "A tongue on the top sits in a groove in the end piece, without glue. Screws hold it and can slide in slots. Square ebony plugs hide them. At each side a strip of ebony covers the joint and strengthens it. The end piece stands a little proud.",
+   "force": "It keeps a wide top flat.",
+   "gloss": "a cross piece on the end of a top, free to let it move",
+   "makers": [
+    "Greene and Greene",
+    "Peter and John Hall"
+   ],
+   "pieces": [
+    "table",
+    "desk",
+    "bench"
+   ],
+   "show": "Structural. The plugs and strips are decoration that also covers real parts.",
+   "moves": "A wide top shrinks and swells across its grain, and the end piece hardly changes its length. The unglued tongue and the slots let the top slide.",
+   "evidence": "study of period pieces",
+   "variants": "Other Hall pieces use slotted washers or metal buttons for the same purpose.",
+   "model": "breadboard-end",
+   "sources": [
+    {
+     "title": "Popular Woodworking, Inside Greene and Greene Furniture",
+     "url": "https://www.popularwoodworking.com/projects/inside-greene-and-greene-furniture/"
+    },
+    {
+     "title": "Edward S. Cooke Jr., The Collaboration of the Greenes and the Halls (Chipstone, 1993)",
+     "url": "https://chipstone.org/article.php/388/American-Furniture-1993/Scandinavian-Modern-Furniture-in-the-Arts-and-Crafts-Period:-The-Collaboration-of-the-Greenes-and-the-Halls"
+    },
+    {
+     "title": "Popular Woodworking, Greene and Greene Furniture Details",
+     "url": "https://www.popularwoodworking.com/design-matters/greene-and-greene-furniture-details/"
+    }
+   ]
+  },
+  {
+   "id": "half-blind-dovetail",
+   "en": "Half-blind dovetail",
+   "group": "us-drawer",
+   "also": [
+    "lap dovetail"
+   ],
+   "use": "Sides and fronts of drawers.",
+   "how": "Tails on the side fit sockets cut into the back of the front. A thin lap of the front covers their ends.",
+   "force": "The flared tails hold when the drawer is pulled by its front.",
+   "gloss": "dovetails that do not show on the drawer front",
+   "makers": [
+    "Gustav Stickley"
+   ],
+   "pieces": [
+    "dresser",
+    "chest of drawers",
+    "desk"
+   ],
+   "example": "Gustav Stickley dresser no. 616, about 1901 to 1902",
+   "show": "Structural.",
+   "evidence": "museum records of period pieces",
+   "variants": "Gustav Stickley’s firm cut dovetails by hand until 1902, and then by machine. Its inventory of January 1903 lists a dovetailing machine.",
+   "model": "half-blind-dovetail",
+   "sources": [
+    {
+     "title": "Stickley Museum, dresser no. 616",
+     "url": "https://www.stickleymuseum.org/collections/s/onlinecollection/item/1485"
+    },
+    {
+     "title": "Stickley Museum, chest of drawers no. 621",
+     "url": "https://www.stickleymuseum.org/collections/s/onlinecollection/item/2882"
+    },
+    {
+     "title": "Stickley Museum, partners’ desk",
+     "url": "https://www.stickleymuseum.org/collections/s/circa/item/1481"
+    },
+    {
+     "title": "William Noyes, Handwork in Wood (1910)",
+     "url": "https://www.gutenberg.org/files/20846/20846-h/20846-h.htm"
+    }
+   ]
+  },
+  {
+   "id": "swedish-joint",
+   "en": "Blind tongue and rabbet",
+   "group": "us-drawer",
+   "also": [
+    "Swedish joint",
+    "half-blind tongue and rabbet",
+    "blind tongue-and-groove drawer joint"
+   ],
+   "use": "Drawers made by the Halls for Greene and Greene.",
+   "how": "A tongue behind the front goes into a groove cut across the side. The front runs past and covers the end of the side. It is all cut on a table saw or shaper.",
+   "force": "The tongue hooks the side and stands the pull on the front. It is quick, and hidden from the front.",
+   "gloss": "a hidden tongue on the drawer front holds the side",
+   "makers": [
+    "Greene and Greene",
+    "Peter and John Hall"
+   ],
+   "pieces": [
+    "desk",
+    "case furniture"
+   ],
+   "example": "Desk for the Pratt house",
+   "show": "Structural.",
+   "evidence": "study of period pieces",
+   "variants": "A worker of the Halls called it a “Swedish joint”. None of the Halls’ furniture has dovetailed drawers.",
+   "model": "swedish-joint",
+   "sources": [
+    {
+     "title": "Edward S. Cooke Jr., The Collaboration of the Greenes and the Halls (Chipstone, 1993)",
+     "url": "https://chipstone.org/article.php/388/American-Furniture-1993/Scandinavian-Modern-Furniture-in-the-Arts-and-Crafts-Period:-The-Collaboration-of-the-Greenes-and-the-Halls"
+    },
+    {
+     "title": "Stu’s Woodworks, Historically Accurate Arts and Crafts Drawer",
+     "url": "https://stuswoodworks.com/arts-and-crafts-movement/2009/03/07/historically-accurate-arts-and-crafts-drawer/"
+    },
+    {
+     "title": "Popular Woodworking, Inside Greene and Greene Furniture",
+     "url": "https://www.popularwoodworking.com/projects/inside-greene-and-greene-furniture/"
+    }
+   ]
+  },
+  {
+   "id": "center-guide",
+   "en": "Center drawer guide",
+   "group": "us-drawer",
+   "also": [
+    "centre guide",
+    "center-guided drawer"
+   ],
+   "use": "Drawers in Stickley chests and in cabinets by the Halls.",
+   "how": "A strip is fixed under the middle of the drawer. It slides in a channel on the frame or dust panel below.",
+   "force": "The drawer cannot skew sideways, even if its opening is too wide.",
+   "gloss": "one strip under the drawer keeps it straight",
+   "makers": [
+    "Gustav Stickley",
+    "Peter and John Hall",
+    "Greene and Greene"
+   ],
+   "pieces": [
+    "chest of drawers",
+    "chiffonier"
+   ],
+   "show": "Structural. It was a fairly new idea at the time.",
+   "evidence": "period and modern",
+   "variants": "The channel here is made from one piece with the panel. In the originals it is a separate strip.",
+   "model": "center-guide",
+   "sources": [
+    {
+     "title": "Edward S. Cooke Jr., The Collaboration of the Greenes and the Halls (Chipstone, 1993)",
+     "url": "https://chipstone.org/article.php/388/American-Furniture-1993/Scandinavian-Modern-Furniture-in-the-Arts-and-Crafts-Period:-The-Collaboration-of-the-Greenes-and-the-Halls"
+    },
+    {
+     "title": "Popular Woodworking, Stickley Chest of Drawers",
+     "url": "https://www.popularwoodworking.com/projects/stickley-chest-of-drawers/"
+    }
+   ]
+  },
+  {
+   "id": "greene-finger-joint",
+   "en": "Greene and Greene finger joint",
+   "group": "us-case",
+   "also": [
+    "finger joint",
+    "box joint"
+   ],
+   "use": "Corners of cases and drawer fronts, and boxes on lamps.",
+   "how": "Fingers of two boards interlock. They differ in width, with a larger one in the middle. Their ends are rounded and stand out from the face. Screws hold them, and square ebony plugs hide the screws.",
+   "force": "The fingers give long glue faces and hook the two boards together. The screws strengthen the joint.",
+   "gloss": "unequal fingers that stand proud, with ebony plugs",
+   "makers": [
+    "Greene and Greene",
+    "Peter and John Hall"
+   ],
+   "pieces": [
+    "chiffonier",
+    "drawer",
+    "chandelier"
+   ],
+   "example": "Chiffonier for the Gamble house",
+   "show": "Structural, and shown on purpose. On the Gamble house drawers each plug covers a screw.",
+   "evidence": "study of period pieces",
+   "model": "greene-finger-joint",
+   "sources": [
+    {
+     "title": "Edward S. Cooke Jr., The Collaboration of the Greenes and the Halls (Chipstone, 1993)",
+     "url": "https://chipstone.org/article.php/388/American-Furniture-1993/Scandinavian-Modern-Furniture-in-the-Arts-and-Crafts-Period:-The-Collaboration-of-the-Greenes-and-the-Halls"
+    },
+    {
+     "title": "Fine Woodworking, Arts and Crafts Finger Joinery",
+     "url": "https://www.finewoodworking.com/2006/08/01/arts-and-crafts-finger-joinery"
+    },
+    {
+     "title": "Popular Woodworking, Gamble House Drawers",
+     "url": "https://www.popularwoodworking.com/editors-blog/gamble-house-drawers/"
+    },
+    {
+     "title": "Popular Woodworking, Inside Greene and Greene Furniture",
+     "url": "https://www.popularwoodworking.com/projects/inside-greene-and-greene-furniture/"
+    }
+   ]
+  },
+  {
+   "id": "splined-mitre",
+   "en": "Splined mitre",
+   "group": "us-case",
+   "also": [
+    "splined miter",
+    "miter with spline"
+   ],
+   "use": "The corner where a chair arm meets the front post.",
+   "how": "Both parts are cut at half the angle. A thin loose strip sits in a slot across the joint.",
+   "force": "A plain mitre is weak, because glue holds badly on slanting end grain. The strip gives it long grain across the joint.",
+   "gloss": "two parts meet at an angle, with a thin strip across the joint",
+   "makers": [
+    "Greene and Greene",
+    "Peter and John Hall"
+   ],
+   "pieces": [
+    "armchair"
+   ],
+   "example": "Dining chairs by Greene and Greene",
+   "show": "Structural, and hidden.",
+   "evidence": "study of period pieces",
+   "variants": "The size and place of the strip are ours.",
+   "model": "splined-mitre",
+   "sources": [
+    {
+     "title": "Edward S. Cooke Jr., The Collaboration of the Greenes and the Halls (Chipstone, 1993)",
+     "url": "https://chipstone.org/article.php/388/American-Furniture-1993/Scandinavian-Modern-Furniture-in-the-Arts-and-Crafts-Period:-The-Collaboration-of-the-Greenes-and-the-Halls"
+    },
+    {
+     "title": "William Noyes, Handwork in Wood (1910)",
+     "url": "https://www.gutenberg.org/files/20846/20846-h/20846-h.htm"
+    }
+   ]
+  },
+  {
+   "id": "dovetailed-top-rail",
+   "en": "Dovetailed top rail",
+   "group": "us-case",
+   "also": [
+    "lapped dovetail rail"
+   ],
+   "use": "The front rail above a drawer, in tables and desks.",
+   "how": "A thin dovetail at the end of the rail drops into a socket in the top of the leg. The table top covers it.",
+   "force": "It ties the two legs together. Nothing but the top holds it down.",
+   "gloss": "a rail laid over a leg and held by one dovetail",
+   "pieces": [
+    "library table",
+    "desk",
+    "coffee table"
+   ],
+   "show": "Structural, and hidden.",
+   "evidence": "modern plans only",
+   "model": "dovetailed-top-rail",
+   "uncertain": "Known to us only from modern plans after Stickley and Limbert designs.",
+   "sources": [
+    {
+     "title": "Fine Woodworking, library table after Stickley catalogues (2001)",
+     "url": "https://finewoodworking.com/projectplans/011149071.pdf"
+    },
+    {
+     "title": "Woodworker’s Journal, Arts and Crafts Limbert Desk",
+     "url": "https://www.woodworkersjournal.com/arts-crafts-limbert-desk-project-plan/"
+    },
+    {
+     "title": "Fine Woodworking, Limbert Coffee Table",
+     "url": "https://www.finewoodworking.com/project-guides/tables-and-desks/episode-8-assembly"
+    }
+   ]
+  },
+  {
+   "id": "exposed-dovetail",
+   "en": "Exposed dovetail",
+   "group": "us-case",
+   "also": [
+    "through dovetail"
+   ],
+   "use": "Early Craftsman furniture.",
+   "how": "Stickley named the dovetail, with the mortise, the tenon and the key, as a part of the structure that is fit to be the decoration.",
+   "force": "",
+   "gloss": "dovetails left in plain sight as ornament",
+   "makers": [
+    "Gustav Stickley"
+   ],
+   "pieces": [
+    "table"
+   ],
+   "show": "Structural and shown on purpose.",
+   "evidence": "period text",
+   "model": null,
+   "noModel": "No source found shows a case corner of this kind clearly enough. “Double dovetail” in some texts means a butterfly key.",
+   "uncertain": "The texts name it, but give no plain example.",
+   "sources": [
+    {
+     "title": "Stickley Museum, bungalow library table no. 415",
+     "url": "https://www.stickleymuseum.org/collections/s/wrought/item/2493"
+    },
+    {
+     "title": "David Cathers, Stickley Style (sample text, Library of Congress)",
+     "url": "https://catdir.loc.gov/catdir/enhancements/fy0640/99024774-s.html"
+    }
+   ]
+  },
+  {
+   "id": "cross-lap",
+   "en": "Cross lap",
+   "group": "us-cross",
+   "also": [
+    "half lap",
+    "halved joint"
+   ],
+   "use": "Stretchers of tabourets and round tables.",
+   "how": "Each stretcher loses half its depth where they cross. One drops over the other and the edges end up level.",
+   "force": "It keeps the legs square to each other. The stretcher with its notch on the lower side is the weaker one when loaded from above.",
+   "gloss": "two stretchers cross, each cut half through",
+   "makers": [
+    "Gustav Stickley"
+   ],
+   "pieces": [
+    "tabouret",
+    "round table"
+   ],
+   "example": "Tabouret with arched stretchers, the standard form by 1904",
+   "show": "Structural.",
+   "evidence": "period and modern",
+   "variants": "On some round tables the curved stretchers are stacked and held by a peg, as on no. 636, about 1909. The Metropolitan Museum’s six-legged table also has overlapping stretchers.",
+   "model": "cross-lap",
+   "sources": [
+    {
+     "title": "H. H. Windsor, Mission Furniture, How to Make It, part 1 (1909)",
+     "url": "https://www.gutenberg.org/files/23770/23770-h/23770-h.htm"
+    },
+    {
+     "title": "Popular Woodworking, A Tale of Two Tabourets",
+     "url": "https://www.popularwoodworking.com/projects/a_tale_of_two_tabourets/"
+    },
+    {
+     "title": "William Noyes, Handwork in Wood (1910)",
+     "url": "https://www.gutenberg.org/files/20846/20846-h/20846-h.htm"
+    },
+    {
+     "title": "Metropolitan Museum, Stickley library table, about 1906",
+     "url": "https://www.metmuseum.org/art/collection/search/4786"
+    },
+    {
+     "title": "marks4antiques, Gustav Stickley tables",
+     "url": "https://marks4antiques.com/price-guides/gustav-stickley-library-table"
+    }
+   ]
+  },
+  {
+   "id": "lapped-mullions",
+   "en": "Half-lapped glazing bars",
+   "group": "us-cross",
+   "also": [
+    "half-lapped mullion",
+    "muntin lap"
+   ],
+   "use": "Glass doors of bookcases and music cabinets.",
+   "how": "The bars are T-shaped in section. The wide faces show in front, and the glass sits behind them. At the crossing each bar is cut half away, and the upright one runs through on the face.",
+   "force": "The lap keeps the thin bars in line. The glass and the frame carry most of the load.",
+   "gloss": "thin bars of a glass door, crossing in one plane",
+   "makers": [
+    "Gustav Stickley"
+   ],
+   "pieces": [
+    "music cabinet",
+    "bookcase"
+   ],
+   "example": "Music cabinet no. 70",
+   "show": "Structural.",
+   "evidence": "modern plans only, and photographs of originals",
+   "model": "lapped-mullions",
+   "sources": [
+    {
+     "title": "Woodcraft, Stickley Music Cabinet",
+     "url": "https://www.woodcraft.com/blogs/cabinetry-furniture-making/stickley-music-cabinet"
+    },
+    {
+     "title": "Popular Woodworking, When Arts and Crafts Joinery Becomes Decoration",
+     "url": "https://www.popularwoodworking.com/editors-blog/when-arts-and-crafts-joinery-becomes-decoration/"
+    },
+    {
+     "title": "Popular Woodworking, Why This Detail Was Abandoned",
+     "url": "https://www.popularwoodworking.com/projects/why-this-detail-was-abandoned/"
+    }
+   ]
+  },
+  {
+   "id": "mitred-mullion",
+   "en": "Mitred mullion",
+   "group": "us-cross",
+   "also": [
+    "mitered mullion"
+   ],
+   "use": "Glass doors of the earliest Craftsman bookcases and cabinets.",
+   "how": "From the front the bars meet in mitres and look like a simple cut. Something behind has to hold them in line.",
+   "force": "It is hard to make and to clamp, because plain mitres slide as they are pressed together. It was dropped within a few years.",
+   "gloss": "glazing bars whose crossing shows as points",
+   "makers": [
+    "Gustav Stickley"
+   ],
+   "pieces": [
+    "bookcase",
+    "music cabinet"
+   ],
+   "example": "Gustav Stickley triple-door bookcase, 1902 to 1903",
+   "show": "The mitre is for looks.",
+   "evidence": "period pieces and modern copies",
+   "model": null,
+   "noModel": "The sources describe how it looks and how a modern maker solved it, not how the originals were cut inside.",
+   "sources": [
+    {
+     "title": "Popular Woodworking, Why This Detail Was Abandoned",
+     "url": "https://www.popularwoodworking.com/projects/why-this-detail-was-abandoned/"
+    },
+    {
+     "title": "Popular Woodworking, When Arts and Crafts Joinery Becomes Decoration",
+     "url": "https://www.popularwoodworking.com/editors-blog/when-arts-and-crafts-joinery-becomes-decoration/"
+    },
+    {
+     "title": "Woodcraft, Stickley Music Cabinet",
+     "url": "https://www.woodcraft.com/blogs/cabinetry-furniture-making/stickley-music-cabinet"
+    },
+    {
+     "title": "Voorhees Craftsman, Gustav Stickley triple door bookcase, 1902 to 1903",
+     "url": "https://www.voorheescraftsman.com/product/470/Rare%20Gustav%20Stickley%20Early%20triple%20door%20mitered%20mullion%20bookcase,%20original%20finish,%20signed.%201902-1903.html"
+    }
+   ]
+  },
+  {
+   "id": "stopped-dado",
+   "en": "Stopped dado",
+   "group": "us-groove",
+   "also": [
+    "gain",
+    "housing",
+    "dado"
+   ],
+   "use": "Shelves of magazine stands and bookcases.",
+   "how": "The shelf sits in a groove across the side. The groove stops 1/2 inch from the front edge, and the shelf is notched to hide it. Windsor makes the groove 1/4 inch deep.",
+   "force": "It carries weight well. Only glue holds it against a pull, so other shelves must tie the sides.",
+   "gloss": "a groove for a shelf that ends short of the front edge",
+   "makers": [
+    "home builders"
+   ],
+   "pieces": [
+    "magazine stand",
+    "bookcase"
+   ],
+   "example": "Windsor’s magazine stand, 1909",
+   "show": "Structural, and hidden.",
+   "evidence": "period plans",
+   "variants": "On surviving Stickley stands no. 79 there is no sign of dados. The one in the magazine article is a modern change.",
+   "model": "stopped-dado",
+   "sources": [
+    {
+     "title": "H. H. Windsor, Mission Furniture, How to Make It, part 1 (1909)",
+     "url": "https://www.gutenberg.org/files/23770/23770-h/23770-h.htm"
+    },
+    {
+     "title": "Popular Woodworking, Joint Design on the Stickley Magazine Stand",
+     "url": "https://www.popularwoodworking.com/techniques/joint-design-on-the-stickley-magazine-stand/"
+    }
+   ]
+  },
+  {
+   "id": "posts-in-rails",
+   "en": "Posts let into the rails",
+   "group": "us-groove",
+   "also": [],
+   "use": "Tabourets and round tables in home plans.",
+   "how": "Grooves only 1/8 inch deep are cut across the rails, and the legs set into them.",
+   "force": "The grooves make the frame stiff. The keys, screws or tenons do the holding.",
+   "gloss": "shallow grooves in the rail for the legs to sit in",
+   "makers": [
+    "home builders"
+   ],
+   "pieces": [
+    "tabouret",
+    "round table"
+   ],
+   "show": "Structural.",
+   "evidence": "period plans",
+   "model": null,
+   "noModel": "We could read the text but not see the drawings, and the text alone leaves the shape open.",
+   "sources": [
+    {
+     "title": "H. H. Windsor, Mission Furniture, How to Make It, part 1 (1909)",
+     "url": "https://www.gutenberg.org/files/23770/23770-h/23770-h.htm"
+    },
+    {
+     "title": "H. H. Windsor, Mission Furniture, How to Make It, part 3 (1912)",
+     "url": "https://www.gutenberg.org/files/23666/23666-h/23666-h.htm"
+    }
+   ]
+  },
+  {
+   "id": "floating-panel",
+   "en": "Panel in a grooved frame",
+   "group": "us-groove",
+   "also": [
+    "frame and panel"
+   ],
+   "use": "Ends of chests, wardrobes and desks, and doors.",
+   "how": "Grooves run round the inside of the frame. The panel sits in them without glue. The rails have tenons that go into the uprights.",
+   "force": "The frame gives the strength and the panel fills it.",
+   "gloss": "a loose panel held by a frame",
+   "makers": [
+    "Gustav Stickley",
+    "home builders"
+   ],
+   "pieces": [
+    "chest of drawers",
+    "wardrobe",
+    "door"
+   ],
+   "show": "Structural.",
+   "moves": "The panel stops short of the bottom of the grooves, so it can swell and shrink across its grain.",
+   "evidence": "period and modern",
+   "model": "floating-panel",
+   "sources": [
+    {
+     "title": "H. H. Windsor, Mission Furniture, How to Make It, part 2 (1910)",
+     "url": "https://www.gutenberg.org/files/23991/23991-h/23991-h.htm"
+    },
+    {
+     "title": "H. H. Windsor, Mission Furniture, How to Make It, part 3 (1912)",
+     "url": "https://www.gutenberg.org/files/23666/23666-h/23666-h.htm"
+    },
+    {
+     "title": "Popular Woodworking, Stickley Chest of Drawers",
+     "url": "https://www.popularwoodworking.com/projects/stickley-chest-of-drawers/"
+    }
+   ]
+  },
+  {
+   "id": "limbert-shelf",
+   "en": "Shelf through slab legs",
+   "group": "us-groove",
+   "also": [],
+   "use": "Small tables with slab legs in the manner of Limbert.",
+   "how": "The shelf passes through mortises in the legs. In one modern version corbels lock it in place.",
+   "force": "",
+   "gloss": "the ends of the shelf come out through wide flat legs",
+   "makers": [
+    "Charles Limbert"
+   ],
+   "pieces": [
+    "table"
+   ],
+   "show": "Structural.",
+   "evidence": "modern plans only",
+   "model": null,
+   "noModel": "Known only from one modern version, and the way the corbels lock it is not described closely enough.",
+   "uncertain": "Only one source found, and it is modern.",
+   "sources": [
+    {
+     "title": "Fine Woodworking, Limbert Coffee Table",
+     "url": "https://www.finewoodworking.com/project-guides/tables-and-desks/episode-8-assembly"
+    }
+   ]
+  },
+  {
+   "id": "slats-in-rails",
+   "en": "Slats let into the rails",
+   "group": "us-rack",
+   "also": [
+    "slat back"
+   ],
+   "use": "Backs and sides of chairs and settles.",
+   "how": "Each rail has a row of deep mortises. The slats have no shoulders: the whole end goes in, which is easier to fit. The top rail goes on last.",
+   "force": "The slats stiffen the frame. The rails and posts hold them in.",
+   "gloss": "flat uprights whose whole ends sit in the rails",
+   "makers": [
+    "Gustav Stickley",
+    "home builders"
+   ],
+   "pieces": [
+    "Morris chair",
+    "settle",
+    "armchair"
+   ],
+   "show": "Structural.",
+   "evidence": "period and modern",
+   "variants": "Other makers cut a tenon with shoulders on each slat.",
+   "model": "slats-in-rails",
+   "sources": [
+    {
+     "title": "H. H. Windsor, Mission Furniture, How to Make It, part 1 (1909)",
+     "url": "https://www.gutenberg.org/files/23770/23770-h/23770-h.htm"
+    },
+    {
+     "title": "Popular Woodworking, Gustav Stickley Morris Chair",
+     "url": "https://www.popularwoodworking.com/article/gustav-stickley-morris-chair/"
+    }
+   ]
+  },
+  {
+   "id": "spindles",
+   "en": "Spindles in rails",
+   "group": "us-rack",
+   "also": [
+    "spindle back"
+   ],
+   "use": "Chairs, settles and beds of about 1905 to 1910.",
+   "how": "Each spindle sits in a small socket in the lower and the upper rail.",
+   "force": "Glue was used at times, but the rails alone keep the spindles in place.",
+   "gloss": "a close row of thin uprights in sockets",
+   "makers": [
+    "Gustav Stickley",
+    "Frank Lloyd Wright, Prairie School"
+   ],
+   "pieces": [
+    "Morris chair",
+    "side chair",
+    "bed",
+    "crib"
+   ],
+   "example": "Gustav Stickley spindle Morris chair no. 369, about 1905",
+   "show": "Mostly for looks. A few spindles would hold as well.",
+   "evidence": "records of period pieces",
+   "variants": "Wright’s low-back chair for the Coonley house has seven upright spindles. We found no source that links the two makers’ joints. The square section is our choice; the sources do not give it.",
+   "model": "spindles",
+   "sources": [
+    {
+     "title": "gustav-stickley.com, beds",
+     "url": "https://gustav-stickley.com/furniture/beds.html"
+    },
+    {
+     "title": "Toomey & Co., spindle Morris chair no. 369, about 1905",
+     "url": "https://www.toomeyco.com/auctions/2023/03/early-20th-century-design/102"
+    },
+    {
+     "title": "steinerag.com, Frank Lloyd Wright chairs",
+     "url": "http://www.steinerag.com/flw/Artifact%20Pages/Chairs.htm"
+    }
+   ]
+  },
+  {
+   "id": "corbel",
+   "en": "Corbel in a groove",
+   "group": "us-bracket",
+   "also": [
+    "bracket"
+   ],
+   "use": "Under the arms of Morris chairs and settles, and on bookcases after Limbert.",
+   "how": "A shallow tongue on the back of the corbel sits in a groove down the leg. The groove is open at the top and the arm closes it.",
+   "force": "It helps to carry the overhang of the arm.",
+   "gloss": "a curved bracket between the leg and the arm",
+   "makers": [
+    "Charles Limbert",
+    "Gustav Stickley"
+   ],
+   "pieces": [
+    "Morris chair",
+    "settle",
+    "bookcase"
+   ],
+   "show": "It supports the arm, and it is also there for its line.",
+   "evidence": "modern plans only",
+   "model": "corbel",
+   "uncertain": "The groove is known to us from modern plans. Another builder only glues and screws the corbel.",
+   "sources": [
+    {
+     "title": "Fine Woodworking, Build a Bow-Arm Morris Chair",
+     "url": "https://www.finewoodworking.com/project-guides/chairs-benches-and-stools/build-a-bow-arm-morris-chair"
+    },
+    {
+     "title": "Popular Woodworking, Build an Arts and Crafts Bookcase",
+     "url": "https://www.popularwoodworking.com/projects/build-an-arts-crafts-bookcase/"
+    },
+    {
+     "title": "Popular Woodworking, Gustav Stickley Morris Chair",
+     "url": "https://www.popularwoodworking.com/article/gustav-stickley-morris-chair/"
+    }
+   ]
+  },
+  {
+   "id": "ebony-plug",
+   "en": "Square ebony plug",
+   "group": "us-plug",
+   "also": [
+    "ebony peg",
+    "plug"
+   ],
+   "use": "Joints of Greene and Greene chairs, tables and cases.",
+   "how": "Here a tenon is held by a screw, and a square plug of ebony closes the hole. Its face is slightly rounded and stands proud.",
+   "force": "The screw holds. The plug does not.",
+   "gloss": "a black square that may hide a screw, or nothing",
+   "makers": [
+    "Greene and Greene",
+    "Peter and John Hall"
+   ],
+   "pieces": [
+    "armchair",
+    "table",
+    "chiffonier"
+   ],
+   "example": "Armchair for the Blacker house",
+   "show": "Mixed. Many plugs sit in small mortises of their own and cover nothing. On breadboard ends and drawers they do cover screws.",
+   "evidence": "study of period pieces",
+   "variants": "The Metropolitan Museum sees Japanese influence in the pegs and brackets of the Greenes. That is about the look, not about this joint.",
+   "model": "ebony-plug",
+   "sources": [
+    {
+     "title": "Fine Woodworking, From the Archives: Greene and Greene Style and History",
+     "url": "https://www.finewoodworking.com/2026/07/08/from-the-archives-greene-and-greene-style-and-history"
+    },
+    {
+     "title": "Popular Woodworking, Inside Greene and Greene Furniture",
+     "url": "https://www.popularwoodworking.com/projects/inside-greene-and-greene-furniture/"
+    },
+    {
+     "title": "Edward S. Cooke Jr., The Collaboration of the Greenes and the Halls (Chipstone, 1993)",
+     "url": "https://chipstone.org/article.php/388/American-Furniture-1993/Scandinavian-Modern-Furniture-in-the-Arts-and-Crafts-Period:-The-Collaboration-of-the-Greenes-and-the-Halls"
+    },
+    {
+     "title": "Popular Woodworking, Gamble House Drawers",
+     "url": "https://www.popularwoodworking.com/editors-blog/gamble-house-drawers/"
+    },
+    {
+     "title": "Metropolitan Museum, Greene and Greene armchair",
+     "url": "https://www.metmuseum.org/art/collection/search/14434"
+    }
+   ]
+  },
+  {
+   "id": "plugged-screw",
+   "en": "Screw under a faceted plug",
+   "group": "us-plug",
+   "also": [
+    "faceted plug",
+    "peg"
+   ],
+   "use": "Hall chairs, desks and other slender work by Charles Rohlfs.",
+   "how": "The parts are often too thin for a good tenon. A screw goes through one part into the other, and a plug with a cut, pointed head closes the hole.",
+   "force": "The screw does the holding. In end grain it holds less well than in long grain.",
+   "gloss": "an oak stud that covers a screw",
+   "makers": [
+    "Charles Rohlfs"
+   ],
+   "pieces": [
+    "hall chair",
+    "desk"
+   ],
+   "show": "The plug is ornament. It looks like the peg of a joint, but hides a screw.",
+   "evidence": "study by modern makers",
+   "variants": "The larger cases and some chairs by Rohlfs do have keyed tenons, and a late chiffonier has through tenons.",
+   "model": "plugged-screw",
+   "sources": [
+    {
+     "title": "Fine Woodworking, Capturing Charles Rohlfs’s Arts and Crafts Style",
+     "url": "https://www.finewoodworking.com/2025/05/12/capturing-charles-rohlfs-arts-and-crafts-style"
+    },
+    {
+     "title": "Fine Woodworking, Charles Rohlfs Hall Chair",
+     "url": "https://www.finewoodworking.com/readerproject/2025/01/16/charles-rohlfs-hall-chair"
+    },
+    {
+     "title": "Sotheby’s, Charles Rohlfs, 2012",
+     "url": "http://www.sothebys.com/en/auctions/ecatalogue/2012/20th-century-design-n08830/lot.225.html"
+    },
+    {
+     "title": "The Artistic Furniture of Charles Rohlfs in Milwaukee (Antiques and the Arts Weekly)",
+     "url": "https://antiquesandthearts.com/merican-originals-the-artistic-furniture-of-charles-rohlfsin-milwaukee/"
+    }
+   ]
+  },
+  {
+   "id": "figure-eight",
+   "en": "Figure-eight fastener",
+   "group": "us-top",
+   "also": [
+    "figure-8 fastener"
+   ],
+   "use": "Tops of Gustav Stickley’s tables and tabourets.",
+   "how": "One round of the plate is let into the top of the rail and screwed down. The other is screwed up into the table top.",
+   "force": "It holds the top down and cannot be seen.",
+   "gloss": "a small iron plate that holds the table top",
+   "makers": [
+    "Gustav Stickley"
+   ],
+   "pieces": [
+    "tabouret",
+    "table"
+   ],
+   "example": "Tabouret no. 603",
+   "show": "Structural, and hidden. Collectors look for it as a sign of his shop.",
+   "moves": "The plate can swing a little on its screw, so the top can shrink and swell.",
+   "evidence": "study of a period piece",
+   "model": "figure-eight",
+   "uncertain": "Only one good source found.",
+   "sources": [
+    {
+     "title": "Popular Woodworking, Grove Park Inn Round Tabouret",
+     "url": "https://www.popularwoodworking.com/techniques/grove_park_tabouret/"
+    }
+   ]
+  },
+  {
+   "id": "greene-scarf",
+   "en": "Keyed scarf",
+   "group": "us-greene-house",
+   "also": [
+    "scarf joint",
+    "double keyed scarf"
+   ],
+   "use": "Beams and wood trim in the Gamble house and other houses by Greene and Greene.",
+   "how": "Two lengths are cut to hook together and are locked with keys.",
+   "force": "",
+   "gloss": "a long joint that makes one beam or rail out of two",
+   "makers": [
+    "Greene and Greene",
+    "Peter and John Hall"
+   ],
+   "pieces": [
+    "house",
+    "beam"
+   ],
+   "example": "Gamble house, Pasadena, 1908 to 1909",
+   "show": "Said to be both structural and decorative.",
+   "evidence": "remarks by visitors and makers",
+   "variants": "Such scarfs are much older than the Greenes. We found no source that ties this one to a particular Japanese joint.",
+   "model": null,
+   "noModel": "The sources agree that it is there, but none gives its cut.",
+   "uncertain": "The sources are modern and not scholarly.",
+   "sources": [
+    {
+     "title": "Pegs and Splines, Greene and Greene",
+     "url": "https://www.pegsandsplines.com/greene-and-greene.html"
+    },
+    {
+     "title": "Study.com, Gamble House in Pasadena",
+     "url": "https://study.com/academy/lesson/gamble-house-architecture-history-interior.html"
+    },
+    {
+     "title": "Fine Woodworking forum, Greene & Greene Table",
+     "url": "https://www.finewoodworking.com/forum/greene-greene-table"
+    },
+    {
+     "title": "This Is Carpentry, The Thorsen House",
+     "url": "https://www.thisiscarpentry.com/2011/05/13/thorsen-house/"
+    }
+   ]
+  },
+  {
+   "id": "gamble-stair",
+   "en": "Pegged and splined stair",
+   "group": "us-greene-house",
+   "also": [],
+   "use": "The main stair of the Gamble house.",
+   "how": "The Historic American Buildings Survey calls it all of wood, pegged, splined and doweled, with a solid teak rail. Another visitor notes brass screws under wooden plugs.",
+   "force": "",
+   "gloss": "a wooden stair that shows how it is joined",
+   "makers": [
+    "Greene and Greene",
+    "Peter and John Hall"
+   ],
+   "pieces": [
+    "house",
+    "stair"
+   ],
+   "example": "Gamble house, Pasadena, 1908 to 1909",
+   "show": "Structural, and shown on purpose, though some screws are hidden.",
+   "evidence": "survey of the house",
+   "model": null,
+   "noModel": "The survey names the kinds of joint but does not describe one closely.",
+   "uncertain": "The sources differ on the hidden screws.",
+   "sources": [
+    {
+     "title": "Historic American Buildings Survey, Gamble House, CA-1981",
+     "url": "https://www.loc.gov/item/ca0279"
     }
    ]
   }

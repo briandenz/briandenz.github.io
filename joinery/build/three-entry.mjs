@@ -1,2 +1,2 @@
-// Only the parts of three.js that joints.html uses.
+// Only the parts of three.js that joinery.html uses.
 export { WebGLRenderer, Scene, PerspectiveCamera, Mesh, BufferGeometry, BufferAttribute, MeshStandardMaterial, PlaneGeometry, DirectionalLight, HemisphereLight, Group, Vector3, Vector2, Matrix3, Color, WebGLRenderTarget, OrthographicCamera, ShaderMaterial, PCFSoftShadowMap, NoToneMapping, SRGBColorSpace, Box3, DoubleSide, HalfFloatType, Raycaster } from 'three';

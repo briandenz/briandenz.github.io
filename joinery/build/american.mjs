@@ -35,7 +35,7 @@ const proud = (x0, x1, h, w, c) => hull([[x0, 0], [x1 - Math.sign(x1 - x0) * c, 
 {
   const post = box(-44, 0, -160, 160, -22, 22), rail = U(box(0, 230, -50, 50, -12, 12), box(-44, 1, -40, 40, -7, 7), proud(-44, -51, 40, 7, 4));
   const pin = cylZ(4.8, -22, 22, -22, 0);
-  add('pinned-through-tenon', { env: U(post, rail), view: [-0.7, 0.3], pieces: { A: oak(D(post, rail, pin), 'y', 'x'), B: oak(D(rail, pin), 'x', 'y'), k: oak(pin, 'z', 'x') }, steps: [['k', [0, 0, 80]], ['B', [120, 0, 0]]] });
+  add('pinned-through-tenon', { env: U(post, rail), view: [-0.95, 0.28], pieces: { A: oak(D(post, rail, pin), 'y', 'x'), B: oak(D(rail, pin), 'x', 'y'), k: oak(pin, 'z', 'x') }, steps: [['k', [0, 0, 80]], ['B', [120, 0, 0]]] });
 }
 { // magazine stand: two tenons side by side, pinned from the front edge and from the back edge
   const side = box(-19, 0, -150, 150, -130, 130), shelf = U(box(0, 220, -11, 11, -126, 126), ...[-1, 1].flatMap(q => [box(-19, 1, -7, 7, q * 70 - 27, q * 70 + 27), proud(-19, -24, 7, 27, 3).translate([0, 0, q * 70])]));
@@ -63,7 +63,7 @@ const proud = (x0, x1, h, w, c) => hull([[x0, 0], [x1 - Math.sign(x1 - x0) * c, 
   const post = box(-42, 0, -160, 160, -21, 21), rail = box(0, 220, -48, 48, -11, 11), ten = box(-30, 1, -38, 38, -5, 5), pin = cylZ(4.8, -11, 21, -16, 0);
   add('pinned-blind-tenon', { env: U(post, rail), view: [0.5, 0.3], pieces: { A: oak(D(post, ten, pin), 'y', 'x'), B: oak(D(U(rail, ten), pin), 'x', 'y'), k: oak(pin, 'z', 'x') }, steps: [['k', [0, 0, 70]], ['B', [85, 0, 0]]] });
   const cap = proud(-42, -49, 38, 7, 4);
-  add('applied-tenon-end', { env: U(post, rail, cap), view: [-0.75, 0.3], free: true, pieces: { A: oak(D(post, ten), 'y', 'x'), B: oak(U(rail, ten), 'x', 'y'), c: oak(cap, 'x', 'y') }, steps: [['c', [-55, 0, 0]], ['B', [85, 0, 0]]] });
+  add('applied-tenon-end', { env: U(post, rail, cap), view: [-0.95, 0.28], free: true, pieces: { A: oak(D(post, ten), 'y', 'x'), B: oak(U(rail, ten), 'x', 'y'), c: oak(cap, 'x', 'y') }, steps: [['c', [-55, 0, 0]], ['B', [85, 0, 0]]] });
   const ds = [-32, 0, 32].map(y => cylX(4.8, -26, 26, y, 0)), dk = Object.fromEntries(ds.map((d, i) => ['d' + (i + 1), oak(d, 'x', 'y')]));
   add('doweled-rail', { env: U(post, rail), view: [0.5, 0.3], pieces: { A: oak(D(post, ...ds), 'y', 'x'), B: oak(D(rail, ...ds), 'x', 'y'), ...dk }, steps: [['d1 d2 d3', [50, 0, 0], null, ['B', [100, 0, 0]]]] });
   // Greene and Greene: the whole end of the rail is let in; the tenon behind it fits loosely
@@ -81,7 +81,7 @@ const proud = (x0, x1, h, w, c) => hull([[x0, 0], [x1 - Math.sign(x1 - x0) * c, 
   const sc = U(cylX(4.4, -15, -12, 0, 0), cylX(2.2, -13, 34, 0, 0, 20));
   const plug = U(cylX(5.5, -26, -15, 0, 0, 8), hull([...Array(8)].flatMap((_, i) => { const a = i * Math.PI / 4; return [[-26, 7 * Math.cos(a), 7 * Math.sin(a)], [-29, 7 * Math.cos(a), 7 * Math.sin(a)], [-34, 0, 0]]; })));
   const well = cylX(5.5, -26, -12, 0, 0, 8);
-  add('plugged-screw', { env: U(leg, rail, plug), gap: 80, note: 'the space round the screw head', view: [-0.75, 0.3],
+  add('plugged-screw', { env: U(leg, rail, plug), gap: 80, note: 'the space round the screw head', view: [-0.95, 0.28],
     pieces: { A: oak(D(leg, sc, well), 'y', 'z'), B: oak(D(rail, sc), 'x', 'y'), s: iron(sc), p: oak(plug, 'x', 'y') }, steps: [['p', [-125, 0, 0]], ['s', [-72, 0, 0]], ['B', [45, 0, 0]]] });
 }
 
@@ -129,10 +129,10 @@ const proud = (x0, x1, h, w, c) => hull([[x0, 0], [x1 - Math.sign(x1 - x0) * c, 
 {
   const h = 55, front = box(0, 200, -h, h, 0, 22), side = box(0, 13, -h, h, -180, 1), lap = 8, tz = 22 - lap;
   const tail = c => prismX([[c - 17, -1], [c - 17, 0], [c - 22, tz], [c + 22, tz], [c + 17, 0], [c + 17, -1]], 0, 13), S = U(box(0, 13, -h, h, -180, 0), tail(-26.5), tail(26.5));
-  add('half-blind-dovetail', { env: U(front, box(0, 13, -h, h, -180, 0)), view: [-2.3, 0.42], pieces: { A: oak(D(front, S), 'x', 'y'), B: oak(S, 'z', 'y') }, steps: [['B', [-65, 0, 0]]] });
+  add('half-blind-dovetail', { env: U(front, box(0, 13, -h, h, -180, 0)), view: [-1.15, 0.36], pieces: { A: oak(D(front, S), 'x', 'y'), B: oak(S, 'z', 'y') }, steps: [['B', [-65, 0, 0]]] });
   // the Halls' drawer joint: a tongue on the front goes into a groove across the side, and the front covers it
   const S2 = D(box(0, 14, -h, h, -180, 12), box(8, 15, -h - 1, h + 1, 0, 6));
-  add('swedish-joint', { env: U(front, box(0, 14, -h, h, -180, 0)), view: [-2.4, 0.5], pieces: { A: mah(D(front, S2), 'x', 'y'), B: mah(S2, 'z', 'y') }, steps: [['B', [-65, 0, 0]]] });
+  add('swedish-joint', { env: U(front, box(0, 14, -h, h, -180, 0)), view: [-1.15, 0.5], pieces: { A: mah(D(front, S2), 'x', 'y'), B: mah(S2, 'z', 'y') }, steps: [['B', [-65, 0, 0]]] });
 }
 { // Greene and Greene finger joint: fingers of unequal width, standing proud, with screws under ebony
   const H = 95, T = 22, e = 3, cut = [[-62, -30], [30, 62]], rest = [[-H, -62], [-30, 30], [62, H]];
@@ -167,7 +167,7 @@ const proud = (x0, x1, h, w, c) => hull([[x0, 0], [x1 - Math.sign(x1 - x0) * c, 
 { // glazing bars: a T in section, wide face to the front, crossing in a half lap
   const v = U(box(-13, 13, -150, 150, 11, 19), box(-5, 5, -150, 150, 0, 12)), h = U(box(-120, 120, -13, 13, 11, 19), box(-120, 120, -5, 5, 0, 12));
   const vF = box(-13, 13, -150, 150, 11, 19), stem = box(-120, 120, -5, 5, 0, 11), B = U(D(h, box(-13, 13, -14, 14, 11, 20)), stem), A = D(U(v, vF), B);
-  add('lapped-mullions', { env: U(v, h), view: [-0.45, 0.25], pieces: { A: oak(A, 'y', 'x'), B: oak(B, 'x', 'y') }, steps: [['A', [0, 0, 60]]] });
+  add('lapped-mullions', { env: U(v, h), view: [-0.85, 0.3], pieces: { A: oak(A, 'y', 'x'), B: oak(B, 'x', 'y') }, steps: [['A', [0, 0, 60]]] });
 }
 { // arched cross stretchers of a tabouret
   const arch = [[-205, 22], [-180, 22], [-180, 6], [-150, 6], ...[...Array(13)].map((_, i) => { const t = -1 + i / 6; return [t * 150, 6 + 30 * (1 - t * t)]; }).filter((_, i) => i % 12 && i !== 6), [150, 6], [180, 6], [180, 22], [205, 22], [205, 58], [180, 58], [180, 74], [-180, 74], [-180, 58], [-205, 58]];

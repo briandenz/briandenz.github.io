@@ -1,7 +1,5 @@
-#!/usr/bin/env python3
-"""Writes joints/data.json. The text of the page lives here; each entry lists the sources that support it."""
-import json, os
-here = os.path.dirname(os.path.abspath(__file__))
+"""Japanese joints. The text of the page lives here; each entry lists the sources that support it. Read by data.py."""
+from entries import entries
 JA = 'https://www.aisf.or.jp/~jaanus/deta/'
 S = {
  # JAANUS, Japanese Architecture and Art Net Users System
@@ -100,19 +98,7 @@ S = {
  'tettyou': ('徹釣の隠し部屋, 組子の基本','https://www.tettyou.com/%E6%89%8B%E5%B7%A5%E8%8A%B8/%E7%B5%84%E5%AD%90%E7%B4%B0%E5%B7%A5/%E5%9F%BA%E6%9C%AC/'),'abe': ('阿部興業, 麻の葉','https://www.abekogyo.co.jp/news/blog/kumikoasanoha/'),
  'shoku': ('組子の製作工程','https://shokunin.site/volume/kumiko/process'),'tategu': ('tategucafe, 地獄組','https://tategucafe.exblog.jp/37899235/'),'shira': ('白石建具店, 地獄組','https://shiraishi-tategu.com/work/6507.html'),
 }
-T = []; E = []
-def fam(id, ja, ro, en): T.append(dict(id=id, ja=ja, ro=ro, en=en, groups=[]))
-def grp(id, ja, ro, en): T[-1]['groups'].append(dict(id=id, ja=ja, ro=ro, en=en))
-def e(id, ja, kana, ro, en, use, how, force, src, also=(), var='', model=True, why='', unsure='', see=None):
-    d = dict(id=id, ja=ja, kana=kana, ro=ro, en=en, group=T[-1]['groups'][-1]['id'], also=list(also), use=use, how=how, force=force)
-    if var: d['variants'] = var
-    d['model'] = see or (id if model else None)
-    if see: d['shownIn'] = see
-    if not d['model']: d['noModel'] = why
-    if unsure: d['uncertain'] = unsure
-    d['sources'] = [dict(title=S[k][0], url=S[k][1]) for k in src.split()]
-    assert d['model'] or why, id
-    E.append(d)
+T, E, fam, grp, e = entries(S)
 NOFORM = 'The sources name its parts but not closely enough to build from.'
 
 # ---------------------------------------------------------------- 継手
@@ -284,10 +270,5 @@ e('kusabi','楔','くさび','kusabi','wedge','Above ties in posts, and in the e
 e('shino','篠','しの','shino','slip','Beside a dropped dovetail.','A thin slip of bamboo or hardwood pushed in from the side.','','s.engawa a.shino',see='shinosashi-ari')
 e('dabo','太枘','だぼ','dabo','loose tenon or dowel','Between two faces that would slide.','A short hardwood piece, about 15 to 30 mm square in building work, set half in each timber.','','k.dabo y.dabo',['ダボ','駄棒'],see='daimochi-tsugi')
 
-mdir = os.path.join(here, '../models'); models = {f[:-5] for f in os.listdir(mdir)}
-ids = [x['id'] for x in E]; assert len(ids) == len(set(ids))
-own = {x['model'] for x in E if x['model']}
-assert own == models, (own - models, models - own)
-out = dict(about='Japanese wood joints. Text written from the listed sources. The shapes were built from written descriptions and tested by script (see build/report.json); they were not checked against drawings. Sizes are ours where a source gives none.', families=T, joints=E)
-json.dump(out, open(os.path.join(here, '../data.json'), 'w'), ensure_ascii=False, indent=1)
-print(len(E), 'entries;', sum(1 for x in E if x['model'] and 'shownIn' not in x), 'own model;', sum('shownIn' in x for x in E), 'shown in another;', sum(not x['model'] for x in E), 'text only;', sum('uncertain' in x for x in E), 'uncertain;', sum(len(x['sources']) < 2 for x in E), 'single source')
+TRADITION = dict(id='japan', en='Japanese', families=T,
+ basis='The shape was built from written descriptions like these, not from measured drawings. Sizes are approximate.')

@@ -4,44 +4,54 @@ const el = (tag, props = {}, ...kids) => { const n = Object.assign(document.crea
 const ja = t => { const n = el('span', {}, t); n.lang = 'ja'; return n; };
 const START = 'kanawa-tsugi';
 
-const data = await (await fetch('joints/data.json')).json();
+const data = await (await fetch('joinery/data.json')).json();
 const byId = new Map(data.joints.map(j => [j.id, j]));
-const order = data.families.flatMap(f => f.groups.flatMap(g => data.joints.filter(j => j.group === g.id)));
+const families = data.traditions.flatMap(t => t.families), traditionOf = new Map(data.traditions.flatMap(t => t.families.flatMap(f => f.groups.map(g => [g.id, t]))));
+const order = families.flatMap(f => f.groups.flatMap(g => data.joints.filter(j => j.group === g.id)));
 
 // Search: accents, hyphens, spaces and long vowels are ignored; katakana counts as hiragana.
 const fold = s => s.normalize('NFKD').replace(/[\u0300-\u036f]/g, '').normalize('NFKC').toLowerCase()
   .replace(/[\u30a1-\u30f6]/g, c => String.fromCharCode(c.charCodeAt(0) - 96))
   .replace(/[-\u2010-\u2015'’・.,;()（）、]/g, '').replace(/ou|oo/g, 'o').replace(/uu/g, 'u');
-const where = new Map(data.families.flatMap(f => f.groups.map(g => [g.id, [f.ja, f.ro, f.en, g.ja, g.ro, g.en].join(' ')])));
+const where = new Map(families.flatMap(f => f.groups.map(g => [g.id, [traditionOf.get(g.id).en, f.ja, f.ro, f.en, g.ja, g.ro, g.en].join(' ')])));
+const spoken = j => j.ro || j.en; // the name in Latin letters
 for (const j of data.joints) {
-  const names = [j.ja, j.kana, j.ro, ...j.also];
-  j.hay = fold([...names, ...names.map(n => n.replace(/[\s-]/g, '')), j.en, j.use, j.variants || '', where.get(j.group)].join(' | '));
+  const names = [j.ja, j.kana, j.ro, ...j.also, ...(j.ja ? [] : [j.en]), ...(j.makers || [])].filter(Boolean);
+  const all = [...names, ...names.map(n => n.replace(/[\s-]/g, '')), j.en, j.gloss, j.use, j.variants, ...(j.pieces || []), where.get(j.group)].filter(Boolean).join(' | ');
+  j.hay = fold(all) + ' | ' + fold(all.replace(/-/g, ' ')) + (j.ja ? '' : ' | ' + fold(all.replace(/ /g, '')));
 }
+// A word is found as written or without its plural ending. If that finds nothing, the parts between its hyphens are tried.
+const forms = w => [w, w.replace(/s$/, ''), w.length > 4 ? w.replace(/es$/, '') : w, w.replace(/ies$/, 'y')];
+const has = (j, w) => forms(fold(w)).some(f => f && j.hay.includes(f));
+const seek = words => { const hits = order.filter(j => words.every(w => has(j, w))), parts = words.flatMap(w => w.split('-')).filter(Boolean); return hits.length || parts.length === words.length ? hits : order.filter(j => parts.every(w => has(j, w))); };
 
 // ---- tree
 const items = new Map(), folds = [];
-for (const f of data.families) {
-  const F = el('details', {}, el('summary', {}, ja(f.ja), el('span', { className: 'en' }, f.en)));
-  const fam = { node: F, ids: [] }; folds.push(fam);
-  for (const g of f.groups) {
-    const ul = el('ul'), G = el('details', {}, el('summary', {}, ja(g.ja), el('span', { className: 'en' }, g.en)), ul), grp = { node: G, ids: [] };
-    folds.push(grp);
-    for (const j of order.filter(j => j.group === g.id)) {
-      const a = el('a', { href: '#' + j.id }, ja(j.ja), el('span', { className: 'en' }, j.en + (j.model ? '' : ' · text only')));
-      const li = el('li', {}, a); ul.append(li); items.set(j.id, { li, a }); fam.ids.push(j.id); grp.ids.push(j.id);
+const branch = (n, home) => { // one level of the tree
+  const node = el('details', {}, el('summary', {}, ...(n.ja ? [ja(n.ja), el('span', { className: 'en' }, n.en)] : [n.en])));
+  home.append(node); const b = { node, ids: [] }; folds.push(b); return b;
+};
+for (const t of data.traditions) {
+  const top = branch(t, $('#branches'));
+  for (const f of t.families) {
+    const fam = branch(f, top.node);
+    for (const g of f.groups) {
+      const grp = branch(g, fam.node), ul = el('ul'); grp.node.append(ul);
+      for (const j of order.filter(j => j.group === g.id)) {
+        const textOnly = j.model ? '' : ' · text only', a = el('a', { href: '#' + j.id }, ...(j.ja ? [ja(j.ja), el('span', { className: 'en' }, j.en + textOnly)] : [j.en + textOnly]));
+        const li = el('li', {}, a); ul.append(li); items.set(j.id, { li, a }); for (const b of [top, fam, grp]) b.ids.push(j.id);
+      }
     }
-    F.append(G);
   }
-  $('#branches').append(F);
 }
 let now = null, before = null, picked = false;
 // Opens the branch of the joint, and closes the ones it opened earlier unless the person is working in the tree.
 const reveal = (id, tidy) => { for (const f of folds) { const has = f.ids.includes(id); if (has && !f.node.open) f.node.open = f.auto = true; else if (!has && tidy && f.auto) f.node.open = f.auto = false; } };
 const find = $('#find');
 find.addEventListener('input', () => {
-  const words = fold(find.value.trim()).split(/\s+/).filter(Boolean), on = words.length > 0;
+  const words = find.value.trim().split(/\s+/).filter(w => fold(w).replace(/&/g, '')), on = words.length > 0;
   if (on && !before) before = folds.map(f => f.node.open);
-  const hit = new Set(order.filter(j => words.every(w => j.hay.includes(w))).map(j => j.id));
+  const hit = new Set(seek(words).map(j => j.id));
   for (const [id, { li }] of items) li.hidden = !hit.has(id);
   folds.forEach((f, i) => { const any = f.ids.some(id => hit.has(id)); f.node.hidden = !any; if (on) f.node.open = any; else if (before) f.node.open = before[i]; });
   if (!on) { before = null; if (now) reveal(now); }
@@ -60,22 +70,25 @@ $('#branches').addEventListener('click', e => { if (e.target.closest('a')) { pic
 const text = $('#text');
 const write = j => {
   const also = [...j.also], i = order.indexOf(j), T = [];
-  const h = el('h2', {}, j.ja); h.lang = 'ja';
-  T.push(h, el('p', { className: 'ro' }, j.ro), el('p', { className: 'en' }, j.en));
-  for (const s of [j.use, j.how, j.force]) if (s) T.push(el('p', { className: 'b' }, s));
+  const h = el('h2', {}, j.ja || j.en); if (j.ja) h.lang = 'ja';
+  T.push(h, ...(j.ja ? [el('p', { className: 'ro' }, j.ro), el('p', { className: 'en' }, j.en)] : [el('p', { className: 'en' }, j.gloss)]));
+  for (const s of [j.use, j.how, j.force, j.moves, j.show && 'Structure or show? ' + j.show]) if (s) T.push(el('p', { className: 'b' }, s));
   if (j.uncertain) T.push(el('p', { className: 'b' }, el('em', {}, 'Uncertain. '), j.uncertain));
+  const facts = [['Makers', j.makers?.join(', ')], ['Pieces', j.pieces?.join(', ')], ['Example', j.example], ['Evidence', j.evidence]].filter(([, v]) => v);
+  if (facts.length) T.push(el('p', { className: 'small' }, ...facts.flatMap(([k, v], n) => [...(n ? [el('br')] : []), `${k}: ${v}`])));
   if (also.length) T.push(el('p', { className: 'small' }, 'Also ' + also.join(', ') + '.'));
   if (j.variants) T.push(el('p', { className: 'small' }, j.variants));
-  if (j.shownIn) T.push(el('p', { className: 'small' }, 'Shown in ', el('a', { href: '#' + j.shownIn }, byId.get(j.shownIn).ro), '.'));
+  if (j.shownIn) T.push(el('p', { className: 'small' }, 'Shown in ', el('a', { href: '#' + j.shownIn }, spoken(byId.get(j.shownIn))), '.'));
   const ul = el('ul', {}, ...j.sources.map(s => el('li', {}, el('a', { href: s.url, rel: 'noopener' }, s.title))));
-  T.push(el('details', {}, el('summary', {}, 'sources'), ul, j.model ? 'The shape was built from written descriptions like these, not from measured drawings. Sizes are approximate.' : ''));
-  const p = order[(i + order.length - 1) % order.length], n = order[(i + 1) % order.length], link = (k, s) => { const a = el('a', { href: '#' + k.id }, s); a.setAttribute('aria-label', k.ro); return a; };
+  T.push(el('details', {}, el('summary', {}, 'sources'), ul, j.model ? traditionOf.get(j.group).basis : ''));
+  const p = order[(i + order.length - 1) % order.length], n = order[(i + 1) % order.length], link = (k, s) => { const a = el('a', { href: '#' + k.id }, s); a.setAttribute('aria-label', spoken(k)); return a; };
   T.push(el('nav', {}, link(p, 'previous'), link(n, 'next')));
   text.replaceChildren(...T); text.scrollTop = 0;
-  document.title = `${j.ja} ${j.ro}`;
+  document.title = j.ja ? `${j.ja} ${j.ro}` : j.en;
   $('#nomodel').textContent = j.model ? '' : 'No model. ' + j.noModel;
 };
 let view = null;
+const labelOf = j => `Model of ${j.ja ? j.ro + ', ' : ''}${j.en}.`;
 const slide = $('#open');
 const show = () => {
   const id = decodeURIComponent(location.hash.slice(1)), j = byId.get(id) || byId.get(START);
@@ -90,7 +103,7 @@ const show = () => {
   if (!picked && innerWidth > 760) { // keep the current joint in sight in the tree
     const nav = $('#tree'), a = items.get(now).a.getBoundingClientRect(); if (a.height && (a.top < 60 || a.bottom > innerHeight - 20)) nav.scrollTop += a.top - innerHeight / 2; }
   picked = false;
-  view?.show(j.model, `Model of ${j.ro}, ${j.en}.`);
+  view?.show(j.model, labelOf(j));
 };
 addEventListener('hashchange', show);
 show();
@@ -103,5 +116,5 @@ try {
   gl.getExtension('WEBGL_lose_context')?.loseContext();
   const { makeView } = await import('./viewer.js');
   view = makeView($('#view'), slide, { used: () => root.classList.add('used'), fail: flat });
-  const j = byId.get(now); view.show(j.model, `Model of ${j.ro}, ${j.en}.`, true);
+  const j = byId.get(now); view.show(j.model, labelOf(j), true);
 } catch (e) { flat(); }

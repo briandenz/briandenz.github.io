@@ -9,17 +9,25 @@ const TONES = [ // early wood, late wood
   [[.918, .815, .655], [.800, .640, .450]], [[.872, .722, .550], [.735, .545, .375]], [[.940, .862, .730], [.835, .700, .525]],
 ];
 const OAK = [[.560, .405, .270], [.420, .285, .180]];
+// Each wood: its tones (early, late), the width of its rings, and whether it is cut on the quarter (rings stand upright, rays show) or is not wood at all.
+const WOODS = {
+  soft: { tones: TONES, ring: 5.2 }, oak: { tones: [OAK], ring: 3.2 },
+  whiteoak: { tones: [[[.600, .480, .350], [.500, .385, .268]], [[.535, .420, .300], [.445, .335, .230]], [[.650, .530, .395], [.545, .428, .305]]], ring: 2.6, ray: 1 },
+  mahogany: { tones: [[[.520, .335, .245], [.435, .265, .188]], [[.465, .292, .210], [.390, .232, .162]]], ring: 5.5, ray: .18 },
+  ebony: { tones: [[[.150, .128, .115], [.105, .090, .082]]], ring: 4 }, iron: { tones: [[[.330, .320, .310], [.330, .320, .310]]], ring: 5, plain: 1 },
+};
 const VERT = `
 attribute vec3 bent; attribute vec3 bentN; attribute vec3 edge; attribute vec4 na; attribute vec4 nb; attribute vec4 nc;
 uniform float uBend; varying vec3 vP; varying vec3 vN0; varying vec3 vEdge; flat varying vec4 vA; flat varying vec4 vB; flat varying vec4 vC;`;
 const FRAG = `
-uniform mat3 uGrain; uniform vec3 uSeed; uniform vec3 uEarly; uniform vec3 uLate; uniform float uRing;
+uniform mat3 uGrain; uniform vec3 uSeed; uniform vec3 uEarly; uniform vec3 uLate; uniform float uRing; uniform float uRay; uniform float uPlain;
 varying vec3 vP; varying vec3 vN0; varying vec3 vEdge; flat varying vec4 vA; flat varying vec4 vB; flat varying vec4 vC;
 float h3(vec3 p){ p = fract(p * vec3(.1031, .1030, .0973)); p += dot(p, p.yxz + 33.33); return fract((p.x + p.y) * p.z); }
 float n3(vec3 p){ vec3 i = floor(p), f = fract(p); f = f*f*(3.-2.*f);
   return mix(mix(mix(h3(i),h3(i+vec3(1,0,0)),f.x),mix(h3(i+vec3(0,1,0)),h3(i+vec3(1,1,0)),f.x),f.y),
              mix(mix(h3(i+vec3(0,0,1)),h3(i+vec3(1,0,1)),f.x),mix(h3(i+vec3(0,1,1)),h3(i+vec3(1,1,1)),f.x),f.y),f.z); }
 vec3 wood(vec3 p, vec3 n){
+  if (uPlain > 0.) return uEarly;
   vec3 g = uGrain * p; float end = abs((uGrain * n).x);              // g.x runs with the grain
   float px = max(length(dFdx(g.yz)), length(dFdy(g.yz))) + 1e-4;
   vec2 c = g.yz + uSeed.xy;                                         // away from the pith
@@ -33,15 +41,22 @@ vec3 wood(vec3 p, vec3 n){
   float pore = n3(vec3(g.x * .2, g.yz * 3.4));
   float detail = 1. - smoothstep(.25, 1.1, px);
   vec3 col = mix(uEarly, uLate, late * .82);
+  if (uRay > 0.) { // rays: thin sheets that run from bark to pith. A face that lies along them cuts them into wide, wandering flecks
+    float lean = g.x + .16 * g.y, q = g.z / 2.8 + 7. * (n3(vec3(lean * .085, g.y * .018, 3.) + uSeed) - .5) + 1.6 * (n3(vec3(lean * .26, g.y * .050, 9.) + uSeed) - .5);
+    float wq = fwidth(q), face = smoothstep(.55, .95, abs((uGrain * n).z)), half_ = mix(.05, .12, face);
+    float ray = (1. - smoothstep(half_, half_ + .05 + wq, abs(fract(q) - .5))) * smoothstep(.40, .62, n3(vec3(g.x * mix(.05, .11, face), g.y * .075, floor(q) * 5.3)));
+    ray *= (1. - smoothstep(.35, 1., wq)) * (1. - .6 * smoothstep(.5, .95, end));
+    col = mix(col, face > .5 ? uEarly * 1.20 : uLate * .84, ray * uRay * mix(.42, .62, face));
+  }
   float tex = mix(fine, pore, smoothstep(.5, .95, end)) - .5;
   col *= 1. + tex * mix(.05, .17, detail);
   col *= 1. + .07 * (n3(vec3(g.x * .006, g.yz * .02) + uSeed * 2.) - .5);
   col *= mix(vec3(1.), vec3(.80, .765, .73), smoothstep(.35, .95, end));      // end grain drinks light
   return col;
 }`;
-const material = (tone, seed, grain) => {
+const material = (kind, tone, seed, grain) => {
   const m = new T.MeshStandardMaterial({ roughness: .92, metalness: 0 });
-  const u = m.userData.u = { uBend: { value: 0 }, uGrain: { value: grain }, uSeed: { value: seed }, uRing: { value: 5.2 }, uEarly: { value: new T.Color().setRGB(...tone[0], T.SRGBColorSpace) }, uLate: { value: new T.Color().setRGB(...tone[1], T.SRGBColorSpace) } };
+  const u = m.userData.u = { uBend: { value: 0 }, uGrain: { value: grain }, uSeed: { value: seed }, uRing: { value: kind.ring }, uRay: { value: kind.ray || 0 }, uPlain: { value: kind.plain || 0 }, uEarly: { value: new T.Color().setRGB(...tone[0], T.SRGBColorSpace) }, uLate: { value: new T.Color().setRGB(...tone[1], T.SRGBColorSpace) } };
   m.onBeforeCompile = s => {
     Object.assign(s.uniforms, u);
     s.vertexShader = s.vertexShader.replace('#include <common>', '#include <common>' + VERT)
@@ -91,9 +106,10 @@ const build = p => {
   const g = new T.BufferGeometry(); for (const k in out) g.setAttribute(k, new T.BufferAttribute(new Float32Array(out[k]), out[k].length / (n * 3)));
   g.computeBoundingBox(); return g;
 };
-const grainOf = s => { // rows: along the grain, then two directions across it
+const grainOf = (s, ray) => { // rows: along the grain, then two directions across it
   const r = Math.SQRT1_2, a = { x: [1, 0, 0], y: [0, 1, 0], z: [0, 0, 1], xy: [r, -r, 0], x60: [.5, 0, -.866], x120: [-.5, 0, -.866] }[s];
-  const g = new T.Vector3(...a), u = Math.abs(g.y) > .9 ? new T.Vector3(0, 0, 1) : new T.Vector3(0, 1, 0), w = g.clone().cross(u).normalize(), v = w.clone().cross(g);
+  const g = new T.Vector3(...a); if (ray) { const v = new T.Vector3(+(ray === 'x'), +(ray === 'y'), +(ray === 'z')), w = g.clone().cross(v); return new T.Matrix3().set(...g.toArray(), ...v.toArray(), ...w.toArray()); }
+  const u = Math.abs(g.y) > .9 ? new T.Vector3(0, 0, 1) : new T.Vector3(0, 1, 0), w = g.clone().cross(u).normalize(), v = w.clone().cross(g);
   return new T.Matrix3().set(...g.toArray(), ...v.toArray(), ...w.toArray());
 };
 
@@ -221,12 +237,14 @@ export const makeView = (canvas, slider, on) => {
   const show = async (name, label, first) => {
     const mine = ++ask; id = name; cancelAnimationFrame(glide); canvas.classList.remove('on');
     if (!name) { parts.forEach(p => { p.mesh.geometry.dispose(); p.mesh.material.dispose(); }); body.clear(); parts = []; canvas.tabIndex = -1; canvas.setAttribute('aria-label', 'No model'); return; }
-    let m; try { if (!cache.has(name)) { const r = await fetch(`joints/models/${name}.json`); if (!r.ok) throw new Error(r.status); cache.set(name, await r.json()); } m = cache.get(name); } catch { if (mine === ask) canvas.setAttribute('aria-label', 'The model could not be loaded'); return; }
+    let m; try { if (!cache.has(name)) { const r = await fetch(`joinery/models/${name}.json`); if (!r.ok) throw new Error(r.status); cache.set(name, await r.json()); } m = cache.get(name); } catch { if (mine === ask) canvas.setAttribute('aria-label', 'The model could not be loaded'); return; }
     if (mine !== ask) return;
     parts.forEach(p => { p.mesh.geometry.dispose(); p.mesh.material.dispose(); }); body.clear();
     let soft = 0;
     parts = m.pieces.map((p, i) => {
-      const n = soft, s = [92 + 37 * (i % 3), 58 + 23 * (i % 4), i * 11.3 + name.length * 3.1], mat = material(p.wood === 'oak' ? OAK : TONES[n % 3], new T.Vector3(...s), grainOf(p.grain)); if (p.wood !== 'oak') soft++; else mat.userData.u.uRing.value = 3.2;
+      const n = soft, s = [92 + 37 * (i % 3), 58 + 23 * (i % 4), i * 11.3 + name.length * 3.1], kind = WOODS[p.wood];
+      if (kind.ray) { s[0] = 170 + 23 * (i % 5); s[1] = 11 * (i % 3) - 9; } // the pith lies far off, straight behind the ray faces
+      const mat = material(kind, kind.tones[n % kind.tones.length], new T.Vector3(...s), grainOf(p.grain, p.ray)); if (p.wood !== 'oak') soft++;
       const mesh = new T.Mesh(build(p), mat); mesh.castShadow = mesh.receiveShadow = true;
       if (p.bent) mesh.customDepthMaterial = undefined;
       body.add(mesh); return { id: p.id, mesh, off: new T.Vector3(), bend: 0, bentShape: !!p.bent };

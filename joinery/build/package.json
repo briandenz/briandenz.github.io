@@ -1,5 +1,5 @@
 {
-  "name": "joints-build",
+  "name": "joinery-build",
   "private": true,
   "type": "module",
   "description": "Builds and tests the joint models. Run: npm install && npm run build",

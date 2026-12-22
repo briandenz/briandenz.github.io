@@ -572,5 +572,243 @@
   "worst": 0,
   "gap": 0,
   "locked": false
+ },
+ "keyed-tenon": {
+  "pass": true,
+  "pieces": 3,
+  "worst": 0,
+  "gap": 5208,
+  "locked": true
+ },
+ "keyed-shelf": {
+  "pass": true,
+  "pieces": 4,
+  "worst": 0,
+  "gap": 8400,
+  "locked": true
+ },
+ "flush-tenon": {
+  "pass": true,
+  "pieces": 3,
+  "worst": 0,
+  "gap": 0,
+  "locked": null
+ },
+ "pinned-through-tenon": {
+  "pass": true,
+  "pieces": 3,
+  "worst": 0,
+  "gap": 0,
+  "locked": true
+ },
+ "twin-through-tenon": {
+  "pass": true,
+  "pieces": 4,
+  "worst": 0,
+  "gap": 0,
+  "locked": true
+ },
+ "wedged-tenon": {
+  "pass": true,
+  "pieces": 3,
+  "worst": 0,
+  "gap": 0,
+  "locked": true
+ },
+ "arm-over-post": {
+  "pass": true,
+  "pieces": 3,
+  "worst": 0,
+  "gap": 0,
+  "locked": true
+ },
+ "pinned-blind-tenon": {
+  "pass": true,
+  "pieces": 3,
+  "worst": 0,
+  "gap": 0,
+  "locked": true
+ },
+ "applied-tenon-end": {
+  "pass": true,
+  "pieces": 3,
+  "worst": 0,
+  "gap": 0,
+  "locked": false
+ },
+ "doweled-rail": {
+  "pass": true,
+  "pieces": 5,
+  "worst": 0,
+  "gap": 0,
+  "locked": null
+ },
+ "housed-tenon": {
+  "pass": true,
+  "pieces": 2,
+  "worst": 0,
+  "gap": 5660,
+  "locked": null
+ },
+ "ebony-plug": {
+  "pass": true,
+  "pieces": 4,
+  "worst": 0,
+  "gap": 93,
+  "locked": true
+ },
+ "plugged-screw": {
+  "pass": true,
+  "pieces": 4,
+  "worst": 0,
+  "gap": 75,
+  "locked": true
+ },
+ "quadralinear-post": {
+  "pass": true,
+  "pieces": 5,
+  "worst": 0,
+  "gap": 0,
+  "locked": null
+ },
+ "veneered-post": {
+  "pass": true,
+  "pieces": 4,
+  "worst": 0,
+  "gap": 0,
+  "locked": false
+ },
+ "splined-top": {
+  "pass": true,
+  "pieces": 3,
+  "worst": 0,
+  "gap": 0,
+  "locked": null
+ },
+ "shallow-tongue": {
+  "pass": true,
+  "pieces": 2,
+  "worst": 0,
+  "gap": 0,
+  "locked": null
+ },
+ "butterfly-key": {
+  "pass": true,
+  "pieces": 4,
+  "worst": 0,
+  "gap": 0,
+  "locked": true
+ },
+ "chamfered-boards": {
+  "pass": true,
+  "pieces": 3,
+  "worst": 0,
+  "gap": 0,
+  "locked": null
+ },
+ "breadboard-end": {
+  "pass": true,
+  "pieces": 8,
+  "worst": 0,
+  "gap": 6987,
+  "locked": true
+ },
+ "half-blind-dovetail": {
+  "pass": true,
+  "pieces": 2,
+  "worst": 0,
+  "gap": 0,
+  "locked": null
+ },
+ "swedish-joint": {
+  "pass": true,
+  "pieces": 2,
+  "worst": 0,
+  "gap": 0,
+  "locked": null
+ },
+ "greene-finger-joint": {
+  "pass": true,
+  "pieces": 8,
+  "worst": 0,
+  "gap": 280,
+  "locked": true
+ },
+ "center-guide": {
+  "pass": true,
+  "pieces": 2,
+  "worst": 0,
+  "gap": 12900,
+  "locked": null
+ },
+ "dovetailed-top-rail": {
+  "pass": true,
+  "pieces": 2,
+  "worst": 0,
+  "gap": 0,
+  "locked": null
+ },
+ "splined-mitre": {
+  "pass": true,
+  "pieces": 3,
+  "worst": 0,
+  "gap": 0,
+  "locked": null
+ },
+ "lapped-mullions": {
+  "pass": true,
+  "pieces": 2,
+  "worst": 0,
+  "gap": 0,
+  "locked": null
+ },
+ "cross-lap": {
+  "pass": true,
+  "pieces": 2,
+  "worst": 0,
+  "gap": 0,
+  "locked": null
+ },
+ "stopped-dado": {
+  "pass": true,
+  "pieces": 2,
+  "worst": 0,
+  "gap": 0,
+  "locked": null
+ },
+ "corbel": {
+  "pass": true,
+  "pieces": 3,
+  "worst": 0,
+  "gap": 0,
+  "locked": false
+ },
+ "floating-panel": {
+  "pass": true,
+  "pieces": 5,
+  "worst": 0,
+  "gap": 10752,
+  "locked": true
+ },
+ "slats-in-rails": {
+  "pass": true,
+  "pieces": 5,
+  "worst": 0,
+  "gap": 0,
+  "locked": true
+ },
+ "spindles": {
+  "pass": true,
+  "pieces": 11,
+  "worst": 0,
+  "gap": 0,
+  "locked": true
+ },
+ "figure-eight": {
+  "pass": true,
+  "pieces": 5,
+  "worst": 0,
+  "gap": 245,
+  "locked": false
  }
 }
