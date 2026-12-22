@@ -1,0 +1,2 @@
+// Only the parts of three.js that joints.html uses.
+export { WebGLRenderer, Scene, PerspectiveCamera, Mesh, BufferGeometry, BufferAttribute, MeshStandardMaterial, MeshBasicMaterial, PlaneGeometry, DirectionalLight, HemisphereLight, Group, Vector3, Vector2, Quaternion, Euler, Matrix4, Color, WebGLRenderTarget, OrthographicCamera, ShaderMaterial, MeshDepthMaterial, VSMShadowMap, PCFSoftShadowMap, PCFShadowMap, NoToneMapping, SRGBColorSpace, LinearSRGBColorSpace, ShadowMaterial, Box3, Sphere, DoubleSide, HalfFloatType, Raycaster } from 'three';

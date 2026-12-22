@@ -1,0 +1,583 @@
+{
+ "tsukitsuke-tsugi": {
+  "pass": true,
+  "pieces": 2,
+  "worst": 0,
+  "gap": 0,
+  "locked": null
+ },
+ "sogi-tsugi": {
+  "pass": true,
+  "pieces": 2,
+  "worst": 0,
+  "gap": 0,
+  "locked": null
+ },
+ "isuka-tsugi": {
+  "pass": true,
+  "pieces": 2,
+  "worst": 0,
+  "gap": 0,
+  "locked": null
+ },
+ "aikaki-tsugi": {
+  "pass": true,
+  "pieces": 2,
+  "worst": 0,
+  "gap": 0,
+  "locked": null
+ },
+ "koshikake-tsugi": {
+  "pass": true,
+  "pieces": 2,
+  "worst": 0,
+  "gap": 0,
+  "locked": null
+ },
+ "ryakukama-tsugi": {
+  "pass": true,
+  "pieces": 2,
+  "worst": 0,
+  "gap": 0,
+  "locked": null
+ },
+ "okkake-daisen-tsugi": {
+  "pass": true,
+  "pieces": 4,
+  "worst": 0,
+  "gap": 0,
+  "locked": true
+ },
+ "kanawa-tsugi": {
+  "pass": true,
+  "pieces": 3,
+  "worst": 0,
+  "gap": 0,
+  "locked": true
+ },
+ "shippasami-tsugi": {
+  "pass": true,
+  "pieces": 3,
+  "worst": 0,
+  "gap": 0,
+  "locked": true
+ },
+ "daimochi-tsugi": {
+  "pass": true,
+  "pieces": 4,
+  "worst": 0.008,
+  "gap": 0,
+  "locked": true
+ },
+ "ari-tsugi": {
+  "pass": true,
+  "pieces": 2,
+  "worst": 0,
+  "gap": 0,
+  "locked": null
+ },
+ "koshikake-ari-tsugi": {
+  "pass": true,
+  "pieces": 2,
+  "worst": 0,
+  "gap": 0,
+  "locked": null
+ },
+ "kama-tsugi": {
+  "pass": true,
+  "pieces": 2,
+  "worst": 0,
+  "gap": 0,
+  "locked": null
+ },
+ "koshikake-kama-tsugi": {
+  "pass": true,
+  "pieces": 2,
+  "worst": 0,
+  "gap": 0,
+  "locked": null
+ },
+ "mechigai-koshikake-kama-tsugi": {
+  "pass": true,
+  "pieces": 2,
+  "worst": 0,
+  "gap": 0,
+  "locked": null
+ },
+ "mechigai-tsugi": {
+  "pass": true,
+  "pieces": 2,
+  "worst": 0,
+  "gap": 0,
+  "locked": null
+ },
+ "kaneore-mechigai-tsugi": {
+  "pass": true,
+  "pieces": 2,
+  "worst": 0,
+  "gap": 0,
+  "locked": null
+ },
+ "hako-mechigai-tsugi": {
+  "pass": true,
+  "pieces": 2,
+  "worst": 0,
+  "gap": 0,
+  "locked": null
+ },
+ "juji-mechigai-tsugi": {
+  "pass": true,
+  "pieces": 2,
+  "worst": 0,
+  "gap": 0,
+  "locked": null
+ },
+ "sao-shachi-tsugi": {
+  "pass": true,
+  "pieces": 4,
+  "worst": 0,
+  "gap": 0,
+  "locked": true
+ },
+ "chigiri-tsugi": {
+  "pass": true,
+  "pieces": 3,
+  "worst": 0,
+  "gap": 0,
+  "locked": true
+ },
+ "kainokuchi-tsugi": {
+  "pass": true,
+  "pieces": 2,
+  "worst": 0,
+  "gap": 0,
+  "locked": null
+ },
+ "shiho-ari-tsugi": {
+  "pass": true,
+  "pieces": 2,
+  "worst": 0,
+  "gap": 0,
+  "locked": null
+ },
+ "shiho-kama-tsugi": {
+  "pass": true,
+  "pieces": 2,
+  "worst": 0,
+  "gap": 0,
+  "locked": null
+ },
+ "tan-hozo": {
+  "pass": true,
+  "pieces": 2,
+  "worst": 0,
+  "gap": 0,
+  "locked": null
+ },
+ "naga-hozo-komisen": {
+  "pass": true,
+  "pieces": 3,
+  "worst": 0,
+  "gap": 0,
+  "locked": true
+ },
+ "naga-hozo-hanasen": {
+  "pass": true,
+  "pieces": 3,
+  "worst": 0,
+  "gap": 0,
+  "locked": true
+ },
+ "wari-kusabi": {
+  "pass": true,
+  "pieces": 4,
+  "worst": 0,
+  "gap": 0,
+  "locked": true
+ },
+ "jigoku-hozo": {
+  "pass": true,
+  "pieces": 4,
+  "worst": 0,
+  "gap": 4032,
+  "locked": true
+ },
+ "ogi-hozo": {
+  "pass": true,
+  "pieces": 2,
+  "worst": 0,
+  "gap": 0,
+  "locked": null
+ },
+ "kone-hozo": {
+  "pass": true,
+  "pieces": 2,
+  "worst": 0,
+  "gap": 0,
+  "locked": null
+ },
+ "nimai-hozo": {
+  "pass": true,
+  "pieces": 2,
+  "worst": 0,
+  "gap": 0,
+  "locked": null
+ },
+ "ju-hozo": {
+  "pass": true,
+  "pieces": 3,
+  "worst": 0,
+  "gap": 0,
+  "locked": false
+ },
+ "toshi-nuki": {
+  "pass": true,
+  "pieces": 4,
+  "worst": 0,
+  "gap": 1120,
+  "locked": true
+ },
+ "sage-kama": {
+  "pass": true,
+  "pieces": 3,
+  "worst": 0.001,
+  "gap": 0,
+  "locked": true
+ },
+ "aikaki": {
+  "pass": true,
+  "pieces": 2,
+  "worst": 0,
+  "gap": 0,
+  "locked": null
+ },
+ "watari-ago": {
+  "pass": true,
+  "pieces": 2,
+  "worst": 0,
+  "gap": 0,
+  "locked": null
+ },
+ "watari-gaki": {
+  "pass": true,
+  "pieces": 2,
+  "worst": 0,
+  "gap": 0,
+  "locked": null
+ },
+ "arigata-aikaki": {
+  "pass": true,
+  "pieces": 2,
+  "worst": 0,
+  "gap": 0,
+  "locked": null
+ },
+ "o-ire": {
+  "pass": true,
+  "pieces": 2,
+  "worst": 0,
+  "gap": 0,
+  "locked": null
+ },
+ "katagi-o-ire-hozo": {
+  "pass": true,
+  "pieces": 2,
+  "worst": 0,
+  "gap": 0,
+  "locked": null
+ },
+ "ari-kake": {
+  "pass": true,
+  "pieces": 2,
+  "worst": 0,
+  "gap": 0,
+  "locked": null
+ },
+ "o-ire-ari-kake": {
+  "pass": true,
+  "pieces": 2,
+  "worst": 0,
+  "gap": 0,
+  "locked": null
+ },
+ "kabuto-ari-kake": {
+  "pass": true,
+  "pieces": 2,
+  "worst": 0,
+  "gap": 0,
+  "locked": null
+ },
+ "yose-ari": {
+  "pass": true,
+  "pieces": 2,
+  "worst": 0,
+  "gap": 64800,
+  "locked": true
+ },
+ "shinosashi-ari": {
+  "pass": true,
+  "pieces": 4,
+  "worst": 0,
+  "gap": 0,
+  "locked": true
+ },
+ "sao-shachi-sashi": {
+  "pass": true,
+  "pieces": 5,
+  "worst": 0.001,
+  "gap": 0,
+  "locked": true
+ },
+ "yatoi-hozo-shachi": {
+  "pass": true,
+  "pieces": 8,
+  "worst": 0.001,
+  "gap": 0,
+  "locked": true
+ },
+ "imo-hagi": {
+  "pass": true,
+  "pieces": 2,
+  "worst": 0,
+  "gap": 0,
+  "locked": null
+ },
+ "aijakuri-hagi": {
+  "pass": true,
+  "pieces": 2,
+  "worst": 0,
+  "gap": 0,
+  "locked": null
+ },
+ "honzane-hagi": {
+  "pass": true,
+  "pieces": 2,
+  "worst": 0,
+  "gap": 0,
+  "locked": null
+ },
+ "yatoizane-hagi": {
+  "pass": true,
+  "pieces": 3,
+  "worst": 0,
+  "gap": 0,
+  "locked": null
+ },
+ "arizane-hagi": {
+  "pass": true,
+  "pieces": 2,
+  "worst": 0,
+  "gap": 0,
+  "locked": null
+ },
+ "dabo-hagi": {
+  "pass": true,
+  "pieces": 5,
+  "worst": 0,
+  "gap": 0,
+  "locked": null
+ },
+ "chigiri-hagi": {
+  "pass": true,
+  "pieces": 4,
+  "worst": 0,
+  "gap": 0,
+  "locked": true
+ },
+ "honzane-hashibame": {
+  "pass": true,
+  "pieces": 2,
+  "worst": 0,
+  "gap": 0,
+  "locked": null
+ },
+ "arigata-hashibame": {
+  "pass": true,
+  "pieces": 2,
+  "worst": 0,
+  "gap": 0,
+  "locked": null
+ },
+ "tome-hashibame": {
+  "pass": true,
+  "pieces": 2,
+  "worst": 0,
+  "gap": 0,
+  "locked": null
+ },
+ "suitsuki-zan": {
+  "pass": true,
+  "pieces": 2,
+  "worst": 0,
+  "gap": 0,
+  "locked": null
+ },
+ "uchitsuke-tsugi": {
+  "pass": true,
+  "pieces": 2,
+  "worst": 0,
+  "gap": 0,
+  "locked": null
+ },
+ "tsutsumi-tsugi": {
+  "pass": true,
+  "pieces": 2,
+  "worst": 0,
+  "gap": 0,
+  "locked": null
+ },
+ "sanmai-gumi": {
+  "pass": true,
+  "pieces": 2,
+  "worst": 0,
+  "gap": 0,
+  "locked": null
+ },
+ "gomai-gumi": {
+  "pass": true,
+  "pieces": 2,
+  "worst": 0,
+  "gap": 0,
+  "locked": null
+ },
+ "kizami-gumi": {
+  "pass": true,
+  "pieces": 2,
+  "worst": 0,
+  "gap": 0,
+  "locked": null
+ },
+ "ari-gumi": {
+  "pass": true,
+  "pieces": 2,
+  "worst": 0,
+  "gap": 0,
+  "locked": null
+ },
+ "tenbin-zashi": {
+  "pass": true,
+  "pieces": 2,
+  "worst": 0,
+  "gap": 0,
+  "locked": null
+ },
+ "tsutsumi-ari-gumi": {
+  "pass": true,
+  "pieces": 2,
+  "worst": 0,
+  "gap": 0,
+  "locked": null
+ },
+ "kakushi-ari-gumi": {
+  "pass": true,
+  "pieces": 2,
+  "worst": 0,
+  "gap": 0,
+  "locked": null
+ },
+ "tomegata-kakushi-ari-gumi": {
+  "pass": true,
+  "pieces": 2,
+  "worst": 0,
+  "gap": 0,
+  "locked": null
+ },
+ "mizu-gumi": {
+  "pass": true,
+  "pieces": 2,
+  "worst": 0,
+  "gap": 0,
+  "locked": null
+ },
+ "oire-tsugi": {
+  "pass": true,
+  "pieces": 2,
+  "worst": 0,
+  "gap": 0,
+  "locked": null
+ },
+ "katadotsuki-oire": {
+  "pass": true,
+  "pieces": 2,
+  "worst": 0,
+  "gap": 0,
+  "locked": null
+ },
+ "arigata-oire": {
+  "pass": true,
+  "pieces": 2,
+  "worst": 0,
+  "gap": 0,
+  "locked": null
+ },
+ "hira-dome": {
+  "pass": true,
+  "pieces": 2,
+  "worst": 0,
+  "gap": 0,
+  "locked": null
+ },
+ "hikikomi-dome": {
+  "pass": true,
+  "pieces": 3,
+  "worst": 0,
+  "gap": 0,
+  "locked": false
+ },
+ "yatoizane-dome": {
+  "pass": true,
+  "pieces": 3,
+  "worst": 0,
+  "gap": 0,
+  "locked": false
+ },
+ "chigiri-dome": {
+  "pass": true,
+  "pieces": 3,
+  "worst": 0,
+  "gap": 0,
+  "locked": true
+ },
+ "tomegata-aikaki": {
+  "pass": true,
+  "pieces": 2,
+  "worst": 0,
+  "gap": 0,
+  "locked": null
+ },
+ "tomegata-sanmai": {
+  "pass": true,
+  "pieces": 2,
+  "worst": 0,
+  "gap": 0,
+  "locked": null
+ },
+ "sanmai-tsugi": {
+  "pass": true,
+  "pieces": 2,
+  "worst": 0,
+  "gap": 0,
+  "locked": null
+ },
+ "sanpo-dome": {
+  "pass": true,
+  "pieces": 3,
+  "worst": 0,
+  "gap": 0,
+  "locked": false
+ },
+ "kumiko-aikaki": {
+  "pass": true,
+  "pieces": 5,
+  "worst": 0,
+  "gap": 0,
+  "locked": null
+ },
+ "mitsu-kude": {
+  "pass": true,
+  "pieces": 3,
+  "worst": 0,
+  "gap": 0,
+  "locked": false
+ }
+}

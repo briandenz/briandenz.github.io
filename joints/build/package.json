@@ -1,0 +1,8 @@
+{
+  "name": "joints-build",
+  "private": true,
+  "type": "module",
+  "description": "Builds and tests the joint models. Run: npm install && npm run build",
+  "scripts": { "build": "node build.mjs", "test": "node build.mjs --check" },
+  "dependencies": { "manifold-3d": "^3.0.0", "three": "^0.170.0", "esbuild": "^0.24.0" }
+}
