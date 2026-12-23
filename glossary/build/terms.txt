@@ -1,0 +1,828 @@
+# Woodworking glossary. One term on each line:
+#   term; other name; other name :: meaning :: links
+# [[term]] or [[term|words shown]] links to another entry.
+# Links: t:id = tools.html#id, j:id = joinery.html#id, w:id = wood.html#id
+# Definitions are in our own words. build.mjs checks every link and writes ../../glossary.html
+abrasive :: Hard grains that cut wood, metal or finish by many small scratches: sandpaper, sharpening stones, pumice, rottenstone.
+across the grain; cross-grain :: At a right angle to the length of the fibres. Wood is weak and moves with humidity in this direction. :: w:grain
+adze :: Axe-like tool with the edge set across the handle. It hollows seats and bowls and flattens timber. :: t:carpenters-adze t:bowl-adze
+air-dried :: Dried outdoors or in an open shed, without a kiln. The wood stops near the moisture the outside air allows, often 12% to 20%. See [[kiln-dried]].
+alburnum :: Old name for [[sapwood]].
+aliphatic resin glue; yellow glue; carpenter's glue :: The common yellow wood glue, a modified [[PVA glue]] that grabs faster and sands better than the white kind.
+allowance :: Extra size left on a part so that later work can bring it to its final dimension.
+alternate top bevel; ATB :: Circular saw tooth pattern. The tips slope left and right in turn, so the points cut the fibres first. It leaves a clean crosscut.
+anisotropic :: Not the same in every direction. Wood has different strength and movement along the grain, across the rings and around them. :: w:water
+annual ring :: See [[growth ring]].
+anti-kickback pawls :: Toothed fingers behind a table saw blade that let the work move forward but dig in if the blade throws it back. See [[kickback]].
+applied moulding :: A [[moulding]] made as a separate strip and then fixed on, not cut into the part itself.
+apron; table apron; frieze rail :: The rail under a table top that joins the legs. Also the front board of some workbenches.
+arbor :: The shaft that carries a saw blade or cutter on a machine.
+architrave; casing :: The moulded trim around a door or window opening.
+arris :: The sharp line where two surfaces meet. It is fragile, so workers often [[ease]] it.
+assembly time; open time :: The time you have after you spread the glue and before it begins to set. Open time is the part before the joint is closed.
+astragal :: A small half-round bead with a flat step on each side. Also the strip that covers the gap between a pair of doors.
+auger :: A drill with a screw-shaped body that lifts the chips out of the hole. :: t:t-auger t:auger-bit
+awl :: A pointed tool that marks a line or starts a hole. :: t:scratch-awl t:birdcage-awl t:bradawl
+back bevel :: A small second bevel on the flat side of a plane iron. It raises the [[cutting angle]] and reduces [[tear-out]].
+back iron :: See [[chipbreaker]].
+backer board; backing board :: Scrap clamped behind the work so that fibres do not break out where a cutter leaves. See [[breakout]].
+backsaw :: Hand saw with a stiff metal strip along its back. It makes straight, accurate joint cuts. :: t:tenon-saw t:dovetail-saw t:carcass-saw
+baluster; spindle :: One of the upright posts, often turned, under a handrail.
+bandsaw :: Machine with a toothed steel band that runs over two or more wheels. It cuts curves and splits thick wood into thin boards. :: t:bandsaw
+bandsaw drift; blade drift; drift :: The tendency of a bandsaw blade to cut at a slight angle to the fence.
+bark :: The outer cover of the tree. The inner bark carries food, and the dead outer bark protects.
+bark pocket; ingrown bark :: Bark that the tree grew over and closed inside the wood. It is a weak place.
+bark side :: The face of a flatsawn board that was nearer the bark. It becomes hollow when the board dries. See [[cup]]. :: w:water
+barefaced tenon :: A [[tenon]] with a shoulder on one side only.
+base; plinth :: The part of a case that stands on the floor.
+bastard-sawn :: Wood with rings at about 30° to 60° to the face, between [[flatsawn]] and [[quartersawn]]. Often the same as [[rift-sawn]].
+batten :: A strip of wood. Fixed across boards, it holds them flat or together.
+bead :: A small rounded moulding, often with a narrow groove beside it called a quirk. :: t:side-bead-plane t:hand-beader
+beading :: The work of cutting a [[bead]]. Also a narrow strip that holds glass or a panel in place.
+beam :: A horizontal timber that carries load across an opening. Also the bar of a [[marking gauge]].
+bearing-guided bit; pattern bit; flush-trim bit :: Router bit with a small wheel that rolls along a [[template]] or an edge, so the cutter copies its shape.
+bed :: The surface that supports a plane iron, or the long base of a lathe, jointer or planer.
+bed angle; pitch :: The slope at which a plane holds its iron. 45° is common pitch. Higher angles suit difficult grain.
+bench dog :: Peg in a bench hole that works with a vise to hold a board. :: t:bench-dog
+bench hook :: Small board with a cleat at each end that holds wood against the bench edge while you saw. :: t:bench-hook
+bench plane :: The family of planes for flat surfaces and straight edges: jack, fore, jointer and smoother. :: t:jack-plane t:jointer-plane t:smoothing-plane
+bending form; former :: The shaped block around which hot or thin wood is bent. :: t:bending-form
+bent lamination; laminated bending :: Thin strips glued together over a form. The curve stays when the glue is hard. See [[springback]].
+bevel :: A surface that slopes across the whole edge. A [[chamfer]] removes only the corner. Also the ground slope of a cutting tool.
+bevel-up plane :: Plane with the bevel of the iron on top, so that the sharpening angle sets the [[cutting angle]]. :: t:low-angle-jack-plane
+billet :: A short, split or sawn piece ready for shaping or turning.
+bird's-eye :: Small round marks like eyes in the grain, most common in sugar maple. No cause is proved. :: w:figure
+bird's-mouth :: A V-shaped notch. In a roof it seats a rafter on the wall plate. On the bench it supports a fretsaw cut. :: t:birds-mouth-table
+biscuit :: Flat oval of pressed beech, glued into matching slots to align and hold two parts. It swells in the glue. :: t:biscuit-joiner
+bit :: The cutter that a drill, brace or router holds.
+blank :: A piece cut roughly to size, ready to be turned, carved or shaped.
+bleaching :: The use of a chemical to make wood paler or remove a stain. Oxalic acid removes iron stains.
+bleed-through; glue bleed :: Glue that comes through thin veneer to its face. It blocks stain and finish.
+blind; stopped :: Does not pass all the way through. A blind mortise has a bottom.
+blister figure; quilted figure :: Figure that looks like rounded bumps in a flat board. Uneven growth layers cause it. :: w:figure
+blotching :: Uneven dark patches when stain soaks into some areas more than others. Pine, cherry, birch and maple often do this. See [[washcoat]].
+blow-out :: See [[breakout]].
+blue stain; sap stain :: Blue or grey colour that fungi leave in damp sapwood. It hardly weakens the wood.
+blush; blushing :: White haze in a new film finish, caused by moisture that the film traps as it dries.
+board :: A sawn piece of wood that is wide and thin. In the trade, softwood boards are less than 2 inches thick.
+board and batten :: Wide boards with narrow strips over the gaps.
+board foot :: The American unit of lumber volume: 1 inch by 12 inches by 12 inches, 144 cubic inches. Multiply thickness, width and length in inches, then divide by 144.
+bodger :: Traditional name for a chair-leg turner who worked in the woods with green wood. :: t:pole-lathe
+boiled linseed oil; BLO :: [[Linseed oil]] with driers that make it cure in about a day. Rags wet with it can catch fire by themselves. See [[spontaneous combustion]].
+bole :: The trunk of a tree.
+bolection moulding :: A moulding that covers the joint between a frame and its panel and stands proud of the frame.
+bolt :: A short section of log for splitting or veneer. Also threaded metal hardware. A bed bolt joins a bed rail to its post.
+book-matched :: Two neighbouring slices of wood opened like a book, so that one mirrors the other. See [[slip-matched]].
+boring :: The act of making a round hole.
+bound water :: Water held inside the cell walls. Wood shrinks as it leaves. See [[free water]], [[fibre saturation point]]. :: w:water
+bow :: A [[warp]] in which the board curves along its length like a boat, so that the face is no longer flat.
+bow saw; frame saw :: Saw with a thin blade held tight in a wooden frame. :: t:bow-saw t:german-frame-saw
+bowed front; bow front :: A case or drawer front with one outward curve.
+box joint; finger joint :: Corner joint with straight, equal fingers that fit between each other. A machine cuts it easily. :: j:kizami-gumi
+boxed heart :: A timber that contains the pith all the way. It nearly always cracks as it dries.
+brace :: A crank-shaped hand drill. Also a diagonal part that keeps a frame square. :: t:ratchet-brace
+bracket foot :: Case foot made of two shaped boards that meet at a [[mitre]] at the corner.
+brad :: A thin nail with a small head. :: t:brad-nailer t:brad-pusher
+brad-point bit :: Drill bit for wood with a centre point and two outer spurs. It starts exactly and cuts a clean edge. :: t:brad-point-bit
+brashness; brash :: Condition of wood that breaks suddenly and short across the grain, without long splinters.
+breadboard end; breadboard :: A narrow piece across the end of a table top. It keeps the top flat and must let it change width. :: j:breadboard-end
+breakout; blow-out :: Splinters that break off where a drill, saw or plane leaves the wood. A [[backer board]] prevents it.
+bridle joint; open mortise and tenon; slip joint :: The end of one part is open like a fork, and the other part has a tenon that fills it. :: j:sanmai-tsugi
+brown rot :: Decay that eats the cellulose and leaves brown, crumbly cubes. :: w:decay
+brushing lacquer :: [[Lacquer]] with slow thinners, so that brush marks can level before it dries.
+buffing :: The use of a soft wheel or pad with fine compound to polish a surface or an edge.
+bullnose :: A half-round edge. A bullnose plane has its iron close to the front. :: t:bullnose-plane
+bundle :: Veneer leaves kept in the order in which they were cut. See [[flitch]].
+burl; burr :: A knobbly growth on a tree with twisted, dense grain. Turners and veneer makers value it. Burr also means the thin steel edge left by sharpening: see [[burr]].
+burnisher :: Smooth hard steel rod that turns the [[burr]] on a scraper. :: t:burnisher
+burnishing :: To polish wood or metal by hard rubbing with something smooth. No material is removed.
+burr; wire edge; hook :: The thin curl of steel that sharpening pushes over an edge. You remove it from a chisel. On a [[card scraper]] it does the cutting.
+butt chisel :: Short bench chisel. :: t:butt-chisel
+butt hinge :: Hinge with two rectangular leaves, usually let into shallow recesses. See [[gain]].
+butt joint :: Two pieces placed together with no interlocking shape. Long-grain edges hold well with glue. End grain holds badly. :: j:tsukitsuke-tsugi w:grain
+butterfly key; bow tie; dutchman key; dovetail key :: A key with two flared ends, set across a joint or crack to hold it. :: j:butterfly-key j:chigiri-tsugi
+cabinet scraper :: Scraper blade held in a metal body with two handles. :: t:cabinet-scraper
+cabriole leg :: Leg with an S-curve: the knee bends out and the ankle bends in.
+calliper; caliper :: Tool that measures thickness or diameter. :: t:outside-callipers t:vernier-calliper
+cam :: An off-centre wheel that tightens when it turns. Used in clamps and in flat-pack fittings. :: t:cam-clamp
+cambium :: The thin living layer under the bark that makes all new wood and inner bark. :: w:growth
+camber; crowned iron :: A slight curve on the edge of a plane iron. It keeps the corners from leaving lines.
+cannel; in-cannel; out-cannel :: The hollow of a gouge. In-cannel gouges have the bevel inside the curve, out-cannel gouges outside. :: t:paring-gouge t:firmer-gouge
+cant :: A log squared on two or more sides, ready for more sawing. Also to tilt.
+cap iron :: See [[chipbreaker]].
+capillary action :: The pull that draws liquid into narrow tubes. It takes water, glue and finish into end grain.
+carcase; carcass; case :: The box of a cabinet, without its doors, drawers and trim.
+carcase saw :: Medium [[backsaw]] for small crosscuts. :: t:carcass-saw
+card scraper :: Thin steel plate with a [[burr]] on its edge. It takes fine shavings where a plane would tear the grain. :: t:card-scraper
+carpentry :: Work on the structure of buildings. See [[joinery]] and [[cabinetmaking]].
+carving :: The shaping of wood with knives, gouges and chisels. See [[relief carving]], [[chip carving]], [[in the round]].
+case goods :: Furniture built as boxes, such as chests, dressers and bookcases.
+case hardening; casehardening :: Stress left in wood that dried too fast outside. A sawn piece bends or pinches the blade. :: w:water
+casein glue :: Glue made from milk protein. It fills gaps and resists damp better than [[hide glue]].
+catalyst; hardener :: A chemical that makes a glue or finish cure. Strictly, a hardener becomes part of the cured material, and a catalyst only starts or speeds the reaction.
+catalyzed lacquer; conversion varnish :: Two tough factory finishes that harden by a chemical reaction after a catalyst is added. Conversion varnish is usually the harder and more resistant.
+caul :: A stiff, straight or shaped piece placed under clamps to spread the pressure. :: t:caul
+cellulose :: The long chain molecule that makes the strong threads of the cell wall, 40% to 50% of dry wood. :: w:wall
+centre line; center line :: A line through the middle of a part, from which other measurements are taken.
+chainsaw milling :: The sawing of boards from a log with a chainsaw on a guide frame. :: t:chainsaw-mill
+chair bodger :: See [[bodger]].
+chalk line :: A string with chalk that snaps a straight line on wood. :: t:chalk-line t:sumitsubo
+chamfer :: A flat cut that removes a corner, often at 45°. :: t:chamfer-plane t:chamfer-spokeshave
+chatoyance :: The shift of light and dark in figured wood when you tilt it, like silk or a cat's eye. :: w:figure
+chatter :: Vibration of a cutting edge that leaves ripples.
+chattermarks :: The ripples that [[chatter]] leaves. Turners sometimes make them on purpose. :: t:chatter-tool
+check; seasoning check :: A crack along the grain that forms during drying, usually across the growth rings. :: w:water
+cheek :: The broad face of a [[tenon]], or the matching wall of its mortise.
+chip breakout :: See [[breakout]].
+chip carving :: Carving with a knife that removes small clean chips to make patterns. :: t:chip-carving-knife
+chip load :: The thickness of wood that each tooth or cutting edge takes in one pass.
+chipbreaker; cap iron; back iron :: The plate clamped to a plane iron. Set very close to the edge, it bends the shaving early and reduces [[tear-out]].
+chisel :: Straight blade with an edge on its end. You push it by hand or strike it with a mallet. :: t:bevel-edge-chisel t:mortise-chisel t:paring-chisel t:oire-nomi
+chop :: The moving jaw of a wooden vise. :: t:leg-vise
+chopping :: Cuts straight down across the grain with a chisel and mallet, as in a mortise. See [[paring]].
+chuck :: The part that grips a drill bit or lathe work.
+CITES :: The international treaty that controls trade in endangered species, among them some rosewoods and mahoganies.
+clamp; cramp :: Tool that presses parts together while glue sets. :: t:f-clamp t:sash-clamp t:handscrew
+clamping pressure :: The force on each area of glue line. It should close the joint fully but not squeeze out all the glue.
+clapboard; weatherboard :: Tapered board for overlapped house siding. :: t:clapboard-mill
+clear :: Free of knots and other defects.
+clearance angle; relief angle :: The space behind a cutting edge that lets it touch the wood. With no clearance, a tool rubs and does not cut.
+cleat :: A strip fixed across or along something to support or stiffen it. See [[French cleat]].
+cleaving; riving :: Splitting wood along its fibres. See [[riven]]. :: t:froe w:grain
+climb cut; climb milling :: A cut in which the work moves in the same direction as the cutter. It tears less, but it can pull the tool or the work out of your hands. Never feed work by hand this way on a table saw, router table or shaper.
+clinch :: To bend over the point of a nail on the far side so that it cannot pull out.
+closed grain; fine grain :: Said of wood with small pores, such as maple or cherry, that needs no [[grain filler]].
+coarse grain; open grain :: Said of wood with large pores, such as oak or ash.
+cock bead :: A small rounded edge that stands proud around a drawer front and protects the veneer.
+cold press :: A press that works at room temperature. :: t:veneer-screw-press
+collapse :: Crushed cells caused by very wet wood that dries too fast. The surface looks like a washboard.
+collet :: Split sleeve that grips a router bit.
+common pitch :: A plane [[bed angle]] of 45°.
+common furniture beetle; woodworm :: Beetle whose larvae tunnel in sapwood that is a little damp. Woodworm is the common name for these and other wood-eating larvae.
+compass plane :: Plane with a curved or flexible sole for curved work. :: t:compass-plane
+compound cut; compound mitre :: A cut that is angled in two directions at once, as for a crown moulding or a sloped box. :: t:compound-mitre-saw
+compression set :: Permanent crushing. Wood that swells in a tight place is squeezed, then is too small when it dries. This is why tool handles become loose.
+compression wood :: Dense [[reaction wood]] on the lower side of a leaning softwood. It shrinks lengthwise and warps. :: w:wall
+conditioning; acclimation; acclimatise :: To let wood rest in the room where it will be worked until its moisture settles. :: w:water
+conifer :: A cone-bearing tree, usually with needles. Its wood is a [[softwood]].
+contact cement :: Glue spread on both faces and left to dry. The faces stick at first touch, with no clamps.
+conversion :: The sawing of a log into boards.
+cooperage :: The craft of making barrels, buckets and tubs from [[stave|staves]]. :: t:coopers-jointer t:croze
+coopering :: To join bevelled staves edge to edge to make a curve, as in a barrel or a curved door.
+cope and stick; rail and stile joint :: Frame joint made with a pair of matched cutters. The rail end is shaped to fit over the moulded edge of the stile.
+coped joint; coping; scribed joint :: The end of one moulding cut to fit over the profile of another. Inside corners stay closed better than with a mitre.
+coping saw :: Saw with a thin blade in a U-shaped frame, for tight curves. :: t:coping-saw
+corbel :: A bracket that supports, or appears to support, an overhang. :: j:corbel
+core :: The inside layer of plywood, a veneered panel or a door.
+corner block; glue block :: Small block glued inside a corner to make it stiffer.
+cornice; crown moulding :: The moulded top of a cabinet, wall or building. :: t:cornice-plane
+countersink :: A cone-shaped recess that lets a screw head sit level. Also the bit that cuts it. See [[counterbore]]. :: t:countersink
+counterbore :: A wider, flat-bottomed hole above a screw hole, so that the head goes below the surface and a [[plug]] can cover it. :: j:plugged-screw
+cove :: A concave quarter-round moulding. A table saw can cut a large cove with the work fed at an angle.
+crazing; checking of finish :: Fine cracks in a film finish.
+creep; cold creep :: Slow movement under steady load. Glue with creep lets a joint slip over months.
+crest rail; top rail :: The top horizontal part of a chair back.
+crook; crooked :: A [[warp]] in which the edge curves along the length while the face stays flat. Also a naturally bent branch used for curved parts.
+cross-banding; crossbanding :: A strip of veneer with its grain across the edge it borders. In plywood, the layers that lie across the face grain.
+cross-grain construction :: Two parts fixed with their grain at right angles. Wide parts then split or buckle unless the joint can slide. :: w:water
+crosscut :: A cut across the fibres. See [[rip cut]]. :: t:crosscut-handsaw
+crosscut sled :: A sliding base that carries wood squarely through a table saw blade.
+crotch; crotch figure; feather :: Wood from the place where a trunk forks. The grain spreads like a feather or a flame.
+crown; crown of a board :: The high side of a curved board. Also see [[cornice]].
+cup; cupping :: A [[warp]] across the width of a board, so that it looks like a shallow gutter. :: w:water
+cure :: To harden by a chemical reaction. Lacquer dries, but varnish cures.
+curl; curly figure; fiddleback; tiger stripe :: Bands of light and dark across the grain. The fibres wave from side to side. :: w:figure
+cut list; cutting list :: A table of every part with its thickness, width and length.
+cutting angle; attack angle :: The angle between the wood and the front face of the edge. Low angles slice end grain. High angles reduce [[tear-out]].
+cutting diagram :: A drawing that shows how to cut all the parts from the boards or sheets.
+cutting gauge :: Marking gauge with a small knife. It marks cleanly across the grain. :: t:cutting-gauge
+cyanoacrylate; CA glue; super glue :: Glue that sets in seconds with moisture from the air. Good for small repairs and to harden soft spots.
+dado; housing; trench :: A flat-bottomed channel cut across the grain, usually to hold a shelf. With the grain it is a [[groove]]. :: j:stopped-dado j:oire-tsugi t:dado-plane
+dado stack; dado set :: Saw blades and chippers stacked together to cut a wide channel in one pass. :: t:dado-set
+danish oil; oil-varnish blend :: Thin mixture of oil, varnish and solvent. You wipe it on, wait and wipe it off.
+datum; reference face; reference edge :: The first true surface. All other measurements start from it. See [[face side]].
+dead flat :: Flat to the best accuracy that you can test.
+dead-blow mallet :: Mallet with loose shot in its head, so that it does not bounce. :: t:dead-blow-mallet
+decay; rot :: The breakdown of wood by fungi. It needs damp wood, air and mild temperatures. :: w:decay
+deciduous :: Loses its leaves each year. Most temperate [[hardwood|hardwoods]] do.
+defect :: A fault that lowers the grade or use of a board: a knot, split, stain, wane or warp.
+delamination :: The separation of layers because the glue failed.
+density :: Weight for each unit of volume. Denser wood is usually harder, stronger and moves more. See [[specific gravity]]. :: w:compare
+depth of cut :: How far a tool enters the wood in one pass.
+depth stop :: A stop that ends a drill, router or plane at a set depth. :: t:bit-stop
+diamond matching :: Four veneer pieces with diagonal grain joined so that the lines make a diamond.
+diffuse-porous :: Said of a hardwood with pores of about equal size spread evenly through the ring: maple, birch, mahogany. See [[ring-porous]]. :: w:compare
+dimension lumber; dimensional lumber :: Construction softwood sawn to standard sizes, 2 inches to less than 5 inches thick in name. See [[nominal size]].
+dimensional stability :: How little a wood changes in size and shape when humidity changes. :: w:compare
+dimensioning; milling stock; stock preparation :: To make rough wood flat, straight, square and the right size. See [[four-square]].
+distressing :: Marks and wear made on purpose so that new work looks old.
+dog hole :: A hole in a bench for a [[bench dog]] or [[holdfast]].
+double iron :: A plane iron with a [[chipbreaker]].
+dovetail; dovetail joint :: Corner joint with flared [[tails]] that lock between [[pins]]. It cannot pull apart in one direction. :: j:exposed-dovetail j:ari-gumi t:dovetail-saw
+dovetail angle; dovetail slope :: The slope of the tails. Common guides are 1 in 6 for softwood and 1 in 8 for hardwood. :: t:dovetail-marker
+dowel :: A round wooden pin that aligns or holds a joint. :: j:doweled-rail j:dabo t:dowelling-jig
+dowel centre; dowel center :: Small metal button that marks the matching hole on the second part. :: t:dowel-centres
+draw; drawing :: To pull a joint tight, often with a wedge or an offset pin. Also a scaled plan of the work.
+drawbore; drawboring :: A [[mortise and tenon]] pinned through holes that are slightly out of line. The pin pulls the shoulder tight. :: t:drawbore-pin
+drawer runner; runner :: The strip that a drawer slides on.
+drawer slip :: Grooved strip glued inside a thin drawer side. It holds the bottom and gives a wider surface to run on.
+drawer stop :: Small block that stops a closed drawer in the right place.
+drawknife :: Blade with a handle at each end that you pull toward you. :: t:drawknife t:shaving-horse
+dressed; surfaced; PAR :: Planed smooth. Dressed lumber is smaller than its name. See [[nominal size]], [[S4S]].
+drill press; pillar drill :: Drill fixed in a stand, so that holes are straight and at a set depth. :: t:drill-press
+dry fit; dry assembly :: A trial assembly without glue.
+dry rot :: In Britain, the brown rot caused by one fungus, Serpula lacrymans, which attacks damp wood in buildings. Elsewhere, a loose name for any dry, crumbly brown rot. The name misleads, because the wood must be damp for the fungus to grow. :: w:decay
+drying oil :: Oil that hardens in air, such as linseed, tung and walnut oil. Mineral oil never hardens.
+dust collection :: Fans, hoses and filters that take dust and chips away at the machine. :: t:dust-collector t:dust-extractor
+dust panel :: A thin panel between the drawers in a case.
+dutchman; patch :: A piece of wood let in to repair a damaged place.
+dye stain :: Colour that dissolves fully in its liquid. It is transparent and does not hide figure, but many dyes fade in light. See [[pigment stain]].
+ear; horn :: Extra length left on a frame part past the joint. It prevents a split while you work and is sawn off later. Also the shaped ends of a chair's crest rail.
+earlywood; springwood :: The first part of a growth ring, with wide thin-walled cells. It is paler and softer than [[latewood]] in most softwoods. :: w:growth
+ease; break the edge :: To take the sharpness from a corner with a few light strokes.
+ebonizing; ebonise :: To make wood black. Iron dissolved in vinegar does this in wood that holds tannin. :: w:decay
+ebony plug :: Small square of ebony that covers a screw or decorates a joint, a mark of Greene and Greene work. :: j:ebony-plug
+edge band; edging; lipping :: A strip of wood or plastic that hides the edge of a panel. :: t:edgebander
+edge grain; long-grain edge :: The narrow long side of a board. Two such edges glue very well. In American use it can also mean [[quartersawn]].
+edge joint :: Boards glued side by side to make a wider panel. :: j:imo-hagi
+elevation :: A drawing that shows an object from the front or side.
+end coating; end sealing :: Wax or paint on the ends of wet boards. It slows drying there and prevents [[check|checks]]. :: w:water
+end grain :: The surface where the fibres are cut across. It takes up liquid fast and holds glue badly. :: w:grain
+end-grain cutting board :: Board made of blocks with the fibres upright. A knife goes between the fibres.
+engineered wood :: Panels and beams made from glued layers, strands, chips or fibres: plywood, OSB, MDF, LVL.
+epicormic growth; cat's paw :: Clusters of tiny knots from small shoots on the trunk, often seen in oak.
+epoxy :: Two-part glue that fills gaps, does not shrink much and sticks to many materials.
+equilibrium moisture content; EMC :: The moisture level that wood settles at in air of a given humidity and temperature. :: w:water
+escutcheon :: Plate around a keyhole.
+extractives :: Oils, resins, tannins and colours stored in the wood. They give colour and smell, and some prevent decay. :: w:decay
+face; face grain :: The wide surface of a board.
+face frame :: Frame of solid wood on the front of a cabinet.
+face jointing :: The first step of milling: one face made flat on a jointer or with planes. :: t:jointer
+face side; face edge; face marks :: The first true face and edge, marked so that all layout starts from them.
+faceplate :: Metal disc that screws to a turning blank and holds it on the lathe.
+fairing :: To smooth a curve until the eye finds no bumps or flats. A fair curve is one that flows.
+feather edge; featheredge :: An edge that tapers to almost nothing.
+featherboard; fingerboard :: Board with springy angled fingers. It holds the work against a fence and resists [[kickback]].
+feed direction :: The way the work moves against the cutter. Normally it goes against the rotation. See [[climb cut]].
+feed rate; feed speed :: How fast the wood passes the cutter.
+fence :: A straight guide that keeps the work or the tool at a set distance.
+ferrule :: Metal ring that keeps a tool handle from splitting.
+fettle; tune :: To adjust and clean a tool until it works well.
+fibre; fiber :: Long narrow cell that gives hardwood its strength. The word also means any lengthwise wood cell. :: w:growth
+fibre saturation point; fiber saturation point; FSP :: The moisture, taken as about 30%, below which wood begins to shrink. It is a useful convention, not an exact point. :: w:water
+fibreboard; fiberboard :: Panel made of pressed wood fibres. See [[MDF]], [[hardboard]].
+fielded panel; raised panel :: Panel with a flat centre and sloped edges that fit in a frame. :: t:panel-raising-plane
+figure :: The pattern on a wood surface from rings, rays, colour and the direction of the fibres. Many people call it grain. :: w:figure
+file :: Steel bar with rows of teeth for metal or fine wood work. :: t:flat-file t:saw-file
+filler :: Material that closes holes or pores. See [[grain filler]], [[wood filler]].
+fillet :: A narrow flat band between two curves. Also a small strip that fills a groove.
+fillister; filletster :: A [[rabbet]], or the plane with a fence that cuts it. :: t:moving-fillister
+fine woodworking; cabinetmaking :: The making of furniture and cabinets with exact joints. See [[carpentry]].
+finger joint; end finger joint :: Tapered fingers cut in the ends of boards to join them lengthwise. See also [[box joint]]. :: t:finger-jointer w:grain
+finial :: An ornament at the top of a post or case.
+finish :: The coat or treatment that protects wood and changes its look. [[Film finish|Film finishes]] stay on top, and [[penetrating finish|penetrating finishes]] soak in.
+film finish :: Finish that forms a layer on the surface: shellac, lacquer, varnish.
+finish nail :: Thin nail with a small head that can be set below the surface. :: t:nail-set
+fish glue :: Animal glue that is liquid at room temperature. It gives a long working time.
+fisheye :: Small round crater in a wet finish, usually caused by silicone or oil on the wood.
+flake; fleck; ray fleck; medullary figure :: Bright patches on quartersawn wood where wide [[ray|rays]] lie bare. Oak shows it best. :: w:figure
+flatsawn; plainsawn; slab-sawn :: Sawn so that the rings lie at less than about 45° to the face, usually with arches in the figure. It moves more in width than [[quartersawn]] wood. :: w:water
+flattening :: To make a surface, stone or sole truly flat. :: t:winding-sticks t:flattening-stone
+flitch :: A thick slab with bark on its edges. Also the pile of veneer cut from one log, kept in order.
+floating panel :: A panel that sits loose in a groove, so it can swell and shrink without damage to the frame. :: j:floating-panel w:water
+floating tenon; loose tenon; slip tenon :: A separate tenon glued into mortises in both parts. :: t:domino-joiner j:yatoi-hozo-shachi
+flocking :: Short fibres glued to a surface so that it feels like velvet, used inside boxes.
+flush :: Level with the surface beside it.
+flute; fluting :: Shallow round groove, usually one of a row on a column or leg. The opposite of [[reeding]].
+foxed tenon; fox wedge; blind-wedged tenon :: Tenon for a blind mortise with wedges started in its end. The bottom of the mortise drives them in. The joint cannot be opened again. :: j:jigoku-hozo
+four-square; S4S by hand :: All faces flat, parallel and at right angles.
+frame and panel; frame-and-panel :: Construction in which a rigid frame holds a loose panel. It solves the problem of wood movement in doors and case sides. :: j:floating-panel w:water
+free water :: Water in the hollow centres of the cells. Its loss makes wood lighter but does not shrink it. See [[bound water]]. :: w:water
+French cleat :: Two strips with matching 45° edges. One is on the wall and one on the cabinet, and they hook together.
+French polish; French polishing :: Many very thin coats of [[shellac]] rubbed on with a cloth pad. :: t:polishing-rubber
+fret; fretwork :: Pattern cut through or into thin wood. :: t:fret-saw t:scroll-saw
+froe :: Long blade with an upright handle for splitting wood along the grain. :: t:froe t:froe-club
+frog :: The part of a metal plane that supports the iron.
+fuming; ammonia fuming :: To darken oak with ammonia vapour, which reacts with tannin. Strong ammonia is dangerous to lungs and eyes. :: w:decay
+furring :: Strips fixed to a wall or ceiling to make an even base.
+gain; hinge mortise :: Shallow recess that a hinge leaf or lock plate sits in. :: t:butt-mortise-plane
+gap-filling :: Said of glue that keeps its strength in a thick line, such as epoxy.
+garnet paper :: Sandpaper with natural garnet grains. They break and stay sharp but wear fast.
+gauge line :: The line that a [[marking gauge]] leaves.
+gel stain :: Thick stain that stays near the surface, so it reduces [[blotching]].
+gimlet :: Small hand drill with a screw point and a cross handle. :: t:gimlet
+glue; adhesive :: Material that bonds surfaces. Wood glues hold best on long grain with thin, tight joints. :: w:grain
+glue line; bondline :: The thin layer of glue between two parts.
+glue size; sizing :: Thin glue brushed on end grain or MDF edges to seal them before the main glue.
+glue-starved; starved joint :: A joint with too little glue left in it, from too much pressure or too thin a coat.
+glue-up :: The stage at which parts are glued and clamped.
+gouge :: Chisel with a curved edge. :: t:carving-gouge t:bowl-gouge t:firmer-gouge
+grade :: A class that tells how much clear wood a board has, or how strong it is. In American hardwood, FAS is the highest common grade.
+grain :: Mainly the direction of the fibres. People also use the word for texture, ring lines and [[figure]]. :: w:grain
+grain direction; reading the grain :: The way in which fibres rise to the surface. Plane so that they rise in front of the edge, or the wood tears. :: w:grain
+grain filler; pore filler :: Paste that closes the open pores of woods such as oak and mahogany before a smooth film finish.
+grain raising; raised grain :: Fibres that stand up after water touches sanded wood. Wet the wood, let it dry and sand lightly before a water-based finish.
+green wood; green :: Fresh wood that still holds much of the water of the living tree. It splits and carves easily and shrinks as it dries. :: w:water
+greenwood working; green woodworking :: The craft of making chairs, bowls and spoons from fresh split wood. :: t:shaving-horse t:pole-lathe
+grinding :: Fast removal of steel to make the main bevel, before [[honing]]. :: t:bench-grinder t:grindstone
+grit :: The size of abrasive grains. A higher number is finer. American CAMI and European P scales differ in the fine sizes.
+groove; plough; plow :: A channel cut along the grain. Across the grain it is a [[dado]]. :: t:plough-plane
+growth ring; annual ring; tree ring :: The layer of wood that a tree adds in one growing season. :: w:growth
+gum; gum pocket :: Dark, sticky deposit in some hardwoods such as cherry.
+gusset :: Flat piece fixed across a joint to make it stronger.
+half-blind dovetail; lapped dovetail :: Dovetail that does not show from the front, as on a drawer front. :: j:half-blind-dovetail j:tsutsumi-ari-gumi
+half-lap; halving joint :: Each part loses half of its thickness where they cross, so the faces are level. :: j:cross-lap j:aikaki-tsugi
+hand :: The direction of a door, from the side where its hinges are. Also the feel of a tool.
+handed :: Made as a mirror pair, left and right.
+handplane; hand plane; plane :: Tool with a blade held in a flat body. It takes even shavings. :: t:jack-plane t:hira-ganna t:block-plane
+hardboard :: Thin, dense panel of pressed fibres.
+hardness; Janka hardness :: Resistance to dents. The Janka test measures the force that presses an 11.3 mm (0.444 in) steel ball halfway into the wood. :: w:compare
+hardwood :: Wood of broad-leaved flowering trees. It has pores. The word tells the kind of tree: balsa is a hardwood and yet very soft. :: w:compare
+haunch; haunched tenon :: A short step on a tenon that fills the groove of a frame and stops the parts from twisting. :: j:kone-hozo
+hazing :: A cloudy look in a finish. See [[blush]].
+headstock :: The end of a lathe with the motor and the driven spindle. See [[tailstock]]. :: t:wood-lathe
+heart check; heart shake :: Crack that starts at the [[pith]] and runs outward.
+heart side; pith side :: The face of a flatsawn board that was nearer the pith. It becomes rounded when the board dries. :: w:water
+heartwood; duramen :: The inner, dead part of the trunk. It is often darker and in some species resists decay. See [[sapwood]]. :: w:decay
+heat bending; hot-pipe bending :: To bend thin wood over a hot metal pipe, as for guitar sides. :: t:bending-iron
+heel :: The back end of a plane sole or saw blade, or the back of a bevel.
+hemicellulose :: Short chain molecules between the cellulose threads. For their weight, they attract more water than the other parts of the cell wall. :: w:wall
+hide glue; animal glue :: Traditional glue made of collagen. It is used warm, grips as it cools, and heat and water open the joint for repair. :: t:glue-pot
+high spot :: Place that stands above the rest of a surface.
+hinge :: Hardware that lets a door or lid turn. See [[butt hinge]], [[knife hinge]].
+hold-down; hold-in :: Any device that keeps work down on the table or tight to the fence.
+holdfast :: Iron hook that wedges in a bench hole when you strike it and holds work down. :: t:holdfast
+hollow :: A concave place. Also a plane with a hollow sole that makes a round moulding. :: t:hollows-and-rounds
+hollow-core door :: Light door with thin faces over a paper or strip grid.
+hollow grind; hollow ground :: A bevel with a slight inward curve from a round wheel. It makes honing easy. Also a saw blade ground thinner toward its centre.
+hollow turning :: Turning the inside of a vessel through a small opening. :: t:hollowing-tool
+honeycomb :: Cracks inside a board that you cannot see from the surface, caused by drying too fast. :: w:water
+honing :: The last stages of sharpening, on fine stones or a strop. :: t:oilstone t:toishi t:honing-guide
+honing guide :: Small jig that holds a blade at a fixed angle on the stone. :: t:honing-guide
+horn :: See [[ear]]. Also the front grip of a European wooden plane. :: t:horned-plane
+housing; housed joint :: The whole end of a part let into another. British name for a [[dado]]. :: j:housed-tenon
+hygroscopic :: Takes up water from air and gives it back. Wood does this all its life. :: w:water
+impact driver :: Drill that adds quick blows to its turning force to drive screws. :: t:impact-driver
+in the round; carving in the round :: Carving that you can see from all sides. See [[relief carving]].
+infeed; infeed table :: The side of a machine where the work goes in. See [[outfeed]].
+inlay :: Material set into a recess in solid wood, level with its surface. See [[marquetry]], [[stringing]]. :: t:stringing-cutter t:inlay-slicing-gauge
+inset door :: Door that closes inside the frame, level with it. See [[overlay door]].
+inshave; scorp :: Curved drawknife for hollows such as chair seats. :: t:inshave t:loop-scorp
+intarsia :: Picture made from pieces of wood of different colour, today often thick and shaped.
+interlocked grain :: Fibres that slope one way for some years and then the other. It makes [[ribbon stripe]] and is hard to plane. :: w:figure
+iron; plane blade; cutter :: The blade of a plane.
+jamb :: The upright side of a door or window opening.
+Janka test :: See [[hardness]].
+jig :: A device that guides a tool or holds work so that a cut can be repeated exactly.
+joinery :: The craft of joining wood, and the joints themselves. In Britain also doors, windows and stairs made in a shop. :: j:keyed-tenon
+joint :: The place where two parts meet. As a verb, to make an edge or face straight and flat.
+jointer; surface planer; overhand planer :: Machine that makes one face flat and one edge straight. It does not make the faces parallel. In America, surface planer often means the [[thickness planer]]. :: t:jointer
+joist :: One of the parallel beams under a floor or ceiling.
+juvenile wood :: Wood from the first years of growth, near the pith. It is weaker and shrinks more along its length. :: w:wall
+keeper :: The part that a latch or bolt catches in.
+kerf :: The slot that a saw makes. Its width is the wood you lose.
+kerf bending; kerfing :: Many cuts part of the way through the back of a board, so that it can bend.
+key; loose key :: Separate piece that locks a joint. See [[spline]], [[butterfly key]].
+keyed tenon; tusk tenon; through-wedged tenon :: Long tenon that passes through and is locked outside by a removable wedge. :: j:keyed-tenon
+kickback :: The sudden throw of wood back toward the worker by a saw blade or cutter. A [[riving knife]] and a straight feed reduce it. :: t:cabinet-table-saw
+kiln-dried; KD :: Dried in a heated chamber, usually to 6% to 8% for hardwood furniture lumber. :: t:drying-kiln w:water
+knee :: The wide upper curve of a [[cabriole leg]]. Also a naturally bent timber in a boat or frame.
+knife hinge :: Hinge with two flat leaves that turn on each other, let into the top and bottom of a door. It hardly shows.
+knife line; knife wall :: A line cut with a [[marking knife]]. The edge of a chisel or saw can rest against it. :: t:marking-knife t:shirabiki
+knock-down; KD furniture; RTA :: Made to be taken apart.
+knot :: The base of a branch inside the trunk. A tight knot grew into the wood. A loose knot was dead and may fall out.
+kumiko :: Japanese latticework of thin strips joined without nails. :: j:asa-no-ha j:kumiko-aikaki
+lac :: The resin of an Asian insect, the raw material of [[shellac]].
+lacquer :: Fast-drying film finish, today mostly nitrocellulose or acrylic. Each coat melts into the last. Asian lacquer, or [[urushi]], is a tree sap that cures.
+ladderback :: Chair with horizontal slats across its back.
+laminate :: To glue layers together. Also a thin plastic sheet for worktops.
+lap joint :: Any joint in which one part lies over another. In a [[half-lap]], both parts are cut so that the faces are level. :: j:cross-lap
+lapping :: To flatten metal on an abrasive plate.
+lath :: Thin narrow strip, once the base for plaster. :: t:lathing-hatchet
+lathe :: Machine that turns wood so that a fixed tool can shape it round. :: t:wood-lathe t:pole-lathe t:treadle-lathe
+latewood; summerwood :: The last part of a growth ring, with thicker cell walls. It is denser and, in softwoods, darker. :: w:growth
+layout; marking out; setting out :: Drawing the lines to cut to. :: t:try-square t:marking-gauge t:sashigane
+lead angle; skew angle :: The angle of an edge that is not square to the cut. See [[skew]].
+leaf :: Extra section of a table top. Also one plate of a hinge.
+let in; let into :: Set into a recess, so that the surface is level.
+level :: Exactly horizontal, or the tool that shows it. See [[plumb]]. :: t:spirit-level
+lever cap :: The plate that locks the iron in a metal plane.
+lignin :: The stiff natural glue in and between wood cells. It softens with wet heat, which makes steam bending possible. :: w:wall w:grain
+linseed oil :: Slow [[drying oil]] from flax seed. Raw oil can take weeks to cure. See [[boiled linseed oil]].
+live center; live centre; revolving centre :: Lathe tailstock point that turns with the work on bearings.
+live edge; waney edge; natural edge :: The natural outer edge of the tree, left on the board.
+live sawn; through-and-through :: A log cut in parallel slices without turning. The boards have every kind of grain, from flat to quartered.
+long grain; side grain :: Surfaces that run along the fibres. Long grain glued to long grain makes the strongest bond. :: w:grain
+longitudinal :: Along the length of the trunk. Normal wood hardly moves in this direction, 0.1% to 0.2% from green to dry. :: w:wall
+lumber; timber :: Sawn wood. In Britain timber is the usual word. In America timber means large pieces or standing trees.
+lumen :: The hollow centre of a wood cell. :: w:growth
+LVL; laminated veneer lumber :: Beam made of many veneers with their grain all in one direction.
+machinist's square; engineer's square :: Accurate steel try square. :: t:try-square
+mallet :: Hammer with a wooden, rubber or rawhide head for chisels and assembly. :: t:joiners-mallet t:carvers-mallet t:kizuchi
+mandrel :: A shaft that holds small work, such as pens, on the lathe.
+marking gauge :: Tool with a pin or wheel and a sliding fence. It marks a line parallel to an edge. :: t:marking-gauge t:kebiki t:wheel-gauge
+marking knife :: Knife that makes a thin exact line for a joint. :: t:marking-knife
+marquetry :: Picture or pattern made of pieces of veneer and glued on as one sheet. See [[parquetry]], [[inlay]]. :: t:marquetry-chevalet
+marriage mark; carpenter's mark; cabinetmaker's triangle :: Marks that show which parts belong together and which way they face.
+mastic :: Thick, paste-like glue for panels and floors.
+MDF; medium-density fibreboard :: Smooth, even panel of fine fibres and resin. It is flat and paints well, but its edges are weak and swell in water.
+medullary ray :: See [[ray]].
+melamine :: Hard plastic resin on a paper face, usually on [[particleboard]].
+micro-bevel; secondary bevel :: A very narrow second bevel at the edge. Only this small area needs honing.
+microfibril angle :: The angle at which cellulose threads wind around the cell. It controls stiffness and movement along the grain. :: w:wall
+milk paint :: Matt paint of milk protein, lime and pigment.
+milling :: Machine work that brings wood to size. Also the sawing of logs.
+millwork :: Doors, windows, mouldings and trim made in a mill.
+mineral spirits; white spirit :: Petroleum solvent that thins oil paint and varnish.
+mineral streak :: Dark or green-brown line in hardwoods such as maple.
+Mission style; Craftsman style :: American Arts and Crafts furniture with plain oak, straight lines and visible joints. :: j:pinned-through-tenon j:slats-in-rails
+mitre; miter; mitre joint :: Two ends cut at equal angles, usually 45°, that meet at a corner and hide the end grain. :: j:hira-dome j:splined-mitre t:mitre-box
+mitre gauge; miter gauge :: Guide that slides in a table slot and pushes work past the blade at a set angle.
+mock-up; mockup :: Quick full-size model to test proportion or comfort.
+moisture content; MC :: The weight of water in wood as a percentage of the weight of the dry wood. Fresh wood can be above 100%. :: w:water
+moisture meter :: Instrument that estimates [[moisture content]]. :: t:moisture-meter
+mortise; mortice :: The hole that receives a [[tenon]]. :: t:mortise-chisel t:hollow-chisel-mortiser t:chain-mortiser
+mortise and tenon; mortice and tenon :: The main joint of frames, tables, chairs and timber buildings: a tongue on one part fits a hole in the other. :: j:pinned-blind-tenon j:naga-hozo-komisen j:flush-tenon
+mortise gauge :: Marking gauge with two pins that marks both sides of a mortise at once. :: t:mortise-gauge
+moulding; molding :: A strip or edge shaped with curves and steps. :: t:complex-moulding-plane t:spindle-moulder t:hollows-and-rounds
+mouth; throat :: The opening in a plane sole that the iron comes through. A small mouth supports the wood close to the edge.
+movement; wood movement; seasonal movement :: The swelling and shrinking of wood as humidity changes. It is large across the grain and tiny along it. :: w:water
+mullion :: Upright bar that divides a window or a glazed door into large parts. See [[muntin]]. :: j:lapped-mullions
+muntin :: Thin bar between small panes of glass. In a panelled door, the short upright between panels.
+MSDS; safety data sheet; SDS :: Sheet that states the hazards of a glue, finish or solvent.
+naphtha :: Fast solvent that shows the figure of bare wood for a moment without raising the grain. It catches fire very easily. Keep it away from flames and sparks, and use it in fresh air.
+nib :: Small speck of dust or bubble in a finish. You sand it off between coats.
+nominal size :: The name of a lumber size, not its true size. A dry planed 2×4 measures 1½ by 3½ inches.
+nosing :: The rounded front edge of a stair tread or shelf. :: t:nosing-plane
+offcut :: The piece left after a cut.
+offset :: The tooth set, or a planned step between two surfaces. See [[reveal]].
+ogee :: S-shaped curve in a moulding: half concave, half convex.
+oil finish :: Oil that soaks in and hardens in the wood. It looks natural and is easy to repair, but it protects little against water.
+oilstone; waterstone; whetstone :: Abrasive block for sharp edges, used with oil or water. :: t:oilstone t:toishi
+old growth :: Trees that grew slowly in an old forest. Their wood often has narrow rings and more heartwood.
+orange peel :: Finish with a bumpy surface like the skin of an orange, caused by poor spray or thick finish.
+OSB; oriented strand board :: Panel of long flat strands laid in crossed layers and glued.
+out of square :: Not at 90°.
+out of wind :: Free of [[twist]]. Wind rhymes with kind, as in to wind a clock. :: t:winding-sticks
+outfeed; outfeed table :: The side of a machine where the work comes out, and the table that supports it.
+oven-dry; ovendry :: Dried at about 103 °C until the weight no longer changes. It is the zero point for [[moisture content]].
+overcut :: Saw cut that runs past its line.
+overlay door :: Door that lies over the front of the case.
+paint grade; stain grade :: Paint grade wood has faults that paint hides. Stain grade is good enough for a clear finish.
+panel :: A wide flat part, of glued boards or sheet material.
+panel saw :: Fine hand saw for boards. Also a large machine for sheets. :: t:panel-saw t:vertical-panel-saw
+parallel :: The same distance apart everywhere.
+parenchyma :: Thin-walled living cells in sapwood that store food. :: w:growth
+paring :: Thin slices with a sharp chisel pushed by hand. :: t:paring-chisel t:tsuki-nomi
+parquetry :: Geometric pattern of small wood pieces, as in floors or veneer. See [[marquetry]].
+particleboard; chipboard :: Panel of wood chips and resin. It is cheap and flat but weak at screws and edges.
+parting tool; V-tool :: Carving tool with a V-shaped edge. In turning, a narrow tool that cuts work off. :: t:v-tool t:turning-parting-tool
+paste wax :: Wax softened with solvent. It gives a low sheen and little protection.
+patina :: The change that light, touch and age give to a surface.
+pattern :: See [[template]].
+peg; pin; trenail; treenail :: Wooden pin that locks a joint. :: j:komisen j:daisen
+penetrating finish :: Finish that soaks into the wood, such as oil. See [[film finish]].
+phloem; bast :: The inner bark that carries sugar from the leaves. :: w:growth
+piercing :: Carving or sawing that goes right through the wood. :: t:fret-saw
+pigment stain :: Stain with fine coloured particles that stay in pores and scratches. It resists light better than [[dye stain]].
+pilot hole :: Small hole for a screw or nail, so that the wood does not split.
+pin knot :: Very small knot.
+pins :: The parts of a [[dovetail]] joint between the [[tails]]. They look like tapered fingers from the end of the board.
+pitch :: Sticky resin in softwoods. Also the [[bed angle]] of a plane, or the distance from one saw tooth to the next.
+pitch pocket :: Gap in softwood filled with resin.
+pith :: The soft centre of the trunk. Wood close to it cracks easily. :: w:growth
+pith fleck :: Short brown streak where an insect damaged the cambium.
+pits :: Tiny openings that let water pass from cell to cell. :: w:block
+plainsawn :: See [[flatsawn]].
+plan :: A drawing from above, or any set of drawings for the work.
+planer; thickness planer; thicknesser :: Machine that makes one face parallel to the other and brings a board to thickness. :: t:thicknesser t:benchtop-planer
+planer snipe :: See [[snipe]].
+planing stop :: A stop at the end of the bench that the board pushes against. :: t:planing-stop
+plank :: Thick, wide board.
+plate :: Horizontal timber at the bottom or top of a wall. Also the flat steel of a saw blade.
+plug :: Short piece of wood that fills a screw hole. Cut from face grain, it almost disappears. :: t:plug-cutter j:plugged-screw
+plumb :: Exactly vertical. See [[level]]. :: t:plumb-bob
+plunge cut :: A cut that starts in the middle of a surface. :: t:plunge-router t:track-saw
+ply :: One layer of plywood.
+plywood :: Panel of thin veneers glued with the grain of each layer across the next. It hardly moves in width.
+pocket hole; pocket screw :: Hole drilled at a low angle, about 15° to the face, and the screw that goes in it. It pulls two parts together from the back. :: t:pocket-hole-jig
+polyurethane :: Tough varnish resin, in oil or water. Also a glue that foams as it cures with moisture.
+polyvinyl acetate :: See [[PVA glue]].
+pommel :: The square shoulder where a turned leg changes to a square part. Also the raised front of a chair seat.
+pores; vessels :: The large tubes of hardwoods, seen as holes in end grain and fine lines on the face. Softwoods have none. :: w:block w:compare
+pot life :: How long a mixed glue or finish stays usable.
+powderpost beetle :: Insect whose larvae turn starch-rich sapwood of oak, ash and hickory into fine dust. :: w:decay
+primary wood; secondary wood :: The show wood of a piece, and the cheaper wood used inside it.
+primer :: First coat that seals the wood and helps paint to stick.
+profile :: The outline of a shape seen from its end.
+proud :: Slightly above the surface beside it.
+pull saw :: Saw that cuts on the pull stroke, so the blade can be thin. Most Japanese saws do. :: t:ryoba t:dozuki t:kataba
+pumice; rottenstone :: Fine powders used to rub a finish smooth. Rottenstone is the finer.
+punky; doatiness; doaty :: Soft and weak from early decay.
+push block; push stick :: Safety tool that moves wood past a blade and keeps your hands away.
+PVA glue; polyvinyl acetate; white glue :: Common water-based wood glue. It is strong in tight long-grain joints but weak under heat and constant load.
+quarter round :: Convex moulding that is a quarter of a circle.
+quartersawn; quarter sawn :: Sawn so that the rings stand at about 60° to 90° to the face. Some definitions begin at 45°. It moves less in width, stays flatter and can show [[flake]]. :: w:water w:figure
+quill :: The part of a drill press or tailstock that slides in and out.
+quirk :: Narrow groove beside a bead.
+rabbet; rebate :: A step cut along the edge of a board. :: t:rabbet-plane t:bench-rabbet-plane
+racking :: The lean of a frame out of square, into a diamond.
+radial; radial face :: In the direction from the pith to the bark. The radial face is the [[quartersawn]] face. :: w:block
+rail :: Horizontal part of a frame. See [[stile]].
+rake :: The slope of a saw tooth or cutter face. Also the lean of a chair leg toward front or back. See [[splay]].
+rasp :: Steel tool with separate raised teeth for fast shaping. :: t:cabinet-rasp t:wood-rasp t:riffler
+ray; medullary ray; ray cells :: Ribbon of cells that runs from the centre toward the bark. It stores food and moves it sideways. :: w:block w:figure
+reaction wood :: Abnormal wood in leaning trees and branches. See [[compression wood]], [[tension wood]]. :: w:wall
+reamer :: Tapered tool that widens a hole or makes it conical. :: t:reamer t:taper-reamer
+rebate :: See [[rabbet]].
+reclaimed wood; salvaged wood :: Wood used again from old buildings or furniture. Look for nails before you cut.
+reeding :: A row of small convex ridges. The opposite of [[flute|fluting]].
+relative humidity; RH :: The water vapour in air as a percentage of the most that air can hold at that temperature. :: w:water
+release cut; relief cut :: Saw cut to the line from the waste side that lets a blade turn a tight curve. Also a groove under a wide part that lets it sit flat.
+relief carving :: Design that stands out from a flat background. :: t:carving-gouge
+resaw; resawing :: To saw a board through its thickness into thinner boards. :: t:band-resaw t:bandsaw
+resin canal; resin duct :: Tube that carries resin in pines, spruces, larches and Douglas-fir. :: w:block
+retarder :: Slow solvent that gives a finish more time to level.
+reveal :: A small planned step or visible margin between two parts.
+ribbon stripe; ribbon figure :: Light and dark bands on quartersawn wood with [[interlocked grain]], such as mahogany and sapele. :: w:figure
+rift-sawn; riftsawn; rift cut :: Sawn so that the rings meet the face at about 30° to 60°. The grain is straight on all sides, so it suits legs.
+ring-porous :: Said of a hardwood with a band of large pores at the start of each ring: oak, ash, elm. See [[diffuse-porous]]. :: w:compare
+ring shake; cup shake :: Split that follows a growth ring.
+rip cut; ripping; rip :: A cut along the grain. A rip saw has teeth like small chisels. :: t:rip-saw
+rip fence :: The guide on a table saw for cuts along the grain.
+riven; rived :: Split, not sawn. The fibres run the whole length, so the part is strong. :: t:froe w:grain
+riving brake :: Forked stand that holds a log while a froe splits it. :: t:splitting-brake
+riving knife; splitter :: Steel plate behind a saw blade that keeps the cut open and lowers the risk of [[kickback]]. It does not remove the risk. A riving knife moves with the blade, and a splitter does not.
+oily woods :: Woods such as teak and rosewood, whose natural oils can prevent glue and finish from sticking. Wipe them with solvent just before you glue.
+rotary-cut; rotary peeled :: Veneer peeled from a turning log like paper from a roll. :: t:rotary-veneer-lathe
+rottenstone :: See [[pumice]].
+rough-sawn; in the rough :: As it came from the sawmill, not planed.
+round-over :: Edge shaped to part of a circle. :: t:corner-rounding-plane t:trim-router
+router :: Power tool with a fast turning bit for grooves, edges and joints. A hand router plane cleans the bottom of recesses. :: t:plunge-router t:router-plane t:router-table
+rubbed joint; rub joint :: Two edges with hot [[hide glue]] rubbed together until they grab, without clamps.
+rubbing out :: To smooth and polish a cured finish with fine abrasives.
+rule joint :: Moulded hinge joint of a drop-leaf table. No gap shows when the leaf is down. :: t:table-planes
+rule of thumb :: A guide from practice, not an exact rule. Example: a tenon is about one third of the thickness of the part.
+run; sag; curtain :: Thick drip in a finish.
+running foot; linear foot :: Length only, without width or thickness. See [[board foot]].
+runout :: Wobble of a turning shaft or bit. In wood, fibres that leave through the side of a part. :: w:grain
+rustic :: Style that keeps natural edges, knots or tool marks.
+S2S; S4S; surfaced two sides :: Planed on two faces, or on all four sides.
+sabre leg :: Leg with one outward curve, as on a Greek or Regency chair.
+sacrificial fence :: Wooden face on a fence that a blade may cut into.
+sanding :: To smooth with abrasive paper in steps from coarse to fine. :: t:sanding-block t:random-orbital-sander
+sanding sealer :: First coat that is easy to sand and makes a base for the next coats.
+sandpaper; glasspaper :: Paper or cloth with abrasive grains. See [[grit]].
+sap :: The water and dissolved food in a living tree.
+sapwood :: The outer, younger wood that carries water. It is often paler, and in every species it has little resistance to decay. See [[heartwood]]. :: w:decay
+sash :: The frame that holds window glass. :: t:sash-moulding-plane t:sash-saw
+saw plate :: The steel blade of a hand saw.
+saw set; set :: The bend of the teeth to left and right. It makes the kerf wider than the blade, so that the saw does not bind. Set is also permanent deformation: see [[set]]. :: t:saw-set
+sawbuck; sawhorse; trestle :: Stand that supports wood for sawing. :: t:sawbuck t:sawhorse
+scale drawing :: Drawing in a fixed smaller proportion, such as 1:10.
+scarf joint; scarf :: Two parts joined end to end with long slopes or steps to make a longer one. A flatter slope is stronger. :: j:greene-scarf j:kanawa-tsugi j:okkake-daisen-tsugi w:grain
+scorp :: See [[inshave]].
+scraper plane :: Scraper held in a plane body, for difficult grain. :: t:scraper-plane
+scraping :: To take fine shavings with a [[burr]]. It leaves no scratches like sandpaper.
+scratch stock; scratch beader :: Shaped scraper in a holder for small mouldings and inlay grooves. :: t:scratch-stock
+screw :: Threaded fastener. In furniture, use slots or long holes where the wood must move.
+scribe :: To mark with a point. Also to shape an edge so that it follows an uneven wall or surface. :: t:scratch-awl t:timber-scribe
+scroll :: Spiral ornament.
+scrub plane :: Plane with a strongly curved iron for fast rough work. :: t:scrub-plane
+sealer :: Coat that closes the surface so that the next coats lie evenly.
+seasoning :: The controlled drying of wood.
+seat blank :: Thick board from which a chair seat is carved.
+full-blind dovetail; secret mitre dovetail :: Dovetail that does not show from outside. In the secret mitre kind, only a mitre line shows at the corner. :: j:kakushi-ari-gumi j:tomegata-kakushi-ari-gumi
+semi-ring-porous :: Between [[ring-porous]] and [[diffuse-porous]]: pores become smaller gradually across the ring, as in walnut. :: w:compare
+set; stress set :: Permanent deformation of wood, for example in a shell that dried under stress.
+settle; settee :: Long seat with a back and arms.
+shake :: Split in the wood that formed in the tree or when it fell, not in drying. Also a riven roof shingle. :: t:shingle-mill
+sharpening angle; bevel angle :: The angle between the two faces of an edge. About 25° to 30° suits most bench chisels.
+shaving :: The thin ribbon that a sharp plane or knife removes.
+shear strength :: Resistance to one part that slides past another. Good glue joints break in the wood, not in the glue. :: w:grain
+shelf life :: How long an unopened product stays good.
+shelf pin; shelf support :: Small peg that holds an adjustable shelf. :: t:line-boring-machine
+shellac :: Film finish of insect resin dissolved in alcohol. It dries fast and sticks to nearly everything, but alcohol and heat damage it. See [[wax-free shellac]].
+shim :: Thin wedge or strip that closes a small gap.
+shingle :: Thin tapered piece for roofs and walls. :: t:shingling-hatchet
+shiplap :: Boards with overlapped [[rabbet|rabbets]] on their edges. :: j:aijakuri-hagi
+shoji :: Japanese sliding screen of thin wood and paper. :: j:kumiko-aikaki
+shooting; shooting board :: To plane an edge or end exactly straight and square with a board that guides the plane. :: t:shooting-board t:shooting-plane
+short grain :: Place where the fibres cross a narrow part. It breaks easily. :: w:grain
+shoulder :: The step around a tenon that meets the face of the other part. It hides the mortise and resists racking. :: t:shoulder-plane
+shoulder line; baseline :: The line that shows how deep a joint is cut.
+shrinkage :: Loss of size as wood dries below about 30% moisture. See [[tangential]], [[radial]]. :: w:water
+silica :: Mineral grains in some woods, such as teak. They dull steel quickly. :: w:compare
+single-cut; double-cut :: File teeth in one set of lines, or in two sets that cross.
+sill :: The bottom horizontal part of a window, door or timber frame.
+skew :: To hold or grind an edge at an angle so that it slices. :: t:turning-skew t:skew-chisel-bench
+slab :: Wide thick piece cut the full width of a log, often with [[live edge|live edges]].
+slat :: Thin flat strip, as in a bed or chair back. :: j:slats-in-rails
+sled :: See [[crosscut sled]].
+sliced veneer :: Veneer cut with a knife from a block, not sawn or peeled. :: t:veneer-slicer
+sliding bevel; bevel gauge :: Adjustable tool that copies any angle. :: t:sliding-bevel
+sliding dovetail :: Long dovetail-shaped tongue that slides into a matching channel. It holds a board flat and lets it move. :: j:suitsuki-zan j:arigata-oire t:dovetail-plane
+slip-matched :: Veneer leaves placed side by side without turning them, so that the pattern repeats. See [[book-matched]].
+slip stone :: Shaped sharpening stone for gouges. :: t:slip-stone
+slope of grain :: How far fibres drift from the length of a part, such as 1 in 10. At 1 in 10, bending strength falls to about 81%. :: w:grain
+slot screw; elongated hole; slotted hole :: Long screw hole that lets a wide part move with humidity. :: w:water
+slurry :: Mixture of water and worn stone, or of oil and sanding dust, used to sharpen or fill pores.
+snipe :: Deeper cut at the end of a board from a planer or jointer.
+soffit :: The underside of an overhang or arch.
+softwood :: Wood of [[conifer|conifers]], such as pine, fir and cedar. It has no pores. Yew is a softwood that is quite hard. :: w:compare
+sole :: The bottom of a plane.
+spalting; spalted wood :: Colour and black lines that fungi make in wood. Stop it early, because the wood becomes weak. :: w:decay
+specific gravity :: Density of wood compared with water. :: w:compare
+spindle :: Thin turned part. Also turning with the grain along the lathe, or the turning shaft of a machine. :: j:spindles t:spindle-gouge
+spiral grain :: Fibres that wind around the trunk like a rope. Boards from such a tree twist. :: w:grain
+splat :: Broad upright board in the centre of a chair back.
+splay :: Outward slope. In chairs, the lean of the legs to the sides. See [[rake]].
+splice :: To join end to end. See [[scarf joint]].
+spline; feather :: Thin strip in grooves in both parts of a joint. Feather is also a name for [[crotch]] figure. :: j:splined-top j:yatoizane-hagi j:splined-mitre
+split :: Crack that goes through a board from face to face.
+split turning :: Turning made of two halves glued with paper between them, then separated.
+spokeshave :: Small plane with two handles for curves. :: t:flat-spokeshave t:wooden-spokeshave t:round-spokeshave
+spontaneous combustion :: Oily rags heat up as the oil cures and can start a fire. Lay them flat outdoors or put them under water in a closed metal can.
+spring joint; sprung joint :: Edge joint planed very slightly hollow, so that the ends press tight with one clamp in the middle.
+springback :: The small loss of curve when a bent part leaves its form.
+spurs; nickers :: Small points or blades that cut the fibres ahead of the main edge, on drill bits and cross-grain planes.
+square :: At exactly 90°, or the tool that tests it. :: t:try-square t:combination-square t:sashigane
+squeeze-out :: Glue that comes out of a joint under pressure. A little shows that there is enough.
+stability :: See [[dimensional stability]].
+stain :: Colour for wood. See [[dye stain]], [[pigment stain]].
+stave :: One of the narrow bevelled boards of a barrel or bucket. :: t:coopers-jointer
+steam bending :: To make wood soft with steam and bend it around a form. About one hour of steam for each inch of thickness is a common guide. :: t:steam-box t:bending-strap w:grain
+stick shellac; burn-in stick :: Coloured shellac melted into a dent as a repair.
+sticker; stickering :: Dry strips between stacked boards that let air pass. The stack is said to be in stick.
+sticking :: A moulding cut into the edge of a frame part itself, not added. Also what a swollen drawer does.
+stile :: Upright outer part of a frame. See [[rail]].
+stock :: Wood for a project. Also the thick handle of a square, or the body of a plane or gauge.
+stop block :: Block that sets the same length for repeated cuts.
+stopped cut; stopped groove :: A cut that ends before the edge, so that it does not show. :: j:stopped-dado
+story stick; story pole :: Stick with all the dimensions of a job marked at full size. :: t:story-stick
+straight grain :: Fibres parallel to the length of the board. It is strong and easy to plane. :: w:grain
+straightedge :: Accurate bar that tests flatness. :: t:straightedge
+stretcher :: Bar that joins the legs of a table or chair low down.
+striking knife :: See [[marking knife]].
+stringing :: Very thin lines of [[inlay]]. :: t:stringing-cutter
+strop :: Leather or wood with fine compound that gives an edge its last polish. :: t:strop
+stub tenon :: Short tenon, often one that fits the panel groove of a frame.
+stud :: Upright timber in a wall frame.
+substrate; ground :: The base panel under veneer.
+surform :: Tool with a perforated blade like a grater. :: t:surform
+swelling :: Growth in size as dry wood takes up water. :: w:water
+table saw :: Circular saw under a table, with a fence for straight cuts. :: t:cabinet-table-saw t:jobsite-table-saw t:sliding-table-saw
+tack cloth :: Sticky cloth that takes dust off before a finish.
+tack rag :: See [[tack cloth]].
+tailstock :: The movable end of a lathe that supports the free end of the work. :: t:wood-lathe
+tails :: The fan-shaped parts of a [[dovetail]] joint. See [[pins]].
+tang :: The thin end of a blade that goes into its handle.
+tangential; tangential face :: Along the growth rings. Wood moves most in this direction, often about twice as much as [[radial]]. :: w:water w:block
+tannin :: Natural compound in oak, walnut and other woods. It turns blue-black with iron and dark with ammonia. :: w:decay
+taper :: Even change of width or thickness along a part. A tapered leg usually slopes on its inside faces.
+tear-out; tearout; torn grain; chipped grain :: Chips that break out below the surface when a blade cuts against the grain. :: w:grain
+template :: Full-size pattern to mark or guide a cut. :: t:pin-router
+temper :: The balance of hardness and toughness that heat treatment gives to tool steel. Too much heat at the grinder draws the temper: carbon steel turns blue and becomes soft.
+tenon :: The tongue on the end of a part that fits a [[mortise]]. :: t:tenon-saw t:tenoning-jig j:flush-tenon
+tension wood :: [[Reaction wood]] on the upper side of leaning hardwoods. Its surface is woolly when cut. :: w:wall
+texture :: The size of the cells or pores, fine or coarse. It is not the same as [[grain]].
+thin; thinner :: To make a finish flow more with solvent. Use the right one for each finish.
+through :: Goes completely through, so the end shows. See [[blind]].
+through dovetail :: Dovetail with end grain visible on both faces. :: j:exposed-dovetail j:ari-gumi
+through tenon :: Tenon that shows on the far side. :: j:pinned-through-tenon j:twin-through-tenon
+thickness; quarters; 4/4; four-quarter :: American hardwood thickness is counted in quarters of an inch before planing: 4/4 is 1 inch, 8/4 is 2 inches.
+throat :: See [[mouth]]. Also the distance from a bandsaw blade to its frame, or the depth of a clamp.
+timber framing; post and beam :: Building with large timbers and wood joints. :: t:framing-chisel j:naga-hozo-komisen
+toe :: The front end of a plane or saw. Also the bottom front of a leg.
+toe-kick; toe space :: Recess at the bottom of a cabinet for your feet.
+toenail; skew nail :: Nail driven at an angle through the end of one part into another.
+tolerance :: The error that a part may have and still work.
+tongue and groove; T&G; tongue-and-groove :: Boards with a ridge on one edge and a channel on the other. :: j:honzane-hagi t:match-planes
+tool rest :: Bar that supports the tool at a lathe or grinder.
+toothing :: To scratch a surface with a toothed iron so that glue holds or wild grain can be planed. :: t:toothing-plane
+top coat; topcoat :: The last coat of a finish.
+torsion box :: Thin skins glued to a grid. It is light and very stiff.
+tote :: The rear handle of a plane.
+tracheid :: The long narrow cell that makes over 90% of a softwood. It carries both water and load. :: w:block w:growth
+trammel; beam compass :: Bar with two points for large circles. :: t:trammel-points
+travisher :: Curved spokeshave that smooths chair seats. :: t:travisher
+tread; riser :: The step of a stair, and the upright between steps.
+treen :: Small everyday objects made of wood, such as bowls and spoons.
+triple-chip grind; TCG :: Saw teeth for hard panels and plastics. Flat teeth follow teeth with cut corners.
+true; true up :: Flat, straight and square, or to make it so.
+trunnel :: See [[peg]].
+try plane; jointer plane :: Long plane for straight edges and flat faces. :: t:jointer-plane
+tung oil :: [[Drying oil]] from the seeds of the tung tree. Many products with this name are really varnish blends.
+turning; woodturning :: To shape wood on a lathe. :: t:wood-lathe t:spindle-roughing-gouge t:bowl-gouge
+turpentine :: Solvent distilled from pine resin.
+tusk :: The wedge of a [[keyed tenon]].
+twist; wind; winding :: A [[warp]] in which one corner rises, so that the board looks like a propeller. :: t:winding-sticks
+tyloses :: Bubble-like growths that close the pores of white oak and some other woods. They make barrels tight. :: w:decay w:block
+undercut :: To cut slightly deeper behind the visible edge, so that the front closes tight.
+urea-formaldehyde glue; plastic resin glue :: Rigid glue powder mixed with water. It suits bent laminations, because it does not creep. The powder and fumes contain formaldehyde. Wear a dust respirator and gloves, and use it in fresh air.
+urushi; Japanese lacquer :: Finish from the sap of the lacquer tree. It cures in damp, warm air and is very durable. The raw sap causes a strong rash.
+vacuum press :: Bag or frame that uses air pressure to press veneer, even on curves. :: t:vacuum-press
+varnish :: Film finish of resin and oil that cures in air. It resists water and wear well.
+veiner :: Small deep U-shaped carving gouge. :: t:veiner
+veneer :: Thin sheet of wood, sawn, sliced or peeled. :: t:veneer-hammer t:veneer-saw t:veneer-slicer
+veneer hammer :: Tool that presses veneer down in hot [[hide glue]]. :: t:veneer-hammer
+vessel :: See [[pores]]. Also a hollow turned form.
+vise; vice :: Clamp fixed to a bench. :: t:face-vise t:leg-vise t:tail-vise t:moxon-vise
+VOC; volatile organic compounds :: Vapours that leave paints and finishes. Many harm health.
+wainscot; wainscoting :: Wood panels on the lower part of a wall.
+wane :: Bark or missing wood on the edge of a board.
+warp :: Any change from the flat shape: [[bow]], [[crook]], [[cup]] or [[twist]]. :: w:water
+washcoat; conditioner :: Very thin coat before stain that reduces [[blotching]].
+washer; slotted washer :: Metal plate under a screw head. With a slot, it lets a table top move.
+waste; waste side :: The part that you cut away. Saw on the waste side of the line.
+water-based finish :: Clear finish with acrylic or urethane in water. It stays pale, smells little and raises the grain.
+wax-free shellac; dewaxed shellac :: [[Shellac]] without its natural wax. Other finishes stick to it, so it works between coats that would not bond.
+web clamp :: Strap that pulls around a frame or a chair. :: t:band-clamp
+wedge :: Tapered piece that spreads or locks a part. :: j:wari-kusabi j:kusabi t:folding-wedges
+wedged tenon :: Through tenon with saw cuts in its end. Wedges driven in spread it, so that it cannot come out. :: j:wedged-tenon j:wari-kusabi
+wet sanding :: Sanding with water or oil as a lubricant.
+wet-dry vacuum :: Shop vacuum for chips, dust and water. :: t:dust-extractor
+whetting :: Old word for [[honing]].
+white rot :: Decay that eats lignin as well as cellulose. The wood becomes pale and spongy. :: w:decay
+whittling :: Simple carving with a knife. :: t:sloyd-knife t:bench-knife
+Windsor chair :: Chair with a solid seat. Legs below and spindles above are both set in holes in the seat. :: t:travisher t:taper-reamer
+winding sticks :: Two straight parallel sticks that show [[twist]] when you look across them. :: t:winding-sticks
+wood filler; putty :: Paste for nail holes and dents. It takes stain in a different way from wood.
+workability :: How easily a wood can be cut, planed, glued and finished.
+workpiece; stock :: The piece you work on.
+xylem :: The scientific word for wood, the tissue that carries water up the tree. :: w:growth
+zero-clearance insert :: Table saw plate with a slot exactly as wide as the blade. It supports the fibres and reduces [[breakout]].
+acanthus :: Carved leaf ornament from Greek and Roman architecture.
+balanced construction; backing veneer; balancing veneer :: A panel with the same layers on both sides, so that both sides move equally and it stays flat.
+ball and claw foot :: Carved foot like a claw that holds a ball, common under [[cabriole leg|cabriole legs]].
+belly :: The convex side of a curve, or the front of a carved instrument.
+bolster :: The wide part of a chisel or knife between blade and tang. It stops the blade from going into the handle.
+bombe; bombé :: Case furniture whose front and sides swell outward.
+chine :: The groove area near the end of a barrel stave. In a boat, the corner between side and bottom. :: t:croze
+cramping order; assembly order :: The planned sequence of a [[glue-up]]. Practise it dry first.
+crotchet; crochet :: Hook on the front left edge of an old bench that stops the end of a board. :: t:roubo-bench
+cruck :: One of a pair of curved timbers that carry a building from ground to ridge.
+dentil :: Row of small square blocks under a cornice.
+drop leaf :: Hinged part of a table top that hangs when not in use. See [[rule joint]].
+flat-pack :: Furniture sold in parts and joined with metal fittings. See [[cam lock fitting]].
+frass :: The dust that wood insects leave. :: w:decay
+gallery :: Small rail around the edge of a table top or shelf.
+gate leg :: Hinged leg frame that swings out to hold up a drop leaf.
+girt :: Horizontal timber between posts in a timber frame.
+hammer veneering :: Veneer laid with hot [[hide glue]] and a [[veneer hammer]], without a press. :: t:veneer-hammer
+hewing; scoring :: To square a log with an axe. Scoring cuts come first, and then the wood between them is split away. :: t:broad-axe t:felling-axe
+lock rail :: The middle rail of a door, at the height of the lock.
+lock mitre :: Mitre with an interlocking profile made by one router or shaper bit.
+mortise lock :: Lock that sits in a mortise in the edge of a door.
+nailer; nail gun :: Tool that drives nails with air, gas or a battery. :: t:brad-nailer t:framing-nailer
+pediment :: The triangular or curved top of a tall cabinet or a door.
+pilaster :: Flat column fixed to the front of a case.
+purlin :: Horizontal roof timber that supports the rafters.
+rafter :: Sloped timber that supports a roof.
+scotia :: Deep concave moulding, often under a stair tread.
+serpentine :: Front with a double curve, out in the middle and in at the sides, or the reverse.
+sight line; sight size :: The visible edge of a frame, or the size of the opening you can see.
+snib :: Small wooden catch that you turn to hold something in place.
+sweep :: The curve of a [[gouge]], shown by a number. A higher number is a deeper curve. :: t:carving-gouge
+table button; button :: Small wooden block that hooks into a groove in the apron and holds the top. It slides as the top moves.
+tabletop fastener; figure-eight fastener; Z-clip :: Metal plate that holds a table top and lets it move. :: j:figure-eight
+tambour :: Flexible door of narrow slats glued to cloth, which slides in a curved groove.
+tavern peg; Shaker peg :: Turned peg on a wall rail for coats and chairs.
+telegraphing :: Joints or faults in the base that become visible through veneer or finish.
+tie beam :: Timber that joins two opposite walls and stops them from spreading.
+torus :: Large half-round moulding, as at the base of a column. In wood cells, the thickened centre of a softwood [[pits|pit]]. :: w:block
+wood dust :: Fine dust is a cause of cancer of the nose in heavy exposure, and some species cause asthma. Collect it at the tool and wear a dust respirator (N95, FFP2 or better). :: w:decay t:dust-extractor
+wind shake :: See [[ring shake]].
+cam lock fitting :: Metal fitting for flat-pack furniture. You turn a round cam, and it grips the head of a pin and pulls two panels together.
+teeth per inch; TPI :: The number of saw teeth in one inch. More teeth cut smoother but slower.
+points per inch; PPI :: Saw tooth points in one inch with both ends counted, so it is one more than [[teeth per inch]].
+gullet :: The space between two saw teeth that carries the sawdust out.
+hook angle :: How far a saw tooth leans forward or back. A large forward angle cuts fast and pulls the wood in.
+flat-top grind; FTG :: Saw teeth with square tops, used mostly for rip cuts and flat-bottomed grooves.
+combination blade :: Circular saw blade made for both rip cuts and crosscuts.
+blade guard :: Cover over a saw blade that keeps hands away and stops flying chips.
+circular saw :: Hand-held power saw with a round blade, for boards and sheets. :: t:circular-saw-portable t:track-saw
+jigsaw :: Hand-held power saw with a short blade that moves up and down, for curves. :: t:jigsaw
+mitre saw; miter saw; chop saw :: Power saw that swings down to cut wood to length, square or at an angle. :: t:compound-mitre-saw t:sliding-compound-mitre-saw
+shaper; spindle moulder :: Machine with an upright turning cutter that shapes edges and mouldings. :: t:spindle-moulder
+block plane :: Small one-hand plane for end grain, edges and small parts. :: t:block-plane
+smoothing plane; smoother :: Short bench plane that takes the last fine shavings. :: t:smoothing-plane
+jack plane :: Medium bench plane for the first work on rough boards. :: t:jack-plane
+Forstner bit :: Drill bit guided by its rim that cuts a clean hole with a nearly flat bottom. :: t:forstner-bit
+twist drill :: Common drill bit with spiral grooves, made for metal but also used in wood. :: t:twist-drill
+clearance hole; shank hole :: Hole in the top part, wide enough for the screw to pass freely, so that the screw pulls the two parts together.
+primary bevel :: The main ground slope of a blade, behind any [[micro-bevel]].
+diamond stone; diamond plate :: Metal plate covered with diamond grit that sharpens tools and flattens other stones. :: t:diamond-plate
+mitre key; miter key; mitre spline :: Thin piece of wood glued into a slot across a mitred corner to make it stronger. :: j:chigiri-dome
+web frame :: Flat frame inside a case that supports the drawers and stiffens the case.
+kicker :: Strip above a drawer side that stops the drawer from tipping down when you pull it out.
+drawer slide :: Metal track on which a drawer runs.
+cup hinge; European hinge :: Hidden cabinet hinge with a round cup that sits in a hole in the door, often 35 mm wide. :: t:hinge-boring-machine
+threaded insert :: Metal sleeve with inside threads, set in wood so that a bolt can go in and out many times.
+hot-melt glue; hot glue :: Plastic glue that is melted in a glue gun and sets as it cools. It is good for jigs but weak for furniture joints.
+sheen :: How much a finish shines, from matt to satin to gloss.
+wiping varnish :: Varnish thinned with solvent so that you can put it on with a cloth.
+denatured alcohol; methylated spirit :: Alcohol made unfit to drink, used to dissolve [[shellac]]. It is poisonous and burns easily.
+glaze; toner :: Colour put between coats of finish. Glaze is wiped or brushed on, and toner is sprayed on.
+stiffness; modulus of elasticity; MOE :: How well wood resists bending under load. A stiff shelf sags less. :: w:compare
+preservative; pressure-treated wood :: Chemical that protects wood from decay and insects, and wood into which it was forced under pressure. Never burn this wood, and do not breathe its dust. :: w:decay

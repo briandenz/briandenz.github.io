@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Glossary</title>
+<meta name="description" content="Woodworking words in plain English: wood, joints, tools, glue, finish, furniture and buildings.">
+<style>
+body { max-width: 34em; margin: 2em auto; padding: 0 1em; background: #fff; color: #000; }
+#search { position: sticky; top: 0; background: #fff; margin: 0; padding: .5em 0; }
+#find { width: 15em; max-width: 100%; box-sizing: border-box; }
+#letters a { display: inline-block; padding: .2em .25em; }
+dl > div { margin-bottom: 1em; scroll-margin-top: 4em; } h2 { scroll-margin-top: 2.5em; }
+dl > div:target dt { background: #eee; }
+[hidden] { display: none; }
+@media (max-width: 760px) { #find { width: 100%; font-size: 16px; min-height: 44px; } #letters a { padding: .5em .45em; } }
+</style>
+</head>
+<body>
+
+<a href="./">←</a>
+
+<h1>Glossary</h1>
+
+<p>COUNT woodworking words. Many of them link to a model in <a href="tools.html">Tools</a> or <a href="joinery.html">Joinery</a>, or to a drawing in <a href="wood.html">Wood</a>.</p>
+
+<p id="letters">LETTERS</p>
+
+<p id="search"><input id="find" type="search" placeholder="search" aria-label="Search the glossary" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false"> <span id="found" role="status"></span></p>
+
+TERMS
+
+<script>
+const find = document.querySelector('#find'), found = document.querySelector('#found'), letters = document.querySelector('#letters');
+const fold = s => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[-‐–’'\/]/g, ' ').replace(/\s+/g, ' ');
+const items = [...document.querySelectorAll('dl > div')].map(el => ({ el, name: ' ' + fold(el.querySelector('dt').textContent.replace(/[,;]/g, ' ')), text: fold(el.querySelector('dd').firstChild ? el.querySelector('dd').textContent : '') }));
+const heads = [...document.querySelectorAll('h2')];
+function search() {
+  const q = fold(find.value).trim();
+  // words that begin with the search come first; the meanings are searched only if no word fits
+  let hits = items.filter(i => i.name.includes(' ' + q)), how = '';
+  if (q && !hits.length) hits = items.filter(i => i.name.includes(q));
+  if (q && !hits.length) { hits = items.filter(i => q.split(' ').every(w => (i.name + ' ' + i.text).includes(w))); if (hits.length) how = ' in the meanings'; }
+  const on = new Set(hits);
+  for (const i of items) i.el.hidden = !!q && !on.has(i);
+  for (const h of heads) h.hidden = !!q && ![...h.nextElementSibling.children].some(e => !e.hidden);
+  letters.hidden = !!q;
+  found.textContent = q ? (hits.length || 'nothing') + ' found' + how : '';
+}
+find.addEventListener('input', () => { search(); if (find.value && scrollY > find.parentElement.offsetTop) scrollTo(0, 0); });
+// a link to a word that the search hides must still work
+addEventListener('hashchange', () => { const el = document.getElementById(location.hash.slice(1)); if (el && (el.hidden || el.closest('[hidden]'))) { find.value = ''; search(); el.scrollIntoView(); } });
+if (find.value) search();
+</script>
+</body>
+</html>

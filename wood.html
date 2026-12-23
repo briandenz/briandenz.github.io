@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wood</title>
+<meta name="description" content="What is inside wood, for woodworkers: cells, growth rings, movement, grain, figure and decay in eleven species, with drawings you can change.">
+<style>
+body { max-width: 34em; margin: 2em auto; padding: 0 1em; background: #fff; color: #000; }
+canvas { display: block; width: 100%; }
+#stage { position: relative; }
+#stage span { position: absolute; transform: translate(-50%, -50%); background: #fff; padding: 0 .3em; pointer-events: none; white-space: nowrap; }
+#view { height: min(34em, 100vw); touch-action: pan-y; cursor: grab; }
+#view:active { cursor: grabbing; }
+input[type=range] { width: 17em; max-width: 100%; height: 44px; margin: 0; }
+label { margin-right: 1em; }
+table { width: 100%; } caption { text-align: left; }
+td { white-space: nowrap; } .bar { width: 100%; padding: 0 .5em; } .bar i { display: block; height: .8em; background: #999; }
+td a[aria-current] { color: #000; font-weight: bold; text-decoration: none; }
+#figs { display: grid; grid-template-columns: repeat(auto-fit, minmax(14em, 1fr)); gap: 0 1.5em; }
+#figs canvas { aspect-ratio: 4/3; }
+#rot { position: relative; display: flex; min-height: 4em; margin-bottom: 1.5em; } #rot div { padding: .3em; border: 1px solid #000; margin-right: -1px; box-sizing: border-box; }
+#rotm { position: absolute; top: 60%; bottom: -.7em; width: 4px; background: #000; }
+#cherry { display: flex; } #cherry span { flex: 1; padding: 1em; min-height: 4em; }
+@media (max-width: 760px) { button, select { min-height: 44px; font-size: 16px; } #exag label, #stain label, #dir label { display: inline-block; padding: .6em 0; } #bars td { padding-top: .5em; padding-bottom: .5em; } }
+</style>
+</head>
+<body>
+
+<a href="./">←</a>
+
+<h1>Wood</h1>
+
+<p>Wood is a bundle of tubes that a tree built to lift water. How the tubes lie decides how a board moves, splits, shines and lasts.</p>
+
+<ul>
+<li><a href="#block">Inside a block of wood</a></li>
+<li><a href="#growth">How a ring grows</a></li>
+<li><a href="#wall">The cell wall</a></li>
+<li><a href="#water">Water and movement</a></li>
+<li><a href="#grain">Grain and tools</a></li>
+<li><a href="#figure">Figure</a></li>
+<li><a href="#compare">Eleven woods, side by side</a></li>
+<li><a href="#decay">Decay, colour and sound</a></li>
+<li><a href="#sources">Sources</a></li>
+</ul>
+
+<h2 id="block">Inside a block of wood</h2>
+
+<div id="stage"><canvas id="view" tabindex="0" role="img" aria-label="Block of wood that shows end grain, radial face and tangential face. The arrow keys turn it."></canvas><span id="lt">end grain</span><span id="lr">radial face</span><span id="lg">tangential face</span></div>
+
+<p><label>Wood: <select class="species"></select></label></p>
+<p><label for="zoom">Block size: <output id="zoomv"></output></label><br><input type="range" id="zoom" min="0" max="100" step="0.25" value="42"></p>
+<p id="stops"></p>
+<p id="stain"><label><input type="radio" name="stain" value="0" checked> natural colour</label> <label><input type="radio" name="stain" value="1"> microscope stain</label></p>
+<p id="seen" aria-live="polite"></p>
+<p>Drag the block to turn it. Cell sizes follow published measurements <a href="#s1">[1]</a> <a href="#s4">[4]</a> <a href="#s5">[5]</a> <a href="#s7">[7]</a> <a href="#s22">[22]</a>. Colours, resin canals and the small latewood pores of oak and ash are drawn by eye.</p>
+
+<h2 id="growth">How a ring grows</h2>
+
+<canvas id="ring" style="height:300px" role="img" aria-label="Rows of cells made by the cambium during one season"></canvas>
+<p><label for="day">Day of the growing season: <output id="dayv"></output></label><br><input type="range" id="day" min="0" max="150" value="74"> <button id="playday" type="button">Play the season</button></p>
+<p>One thin layer makes all the wood. The cambium lies between bark and wood. It lays new wood cells inward and new bark tissue outward. Each wood cell then goes through the same life: it divides, swells, builds a thick wall, hardens with lignin and dies <a href="#s1">[1]</a> <a href="#s2">[2]</a>.</p>
+<p>Early in the season a cell swells for a long time and becomes wide. In black spruce it takes 11 days to reach 29 µm. Late in the season it swells for only 6 days, then spends more time on its wall <a href="#s3">[3]</a>. Wide thin cells next to small thick ones are what you see as a growth ring.</p>
+<p>Most of the cells in a board were dead before the tree was cut. In sapwood, only the storage cells were still alive <a href="#s1">[1]</a>.</p>
+<p>The swelling and wall times in the drawing are measured in black spruce <a href="#s3">[3]</a>. The birth rate of the cells, and so the length of this season, is a simplification.</p>
+
+<h2 id="wall">The cell wall</h2>
+
+<canvas id="tube" style="height:440px" role="img" aria-label="Cell wall layers peeled back, with the angle of the cellulose threads in each"></canvas>
+<p><label for="mfa">Thread angle in the S2 layer: <output id="mfav"></output></label><br><input type="range" id="mfa" min="2" max="45" value="15"><br><span id="mfat"></span></p>
+<p>The wall is wound like a cable. Each cell wall is a set of layers. In each layer, stiff cellulose threads lie at a different angle to the length of the cell. The S2 layer is about 80% of the wall <a href="#s6">[6]</a>, and its threads run almost straight up, at 5° to 30° <a href="#s1">[1]</a>.</p>
+<p>That one layer explains most of the workshop. Wood is strong and stiff along the grain because the threads run that way. Water pushes the threads apart sideways, so wood swells across the grain and hardly at all along it: only 0.1% to 0.2% from green to fully dry <a href="#s1">[1]</a> <a href="#s8">[8]</a>.</p>
+<ul>
+<li>Cellulose, the threads: 40% to 50% of dry wood.</li>
+<li>Hemicelluloses, the part that water reaches most easily <a href="#s8">[8]</a>: 20% to 30%.</li>
+<li>Lignin, the stiff glue between threads and cells: 26% to 32% in softwoods, 20% to 28% in hardwoods <a href="#s1">[1]</a>.</li>
+</ul>
+
+<h2 id="water">Water and movement</h2>
+
+<canvas id="move" style="height:530px" role="img" aria-label="Log section and three pieces cut from it, changing shape as they dry"></canvas>
+<p id="exag"><label><input type="radio" name="exag" value="1"> true movement</label> <label><input type="radio" name="exag" value="4" checked> 4 times larger</label></p>
+<p>Dashed lines show the shape when green, before drying. The model <a href="#s9">[9]</a> assumes free, even drying and round rings, so it shows the largest likely distortion.</p>
+<p><label>Wood: <select class="species"></select></label></p>
+<p><label for="rh">Relative humidity: <output id="rhv"></output></label><br><input type="range" id="rh" min="5" max="95" value="35"></p>
+<p><label for="tc">Temperature: <output id="tcv"></output></label><br><input type="range" id="tc" min="0" max="45" value="20"></p>
+<p id="air"><button type="button" data-v="22,21">heated winter room</button> <button type="button" data-v="65,24">humid summer</button></p>
+<ul>
+<li><b id="mc"></b>: moisture content the wood settles at <a href="#s1">[1]</a></li>
+<li><b id="dw"></b>: <span id="dwt"></span></li>
+<li><b id="dq"></b>: the same board, quartersawn</li>
+<li><b id="chk"></b>: widest possible opening of a single drying check in the round log, at true size</li>
+</ul>
+<p id="tr"></p>
+<p>Wood never stops trading water with the air. It takes water up in damp air and gives it back in dry air.</p>
+<h3>Why boards cup</h3>
+<p>Wood shrinks more around the rings than across them. As a flatsawn board dries, its rings try to straighten, and the bark side becomes hollow. Cup grows with the square of the width. A quartersawn board hardly cups <a href="#s9">[9]</a>.</p>
+<p>Why the two directions differ is still argued. Rays that hold the wood in the radial direction, stiff latewood bands and the build of the cell wall all have evidence behind them <a href="#s8">[8]</a>.</p>
+<h3>Why boards crack</h3>
+<p>Water moves 10 to 15 times faster along the grain than across it, so uncoated ends check first. When the outside dries too fast it stretches and sets, and later the inside tears. That is honeycomb <a href="#s1">[1]</a>.</p>
+<p>Shrinkage starts at about 30% moisture content <a href="#s1">[1]</a>. This limit is a useful convention. Newer methods find that full cell walls hold about 30% to 44% in most woods <a href="#s20">[20]</a>.</p>
+
+<h2 id="grain">Grain and tools</h2>
+
+<canvas id="plane" style="height:330px" role="img" aria-label="A plane iron cuts a board with sloping grain"></canvas>
+<p id="dir"><label><input type="radio" name="dir" value="1"> plane with the grain</label> <label><input type="radio" name="dir" value="-1" checked> plane against the grain</label></p>
+<p><label for="slope">Slope of the grain: <output id="slopev"></output></label><br><input type="range" id="slope" min="0" max="20" value="10"></p>
+<table><caption>Strength that stays, compared with straight grain <a href="#s1">[1]</a></caption><tbody id="kept"></tbody></table>
+<p>The drawing shows the grain 2.2 times steeper than the slider says, so that you can see it.</p>
+<p>A split follows the tubes. A blade splits wood slightly ahead of its edge <a href="#s10">[10]</a>. If the fibres rise in front of the blade, the split runs up and out, and the surface stays clean. If they dive, the split goes under the cut line and tears out a chip. This explanation is inferred from planing tests.</p>
+<p>A part whose fibres run out through its side has lost strength before you load it. Riven stock follows the fibres, so its slope is close to zero.</p>
+<h3>End grain does not hold glue well</h3>
+<p>Open tubes drink the glue. The joint is also asked to match wood in its strongest direction. An end-grain butt joint reaches about 25% of the strength of the wood along the grain. A good scarf or finger joint reaches up to 90%, because it glues long grain to long grain <a href="#s1">[1]</a>.</p>
+<h3>Heat makes it bend</h3>
+<p>In wet wood, lignin softens near 80 °C <a href="#s16">[16]</a>. In a test of steamed squares without a strap, 91% of the white oak pieces bent without a break, against 57% of the hard maple <a href="#s10">[10]</a>.</p>
+<p>Strength figures are averages for clear test pieces, not design values.</p>
+
+<h2 id="figure">Figure</h2>
+
+<p>Figure is geometry, lit from the side. A cut tube is dull when it points at you and bright when it lies flat. When fibres lean, wave or dimple, a flat board shows changing light. Tilt a finished piece and the pattern moves <a href="#s1">[1]</a> <a href="#s11">[11]</a>.</p>
+<div id="figs"></div>
+<p>The size of the waves and stripes is drawn by eye. No reliable measurements were found for them.</p>
+
+<h2 id="compare">Eleven woods, side by side</h2>
+
+<p><label>Show: <select id="metric"></select></label></p>
+<table id="bars"></table>
+<p id="mnote"></p>
+<h3 id="sname"></h3>
+<ul id="sfacts"></ul>
+<p>Strength, shrinkage and decay values: <a href="#s1">[1]</a>. Pores and rays: <a href="#s5">[5]</a> <a href="#s23">[23]</a> <a href="#s24">[24]</a>. Softwood cells: <a href="#s4">[4]</a> <a href="#s22">[22]</a>.</p>
+<h3>Pores are the tree’s plumbing</h3>
+<p>Leaves pull water up in unbroken threads, by suction. Wide tubes carry far more, but air breaks their threads more easily. Rough sap speeds, in metres an hour: red oak 28, ash 26, black walnut 4.3, maple 2.4, pine 1.8, spruce 1.2 <a href="#s12">[12]</a>.</p>
+
+<h2 id="decay">Decay, colour and sound</h2>
+
+<p>Keep wood under 20% moisture and it will not rot <a href="#s1">[1]</a>.</p>
+<div id="rot" role="img" aria-label="Scale of moisture content: under 20% safe, 20 to 30% margin, over 30% fungi can feed"><div style="width:33.33%">under 20%: safe</div><div style="width:16.67%">20–30%: margin</div><div style="width:50%">over 30%: fungi can feed, fastest near 25 °C</div><em id="rotm"></em></div>
+<p id="rott"></p>
+<h3>Heartwood is the tree’s defence</h3>
+<p>As inner sapwood dies, its last living cells fill the wood around them with tannins, resins and other compounds. The result is often darker and sometimes resists rot. Sapwood of every species is vulnerable <a href="#s1">[1]</a>.</p>
+<p>White oak also plugs its pores with small bladders called tyloses, so it holds liquid in a barrel. Red oak mostly does not <a href="#s1">[1]</a>. Zoom in on both <a href="#block">in the block</a> to see the difference.</p>
+<h3>Brown rot, white rot and spalting</h3>
+<p>Brown rot eats the cellulose and leaves brown cubes. White rot also eats the lignin and leaves pale, spongy wood. The black lines in spalted wood are walls that rival fungi build against each other. Strength is lost before you can see decay <a href="#s1">[1]</a>.</p>
+<h3>Beetles need starch, not damp</h3>
+<p>Powderpost beetles eat the sapwood of ash, oak and hickory <a href="#s1">[1]</a>. They do best at 10% to 20% moisture, so dry indoor wood can still be attacked <a href="#s18">[18]</a>.</p>
+<h3>Colour changes with light, iron and ammonia</h3>
+<div id="cherry"><span style="background:#d4ac89">cherry, fresh</span><span style="background:#ae7f59">after 15 hours of strong light</span></div>
+<p>Light turns lignin and extractives into darker compounds, and cherry shows it clearly. These two colours are computed from one laboratory measurement <a href="#s13">[13]</a>.</p>
+<p>Tannin in oak turns blue-black where it meets iron and water <a href="#s1">[1]</a>. Ammonia fumes darken oak in a very short time <a href="#s17">[17]</a>.</p>
+<h3>Why spruce sings</h3>
+<p>A soundboard must be stiff and light and lose little energy. Sound runs about 5,450 metres a second along spruce and about 1,520 across its rings. Both speeds are computed from measured stiffness and density <a href="#s14">[14]</a>.</p>
+<h3>Protect your lungs</h3>
+<p>The cancer agency of the World Health Organization classes wood dust as a cause of cancer in people, most clearly for hardwood dust and the nose <a href="#s15">[15]</a>. Dust from western redcedar can also cause asthma <a href="#s21">[21]</a>. Collect dust at the tool and wear a dust respirator.</p>
+
+<h2 id="sources">Sources</h2>
+
+<ol>
+<li id="s1"><a href="https://research.fs.usda.gov/treesearch/62200">USDA Wood Handbook, FPL-GTR-282 (2021)</a>: structure, moisture, shrinkage, strength, glue, decay</li>
+<li id="s2"><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4880555">Rathgeber and others, 2016</a>: how wood cells form</li>
+<li id="s3"><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6612947">Black spruce xylem study</a>: swelling and wall-building times</li>
+<li id="s4"><a href="https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2021.702442/pdf">Douglas-fir ring measurements, 2021</a>: cell openings and walls across a ring</li>
+<li id="s5"><a href="https://www.delta-intkey.com/wood/en/index.htm">Richter and Dallwitz, Commercial timbers</a>: pores and rays of the hardwoods</li>
+<li id="s6"><a href="https://www.cef-cfr.ca/uploads/Colloque/LecturePeter.pdf">Brändström, 2001</a>: wall layers of spruce</li>
+<li id="s7"><a href="https://www.frontiersin.org/articles/10.3389/fpls.2021.786593/pdf">Scots pine pit study, 2021</a>: bordered pits</li>
+<li id="s8"><a href="https://research.fs.usda.gov/download/treesearch/65507.pdf">Thybring and others, 2022</a>: water in cell walls</li>
+<li id="s9"><a href="https://bioresources.cnr.ncsu.edu/wp-content/uploads/2016/07/BioRes_11_3_6416_Mitchell_Modeling_Cupping_Lumber_9473.pdf">Mitchell, 2016</a>: the cupping model</li>
+<li id="s10"><a href="https://ageconsearch.umn.edu/record/170992/files/tb1267.pdf">Davis, 1962, USDA Bulletin 1267</a>: planing and steam bending tests</li>
+<li id="s11"><a href="https://arxiv.org/pdf/1511.04224">Liu, Marschner and Dye</a>: geometry of figure</li>
+<li id="s12"><a href="https://resources.ipmcenters.org/resource.cfm?rid=17070&amp;vid=25272&amp;action=download">Coder, University of Georgia</a>: sap speeds, which it calls rough estimates</li>
+<li id="s13"><a href="https://link.springer.com/article/10.1007/s00226-007-0144-7">Mayer and Koch, 2007</a>: cherry colour (abstract only)</li>
+<li id="s14"><a href="https://arxiv.org/pdf/1902.10977">Carlier and others</a>: sound in spruce</li>
+<li id="s15"><a href="https://inchem.org/documents/iarc/vol62/wood.html">IARC Monograph 62</a>: wood dust and cancer</li>
+<li id="s16"><a href="https://repository.kulib.kyoto-u.ac.jp/server/api/core/bitstreams/6d052221-3c89-4a49-8967-9c2c187bdc97/content">Takahashi and others, 1998</a>: softening of wet wood</li>
+<li id="s17"><a href="https://bioresources.cnr.ncsu.edu/wp-content/uploads/2016/06/BioRes_07_3_3767_Miklecic_SJ_Wood_Color_Change_NH3_Fuming_2762.pdf">Miklečić and others, 2012</a>: ammonia fumes</li>
+<li id="s18"><a href="https://bohart.ucdavis.edu/sites/g/files/dgvnsk4616/files/media/documents/note_46_powder_post_beetles.pdf">Bohart Museum, UC Davis</a>: powderpost beetles</li>
+<li id="s19"><a href="https://en.wikipedia.org/wiki/Bird%27s_eye_figure">Wikipedia, Bird’s eye figure</a>: size of the eyes, the only source found</li>
+<li id="s20"><a href="https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0238319">Thybring and others, 2020</a>: how much water full cell walls hold</li>
+<li id="s21"><a href="https://lni.wa.gov/safety-health/safety-research/files/2004/WesternRedCedar.pdf">Washington State Department of Labor and Industries</a>: western redcedar dust and asthma</li>
+<li id="s22"><a href="https://micro.magnet.fsu.edu/trees/">Florida State University, Trees</a>: cell widths of the softwoods</li>
+<li id="s23"><a href="https://www.wood-database.com/">The Wood Database</a>: pore rows and arrangement</li>
+<li id="s24"><a href="https://publications.ca.uky.edu/sites/publications.ca.uky.edu/files/FOR137.pdf">University of Kentucky, FOR-137</a>: pores of cherry</li>
+</ol>
+
+<h3>What is not certain</h3>
+<ul>
+<li>Hardwood pore sizes often pool several related species. White and red oak have the same published pore range.</li>
+<li>Most cell and wall measurements come from conifers.</li>
+<li>The handbook gives no movement coefficients for mahogany and teak. The values here follow from its formula and its shrinkage values.</li>
+<li>The humidity formula comes mainly from Sitka spruce. Real boards differ by species, and a board that is drying holds more water than one that is taking it up.</li>
+<li>Nobody has shown what causes bird’s-eye figure.</li>
+<li>The effect of thread angle on movement is a sketch above 30°.</li>
+<li>The drawings were not compared with photographs taken through a microscope.</li>
+</ul>
+
+<p>Words: <a href="glossary.html">Glossary</a>. See also <a href="joinery.html">Joinery</a> and <a href="tools.html">Tools</a>.</p>
+
+<noscript><p>The drawings need JavaScript. The text does not.</p></noscript>
+<script src="wood/data.js"></script>
+<script src="wood/block.js"></script>
+<script src="wood/main.js"></script>
+</body>
+</html>
