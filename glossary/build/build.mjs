@@ -5,7 +5,7 @@ const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&
 const slug = s => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/&/g, ' and ').replace(/['’]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 const names = b => new Map(JSON.parse(read(`../../${b}/data.json`)).joints.map(j => [j.id, j.ja ? `${j.ro} (${j.en})` : j.en]));
 const base = { t: ['Tools', 'tools', names('tools')], j: ['Joinery', 'joinery', names('joinery')] };
-const wood = new Map([...read('../../wood.html').matchAll(/<h2 id="(\w+)">([^<]+)/g)].map(m => [m[1], m[2]]));
+const wood = new Map([...read('../../inside-wood.html').matchAll(/<h2 id="(\w+)">([^<]+)/g)].map(m => [m[1], m[2]]));
 const bad = [], byName = new Map();
 const terms = read('terms.txt').split('\n').filter(l => l && l[0] !== '#').map(l => {
   const [head, text, links = ''] = l.split(' :: ').map(s => s.trim());

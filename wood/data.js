@@ -1,4 +1,4 @@
-// Species data and formulas for wood.html. The sources are listed at the end of that page.
+// Species data and formulas for inside-wood.html. The sources are listed at the end of that page.
 const $=i=>document.getElementById(i),mix=(a,b,t)=>a+(b-a)*t,clamp=(v,a=0,b=1)=>Math.max(a,Math.min(b,v));
 const calm=matchMedia('(prefers-reduced-motion:reduce)');
 // R,T: shrinkage % green to dry. C: movement per 1%. mor MPa, moe GPa, hard N, er: stiffness across / along.

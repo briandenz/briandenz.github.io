@@ -1,4 +1,4 @@
-// The drawings and controls of wood.html.
+// The drawings and controls of inside-wood.html.
 // ---------- state ----------
 const A={sp:0,zoom:42,stain:0,yaw:.78,pit:.56,day:74,mfa:15,rh:35,tc:20,ex:4,dir:-1,slope:10,metric:0};
 const C={bg:'rgb(255 255 255)',ink:'#000',soft:'#444',tint:'#f0f0f0',blue:'#3c6e9f',wash:'#dde8f2',red:'#b0492f',lumen:'#fff'};

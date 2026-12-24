@@ -1,7 +1,7 @@
 # Woodworking glossary. One term on each line:
 #   term; other name; other name :: meaning :: links
 # [[term]] or [[term|words shown]] links to another entry.
-# Links: t:id = tools.html#id, j:id = joinery.html#id, w:id = wood.html#id
+# Links: t:id = tools.html#id, j:id = joinery.html#id, w:id = inside-wood.html#id
 # Definitions are in our own words. build.mjs checks every link and writes ../../glossary.html
 abrasive :: Hard grains that cut wood, metal or finish by many small scratches: sandpaper, sharpening stones, pumice, rottenstone.
 across the grain; cross-grain :: At a right angle to the length of the fibres. Wood is weak and moves with humidity in this direction. :: w:grain
