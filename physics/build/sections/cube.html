@@ -1,0 +1,27 @@
+<h2 id="cube">Five strengths</h2>
+
+<p>A 30 mm cube with its grain upright. Choose a load.</p>
+
+<canvas id="cube-view" style="height:284px" role="img" aria-label="A 30 mm cube of wood with upright grain. Two equal forces act on it in the chosen direction, and it stretches, crushes, slides or splits."></canvas>
+
+<div role="radiogroup" aria-label="Load">
+<table class="pick">
+<tr><td><label><input type="radio" name="cube-load" value="pull"> pull along</label></td><td class="bar"><i id="cube-bar-pull"></i></td><td id="cube-n-pull"></td></tr>
+<tr><td><label><input type="radio" name="cube-load" value="push"> push along</label></td><td class="bar"><i id="cube-bar-push"></i></td><td id="cube-n-push"></td></tr>
+<tr><td><label><input type="radio" name="cube-load" value="slide"> slide along</label></td><td class="bar"><i id="cube-bar-slide"></i></td><td id="cube-n-slide"></td></tr>
+<tr><td><label><input type="radio" name="cube-load" value="pushx"> push across</label></td><td class="bar"><i id="cube-bar-pushx"></i></td><td id="cube-n-pushx"></td></tr>
+<tr><td><label><input type="radio" name="cube-load" value="pullx" checked> pull across</label></td><td class="bar"><i id="cube-bar-pullx"></i></td><td id="cube-n-pullx"></td></tr>
+</table>
+</div>
+<p><label>Wood: <select class="wood"></select></label></p>
+
+<ul>
+<li><b id="cube-force"></b> <span id="cube-what"></span></li>
+<li><b id="cube-hang"></b> as a hanging weight</li>
+<li><b id="cube-mpa"></b> strength</li>
+<li><b id="cube-less"></b> <span id="cube-than"></span></li>
+</ul>
+
+<p>Force = strength × 900 mm², calculated from tests of small clear pieces [[wh]]. Push across counts to the first dent, the others to the break. Few woods are tested in a pull along the grain, so bending strength stands in for it, for most woods a low estimate.</p>
+
+<p>The reason is inside: wood is <a href="inside-wood.html">a bundle of tubes</a>. A good joint turns a load into the strong directions.</p>

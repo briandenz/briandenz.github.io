@@ -1,0 +1,39 @@
+<h2 id="tenon">Mortise and tenon</h2>
+
+<p>A rail is a lever. In this beech joint, cut open, the <a href="glossary.html#shoulder">shoulder</a> is squeezed, the tenon is pulled and its glued <a href="glossary.html#cheek">cheeks</a> slide.</p>
+
+<canvas id="tenon-view" style="height:320px" role="img" aria-label="A rail with a tenon in a leg, cut open. A push at the far end turns the rail. Its lower shoulder presses into the leg and its tenon pulls out."></canvas>
+
+<p><label for="tenon-push">Push: <output id="tenon-pushv"></output></label><input type="range" id="tenon-push" min="0" max="990" step="10" value="400"></p>
+
+<ul>
+<li>about <b id="tenon-force"></b> of pull, and of squeeze, inside: 13 times the push</li>
+<li><b id="tenon-moment"></b> moment, push times 300 mm</li>
+<li>about <b id="tenon-drop"></b> drop at the push</li>
+<li><b id="tenon-used"></b> of the breaking load</li>
+</ul>
+
+<p>Breaking load and stiffness are measured [[kasal]]; the inner forces are calculated. The bending of the rail is left out. The black arrow has its own scale.</p>
+
+<canvas id="tenon-length" style="height:330px" role="img" aria-label="Left, a broken joint with the chosen tenon. Right, strength against tenon length, a rising line with four measured points."></canvas>
+
+<p><label for="tenon-long">Tenon length: <output id="tenon-longv"></output></label><input type="range" id="tenon-long" min="20" max="45" step="1" value="30"></p>
+<p class="pick" role="radiogroup" aria-label="Tenon width in mm">Width, mm: <label><input type="radio" name="tenon-wide" value="30"> 30</label> <label><input type="radio" name="tenon-wide" value="40" checked> 40</label> <label><input type="radio" name="tenon-wide" value="50"> 50</label> <label><input type="radio" name="tenon-wide" value="60"> 60</label></p>
+
+<ul>
+<li><b id="tenon-tested"></b> measured at <span id="tenon-at"></span>, mean of five [[kasal]]</li>
+<li>about <b id="tenon-strength"></b>, from a formula [[eck17]]</li>
+<li><span id="tenon-breaks"></span></li>
+</ul>
+
+<p>The break is a sketch. Twice the width gives about twice the stiffness [[kasal]]. A long tenon needs its shoulder: 51 mm tenons in pine held 214 N·m with a tight shoulder, 133 with a gap [[likos]].</p>
+
+<p>One red oak rail, 64 × 22 mm:</p>
+
+<table>
+<tr><td><a href="joinery.html#doweled-rail">two dowels</a> [[uysal]]</td><td class="bar"><i style="width:16%"></i></td><td>241 N·m</td></tr>
+<tr><td><a href="glossary.html#mortise-and-tenon">glued tenon</a> [[eck16]]</td><td class="bar"><i style="width:24%"></i></td><td>353 N·m</td></tr>
+<tr><td>whole rail, calculated [[wh]]</td><td class="bar"><i style="width:100%"></i></td><td>1,470 N·m</td></tr>
+</table>
+
+<p>These are means. The same oak tenon joints from one shop held from 138 to 464 N·m [[eck16]].</p>

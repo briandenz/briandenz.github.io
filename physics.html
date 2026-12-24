@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Physics</title>
+<meta name="description" content="How wood and joints carry load, for woodworkers: strength by direction, sag, splits, water, dovetails, glue, nails, tenons and a whole chair, with drawings you can change.">
+<style>
+body { max-width: 34em; margin: 2em auto; padding: 0 1em; background: #fff; color: #000; }
+canvas { display: block; width: 100%; background: #fff; forced-color-adjust: none; }
+#key-view { height: 66px; }
+canvas[tabindex] { touch-action: pan-y; cursor: grab; }
+input[type=range] { display: block; width: 17em; max-width: 100%; height: 44px; margin: 0 0 -14px; }
+label { margin-right: 1em; } select { max-width: 100%; }
+table { width: 100%; } caption, th { text-align: left; } td { white-space: nowrap; }
+.bar { width: 100%; padding: 0 .5em; } .bar i { display: block; height: .8em; background: #999; forced-color-adjust: none; }
+@media (max-width: 460px) { #key-view { height: 132px; } }
+@media (max-width: 760px), (pointer: coarse) { button, select { min-height: 44px; font-size: 16px; } .pick label { display: inline-block; padding: .8em 0; margin-right: .5em; } }
+@media (max-width: 19em) { td:first-child { white-space: normal; } .bar { padding: 0; } }
+</style>
+</head>
+<body>
+
+<p><a href="wood.html">←</a></p>
+
+<h1>Physics</h1>
+
+<p>Wood is strong along its fibres and weak across them. Every joint must live with that. Change one thing at a time and see what gives first.</p>
+
+<noscript><p>The drawings and most numbers need JavaScript.</p></noscript>
+
+<ul>
+<li><a href="#cube">Five strengths</a></li>
+<li><a href="#slope">Slope of the grain</a></li>
+<li><a href="#air">Weight and hardness</a></li>
+<li><a href="#shelf">A shelf that sags</a></li>
+<li><a href="#bend">Inside a bend</a></li>
+<li><a href="#split">The split</a></li>
+<li><a href="#water">Wood that moves</a></li>
+<li><a href="#shape">Joint shapes and dovetails</a></li>
+<li><a href="#glue">Glue and scarf joints</a></li>
+<li><a href="#nail">Nails and screws</a></li>
+<li><a href="#tenon">Mortise and tenon</a></li>
+<li><a href="#chair">The whole chair</a></li>
+<li><a href="#unsure">What is not certain</a></li>
+<li><a href="#sources">Sources</a></li>
+</ul>
+
+<canvas id="key-view" role="img" aria-label="Key. Black arrow: your force. Red arrows that meet: squeezed. Blue arrows that part: stretched. Yellow half arrows: sliding. Green drops: water."></canvas>
+<p>Stress is force on an area. 1&nbsp;MPa is about the weight of 10&nbsp;kg (22&nbsp;lb) on a fingernail. 10&nbsp;N is about the weight of 1&nbsp;kg (2.2&nbsp;lb), 1&nbsp;kN of 100&nbsp;kg (220&nbsp;lb).</p>
+
+<h2 id="cube">Five strengths</h2>
+
+<p>A 30&nbsp;mm cube with its grain upright. Choose a load.</p>
+
+<canvas id="cube-view" style="height:284px" role="img" aria-label="A 30&nbsp;mm cube of wood with upright grain. Two equal forces act on it in the chosen direction, and it stretches, crushes, slides or splits."></canvas>
+
+<div role="radiogroup" aria-label="Load">
+<table class="pick">
+<tr><td><label><input type="radio" name="cube-load" value="pull"> pull along</label></td><td class="bar"><i id="cube-bar-pull"></i></td><td id="cube-n-pull"></td></tr>
+<tr><td><label><input type="radio" name="cube-load" value="push"> push along</label></td><td class="bar"><i id="cube-bar-push"></i></td><td id="cube-n-push"></td></tr>
+<tr><td><label><input type="radio" name="cube-load" value="slide"> slide along</label></td><td class="bar"><i id="cube-bar-slide"></i></td><td id="cube-n-slide"></td></tr>
+<tr><td><label><input type="radio" name="cube-load" value="pushx"> push across</label></td><td class="bar"><i id="cube-bar-pushx"></i></td><td id="cube-n-pushx"></td></tr>
+<tr><td><label><input type="radio" name="cube-load" value="pullx" checked> pull across</label></td><td class="bar"><i id="cube-bar-pullx"></i></td><td id="cube-n-pullx"></td></tr>
+</table>
+</div>
+<p><label>Wood: <select class="wood"></select></label></p>
+
+<ul>
+<li><b id="cube-force"></b> <span id="cube-what"></span></li>
+<li><b id="cube-hang"></b> as a hanging weight</li>
+<li><b id="cube-mpa"></b> strength</li>
+<li><b id="cube-less"></b> <span id="cube-than"></span></li>
+</ul>
+
+<p>Force = strength × 900&nbsp;mm², calculated from tests of small clear pieces&nbsp;<a href="#s1">[1]</a>. Push across counts to the first dent, the others to the break. Few woods are tested in a pull along the grain, so bending strength stands in for it, for most woods a low estimate.</p>
+
+<p>The reason is inside: wood is <a href="inside-wood.html">a bundle of tubes</a>. A good joint turns a load into the strong directions.</p>
+
+<h2 id="slope">Slope of the grain</h2>
+
+<p>A bar of Sitka spruce is pulled until it breaks. Tilt its <a href="glossary.html#slope-of-grain">grain</a>.</p>
+
+<canvas id="slope-view" style="height:350px" role="img" aria-label="A spruce bar pulled apart by two arrows. As its grain tilts, the arrows shrink and the break turns from splinters to a slide along the grain, then to a flat split. Below, a curve of strength against grain angle falls steeply at first, with eleven measured points."></canvas>
+
+<p><label for="slope-angle">Grain angle: <output id="slope-anglev"></output></label><input type="range" id="slope-angle" min="0" max="90" step="1" value="10"></p>
+
+<ul>
+<li><b id="slope-left"></b> of the pull strength is left (fitted curve)</li>
+<li><b id="slope-test"></b> measured at <span id="slope-near"></span>, the nearest test&nbsp;<a href="#s2">[2]</a></li>
+<li><b id="slope-load"></b> breaks a 10&nbsp;×&nbsp;10&nbsp;mm bar, calculated from the mean of this wood&nbsp;<a href="#s1">[1]</a></li>
+</ul>
+
+<p>Straight fibres carry the pull from end to end. Tilted fibres run out at the side, and the wood slides apart between them.</p>
+
+<p>The break is a sketch. In bending, wood loses less: a slope of 1&nbsp;in 10 keeps 81% in bending and 62% against a blow; 1&nbsp;in 5 keeps 55% and 36%&nbsp;<a href="#s1">[1]</a>. For legs, handles and chair parts, saw along the fibres or <a href="glossary.html#riven">split the piece out</a>.</p>
+
+<h2 id="air">Weight and hardness</h2>
+
+<p>The solid part of every wood is about the same stuff, <a href="glossary.html#specific-gravity">1.5 times as heavy as water</a>. The rest is air. At 12% moisture white oak is about half air, white pine nearly three quarters&nbsp;<a href="#s1">[1]</a>.</p>
+
+<canvas id="air-view" style="height:350px" role="img" aria-label="Left, wood cells with walls that get thicker as the wood gets heavier. Right, three tests: a steel ball pressed into a block, a stick that sags under a weight, and a hammer hanging above a stick. Open dots show what the weight of the chosen wood predicts."></canvas>
+
+<p><label>Wood: <select class="wood" id="air-wood"></select></label></p>
+<p><label for="air-weight">Weight, water = 1: <output id="air-weightv"></output></label><input type="range" id="air-weight" min="0.34" max="0.88" step="0.01" value="0.68"></p>
+
+<ul>
+<li><b id="air-share"></b> air</li>
+<li><b id="air-hard"></b> presses a steel ball in to half its width, the <a href="glossary.html#janka-test">hardness</a> test<span id="air-hardm"></span></li>
+<li><b id="air-stiff"></b> sag of a stick, 30&nbsp;mm square and 600&nbsp;mm long, under 50&nbsp;kg (110&nbsp;lb)<span id="air-stiffm"></span></li>
+<li><b id="air-drop"></b> drop of a 23&nbsp;kg (50&nbsp;lb) hammer that breaks a stick, the shock test<span id="air-dropm"></span></li>
+</ul>
+
+<p>For a chosen wood, hardness and shock are measured and the sag is calculated from measured stiffness. At other weights all three are what weight predicts&nbsp;<a href="#s1">[1]</a>. The share of air is right; <a href="inside-wood.html">real cells</a> look different. The sag is drawn 50 times larger.</p>
+
+<p>Twice the weight in a hardwood gives stiffness ×1.6, bending strength ×2.2, resistance to a blow ×3.1, hardness ×4.4. Weight explains 94% of the differences in hardness between hardwoods, but only 54% in stiffness (calculated from species means&nbsp;<a href="#s1">[1]</a>).</p>
+
+<p>Hickory is tough beyond its weight: 1,700&nbsp;mm, where weight predicts about 1,400. That is why handles are hickory&nbsp;<a href="#s1">[1]</a>.</p>
+
+<p>Twelve woods, heaviest first&nbsp;<a href="#s1">[1]</a>:</p>
+
+<div style="overflow-x:auto">
+<table>
+<tr><th></th><th>weight, water = 1</th><th>hard&shy;ness, kN</th><th>sag, mm</th><th>shock, mm</th><th>pull across, MPa</th></tr>
+<tr><td>Shagbark hickory</td><td>0.72</td><td>8.4</td><td>2.2</td><td>1,700</td><td>6.6</td></tr>
+<tr><td>White oak</td><td>0.68</td><td>6.0</td><td>2.7</td><td>940</td><td>5.5</td></tr>
+<tr><td>Red oak</td><td>0.63</td><td>5.7</td><td>2.6</td><td>1,090</td><td>5.5</td></tr>
+<tr><td>Sugar maple</td><td>0.63</td><td>6.4</td><td>2.6</td><td>990</td><td>5.5</td></tr>
+<tr><td>White ash</td><td>0.60</td><td>5.9</td><td>2.7</td><td>1,090</td><td>6.5</td></tr>
+<tr><td>Black walnut</td><td>0.55</td><td>4.5</td><td>2.8</td><td>860</td><td>4.8</td></tr>
+<tr><td>Black cherry</td><td>0.50</td><td>4.2</td><td>3.2</td><td>740</td><td>3.9</td></tr>
+<tr><td>Douglas-fir</td><td>0.48</td><td>3.2</td><td>2.4</td><td>790</td><td>2.3</td></tr>
+<tr><td>Yellow-poplar</td><td>0.42</td><td>2.4</td><td>3.0</td><td>610</td><td>3.7</td></tr>
+<tr><td>Sitka spruce</td><td>0.40</td><td>2.3</td><td>3.0</td><td>640</td><td>2.6</td></tr>
+<tr><td>Eastern white pine</td><td>0.35</td><td>1.7</td><td>3.8</td><td>460</td><td>2.1</td></tr>
+<tr><td>Western redcedar</td><td>0.32</td><td>1.6</td><td>4.2</td><td>430</td><td>1.5</td></tr>
+</table>
+</div>
+
+<p>Pull across is the strength from the cube. For hickory and sugar maple it is estimated from weight.</p>
+
+<p>Boards of one species differ too. Take one walnut board and one sugar maple board: about 4 times in 10, the walnut is the stiffer one (calculated from a 22% spread&nbsp;<a href="#s1">[1]</a>).</p>
+
+<h2 id="shelf">A shelf that sags</h2>
+
+<p>A shelf 19&nbsp;mm (3/4&nbsp;in) thick and 250&nbsp;mm deep, full of heavy books, 52&nbsp;kg per metre (35&nbsp;lb per foot)&nbsp;<a href="#s3">[3]</a>. The thin line is level, the dashed line is the first day.</p>
+
+<canvas id="shelf-view" style="height:clamp(250px,62vw,320px)" role="img" aria-label="A row of books on a shelf that lies loose on two pins between two uprights. The shelf sags below a straight level line. Its top is squeezed, its underside is stretched."></canvas>
+
+<p><label for="shelf-span">Span: <output id="shelf-spanv"></output></label><input type="range" id="shelf-span" min="600" max="1200" step="10" value="900"></p>
+<p class="pick" role="radiogroup" aria-label="Time under load"><label><input type="radio" name="shelf-time" value="0" checked> first day</label> <label><input type="radio" name="shelf-time" value="1"> 1 year</label> <label><input type="radio" name="shelf-time" value="10"> 10 years</label></p>
+<p><label>Wood: <select class="wood"></select></label></p>
+
+<ul>
+<li><b id="shelf-sag"></b> sag, calculated</li>
+<li><b id="shelf-limit"></b> usual limit on the first day, span/600&nbsp;<a href="#s4">[4]</a></li>
+<li><b id="shelf-used"></b> of the breaking load, calculated</li>
+<li><b id="shelf-mdf"></b> in MDF on the first day, <b id="shelf-mdfend"></b> in the end, by a design rule&nbsp;<a href="#s1">[1]</a>&nbsp;<a href="#s5">[5]</a></li>
+</ul>
+
+<p>Double the span gives 16 times the sag. Double the thickness gives one eighth. The eye notices about 2.6&nbsp;mm per metre (1/32 in per foot)&nbsp;<a href="#s4">[4]</a>.</p>
+
+<p>The <a href="glossary.html#creep">slow sag</a> was measured on beams indoors for four years&nbsp;<a href="#s6">[6]</a>. Ten years is an estimate. The weight of the shelf is left out.</p>
+
+<canvas id="shelf-edge" style="height:216px" role="img" aria-label="The same stick with the same weight, once flat and once on edge, with its end section. Flat it sags, on edge it stays almost straight."></canvas>
+
+<p>One stick, 19 × 90&nbsp;mm: <b id="shelf-flat"></b> sag flat, <b id="shelf-edged"></b> on edge, 22 times less (calculated).</p>
+
+<p>Thickness beats species. White pine 21.5&nbsp;mm thick is as stiff as white oak 19&nbsp;mm thick, and 42% lighter&nbsp;<a href="#s1">[1]</a>.</p>
+
+<h2 id="bend">Inside a bend</h2>
+
+<p>A stick of sugar maple, 20&nbsp;mm square, on two supports. The part between the two dark lines is enlarged below. The dashed line does not change its length.</p>
+
+<canvas id="bend-view" style="height:350px" role="img" aria-label="A stick pressed down in the middle. Its upper side is squeezed and its lower side is stretched. With more load the upper side crushes, then the lower side tears."></canvas>
+
+<p><label for="bend-load">Load: <output id="bend-loadv"></output></label><input type="range" id="bend-load" min="0" max="100" step="1" value="75"></p>
+
+<ul>
+<li><b id="bend-bottom"></b> at the stretched face</li>
+<li><b id="bend-top"></b> at the squeezed face</li>
+<li><b id="bend-crushed"></b> of the depth is crushed</li>
+<li>the dashed line is <b id="bend-line"></b> of the depth below the middle</li>
+</ul>
+
+<p>The faces work and the middle rests. The squeezed face gives way first, at 54&nbsp;MPa&nbsp;<a href="#s1">[1]</a>. Then the stretched face takes more, and tears at about 140 (calculated). In tests of small sticks the dashed line was 3 to 12% below the middle at the break&nbsp;<a href="#s7">[7]</a>&nbsp;<a href="#s8">[8]</a>.</p>
+
+<p>Where to drill: Douglas-fir joists, 184&nbsp;mm deep, each with one 25&nbsp;mm hole at mid span. The number is the strength left, a mean of 22 tests&nbsp;<a href="#s9">[9]</a>.</p>
+
+<canvas id="bend-hole" style="height:220px" role="img" aria-label="Two pieces of joist, each with a hole: one with 25&nbsp;mm of wood between the hole and the squeezed edge, one with 6&nbsp;mm between the hole and the stretched edge."></canvas>
+
+<p>Leave wood outside a hole. With 25&nbsp;mm left the joist kept 87%; with 6&nbsp;mm on the stretched side, 72%. Keep cuts and knots away from the stretched face.</p>
+
+<h2 id="split">The split</h2>
+
+<p>A blade, such as a <a href="tools.html#froe">froe</a>, holds the end of a white oak board open. The board is 25&nbsp;mm thick and 100&nbsp;mm wide. The split runs ahead of the blade.</p>
+
+<canvas id="split-view" style="height:306px" role="img" aria-label="Side view of a board that a steel blade splits along the grain. Two arms bend apart and the split ends ahead of the blade. Below it, a curve: the force is highest at the start and falls as the split opens."></canvas>
+
+<p><label for="split-open">Opening: <output id="split-openv"></output></label><input type="range" id="split-open" min="1" max="20" step="1" value="4"></p>
+<p class="pick" role="radiogroup" aria-label="Moisture of the board"><label><input type="radio" name="split-state" value="dry" checked> dry</label> <label><input type="radio" name="split-state" value="green"> green</label></p>
+
+<ul>
+<li><b id="split-force"></b> on each arm, calculated&nbsp;<a href="#s10">[10]</a>&nbsp;<a href="#s1">[1]</a></li>
+<li><b id="split-long"></b> long, calculated; the real split is shorter&nbsp;<a href="#s11">[11]</a></li>
+<li><b>3/4</b> of your work makes the crack, 1/4 bends the arms, without friction&nbsp;<a href="#s11">[11]</a></li>
+</ul>
+
+<p>A break across the fibres takes roughly 100 times the energy of a split along them&nbsp;<a href="#s12">[12]</a>, so a split follows the grain. In tests with green hazel rods the force fell in the same way&nbsp;<a href="#s11">[11]</a>.</p>
+
+<p>A notch is a split that waits. This softwood joist is 200&nbsp;mm deep. The crack is a sketch.</p>
+
+<canvas id="split-notch" style="height:250px" role="img" aria-label="The end of a joist on a post. Its lower corner is cut away, and a crack runs along the grain from the inner corner of the notch."></canvas>
+
+<p><label for="split-notch-left">Wood left: <output id="split-notch-leftv"></output></label><input type="range" id="split-notch-left" min="25" max="100" step="5" value="50"></p>
+
+<ul>
+<li><b id="split-rule"></b> of the shear strength at the support left, by the design rule&nbsp;<a href="#s5">[5]</a></li>
+<li><b id="split-test"></b> in tests of notched beams, by shear stress&nbsp;<a href="#s13">[13]</a></li>
+</ul>
+
+<p>A long joist is often limited by bending, so it loses less. A sloped corner helps: by the rule, a 6 to 1 slope at half depth brings the shear strength back to about half. A notch in a joint can split in the same way, but this rule is not for tenons.</p>
+
+<h2 id="water">Wood that moves</h2>
+
+<p>This table top was fitted at 50% humidity. Its width follows the air. The <a href="joinery.html#breadboard-end">end board</a> keeps its length, because wood hardly moves along the grain&nbsp;<a href="#s1">[1]</a>.</p>
+
+<canvas id="water-top" style="height:350px" role="img" aria-label="A table top from above with a board across its end. In dry air the top is narrower than the end board and in damp air it is wider. The outer pegs slide in slots. When the end is glued, the top cannot move: in dry air it is stretched, in damp air squeezed."></canvas>
+
+<p><label for="water-air">Humidity of the air: <output id="water-airv"></output></label><input type="range" id="water-air" min="30" max="70" step="1" value="35"></p>
+<p class="pick" role="radiogroup" aria-label="How the end board is held"><label><input type="radio" name="water-fix" value="pegs" checked> pegs in slots</label> <label><input type="radio" name="water-fix" value="glue"> glued along its length</label></p>
+<p><label>Wood: <select class="wood"></select></label></p>
+
+<ul>
+<li><b id="water-mc"></b> water in the wood</li>
+<li><b id="water-width"></b> <span id="water-widthw"></span></li>
+<li class="water-free"><b id="water-travel"></b> travel of each outer peg, 400&nbsp;mm from the centre</li>
+<li class="water-free"><b id="water-slot"></b> slot for 30 to 70%, plus the peg</li>
+<li class="water-held" hidden><b>3.9&nbsp;MPa</b> pull in held white oak strips, dried from 80 to 28% humidity; none broke&nbsp;<a href="#s14">[14]</a></li>
+<li class="water-held" hidden><b>5.5&nbsp;MPa</b> tears white oak&nbsp;<a href="#s1">[1]</a></li>
+<li class="water-held" hidden>real tops do crack, after many seasons or at a knot; this test did not show it</li>
+</ul>
+
+<p>Fix the centre and let the edges travel. The movement is calculated for wood that settles fully. A thick, finished top moves less. How wood takes up water: <a href="inside-wood.html#water">Inside wood</a>.</p>
+
+<canvas id="water-tenon" style="height:230px" role="img" aria-label="The end of a tenon inside its mortise. Damp, it presses on the walls and its edge cells are crushed. Dry again, it is smaller than before and a gap is open at both ends."></canvas>
+
+<p class="pick" role="radiogroup" aria-label="State of the tenon"><label><input type="radio" name="water-step" value="0"> dry, as made</label> <label><input type="radio" name="water-step" value="1"> damp</label> <label><input type="radio" name="water-step" value="2" checked> dry again</label></p>
+
+<ul>
+<li><b id="water-gap"></b> <span id="water-gapw"></span></li>
+<li><b>28%</b> of the grip is left: 2.1&nbsp;kN (480&nbsp;lb) new, 610&nbsp;N (140&nbsp;lb) after one damp cycle&nbsp;<a href="#s15">[15]</a></li>
+</ul>
+
+<p>Cells that were <a href="glossary.html#compression-set">crushed</a> stay small. The gap is an upper estimate for a rectangular tenon. The grip was measured on round oak ones, and plain shrinkage is part of the loss.</p>
+
+<h2 id="shape">Joint shapes and dovetails</h2>
+
+<p>Push the level board. No glue, no friction, straight moves only. The joint is drawn open to show the faces that stop it. Drag to turn it.</p>
+
+<canvas id="shape-view" style="height:300px" tabindex="0" role="img" aria-label="Two boards joined at a corner. The level board is pushed one way. It slides out, or the faces that stop it turn red. Arrow keys turn the joint."></canvas>
+
+<p class="pick" role="radiogroup" aria-label="Direction of the push"><label><input type="radio" name="shape-way" value="out" checked> out</label> <label><input type="radio" name="shape-way" value="in"> in</label> <label><input type="radio" name="shape-way" value="up"> up</label> <label><input type="radio" name="shape-way" value="down"> down</label> <label><input type="radio" name="shape-way" value="left"> left</label> <label><input type="radio" name="shape-way" value="right"> right</label></p>
+<p><label>Joint: <select id="shape-joint"><option>butt</option><option>mitre</option><option>rabbet</option><option>dado</option><option>mortise and tenon</option><option>box joint</option><option>sliding dovetail</option><option selected>through dovetail</option></select></label></p>
+
+<ul>
+<li><b id="shape-is"></b> this way</li>
+<li><b id="shape-count"></b> ways blocked</li>
+<li>still free: <b id="shape-free"></b></li>
+</ul>
+
+<p>Only glue or a pin stops a tenon from coming out.</p>
+
+<p>Pull a dry <a href="joinery.html#ari-gumi">dovetail</a> and its flanks squeeze the tail.</p>
+
+<canvas id="shape-tail" style="height:264px" role="img" aria-label="One tail between two pins, seen from above. A pull to the left presses both flanks of the tail together."></canvas>
+
+<p><label for="shape-slope">Slope: <output id="shape-slopev"></output></label><input type="range" id="shape-slope" min="3" max="12" step="0.5" value="7"></p>
+<p><label>Wood: <select class="wood"></select></label></p>
+
+<ul>
+<li><b id="shape-angle"></b> slope of the flank</li>
+<li><b id="shape-squeeze"></b> of squeeze for each newton of pull</li>
+<li><b id="shape-crush"></b> of pull starts to crush one dry tail</li>
+</ul>
+
+<p>Calculated from the strength across the grain&nbsp;<a href="#s1">[1]</a>, with an assumed friction of 0.3. Measured values run from 0.12 to 0.42&nbsp;<a href="#s16">[16]</a>; for white oak at 1:7 that gives 1.4 to 3.2&nbsp;kN.</p>
+
+<p>Without glue, a steeper tail holds more, tested up to 17.75°, about 1:3&nbsp;<a href="#s17">[17]</a>. With glue, slope matters little in a straight pull&nbsp;<a href="#s17">[17]</a>; glued corners that were forced open were best near 1:10&nbsp;<a href="#s18">[18]</a>.</p>
+
+<p>Direction still counts after glue: a dovetailed box of treated poplar held 2.0&nbsp;kN pulled one way and 3.0&nbsp;kN the other, 46% more&nbsp;<a href="#s19">[19]</a>.</p>
+
+<h2 id="glue">Glue and scarf joints</h2>
+
+<p>A board is cut at a slope, glued and pulled: a <a href="glossary.html#scarf-joint">scarf joint</a>. Make the cut longer.</p>
+
+<canvas id="glue-view" style="height:215px" role="img" aria-label="Side view of a board 20&nbsp;mm thick, cut at a slope, glued, and pulled at both ends. An enlarged view of the glue line splits the pull in two: blue arrows square to the line and ochre half arrows along it. The longer the cut, the more the pull turns into sliding."></canvas>
+
+<p><label for="glue-slope">Slope of the cut: <output id="glue-slopev"></output></label><input type="range" id="glue-slope" min="0" max="12" step="1" value="8"></p>
+
+<canvas id="glue-plot" style="height:255px" role="img" aria-label="Strength left against the slope of the cut. A square end keeps a quarter at best. The line rises to 90 percent at 1&nbsp;in 12."></canvas>
+
+<ul>
+<li><b id="glue-left"></b> of the strength left, <span id="glue-how"></span>&nbsp;<a href="#s1">[1]</a>&nbsp;<a href="#s20">[20]</a></li>
+<li><b id="glue-area"></b> the glue area of a square cut</li>
+<li><b id="glue-slide"></b> of the stress in the board slides along the glue</li>
+<li><b id="glue-pull"></b> of it pulls the glue open (all three calculated)</li>
+</ul>
+
+<p>The arrows show the whole force, which stays the same. A longer cut spreads it over more glue. Along the grain, wood is about 10 times stronger in pull than in slide, so the glue needs about 10 times the area&nbsp;<a href="#s1">[1]</a>. Side grain glued to side grain can be as strong as the wood itself&nbsp;<a href="#s1">[1]</a>.</p>
+
+<p>For these tests, wood and glue are not given&nbsp;<a href="#s20">[20]</a>. Oak scarfs with epoxy, bent and not pulled, were as strong as solid wood from 1&nbsp;in 16&nbsp;<a href="#s21">[21]</a>. Wood glue (PVA) slowly gives way under a load that stays&nbsp;<a href="#s20">[20]</a>.</p>
+
+<h2 id="nail">Nails and screws</h2>
+
+<p>Two boards, one nail, 3.3 by 64&nbsp;mm (8d common), cut open. The upper board is pushed to the right.</p>
+
+<canvas id="nail-view" style="height:310px" role="img" aria-label="Two boards joined by one nail, cut open. The upper board is pushed right and the lower one left. The wood beside the nail is squeezed, and in thicker boards the nail bends once or twice."></canvas>
+
+<p><label for="nail-board">Upper board: <output id="nail-boardv"></output></label><input type="range" id="nail-board" min="2" max="32" step="1" value="19"></p>
+<p><label>Wood: <select class="wood"></select></label></p>
+
+<ul>
+<li><b id="nail-load"></b> sideways: the joint starts to give (calculated)</li>
+<li>bends in the nail: <b id="nail-bends"></b></li>
+<li><b id="nail-depth"></b> from the joint down to the lower bend</li>
+<li><b id="nail-full"></b> of upper board is enough; more adds nothing</li>
+</ul>
+
+<p>A thin board crushes and the nail stays straight. In a thick board the nail is the weak part&nbsp;<a href="#s22">[22]</a>. A nailed joint slips a long way before it breaks&nbsp;<a href="#s1">[1]</a>.</p>
+
+<p>Pulled out, a smooth nail slides. A screw tears out the wood between its threads.</p>
+
+<canvas id="nail-pull" style="height:270px" role="img" aria-label="A nail and a screw pulled down out of the same block by weights. The nail leaves a clean hole. The screw tears out a sleeve of wood and carries a much larger weight."></canvas>
+
+<ul>
+<li><b id="nail-out"></b> pulls out the nail</li>
+<li><b id="nail-screw"></b> pulls out a No. 8 screw, 4.2&nbsp;mm thick</li>
+<li><b id="nail-ratio"></b> the grip, at the same depth</li>
+</ul>
+
+<p>These are average loads from tests, for a short pull in side grain, soon after driving&nbsp;<a href="#s1">[1]</a>. Damp and dry seasons can take three quarters of a smooth nail’s grip. In end grain a nail keeps 50 to 75% and a screw about 75%. <a href="glossary.html#pilot-hole">Drill</a> for a screw: 70% of its core in softwood, 90% in hardwood&nbsp;<a href="#s1">[1]</a>.</p>
+
+<h2 id="tenon">Mortise and tenon</h2>
+
+<p>A rail is a lever. In this beech joint, cut open, the <a href="glossary.html#shoulder">shoulder</a> is squeezed, the tenon is pulled and its glued <a href="glossary.html#cheek">cheeks</a> slide.</p>
+
+<canvas id="tenon-view" style="height:320px" role="img" aria-label="A rail with a tenon in a leg, cut open. A push at the far end turns the rail. Its lower shoulder presses into the leg and its tenon pulls out."></canvas>
+
+<p><label for="tenon-push">Push: <output id="tenon-pushv"></output></label><input type="range" id="tenon-push" min="0" max="990" step="10" value="400"></p>
+
+<ul>
+<li>about <b id="tenon-force"></b> of pull, and of squeeze, inside: 13 times the push</li>
+<li><b id="tenon-moment"></b> moment, push times 300&nbsp;mm</li>
+<li>about <b id="tenon-drop"></b> drop at the push</li>
+<li><b id="tenon-used"></b> of the breaking load</li>
+</ul>
+
+<p>Breaking load and stiffness are measured&nbsp;<a href="#s23">[23]</a>; the inner forces are calculated. The bending of the rail is left out. The black arrow has its own scale.</p>
+
+<canvas id="tenon-length" style="height:330px" role="img" aria-label="Left, a broken joint with the chosen tenon. Right, strength against tenon length, a rising line with four measured points."></canvas>
+
+<p><label for="tenon-long">Tenon length: <output id="tenon-longv"></output></label><input type="range" id="tenon-long" min="20" max="45" step="1" value="30"></p>
+<p class="pick" role="radiogroup" aria-label="Tenon width in mm">Width, mm: <label><input type="radio" name="tenon-wide" value="30"> 30</label> <label><input type="radio" name="tenon-wide" value="40" checked> 40</label> <label><input type="radio" name="tenon-wide" value="50"> 50</label> <label><input type="radio" name="tenon-wide" value="60"> 60</label></p>
+
+<ul>
+<li><b id="tenon-tested"></b> measured at <span id="tenon-at"></span>, mean of five&nbsp;<a href="#s23">[23]</a></li>
+<li>about <b id="tenon-strength"></b>, from a formula&nbsp;<a href="#s24">[24]</a></li>
+<li><span id="tenon-breaks"></span></li>
+</ul>
+
+<p>The break is a sketch. Twice the width gives about twice the stiffness&nbsp;<a href="#s23">[23]</a>. A long tenon needs its shoulder: 51&nbsp;mm tenons in pine held 214&nbsp;N·m with a tight shoulder, 133 with a gap&nbsp;<a href="#s25">[25]</a>.</p>
+
+<p>One red oak rail, 64 × 22&nbsp;mm:</p>
+
+<table>
+<tr><td><a href="joinery.html#doweled-rail">two dowels</a>&nbsp;<a href="#s26">[26]</a></td><td class="bar"><i style="width:16%"></i></td><td>241&nbsp;N·m</td></tr>
+<tr><td><a href="glossary.html#mortise-and-tenon">glued tenon</a>&nbsp;<a href="#s27">[27]</a></td><td class="bar"><i style="width:24%"></i></td><td>353&nbsp;N·m</td></tr>
+<tr><td>whole rail, calculated&nbsp;<a href="#s1">[1]</a></td><td class="bar"><i style="width:100%"></i></td><td>1,470&nbsp;N·m</td></tr>
+</table>
+
+<p>These are means. The same oak tenon joints from one shop held from 138 to 464&nbsp;N·m&nbsp;<a href="#s27">[27]</a>.</p>
+
+<h2 id="chair">The whole chair</h2>
+
+<p>Lean back in a chair and its frame is pushed like this. In the test a machine pushes a beech chair and a rope holds the front down&nbsp;<a href="#s28">[28]</a>. The percentages are strength used.</p>
+
+<canvas id="chair-view" style="height:360px" role="img" aria-label="A chair from the side. A push on the seat makes the frame lean back, and the angles at four joints open and close. Above it, the front joint enlarged and cut open: its top is squeezed, its lower part is pulled out of the leg."></canvas>
+
+<p><label for="chair-push">Push: <output id="chair-pushv"></output></label><input type="range" id="chair-push" min="0" max="2292" step="22.92" value="1375.2"></p>
+<p class="pick" role="radiogroup" aria-label="Rail tenon, width by length, mm">Rail tenon, width × length, mm:<br><label><input type="radio" name="chair-tenon" value="30" checked> 30 × 30</label> <label><input type="radio" name="chair-tenon" value="40"> 40 × 40</label> <label><input type="radio" name="chair-tenon" value="50"> 50 × 50</label></p>
+
+<p>Strength used, calculated except in the first row:</p>
+<table>
+<tr><td>front joint, tested</td><td class="bar"><i id="chair-b0"></i></td><td id="chair-u0"></td></tr>
+<tr><td>stretcher joint, about</td><td class="bar"><i id="chair-b1"></i></td><td id="chair-u1"></td></tr>
+<tr><td>rail beside the joint</td><td class="bar"><i id="chair-b2"></i></td><td id="chair-u2"></td></tr>
+<tr><td>stretcher beside its joint</td><td class="bar"><i id="chair-b3"></i></td><td id="chair-u3"></td></tr>
+</table>
+
+<ul>
+<li>about <b id="chair-pull"></b> of pull inside the front joint, calculated</li>
+<li><b id="chair-one"></b> breaks the chair in one push&nbsp;<a href="#s28">[28]</a></li>
+<li><b id="chair-many"></b> breaks it when the push grows slowly, 25,000 pushes at each step&nbsp;<a href="#s28">[28]</a></li>
+<li><b>1.3&nbsp;kN (300&nbsp;lb)</b> library test for light use&nbsp;<a href="#s28">[28]</a></li>
+</ul>
+
+<p>The two seat rail joints carry about three quarters of the load, calculated for a pine chair of the same shape&nbsp;<a href="#s29">[29]</a>.</p>
+
+<p>The push is small. The rail makes it a lever, and the joint must carry it across the grain and through glue. So the chair breaks there, in the pine chairs usually at the front leg first&nbsp;<a href="#s29">[29]</a>.</p>
+
+<p>Tenons of 50 × 50&nbsp;mm hold 1.5 times as much. Many pushes break a chair at about 56% of one push, the mean of nine tenon sizes&nbsp;<a href="#s28">[28]</a>.</p>
+
+<p>The lean is calculated from the stiffness of single joints&nbsp;<a href="#s23">[23]</a>. The bending of the wood is left out. The break is a sketch.</p>
+
+<p>What helps: long and wide tenons, tight shoulders, straight grain and a <a href="glossary.html#stretcher">stretcher</a>.</p>
+
+<h2 id="unsure">What is not certain</h2>
+
+<ul>
+<li>Strengths are means of small, clear, straight pieces at 12% moisture. Boards of one species differ: by about 22% in stiffness and 16% in bending strength&nbsp;<a href="#s1">[1]</a>. Knots and sloping grain take more away.</li>
+<li>These are not safe loads. A steady load of ten years breaks wood at about half of the load that breaks it in minutes&nbsp;<a href="#s30">[30]</a>.</li>
+<li>Calculated numbers come from simple models. They show how things change better than they show the exact load.</li>
+<li>Most joint tests used one or two woods in one laboratory. Another wood, glue or fit gives other numbers.</li>
+<li>Some tested values, such as those of the spruce bar and the held oak strips, are read from printed graphs.</li>
+<li>Mahogany and teak are left out: the same table does not give all of their strengths.</li>
+</ul>
+
+<h2 id="sources">Sources</h2>
+
+<ol>
+<li id="s1"><a href="https://research.fs.usda.gov/treesearch/62200">Wood Handbook, FPL-GTR-282 (2021)</a>: strength, stiffness, movement, sag, glue and nails</li>
+<li id="s2"><a href="https://doi.org/10.1007/BF00777364">Yoshihara and Ohta, 2000</a>: spruce pulled at eleven angles</li>
+<li id="s3"><a href="https://www.jlconline.com/wp-content/uploads/sites/4/1995/practical-engineering-down-with-sagging-shelves-tcm96-1152873.pdf">Hyman, 1995</a>: books weighed, a shelf measured</li>
+<li id="s4"><a href="https://woodbin.com/calcs/sagulator/">The Sagulator</a>: book loads and the sag that people notice</li>
+<li id="s5"><a href="https://www.universityofgalway.ie/media/timberengineeringresearchgroup/Design-of-timber-structures_Volume2_Rules-and-formulas-according-to-Eurocode-5.pdf">Eurocode 5 design guide (2022)</a>: final sag of panels, notches</li>
+<li id="s6"><a href="https://sarjaweb.vtt.fi/pdf/publications/1996/P278.pdf">Gowda and others, 1996</a>: sag of beams in a heated room</li>
+<li id="s7"><a href="https://bioresources.cnr.ncsu.edu/wp-content/uploads/2017/07/BioRes_12_3_5896_Moya_Bano_Elastic_Behav_Fast_Growth_Pine_Compress_Bending_Tests_11911.pdf">Moya and others, 2017</a>: stretch measured through the depth of a bent stick</li>
+<li id="s8"><a href="https://doi.org/10.1515/hf.2011.180">Davis and others, 2012</a>: the same, in five woods</li>
+<li id="s9"><a href="https://research.fs.usda.gov/download/treesearch/8562.pdf">Falk and others, 2003</a>: joists with drilled holes</li>
+<li id="s10"><a href="https://giref.ulaval.ca/~deteix/bois/documents_references/article14.pdf">Vasic and Stanzl-Tschegg, 2007</a>: splitting energy of dry and green oak</li>
+<li id="s11"><a href="https://exarc.net/ark:/88735/10312">Ennos and Ventura Oliveira, 2017</a>: force and energy to split wood</li>
+<li id="s12"><a href="https://repository.naturalis.nl/document/551094">Jeronimidis, 1976</a>: energy to break wood across the fibres</li>
+<li id="s13"><a href="https://doi.org/10.14288/1.0076176">Jockwer and others, 2015</a>: notched beams</li>
+<li id="s14"><a href="https://www.wbdg.org/FFC/SI/Mecklenburg-Part1-RH.pdf">Mecklenburg, Smithsonian</a>: wood held still while the air dries</li>
+<li id="s15"><a href="https://hdl.handle.net/2115/58296">Tsukuda and others, 2015</a>: grip of round tenons after one damp cycle</li>
+<li id="s16"><a href="https://materconstrucc.revistas.csic.es/index.php/materconstrucc/article/download/1482/1747/2671">Aira and others, 2014</a>: friction of pine on pine, and of dovetail flanks</li>
+<li id="s17"><a href="https://cdn.hackaday.io/files/1815197766108896/DovetailAngle.pdf">Woodworker, January 1958</a>: dovetail slopes tested by the Forest Products Research Laboratory</li>
+<li id="s18"><a href="https://bioresources.cnr.ncsu.edu/BioRes_05/BioRes_05_1_0343_Atar_KUTC_Effects_Angle_Joint_Withdrawal_Str_Furniture_Const_772.pdf">Atar and others, 2010</a>: glued dovetails, five slopes</li>
+<li id="s19"><a href="https://bioresources.cnr.ncsu.edu/wp-content/uploads/2020/10/BioRes_15_4_9291_18073_Wang_CXGYW_Compar_Tensile_Perform_Box_Frame_Keyed_Dovetail_Joint.pdf">Wang and others, 2020</a>: one dovetailed box pulled two ways</li>
+<li id="s20"><a href="https://www.intrans.iastate.edu/wp-content/uploads/2018/08/tb1512.pdf">Selbo, 1975, USDA Bulletin 1512</a>: scarf joints in tension</li>
+<li id="s21"><a href="https://publications.aston.ac.uk/id/eprint/43299/2/Souppez_2021_IJME_author_s_copy.pdf">Souppez, 2021</a>: oak scarfs in bending</li>
+<li id="s22"><a href="https://awc.org/wp-content/uploads/2021/12/AWC-TR12-1510.pdf">American Wood Council, TR 12</a>: how a pin yields</li>
+<li id="s23"><a href="https://wfs.swst.org/index.php/wfs/article/download/655/655">Kasal and others, 2013</a>: strength and stiffness of 32 tenon joints</li>
+<li id="s24"><a href="https://wfs.swst.org/index.php/wfs/article/download/2459/2336">Eckelman and others, 2017</a>: the tenon formula</li>
+<li id="s25"><a href="https://wfs.swst.org/index.php/wfs/article/download/1484/1484">Likos and others, 2012</a>: shoulders tight and loose</li>
+<li id="s26"><a href="https://bioresources.cnr.ncsu.edu/wp-content/uploads/2018/05/BioRes_13_3_5241_Uysal_H_Design_Val_TwoPin_Moment_Resisting_Dowel_Joints_LTL_13625.pdf">Uysal and Haviarova, 2018</a>: two dowels in place of a tenon</li>
+<li id="s27"><a href="https://bioresources.cnr.ncsu.edu/wp-content/uploads/2016/08/BioRes_11_3_7162_Eckelman_UH_Statistical_Tolerance-Limits_Rectangular_Mortise_Tenan_Joints_9771.pdf">Eckelman and others, 2016</a>: hundreds of equal oak joints</li>
+<li id="s28"><a href="https://wfs.swst.org/index.php/wfs/article/download/2722/2519/7394">Kuskun and others, 2018</a>: 90 beech chairs, one push and many pushes</li>
+<li id="s29"><a href="https://bioresources.cnr.ncsu.edu/wp-content/uploads/2017/11/BioRes_13_1_0256_Kilic_KKAE_Tenon_Size_Static_Front_Loading_Perform_Wood_Chairs_Design_12049.pdf">Kilic and others, 2018</a>: 45 pine chairs, and how the joints share the load</li>
+<li id="s30"><a href="https://research.fs.usda.gov/download/treesearch/5740.pdf">Gerhards, 2000</a>: 2 by 4s loaded for up to 12 years</li>
+</ol>
+
+<script src="physics/data.js"></script>
+<script src="physics/kit.js"></script>
+<script src="physics/key.js"></script>
+<script src="physics/cube.js"></script>
+<script src="physics/slope.js"></script>
+<script src="physics/air.js"></script>
+<script src="physics/shelf.js"></script>
+<script src="physics/bend.js"></script>
+<script src="physics/split.js"></script>
+<script src="physics/water.js"></script>
+<script src="physics/shape.js"></script>
+<script src="physics/glue.js"></script>
+<script src="physics/nail.js"></script>
+<script src="physics/tenon.js"></script>
+<script src="physics/chair.js"></script>
+</body>
+</html>

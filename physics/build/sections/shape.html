@@ -1,0 +1,35 @@
+<h2 id="shape">Joint shapes and dovetails</h2>
+
+<p>Push the level board. No glue, no friction, straight moves only. The joint is drawn open to show the faces that stop it. Drag to turn it.</p>
+
+<canvas id="shape-view" style="height:300px" tabindex="0" role="img" aria-label="Two boards joined at a corner. The level board is pushed one way. It slides out, or the faces that stop it turn red. Arrow keys turn the joint."></canvas>
+
+<p class="pick" role="radiogroup" aria-label="Direction of the push"><label><input type="radio" name="shape-way" value="out" checked> out</label> <label><input type="radio" name="shape-way" value="in"> in</label> <label><input type="radio" name="shape-way" value="up"> up</label> <label><input type="radio" name="shape-way" value="down"> down</label> <label><input type="radio" name="shape-way" value="left"> left</label> <label><input type="radio" name="shape-way" value="right"> right</label></p>
+<p><label>Joint: <select id="shape-joint"><option>butt</option><option>mitre</option><option>rabbet</option><option>dado</option><option>mortise and tenon</option><option>box joint</option><option>sliding dovetail</option><option selected>through dovetail</option></select></label></p>
+
+<ul>
+<li><b id="shape-is"></b> this way</li>
+<li><b id="shape-count"></b> ways blocked</li>
+<li>still free: <b id="shape-free"></b></li>
+</ul>
+
+<p>Only glue or a pin stops a tenon from coming out.</p>
+
+<p>Pull a dry <a href="joinery.html#ari-gumi">dovetail</a> and its flanks squeeze the tail.</p>
+
+<canvas id="shape-tail" style="height:264px" role="img" aria-label="One tail between two pins, seen from above. A pull to the left presses both flanks of the tail together."></canvas>
+
+<p><label for="shape-slope">Slope: <output id="shape-slopev"></output></label><input type="range" id="shape-slope" min="3" max="12" step="0.5" value="7"></p>
+<p><label>Wood: <select class="wood"></select></label></p>
+
+<ul>
+<li><b id="shape-angle"></b> slope of the flank</li>
+<li><b id="shape-squeeze"></b> of squeeze for each newton of pull</li>
+<li><b id="shape-crush"></b> of pull starts to crush one dry tail</li>
+</ul>
+
+<p>Calculated from the strength across the grain [[wh]], with an assumed friction of 0.3. Measured values run from 0.12 to 0.42 [[aira]]; for white oak at 1:7 that gives 1.4 to 3.2 kN.</p>
+
+<p>Without glue, a steeper tail holds more, tested up to 17.75°, about 1:3 [[fprl]]. With glue, slope matters little in a straight pull [[fprl]]; glued corners that were forced open were best near 1:10 [[atar]].</p>
+
+<p>Direction still counts after glue: a dovetailed box of treated poplar held 2.0 kN pulled one way and 3.0 kN the other, 46% more [[wang]].</p>

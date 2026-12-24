@@ -1,0 +1,32 @@
+<h2 id="water">Wood that moves</h2>
+
+<p>This table top was fitted at 50% humidity. Its width follows the air. The <a href="joinery.html#breadboard-end">end board</a> keeps its length, because wood hardly moves along the grain [[wh]].</p>
+
+<canvas id="water-top" style="height:350px" role="img" aria-label="A table top from above with a board across its end. In dry air the top is narrower than the end board and in damp air it is wider. The outer pegs slide in slots. When the end is glued, the top cannot move: in dry air it is stretched, in damp air squeezed."></canvas>
+
+<p><label for="water-air">Humidity of the air: <output id="water-airv"></output></label><input type="range" id="water-air" min="30" max="70" step="1" value="35"></p>
+<p class="pick" role="radiogroup" aria-label="How the end board is held"><label><input type="radio" name="water-fix" value="pegs" checked> pegs in slots</label> <label><input type="radio" name="water-fix" value="glue"> glued along its length</label></p>
+<p><label>Wood: <select class="wood"></select></label></p>
+
+<ul>
+<li><b id="water-mc"></b> water in the wood</li>
+<li><b id="water-width"></b> <span id="water-widthw"></span></li>
+<li class="water-free"><b id="water-travel"></b> travel of each outer peg, 400 mm from the centre</li>
+<li class="water-free"><b id="water-slot"></b> slot for 30 to 70%, plus the peg</li>
+<li class="water-held" hidden><b>3.9 MPa</b> pull in held white oak strips, dried from 80 to 28% humidity; none broke [[meck]]</li>
+<li class="water-held" hidden><b>5.5 MPa</b> tears white oak [[wh]]</li>
+<li class="water-held" hidden>real tops do crack, after many seasons or at a knot; this test did not show it</li>
+</ul>
+
+<p>Fix the centre and let the edges travel. The movement is calculated for wood that settles fully. A thick, finished top moves less. How wood takes up water: <a href="inside-wood.html#water">Inside wood</a>.</p>
+
+<canvas id="water-tenon" style="height:230px" role="img" aria-label="The end of a tenon inside its mortise. Damp, it presses on the walls and its edge cells are crushed. Dry again, it is smaller than before and a gap is open at both ends."></canvas>
+
+<p class="pick" role="radiogroup" aria-label="State of the tenon"><label><input type="radio" name="water-step" value="0"> dry, as made</label> <label><input type="radio" name="water-step" value="1"> damp</label> <label><input type="radio" name="water-step" value="2" checked> dry again</label></p>
+
+<ul>
+<li><b id="water-gap"></b> <span id="water-gapw"></span></li>
+<li><b>28%</b> of the grip is left: 2.1 kN (480 lb) new, 610 N (140 lb) after one damp cycle [[tsuk]]</li>
+</ul>
+
+<p>Cells that were <a href="glossary.html#compression-set">crushed</a> stay small. The gap is an upper estimate for a rectangular tenon. The grip was measured on round oak ones, and plain shrinkage is part of the loss.</p>

@@ -1,0 +1,26 @@
+<h2 id="shelf">A shelf that sags</h2>
+
+<p>A shelf 19 mm (3/4 in) thick and 250 mm deep, full of heavy books, 52 kg per metre (35 lb per foot) [[jlc]]. The thin line is level, the dashed line is the first day.</p>
+
+<canvas id="shelf-view" style="height:clamp(250px,62vw,320px)" role="img" aria-label="A row of books on a shelf that lies loose on two pins between two uprights. The shelf sags below a straight level line. Its top is squeezed, its underside is stretched."></canvas>
+
+<p><label for="shelf-span">Span: <output id="shelf-spanv"></output></label><input type="range" id="shelf-span" min="600" max="1200" step="10" value="900"></p>
+<p class="pick" role="radiogroup" aria-label="Time under load"><label><input type="radio" name="shelf-time" value="0" checked> first day</label> <label><input type="radio" name="shelf-time" value="1"> 1 year</label> <label><input type="radio" name="shelf-time" value="10"> 10 years</label></p>
+<p><label>Wood: <select class="wood"></select></label></p>
+
+<ul>
+<li><b id="shelf-sag"></b> sag, calculated</li>
+<li><b id="shelf-limit"></b> usual limit on the first day, span/600 [[sag]]</li>
+<li><b id="shelf-used"></b> of the breaking load, calculated</li>
+<li><b id="shelf-mdf"></b> in MDF on the first day, <b id="shelf-mdfend"></b> in the end, by a design rule [[wh]] [[ec5]]</li>
+</ul>
+
+<p>Double the span gives 16 times the sag. Double the thickness gives one eighth. The eye notices about 2.6 mm per metre (1/32 in per foot) [[sag]].</p>
+
+<p>The <a href="glossary.html#creep">slow sag</a> was measured on beams indoors for four years [[vtt]]. Ten years is an estimate. The weight of the shelf is left out.</p>
+
+<canvas id="shelf-edge" style="height:216px" role="img" aria-label="The same stick with the same weight, once flat and once on edge, with its end section. Flat it sags, on edge it stays almost straight."></canvas>
+
+<p>One stick, 19 × 90 mm: <b id="shelf-flat"></b> sag flat, <b id="shelf-edged"></b> on edge, 22 times less (calculated).</p>
+
+<p>Thickness beats species. White pine 21.5 mm thick is as stiff as white oak 19 mm thick, and 42% lighter [[wh]].</p>

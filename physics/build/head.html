@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Physics</title>
+<meta name="description" content="How wood and joints carry load, for woodworkers: strength by direction, sag, splits, water, dovetails, glue, nails, tenons and a whole chair, with drawings you can change.">
+<style>
+body { max-width: 34em; margin: 2em auto; padding: 0 1em; background: #fff; color: #000; }
+canvas { display: block; width: 100%; background: #fff; forced-color-adjust: none; }
+#key-view { height: 66px; }
+canvas[tabindex] { touch-action: pan-y; cursor: grab; }
+input[type=range] { display: block; width: 17em; max-width: 100%; height: 44px; margin: 0 0 -14px; }
+label { margin-right: 1em; } select { max-width: 100%; }
+table { width: 100%; } caption, th { text-align: left; } td { white-space: nowrap; }
+.bar { width: 100%; padding: 0 .5em; } .bar i { display: block; height: .8em; background: #999; forced-color-adjust: none; }
+@media (max-width: 460px) { #key-view { height: 132px; } }
+@media (max-width: 760px), (pointer: coarse) { button, select { min-height: 44px; font-size: 16px; } .pick label { display: inline-block; padding: .8em 0; margin-right: .5em; } }
+@media (max-width: 19em) { td:first-child { white-space: normal; } .bar { padding: 0; } }
+</style>
+</head>
+<body>
+
+<p><a href="wood.html">←</a></p>
+
+<h1>Physics</h1>
+
+<p>Wood is strong along its fibres and weak across them. Every joint must live with that. Change one thing at a time and see what gives first.</p>
+
+<noscript><p>The drawings and most numbers need JavaScript.</p></noscript>
+
+{{contents}}
+
+<canvas id="key-view" role="img" aria-label="Key. Black arrow: your force. Red arrows that meet: squeezed. Blue arrows that part: stretched. Yellow half arrows: sliding. Green drops: water."></canvas>
+<p>Stress is force on an area. 1 MPa is about the weight of 10 kg (22 lb) on a fingernail. 10 N is about the weight of 1 kg (2.2 lb), 1 kN of 100 kg (220 lb).</p>

@@ -1,0 +1,31 @@
+<h2 id="air">Weight and hardness</h2>
+
+<p>The solid part of every wood is about the same stuff, <a href="glossary.html#specific-gravity">1.5 times as heavy as water</a>. The rest is air. At 12% moisture white oak is about half air, white pine nearly three quarters [[wh]].</p>
+
+<canvas id="air-view" style="height:350px" role="img" aria-label="Left, wood cells with walls that get thicker as the wood gets heavier. Right, three tests: a steel ball pressed into a block, a stick that sags under a weight, and a hammer hanging above a stick. Open dots show what the weight of the chosen wood predicts."></canvas>
+
+<p><label>Wood: <select class="wood" id="air-wood"></select></label></p>
+<p><label for="air-weight">Weight, water = 1: <output id="air-weightv"></output></label><input type="range" id="air-weight" min="0.34" max="0.88" step="0.01" value="0.68"></p>
+
+<ul>
+<li><b id="air-share"></b> air</li>
+<li><b id="air-hard"></b> presses a steel ball in to half its width, the <a href="glossary.html#janka-test">hardness</a> test<span id="air-hardm"></span></li>
+<li><b id="air-stiff"></b> sag of a stick, 30 mm square and 600 mm long, under 50 kg (110 lb)<span id="air-stiffm"></span></li>
+<li><b id="air-drop"></b> drop of a 23 kg (50 lb) hammer that breaks a stick, the shock test<span id="air-dropm"></span></li>
+</ul>
+
+<p>For a chosen wood, hardness and shock are measured and the sag is calculated from measured stiffness. At other weights all three are what weight predicts [[wh]]. The share of air is right; <a href="inside-wood.html">real cells</a> look different. The sag is drawn 50 times larger.</p>
+
+<p>Twice the weight in a hardwood gives stiffness ×1.6, bending strength ×2.2, resistance to a blow ×3.1, hardness ×4.4. Weight explains 94% of the differences in hardness between hardwoods, but only 54% in stiffness (calculated from species means [[wh]]).</p>
+
+<p>Hickory is tough beyond its weight: 1,700 mm, where weight predicts about 1,400. That is why handles are hickory [[wh]].</p>
+
+<p>Twelve woods, heaviest first [[wh]]:</p>
+
+<div style="overflow-x:auto">
+{{woods}}
+</div>
+
+<p>Pull across is the strength from the cube. For hickory and sugar maple it is estimated from weight.</p>
+
+<p>Boards of one species differ too. Take one walnut board and one sugar maple board: about 4 times in 10, the walnut is the stiffer one (calculated from a 22% spread [[wh]]).</p>
