@@ -28,7 +28,7 @@ const outer = t => {
   const by = {};
   for (const l of t.links) {
     const [k, id] = l.split(':');
-    const [label, page, map] = k === 'w' ? ['Wood', 'wood', wood] : base[k] || [];
+    const [label, page, map] = k === 'w' ? ['Inside wood', 'inside-wood', wood] : base[k] || [];
     if (!map?.has(id)) { bad.push(`${t.name}: no target ${l}`); continue; }
     (by[label] ||= []).push(`<a href="${page}.html#${id}">${esc(map.get(id))}</a>`);
   }

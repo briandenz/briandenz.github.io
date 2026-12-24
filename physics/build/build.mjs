@@ -25,7 +25,7 @@ const fill = { contents: '<ul>\n' + list.map(([i, t]) => `<li><a href="#${i}">${
   sources: '<ol>\n' + used.map((k, i) => `<li id="s${i + 1}"><a href="${esc(src[k][2])}">${esc(src[k][0])}</a>: ${esc(src[k][1])}</li>`).join('\n') + '\n</ol>',
   woods: '<table>\n<tr><th></th><th>weight, water = 1</th><th>hard&shy;ness, kN</th><th>sag, mm</th><th>shock, mm</th><th>pull across, MPa</th></tr>\n' + [...PHYS.woods].sort((a, b) => b.G - a.G).map(w =>
     `<tr><td>${w.n}</td><td>${w.G.toFixed(2)}</td><td>${(w.H / 1000).toFixed(1)}</td><td>${(50 * PHYS.g * 600 ** 3 / (48 * w.E * 1000 * 30 ** 4 / 12)).toFixed(1)}</td><td>${w.drop.toLocaleString('en')}</td><td>${w.ftp.toFixed(1)}</td></tr>`).join('\n') + '\n</table>',
-  scripts: ['data', 'kit', 'key', ...ORDER].map(i => `<script src="physics/${i}.js"></script>`).join('\n') };
+  scripts: ['data', 'kit', 'key', ...ORDER].map(i => `<script src="physics/${i}.js"></script>`).join('\n') + '\n<script src="glossary/box.js"></script>' };
 const html = [head.trim(), ...parts, foot.trim()].join('\n\n').replace(/\{\{(\w+)\}\}/g, (m, k) => fill[k] ?? (bad.push('unknown mark: ' + m), m)) + '\n';
 
 // ids, links to this page, links to the neighbours, scripts
